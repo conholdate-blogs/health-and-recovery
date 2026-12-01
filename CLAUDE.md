@@ -50,6 +50,10 @@ A rescan would show these as new findings (real dip). Translation agent commits 
    sent or not.
 3. GitLab token expired: our `gitlab` remote stops at b1540f9 (GitHub remotes complete).
 4. Shareable impact page (artifact with charts): when he announces the agent ("sure", 28 Nov).
+5. **Translation agent: headings left in English (1 Dec)**, handoff
+   [docs/handoffs/translation-agent-untranslated-headings.md](docs/handoffs/translation-agent-untranslated-headings.md):
+   51 headings in 51 of 529 files translated 28 Nov–1 Dec (technical-only headings excluded); everything else in those
+   runs clean (code-block fix holds). Tool: `scripts/ops/translation_commit_check.py --tenant <t> --since <date>`.
 
 **Dates:** llms.txt most-read refresh on blog.groupdocs.cloud ~26 Dec (approved commit, `scripts/ops/llms_popular.py
 --top 30`); impact record search readings end of December and end of January (first fair comparison).

@@ -25,7 +25,9 @@ articles for" or "Retranslate articles for" since --since, reads the file and it
   cut_off              body looks cut off, the English does not
   english_left         3+ prose lines identical to English lines (40+ characters; link definitions, links, tables
                        and headings excluded)
-  heading_untranslated a heading of two+ words identical to an English heading
+  heading_untranslated a heading identical to an English heading that has 2+ translatable words, one of 4+ letters
+                       (product names, abbreviations, platforms, code, URLs, {#anchor} do not count: keep_terms);
+                       docs/handoffs/translation-agent-untranslated-headings.md
   secret               real-looking credential the English does not have
 
 Prints counts per check and per commit; --csv writes one row per issue.
@@ -43,6 +45,7 @@ import yaml
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
 from core.audit import repo as R  # noqa: E402
+from core.audit.keep_terms import translatable_words  # noqa: E402
 from core.tenant import load_tenant  # noqa: E402
 
 MSG = re.compile(r"^(Re)?[Tt]ranslate articles for")
@@ -189,12 +192,26 @@ def check(lang, tr_text, en_text):
     same = [ln for ln in same if not re.match(r"#{1,6}\s", ln)]
     if len(same) >= 3:
         add("english_left", f"{len(same)} prose lines identical to the English, e.g. {same[0][:60]!r}")
-    # headings of two+ words kept in English (one-word ones such as 'Conclusion' are often the same word)
-    eh = {ln.strip() for ln in eprose if re.match(r"#{2,4}\s", ln)
-          and len(re.findall(r"[A-Za-z]{2,}", re.sub(r"\{#[^}]*\}|\*", "", ln))) >= 2}
-    kept = [ln.strip() for ln in tprose if ln.strip() in eh]
+    # headings kept in English that have 2+ translatable words: product names, abbreviations (PDF, REST, API, C#),
+    # platforms, code and URLs do not count (keep_terms, the translation agent's keep-in-English rules), and
+    # one-word headings such as 'Conclusion' are often the same word in the target language
+    kept, glued = [], 0
+    elines = ebody.split("\n")
+    eh = {}
+    for n, ln in enumerate(elines):
+        s = ln.strip()
+        if re.match(r"#{2,4}\s", s):
+            words = translatable_words(re.sub(r"\{#[^}]*\}|[*_]", " ", s.lstrip("#")))
+            # 'ODT to DOCX in C# .NET' is all technical terms plus connectors: needs a real word of 4+ letters
+            if len(words) >= 2 and any(len(w) >= 4 for w in words):
+                eh[s] = n + 1 < len(elines) and bool(elines[n + 1].strip())  # paragraph glued below it
+    for ln in tprose:
+        if ln.strip() in eh:
+            kept.append(ln.strip())
+            glued += eh[ln.strip()]
     if kept:
-        add("heading_untranslated", f"{len(kept)} heading(s) kept in English, e.g. {kept[0][:70]!r}")
+        add("heading_untranslated", f"{len(kept)} heading(s) kept in English ({glued} with text right below, no "
+                                    f"blank line), e.g. {kept[0][:70]!r}")
     if len(R.secret_literals(tbody)) > len(R.secret_literals(ebody)):
         add("secret", "credential-like literal the English does not have")
     return issues
