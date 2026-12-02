@@ -74,6 +74,26 @@ body check not run yet.
   18 posts (broken_sentence 20, misspelling 4, repeated_word 2, stray_word 2, copied anchor 1); review by hand
   before fixing (several broken_sentence rows are list labels such as "When using **.NET CLI**:", not errors).
 
+## Fix batch 1: English of queued posts (2 Dec 2026, local, waiting for Shoaib Khan's push)
+
+English body check reviewed in context: 20 real, 9 false (list labels before code, one sentence the model
+invented, "bottom, or foot,", MailMerge = API name); verdicts in the CSV `review` column (f4b23b4). Three commits
+on top of 0c7501143d, rebased after the translation agent pushed 3 retranslations at 12:24 UTC:
+
+| Commit | What | Files |
+|---|---|---|
+| 2eab17d360 | 14 typo / broken-sentence fixes in 11 English posts, all 21/21 queued | 11 |
+| 251001e6cb | 7 `post_body_cut_off` posts: glb-to-fbx java + mail-merge ruby 2014 restored from before the optimizer cut (186f97ee23, 0ff00c0e05; current text up to the cut kept); generator stray fence removed in barcode healthcare .NET, csv-to-xlsx nodejs, pdf header C# (English + 32 translations that had it; the other translations of these posts, 4 + 3 + 11 with a code block left open, get queued by the English change); 2015 imaging SDK glued fence; wordpress exporter `[7]` without colon | 39 |
+| 4d26031cb7 | `url_part_unsafe` in 6 queued posts: `C#` → `CSharp` (3, `taxonomy_fix.py --hash`, other 29 posts reverted for the tag batch), `#Free Java SDK…`, `.NET API for ODG conversion` → `ODG conversion API for .NET`, `.GLB to .FBX conversion` → `GLB to FBX conversion`; English only (translations all queued) | 6 |
+
+Checks: `body_cut_off` and fence parity clean on all 7; front matter parses in all 52 files; queue state per
+touched post as intended (retranslation expected for glb-to-fbx java 21, barcode 17, csv-to-xlsx 3, pdf header 11).
+
+**Held (would make current translations OUTDATED):** pdf-to-html ruby (#25 "we are will", #26 "After sign into",
+#27 copied anchor; 18/21 current), combine-word C# (#28, #29; retranslated 1 Dec), crop-image java description
+"or circles" (#11; retranslated 2 Dec 12:24). Fix together with their translations in one commit, or when they
+are next queued.
+
 ## Plan (same order as blog.conholdate.com; SK's rules apply)
 
 1. ~~Full scan with all checks~~ done (Scan 1). ~~Queue report~~ done.
