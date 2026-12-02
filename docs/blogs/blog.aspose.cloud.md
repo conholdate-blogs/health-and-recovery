@@ -53,10 +53,31 @@ matter only 561, body 1–5 lines 360, 6–20 210, >20 357, no base 21; changed 
 by-hand items: half-translated titles 38, extra keys 566, missing cover files 185, tag lists differ 834. English
 body check not run yet.
 
+## Scan 2: full scan with the improved scanner (1 Dec 2026, published 2 Dec)
+
+- Clone pulled to 74ccda9154 (29 commits, translation agent). Scan 36 min, all steps OK; live page archived as
+  2026-12-02, snapshot 2026-12-02-2 (cdadfeb), pushed.
+- **Health 49 → 8**, 52 open findings, 38,276 items (36,810 open). One finding costs 40 points:
+  **`post_secret_literal`** (onpage-261201-2): 37 distinct real-looking client_id/secret values (UUID or 32 hex) in
+  291 English posts + translations = 19,747 files, public. Without it health ≈ 48. **Shoaib Khan, 2 Dec: publish as
+  is; replace with placeholders later** (as blog.groupdocs.cloud batch 3b). Keys not tested by us (not ours to use);
+  owners should rotate.
+- Other new findings: `code_fence_misplaced` 414, `post_seo_title_copied` 573, `url_part_unsafe` 1,794 (`#` and
+  leading-dot tags), `translation_taxonomy_differs` 722, `url_junk_served` 225, `taxonomy_feeds_built` 66,344 files,
+  `text_typo` 1. Still open from scan 1: `link_missing_translation` 800, OG/Twitter in `<body>` 6,942 pages, duplicate
+  titles 4,341 / descriptions 4,340, no x-default 13,768, `link_broken` 71, `post_body_cut_off` 7, sitemap duplicates
+  154, no llms.txt.
+- **Queue report** `reports/aspose.cloud/queue-report-2026-12-02.md`: 711 queued translations in 35 posts (front
+  matter only 333, body 6–20 63, body >20 315; optimizer 441); 17 fix-here posts; 33 English issues in fully queued
+  posts (mostly keys and `#`/dot tags); 3 optimizer cuts (2 still short); F11 35, F8 457, F7 125, F15 716.
+- **English body check** `reports/aspose.cloud/english-body-check-2026-12-02.csv`: 35 queued posts, 29 findings in
+  18 posts (broken_sentence 20, misspelling 4, repeated_word 2, stray_word 2, copied anchor 1); review by hand
+  before fixing (several broken_sentence rows are list labels such as "When using **.NET CLI**:", not errors).
+
 ## Plan (same order as blog.conholdate.com; SK's rules apply)
 
 1. ~~Full scan with all checks~~ done (Scan 1). ~~Queue report~~ done.
-2. **English body check** on posts with queued translations (`scripts/ops/english_body_check.py --tenant
+2. ~~**English body check**~~ done 2 Dec (Scan 2); next: review its 29 rows in context. English body check on posts with queued translations (`scripts/ops/english_body_check.py --tenant
    aspose.cloud`), review every finding in context (CSV `review` column).
 3. Show SK the findings by type with samples; propose fixes per batch, **English first** for queued posts (TR-10),
    current translations only otherwise (TR-9), ISSUE rows where a fix drops a needed retranslation; items left to

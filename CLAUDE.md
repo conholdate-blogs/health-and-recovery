@@ -17,6 +17,21 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 - **This file:** brief, current state and decisions; dated history below moves out over time.
 - **Current program (SK, 2026-11-11):** scan and fix blog.conholdate.com first (plan A1–A6 scan improvements, B1–B6 fixes, C verify; state in its log), then the other blogs the same way.
 
+## Session handoff (Tue–Wed 2026-12-01/02): blog.aspose.cloud round started
+
+| Done | Commit | State |
+|---|---|---|
+| Full scans with the improved scanner: blog.aspose.cloud **49 → 8**, blog.conholdate.com **92 → 79**, blog.conholdate.cloud 100, blog.groupdocs.cloud 97 | 639f24b, cdadfeb | published 2 Dec (Shoaib Khan: "publish"); live pages archived as 2026-12-02, snapshots 2026-12-02-2 |
+| blog.aspose.cloud drop = `post_secret_literal`: 37 distinct keys in 19,747 files (−40); placeholders **later** (Shoaib Khan, 2 Dec) | — | open; details in [docs/blogs/blog.aspose.cloud.md](docs/blogs/blog.aspose.cloud.md) "Scan 2" |
+| blog.conholdate.com drop = tag findings expected from the dry run (`url_part_unsafe` 2,854 = `#` tags, −11.2; tag lists 837; junk tag URLs 22; fences 23) | — | waits for the tag clean-up go |
+| Translation runs 28 Nov–1 Dec checked (529 files): code-block fix holds; **51 headings left in English** (technical-only headings excluded, Shoaib Khan) | cba5a1a, 052e04d | handoff [docs/handoffs/translation-agent-untranslated-headings.md](docs/handoffs/translation-agent-untranslated-headings.md) for the agent's developer; tool `scripts/ops/translation_commit_check.py` |
+| Home cards: two small trend charts per subdomain (health, issues closed %), validated colours light + dark; chart closed % = card rule | cb8acc6 | live on both Pages sites (verified) |
+| blog.aspose.cloud queue report + English body check | this commit | 711 queued in 35 posts, 17 fix-here posts; 29 English findings in 18 posts to review |
+
+**Next on blog.aspose.cloud (Shoaib Khan: "sure"):** review the 29 English-body rows in context, show findings with
+samples, then batches in the groupdocs.cloud order (English of queued posts first, template fixes, links, tags,
+keys → placeholders when Shoaib Khan says). gitlab remote still not pushed (token expired).
+
 ## Session handoff (Sat 2026-11-28; next session Mon 30 Nov)
 
 **blog.groupdocs.cloud: health 54 (19 Nov) → 97 (28 Nov)**, issue types 39 → 13, open items 9,950 → 7,335, items
