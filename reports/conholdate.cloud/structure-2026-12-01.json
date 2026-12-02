@@ -1,9 +1,9 @@
 {
  "tenant": "conholdate.cloud",
- "date": "2026-11-19",
+ "date": "2026-12-01",
  "search_window": [
-  "2026-10-20",
-  "2026-11-16"
+  "2026-11-01",
+  "2026-11-28"
  ],
  "hosts": {
   "blog.conholdate.cloud": {
@@ -63,13 +63,13 @@
    "tag_listing_pages": 621,
    "pages_beyond_cap": 0,
    "cap": 50,
-   "discovery_run": 13,
+   "discovery_run": 14,
    "sitemap_urls": 138,
    "sitemap_tag_urls": 0,
    "search": {
     "clicks": 3,
     "tag_clicks": 0,
-    "tag_impressions": 36,
+    "tag_impressions": 28,
     "tag_pages_with_clicks": 0
    },
    "tag_robots": {
@@ -102,6 +102,21 @@
     "url": "https://blog.conholdate.cloud/conholdate.cloud/",
     "status": 200,
     "noindex": true
+   },
+   "taxonomy_feeds": {
+    "config": "config.yml",
+    "taxonomy": false,
+    "term": false
+   },
+   "known_junk": {
+    "urls": 0,
+    "checked": 0,
+    "by_kind": {},
+    "served": [],
+    "window": [
+     "2025-08-05",
+     "2026-11-28"
+    ]
    }
   }
  }

@@ -1,16 +1,16 @@
 {
  "windows": {
   "current": [
-   "2026-10-20",
-   "2026-11-16"
+   "2026-11-01",
+   "2026-11-28"
   ],
   "previous": [
-   "2026-09-22",
-   "2026-10-19"
+   "2026-10-04",
+   "2026-10-31"
   ],
   "six_months_ago": [
-   "2026-04-21",
-   "2026-05-18"
+   "2026-05-03",
+   "2026-05-30"
   ]
  },
  "hosts": {},
@@ -18,19 +18,19 @@
   "blog.conholdate.com": {
    "source": "gsc",
    "current": {
-    "clicks": 2711,
-    "impressions": 148262,
-    "pages": 4601
+    "clicks": 2839,
+    "impressions": 153059,
+    "pages": 4471
    },
    "previous": {
-    "clicks": 2729,
-    "impressions": 117682,
-    "pages": 4430
+    "clicks": 2756,
+    "impressions": 135057,
+    "pages": 4604
    },
    "six_months_ago": {
-    "clicks": 5928,
-    "impressions": 167364,
-    "pages": 4349
+    "clicks": 5227,
+    "impressions": 166251,
+    "pages": 4310
    }
   }
  }

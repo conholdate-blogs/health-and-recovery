@@ -1059,22 +1059,22 @@
     "affected_pages": 2,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 1,
+      "impressions_28d": 0,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 3,
+      "past_impressions": 6,
       "lost_clicks": 0,
-      "lost_impressions": 2,
+      "lost_impressions": 6,
       "past_window": [
-        "2026-04-21",
-        "2026-05-18"
+        "2026-05-03",
+        "2026-05-30"
       ],
-      "scored_on": "at stake",
+      "scored_on": "lost",
       "score": 0,
       "window": [
-        "2026-10-20",
-        "2026-11-16"
+        "2026-11-01",
+        "2026-11-28"
       ]
     },
     "effort": "S",
@@ -1085,7 +1085,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-13",
     "first_seen_run": "repo-audit-run27",
-    "last_seen_run": "repo-audit-run123",
+    "last_seen_run": "repo-audit-run129",
     "resolved_run": null,
     "resolved_at": null,
     "check": "slash_redirect_temporary",
@@ -1589,6 +1589,504 @@
     "resolved_run": "link-audit-run104",
     "resolved_at": "2026-11-18T11:26:07+00:00",
     "check": "link_redirected",
+    "notes": []
+  },
+  {
+    "id": "crawl-261201-1",
+    "key": "crawl/url_part_unsafe/blog.conholdate.com/post",
+    "source": "repo-audit",
+    "tenant": "conholdate.com",
+    "subdomain": "blog.conholdate.com",
+    "template": "post",
+    "dimension": "crawl",
+    "type": "broken",
+    "title": "Tag, category or post URLs that cannot be opened",
+    "evidence": {
+      "urls": [
+        "https://blog.conholdate.com/ar/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+        "https://blog.conholdate.com/ar/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+        "https://blog.conholdate.com/ar/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+        "https://blog.conholdate.com/de/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+        "https://blog.conholdate.com/de/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+        "https://blog.conholdate.com/de/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+        "https://blog.conholdate.com/es/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+        "https://blog.conholdate.com/es/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+        "https://blog.conholdate.com/es/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+        "https://blog.conholdate.com/fa/total/apply-the-most-used-formulas-in-excel-using-csharp/"
+      ],
+      "observed": "2,854 entries or files; tag 'Resize Images in C#': holds #: 36, tag 'Convert PDF to Word using C#': holds #: 30, tag 'Excel Formulas in C#': holds #: 18, tag 'Formulas in Excel using C#': holds #: 18",
+      "expected": "No tag, category or post url starts a path part with a dot or holds #, a backslash or quotes ('.NET x' -> drop the dot, 'c# x' -> 'csharp x', \\\"x\\\" -> x)",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ar/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.ar.md",
+          "line": 1,
+          "note": "tag 'Excel Formulas in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ar/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.ar.md",
+          "line": 1,
+          "note": "tag 'Formulas in Excel using C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ar/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.ar.md",
+          "line": 1,
+          "note": "tag 'Percentage Formula in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/de/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.de.md",
+          "line": 1,
+          "note": "tag 'Excel Formulas in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/de/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.de.md",
+          "line": 1,
+          "note": "tag 'Formulas in Excel using C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/de/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.de.md",
+          "line": 1,
+          "note": "tag 'Percentage Formula in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/es/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.es.md",
+          "line": 1,
+          "note": "tag 'Excel Formulas in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/es/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.es.md",
+          "line": 1,
+          "note": "tag 'Formulas in Excel using C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/es/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.es.md",
+          "line": 1,
+          "note": "tag 'Percentage Formula in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.fa.md",
+          "line": 1,
+          "note": "tag 'Excel Formulas in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.fa.md",
+          "line": 1,
+          "note": "tag 'Formulas in Excel using C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.fa.md",
+          "line": 1,
+          "note": "tag 'Percentage Formula in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fr/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.fr.md",
+          "line": 1,
+          "note": "tag 'Excel Formulas in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "ef8be14d 2026-11-19 Translations: ** and Markdown links removed from front matter of 365 current translations of the 78 English posts with ** in the description"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fr/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.fr.md",
+          "line": 1,
+          "note": "tag 'Formulas in Excel using C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "ef8be14d 2026-11-19 Translations: ** and Markdown links removed from front matter of 365 current translations of the 78 English posts with ** in the description"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fr/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.fr.md",
+          "line": 1,
+          "note": "tag 'Percentage Formula in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "ef8be14d 2026-11-19 Translations: ** and Markdown links removed from front matter of 365 current translations of the 78 English posts with ** in the description"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/id/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.id.md",
+          "line": 1,
+          "note": "tag 'Excel Formulas in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "ef8be14d 2026-11-19 Translations: ** and Markdown links removed from front matter of 365 current translations of the 78 English posts with ** in the description"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/id/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.id.md",
+          "line": 1,
+          "note": "tag 'Formulas in Excel using C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "ef8be14d 2026-11-19 Translations: ** and Markdown links removed from front matter of 365 current translations of the 78 English posts with ** in the description"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/id/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.id.md",
+          "line": 1,
+          "note": "tag 'Percentage Formula in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "ef8be14d 2026-11-19 Translations: ** and Markdown links removed from front matter of 365 current translations of the 78 English posts with ** in the description"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/it/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.it.md",
+          "line": 1,
+          "note": "tag 'Excel Formulas in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/it/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.it.md",
+          "line": 1,
+          "note": "tag 'Formulas in Excel using C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/it/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.it.md",
+          "line": 1,
+          "note": "tag 'Percentage Formula in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ja/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.ja.md",
+          "line": 1,
+          "note": "tag 'Excel Formulas in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ja/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.ja.md",
+          "line": 1,
+          "note": "tag 'Formulas in Excel using C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ja/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.ja.md",
+          "line": 1,
+          "note": "tag 'Percentage Formula in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ko/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.ko.md",
+          "line": 1,
+          "note": "tag 'Excel Formulas in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ko/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.ko.md",
+          "line": 1,
+          "note": "tag 'Formulas in Excel using C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ko/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.ko.md",
+          "line": 1,
+          "note": "tag 'Percentage Formula in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.md",
+          "line": 1,
+          "note": "tag 'Excel Formulas in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.md",
+          "line": 1,
+          "note": "tag 'Formulas in Excel using C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.md",
+          "line": 1,
+          "note": "tag 'Percentage Formula in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/nl/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.nl.md",
+          "line": 1,
+          "note": "tag 'Excel Formulas in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "ef8be14d 2026-11-19 Translations: ** and Markdown links removed from front matter of 365 current translations of the 78 English posts with ** in the description"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/nl/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.nl.md",
+          "line": 1,
+          "note": "tag 'Formulas in Excel using C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "ef8be14d 2026-11-19 Translations: ** and Markdown links removed from front matter of 365 current translations of the 78 English posts with ** in the description"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/nl/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.nl.md",
+          "line": 1,
+          "note": "tag 'Percentage Formula in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "ef8be14d 2026-11-19 Translations: ** and Markdown links removed from front matter of 365 current translations of the 78 English posts with ** in the description"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pl/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.pl.md",
+          "line": 1,
+          "note": "tag 'Excel Formulas in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "4b9a76d1 2025-06-20 localized internal link FIX"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pl/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.pl.md",
+          "line": 1,
+          "note": "tag 'Formulas in Excel using C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "4b9a76d1 2025-06-20 localized internal link FIX"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pl/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.pl.md",
+          "line": 1,
+          "note": "tag 'Percentage Formula in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "4b9a76d1 2025-06-20 localized internal link FIX"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pt/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.pt.md",
+          "line": 1,
+          "note": "tag 'Excel Formulas in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pt/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.pt.md",
+          "line": 1,
+          "note": "tag 'Formulas in Excel using C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pt/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.pt.md",
+          "line": 1,
+          "note": "tag 'Percentage Formula in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ru/total/apply-the-most-used-formulas-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2022-01-20-apply-the-most-used-formulas-in-excel-using-csharp/index.ru.md",
+          "line": 1,
+          "note": "tag 'Excel Formulas in C#': holds #",
+          "fix": "write it without '#' ('c# x' -> 'csharp x')",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        }
+      ]
+    },
+    "affected_pages": 2854,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 36,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 24,
+      "lost_clicks": 0,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-03",
+        "2026-05-30"
+      ],
+      "scored_on": "at stake",
+      "score": 3,
+      "window": [
+        "2026-11-01",
+        "2026-11-28"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-01",
+    "first_seen_run": "repo-audit-run129",
+    "last_seen_run": "repo-audit-run129",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "url_part_unsafe",
+    "notes": []
+  },
+  {
+    "id": "crawl-261201-2",
+    "key": "crawl/url_junk_served/blog.conholdate.com/junk",
+    "source": "structure-audit",
+    "tenant": "conholdate.com",
+    "subdomain": "blog.conholdate.com",
+    "template": "junk",
+    "dimension": "crawl",
+    "type": "not_optimized",
+    "title": "Junk URLs Google knows still answer 200",
+    "evidence": {
+      "urls": [
+        "https://blog.conholdate.com/ru/tag/%D0%BE%D0%B1%D1%80%D0%B5%D0%B7%D0%BA%D0%B0-png-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/",
+        "https://blog.conholdate.com/ru/tag/%D0%BE%D0%B1%D1%80%D0%B5%D0%B7%D0%BA%D0%B0-jpg-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/",
+        "https://blog.conholdate.com/ru/tag/%D0%BE%D0%B1%D1%80%D0%B5%D0%B7%D0%BA%D0%B0-%D1%84%D0%BE%D1%82%D0%BE-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/",
+        "https://blog.conholdate.com/vi/tag/c%C3%A1ch-so-s%C3%A1nh-hai-h%C3%ACnh-%E1%BA%A3nh-tr%E1%BB%B1c-tuy%E1%BA%BFn/",
+        "https://blog.conholdate.com/ru/tag/%D0%BE%D0%B1%D1%80%D0%B5%D0%B7%D0%BA%D0%B0-%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/",
+        "https://blog.conholdate.com/ru/tag/%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%B0%D1%8F-%D0%BE%D0%B1%D1%80%D0%B5%D0%B7%D0%BA%D0%B0-%D1%84%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%B9-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/",
+        "https://blog.conholdate.com/ru/tag/%D1%81%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5-%D0%B4%D0%B2%D0%B5-%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B8-%D0%BD%D0%B0-%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B5-%D1%80%D0%B0%D0%B7%D0%BB%D0%B8%D1%87%D0%B8%D0%B9-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/",
+        "https://blog.conholdate.com/zh/tag/%E5%9C%A8%E7%BA%BF%E8%A3%81%E5%89%AA-png/",
+        "https://blog.conholdate.com/pt/tag/compare-duas-imagens-e-encontre-as-diferen%C3%A7as/",
+        "https://blog.conholdate.com/zh/tag/%E6%AF%94%E8%BE%83%E4%B8%A4%E5%BC%A0%E5%9B%BE%E7%89%87%E5%B9%B6%E6%89%BE%E5%87%BA%E4%B8%8D%E5%90%8C%E4%B9%8B%E5%A4%84%E5%85%8D%E8%B4%B9%E7%9A%84%E5%9C%A8%E7%BA%BF%E5%9B%BE%E7%89%87%E6%AF%94%E8%BE%83%E5%B7%A5%E5%85%B7%E5%9C%A8%E7%BA%BF%E6%AF%94%E8%BE%83%E4%B8%A4%E5%BC%A0%E5%9B%BE%E7%89%87%E7%9A%84%E4%B8%8D%E5%90%8C%E4%B9%8B%E5%A4%84/",
+        "https://blog.conholdate.com/ar/tag/%D9%82%D8%B5-png-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA/",
+        "https://blog.conholdate.com/vi/tag/so-s%C3%A1nh-hai-h%C3%ACnh-%E1%BA%A3nh-v%C3%A0-t%C3%ACm-ra-%C4%91i%E1%BB%83m-kh%C3%A1c-bi%E1%BB%87t/",
+        "https://blog.conholdate.com/fr/tag/comparer-deux-images-et-trouver-les-diff%C3%A9rences/",
+        "https://blog.conholdate.com/ko/tag/png-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%9E%90%EB%A5%B4%EA%B8%B0/",
+        "https://blog.conholdate.com/pl/tag/por%C3%B3wnaj-dwa-obrazy-i-znajd%C5%BA-r%C3%B3%C5%BCnice/",
+        "https://blog.conholdate.com/tr/tag/jpg-%C3%A7evrimi%C3%A7i-k%C4%B1rp/",
+        "https://blog.conholdate.com/vi/tag/c%C3%B4ng-c%E1%BB%A5-tr%E1%BB%B1c-tuy%E1%BA%BFn-mi%E1%BB%85n-ph%C3%AD-%C4%91%E1%BB%83-so-s%C3%A1nh-h%C3%ACnh-%E1%BA%A3nh/",
+        "https://blog.conholdate.com/ar/tag/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%B5/",
+        "https://blog.conholdate.com/ja/tag/2-%E3%81%A4%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E6%AF%94%E8%BC%83%E3%81%97%E3%81%A6%E9%81%95%E3%81%84%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B%E7%94%BB%E5%83%8F%E3%82%92%E6%AF%94%E8%BC%83%E3%81%99%E3%82%8B%E7%84%A1%E6%96%99%E3%81%AE%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3-%E3%83%84%E3%83%BC%E3%83%AB2-%E3%81%A4%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%A7%E6%AF%94%E8%BC%83%E3%81%97%E3%81%A6%E9%81%95%E3%81%84%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B/",
+        "https://blog.conholdate.com/ko/tag/%EB%91%90-%EC%82%AC%EC%A7%84%EC%9D%84-%EB%B9%84%EA%B5%90%ED%95%98%EC%97%AC-%EC%B0%A8%EC%9D%B4%EC%A0%90-%EC%B0%BE%EA%B8%B0/"
+      ],
+      "observed": "22 of 26 junk URLs Search Console knows (['2025-08-05', '2026-11-28']) answer 200: non-English characters 22",
+      "expected": "URLs left by old translations and broken generators (translated or escaped tag names, placeholders, double slashes, dropped feeds) answer 404, or 301 to the right page",
+      "traffic": {
+        "clicks": 0,
+        "impressions": 751
+      }
+    },
+    "affected_pages": 22,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 751,
+      "source": "gsc-tag-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 751,
+      "lost_clicks": 0,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-03",
+        "2026-05-30"
+      ],
+      "scored_on": "at stake",
+      "score": 5,
+      "window": [
+        "2026-11-01",
+        "2026-11-28"
+      ]
+    },
+    "effort": "M",
+    "fix_tier": 3,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-01",
+    "first_seen_run": "structure-audit-2026-12-01",
+    "last_seen_run": "structure-audit-2026-12-01",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "url_junk_served",
     "notes": []
   },
   {
@@ -2618,14 +3116,14 @@
     "effort": "S",
     "fix_tier": 1,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-11-02",
     "first_seen_run": "link-audit-run5",
     "last_seen_run": "link-audit-run122",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "link-audit-run128",
+    "resolved_at": "2026-12-01T16:22:19+00:00",
     "check": "link_wrong_language",
     "notes": []
   },
@@ -2942,164 +3440,20 @@
     "title": "Translations older than the English title or description",
     "evidence": {
       "urls": [
-        "https://blog.conholdate.com/ar/total/build-your-own-google-docs-like-app/",
-        "https://blog.conholdate.com/de/total/build-your-own-google-docs-like-app/",
-        "https://blog.conholdate.com/es/total/build-your-own-google-docs-like-app/",
-        "https://blog.conholdate.com/fa/total/build-your-own-google-docs-like-app/",
-        "https://blog.conholdate.com/id/total/build-your-own-google-docs-like-app/",
-        "https://blog.conholdate.com/it/total/build-your-own-google-docs-like-app/",
-        "https://blog.conholdate.com/ja/total/build-your-own-google-docs-like-app/",
-        "https://blog.conholdate.com/ko/total/build-your-own-google-docs-like-app/",
-        "https://blog.conholdate.com/nl/total/build-your-own-google-docs-like-app/",
-        "https://blog.conholdate.com/pl/total/build-your-own-google-docs-like-app/"
+        "https://blog.conholdate.com/ar/total/build-your-own-google-docs-like-app-part-two/",
+        "https://blog.conholdate.com/de/total/build-your-own-google-docs-like-app-part-two/",
+        "https://blog.conholdate.com/es/total/build-your-own-google-docs-like-app-part-two/",
+        "https://blog.conholdate.com/fa/total/build-your-own-google-docs-like-app-part-two/",
+        "https://blog.conholdate.com/id/total/build-your-own-google-docs-like-app-part-two/",
+        "https://blog.conholdate.com/it/total/build-your-own-google-docs-like-app-part-two/",
+        "https://blog.conholdate.com/ja/total/build-your-own-google-docs-like-app-part-two/",
+        "https://blog.conholdate.com/ko/total/build-your-own-google-docs-like-app-part-two/",
+        "https://blog.conholdate.com/nl/total/build-your-own-google-docs-like-app-part-two/",
+        "https://blog.conholdate.com/pl/total/build-your-own-google-docs-like-app-part-two/"
       ],
-      "observed": "3,546 entries or files; English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel': 17, English rewritten 2026-03-24 after the translation (2025-02-11); description: 'Follow this blog post to learn how to achieve Imag' -> 'Learn to convert images (JPEG, PNG, BMP, GIF, TIFF': 17, English rewritten 2026-04-13 after the translation (2025-02-11); description: 'You can add a custom XMP metadata package to your ' -> 'Learn how to programmatically add, read, and remov': 17, English rewritten 2026-03-26 after the translation (2025-02-11); description: 'Easily extract text from Word or PDF documents pro' -> 'Programmatically extract text from Word (DOC/DOCX)': 17",
+      "observed": "2,917 entries or files; English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel': 17, English rewritten 2026-03-24 after the translation (2025-02-11); description: 'Follow this blog post to learn how to achieve Imag' -> 'Learn to convert images (JPEG, PNG, BMP, GIF, TIFF': 17, English rewritten 2026-04-13 after the translation (2025-02-11); description: 'You can add a custom XMP metadata package to your ' -> 'Learn how to programmatically add, read, and remov': 17, English rewritten 2026-03-26 after the translation (2025-02-11); description: 'Easily extract text from Word or PDF documents pro' -> 'Programmatically extract text from Word (DOC/DOCX)': 17",
       "expected": "A translation is updated whenever the English title or description changes",
       "locations": [
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/ar/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.ar.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-02-11); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/de/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.de.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-02-11); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/es/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.es.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-02-11); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/fa/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.fa.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-02-11); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/id/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.id.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-02-11); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/it/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.it.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-02-11); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/ja/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.ja.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-02-11); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/ko/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.ko.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-02-11); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/nl/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.nl.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-02-11); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/pl/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.pl.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-06-20); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "4b9a76d1 2025-06-20 localized internal link FIX"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/pt/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.pt.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-02-11); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/ru/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.ru.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-02-11); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/th/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.th.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-02-11); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/tr/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.tr.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-02-11); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/vi/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.vi.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-02-11); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/zh/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.zh.md",
-          "line": 1,
-          "note": "English rewritten 2026-03-15 after the translation (2025-02-11); seoTitle: 'Build your own Google Docs like App' -> 'How to Build a Google Docs‑Like Real‑Time Editor'; description: 'Follow this blog post to learn how to build your o' -> 'Learn how to create a Google Docs‑style real‑time '",
-          "fix": "re-translate from content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.md",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
         {
           "role": "file",
           "url": "https://blog.conholdate.com/ar/total/build-your-own-google-docs-like-app-part-two/",
@@ -3315,28 +3669,172 @@
           "note": "English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel'",
           "fix": "re-translate from content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.md",
           "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ko/total/delete-blank-rows-and-columns-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.ko.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel'",
+          "fix": "re-translate from content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/nl/total/delete-blank-rows-and-columns-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.nl.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel'",
+          "fix": "re-translate from content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pl/total/delete-blank-rows-and-columns-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.pl.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel'",
+          "fix": "re-translate from content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pt/total/delete-blank-rows-and-columns-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.pt.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel'",
+          "fix": "re-translate from content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ru/total/delete-blank-rows-and-columns-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.ru.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel'",
+          "fix": "re-translate from content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/th/total/delete-blank-rows-and-columns-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.th.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel'",
+          "fix": "re-translate from content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/tr/total/delete-blank-rows-and-columns-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.tr.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel'",
+          "fix": "re-translate from content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/vi/total/delete-blank-rows-and-columns-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.vi.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel'",
+          "fix": "re-translate from content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/zh/total/delete-blank-rows-and-columns-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.zh.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel'",
+          "fix": "re-translate from content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ar/total/combine-multiple-excel-files-into-one-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-01-13-combine-multiple-excel-files-into-one-using-csharp/index.ar.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-16 after the translation (2025-02-11); description: 'In this article, you are going to learn **how to c' -> 'Learn how to combine multiple Excel workbooks into'",
+          "fix": "re-translate from content/Conholdate.Total/total/2021-01-13-combine-multiple-excel-files-into-one-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/de/total/combine-multiple-excel-files-into-one-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-01-13-combine-multiple-excel-files-into-one-using-csharp/index.de.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-16 after the translation (2025-02-11); description: 'In this article, you are going to learn **how to c' -> 'Learn how to combine multiple Excel workbooks into'",
+          "fix": "re-translate from content/Conholdate.Total/total/2021-01-13-combine-multiple-excel-files-into-one-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/es/total/combine-multiple-excel-files-into-one-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-01-13-combine-multiple-excel-files-into-one-using-csharp/index.es.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-16 after the translation (2025-02-11); description: 'In this article, you are going to learn **how to c' -> 'Learn how to combine multiple Excel workbooks into'",
+          "fix": "re-translate from content/Conholdate.Total/total/2021-01-13-combine-multiple-excel-files-into-one-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/combine-multiple-excel-files-into-one-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-01-13-combine-multiple-excel-files-into-one-using-csharp/index.fa.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-16 after the translation (2025-02-11); description: 'In this article, you are going to learn **how to c' -> 'Learn how to combine multiple Excel workbooks into'",
+          "fix": "re-translate from content/Conholdate.Total/total/2021-01-13-combine-multiple-excel-files-into-one-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fr/total/combine-multiple-excel-files-into-one-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-01-13-combine-multiple-excel-files-into-one-using-csharp/index.fr.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-16 after the translation (2025-02-11); description: 'In this article, you are going to learn **how to c' -> 'Learn how to combine multiple Excel workbooks into'",
+          "fix": "re-translate from content/Conholdate.Total/total/2021-01-13-combine-multiple-excel-files-into-one-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/id/total/combine-multiple-excel-files-into-one-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-01-13-combine-multiple-excel-files-into-one-using-csharp/index.id.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-16 after the translation (2025-02-11); description: 'In this article, you are going to learn **how to c' -> 'Learn how to combine multiple Excel workbooks into'",
+          "fix": "re-translate from content/Conholdate.Total/total/2021-01-13-combine-multiple-excel-files-into-one-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/it/total/combine-multiple-excel-files-into-one-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-01-13-combine-multiple-excel-files-into-one-using-csharp/index.it.md",
+          "line": 1,
+          "note": "English rewritten 2026-08-16 after the translation (2025-02-11); description: 'In this article, you are going to learn **how to c' -> 'Learn how to combine multiple Excel workbooks into'",
+          "fix": "re-translate from content/Conholdate.Total/total/2021-01-13-combine-multiple-excel-files-into-one-using-csharp/index.md",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
         }
       ]
     },
-    "affected_pages": 3546,
+    "affected_pages": 2917,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 20,
+      "impressions_28d": 0,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 59,
+      "past_impressions": 0,
       "lost_clicks": 0,
-      "lost_impressions": 39,
+      "lost_impressions": 0,
       "past_window": [
-        "2026-04-21",
-        "2026-05-18"
+        "2026-05-03",
+        "2026-05-30"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-10-20",
-        "2026-11-16"
+        "2026-11-01",
+        "2026-11-28"
       ]
     },
     "effort": "M",
@@ -3347,7 +3845,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-13",
     "first_seen_run": "repo-audit-run27",
-    "last_seen_run": "repo-audit-run123",
+    "last_seen_run": "repo-audit-run129",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translation_stale",
@@ -3376,7 +3874,7 @@
         "https://blog.conholdate.com/fr/total/how-to-remove-a-page-from-a-pdf-in-java",
         "https://blog.conholdate.com/id/total/how-to-remove-a-page-from-a-pdf-in-java"
       ],
-      "observed": "71 entries or files; title in English: 'How to Remove a Page from a PDF in Java': 11, title in English: 'Strikethrough Text in C#': 8, title in English: 'Convert PUB to Excel in C#': 5, title in English: 'Online LaTeX Viewer': 5",
+      "observed": "38 entries or files; title in English: 'How to Remove a Page from a PDF in Java': 11, title in English: 'Convert PUB to Excel in C#': 5, title in English: 'Convert CDR to PSD in C#': 3, title in English: 'Convert TXT to JSON Online': 3",
       "expected": "A translation's seoTitle, title and description are in its own language",
       "locations": [
         {
@@ -3720,28 +4218,10 @@
           "note": "title in English: 'Convert PUB to Excel in C#'",
           "fix": "translate title",
           "commit": "f1ddd275 2025-02-15 translations"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/id/total/convert-pptx-to-xml-csharp/",
-          "file": "content/Conholdate.Total/total/2025-03-08-convert-pptx-to-xml-csharp/index.id.md",
-          "line": 1,
-          "note": "title in English: 'Convert PPTX to XML in C#'",
-          "fix": "translate title",
-          "commit": "a2c2efe1 2025-03-26 Translations"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/id/total/unzip-files-online/",
-          "file": "content/Conholdate.Total/total/2025-03-10-unzip-files-online/index.id.md",
-          "line": 1,
-          "note": "title in English: 'Unzip Files Online'",
-          "fix": "translate title",
-          "commit": "a2c2efe1 2025-03-26 Translations"
         }
       ]
     },
-    "affected_pages": 71,
+    "affected_pages": 38,
     "impact": {
       "clicks_28d": 0,
       "impressions_28d": 2,
@@ -3752,14 +4232,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-04-21",
-        "2026-05-18"
+        "2026-05-03",
+        "2026-05-30"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-10-20",
-        "2026-11-16"
+        "2026-11-01",
+        "2026-11-28"
       ]
     },
     "effort": "M",
@@ -3770,7 +4250,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-13",
     "first_seen_run": "repo-audit-run27",
-    "last_seen_run": "repo-audit-run123",
+    "last_seen_run": "repo-audit-run129",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_text_untranslated",
@@ -4167,12 +4647,9 @@
     "title": "Translations whose title or description is not a translation",
     "evidence": {
       "urls": [
-        "https://blog.conholdate.com/ko/total/convert-cdr-to-psd-in-csharp/",
-        "https://blog.conholdate.com/ko/total/convert-markdown-to-pdf-java/",
-        "https://blog.conholdate.com/ko/total/convert-txt-to-json-in-java/",
-        "https://blog.conholdate.com/tr/total/convert-pub-to-pptx-in-csharp/"
+        "https://blog.conholdate.com/ko/total/convert-cdr-to-psd-in-csharp/"
       ],
-      "observed": "4 entries or files; title: several lines (an answer, steps or code instead of a translation): 'CDR를 PSD로 변환하기 위해 C#에서 사용할 수 있는 방법은 다음과 같습니다.\\n```csharp usin': 1, title: several lines (an answer, steps or code instead of a translation): 'Markdown을 PDF로 변환하기 위해 Java에서 사용할 수 있는 여러 라이브러리가 있습니다. 예를 들어': 1, title: several lines (an answer, steps or code instead of a translation): 'TXT를 JSON으로 변환하기 위해 Java에서 사용할 수 있는 방법은 여러 가지가 있습니다. 일반적인 접근': 1, title: several lines (an answer, steps or code instead of a translation): \"C#'da PUB dosyasını PPTX'ye dönüştürmek için aşağıdaki adıml\": 1",
+      "observed": "1 entries or files; title: several lines (an answer, steps or code instead of a translation): 'CDR를 PSD로 변환하기 위해 C#에서 사용할 수 있는 방법은 다음과 같습니다.\\n```csharp usin': 1",
       "expected": "A translation's title, seoTitle and description are one line about as long as the English value (not an answer, code, steps or repeated characters)",
       "locations": [
         {
@@ -4183,55 +4660,28 @@
           "note": "title: several lines (an answer, steps or code instead of a translation): 'CDR를 PSD로 변환하기 위해 C#에서 사용할 수 있는 방법은 다음과 같습니다.\\n```csharp usin'",
           "fix": "retranslate the post (queue it in the translation sheet)",
           "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/ko/total/convert-markdown-to-pdf-java/",
-          "file": "content/Conholdate.Total/total/2025-07-15-convert-markdown-to-pdf-java/index.ko.md",
-          "line": 1,
-          "note": "title: several lines (an answer, steps or code instead of a translation): 'Markdown을 PDF로 변환하기 위해 Java에서 사용할 수 있는 여러 라이브러리가 있습니다. 예를 들어'",
-          "fix": "retranslate the post (queue it in the translation sheet)",
-          "commit": "7a541185 2025-08-12 translations"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/ko/total/convert-txt-to-json-in-java/",
-          "file": "content/Conholdate.Total/total/2025-08-27-convert-txt-to-json-in-java/index.ko.md",
-          "line": 1,
-          "note": "title: several lines (an answer, steps or code instead of a translation): 'TXT를 JSON으로 변환하기 위해 Java에서 사용할 수 있는 방법은 여러 가지가 있습니다. 일반적인 접근'",
-          "fix": "retranslate the post (queue it in the translation sheet)",
-          "commit": "f16d57e8 2025-09-24 translations"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/tr/total/convert-pub-to-pptx-in-csharp/",
-          "file": "content/Conholdate.Total/total/2025-09-15-convert-pub-to-pptx-in-csharp/index.tr.md",
-          "line": 1,
-          "note": "title: several lines (an answer, steps or code instead of a translation): \"C#'da PUB dosyasını PPTX'ye dönüştürmek için aşağıdaki adıml\"",
-          "fix": "retranslate the post (queue it in the translation sheet)",
-          "commit": "0ce48c7e 2025-09-30 translations"
         }
       ]
     },
-    "affected_pages": 4,
+    "affected_pages": 1,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 2,
+      "impressions_28d": 0,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 1,
+      "past_impressions": 0,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-04-21",
-        "2026-05-18"
+        "2026-05-03",
+        "2026-05-30"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-10-20",
-        "2026-11-16"
+        "2026-11-01",
+        "2026-11-28"
       ]
     },
     "effort": "M",
@@ -4242,7 +4692,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-18",
     "first_seen_run": "repo-audit-run103",
-    "last_seen_run": "repo-audit-run123",
+    "last_seen_run": "repo-audit-run129",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translation_text_garbled",
@@ -4380,22 +4830,22 @@
     "affected_pages": 23,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 23,
+      "impressions_28d": 21,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 6,
-      "past_impressions": 591,
+      "past_impressions": 475,
       "lost_clicks": 6,
-      "lost_impressions": 568,
+      "lost_impressions": 454,
       "past_window": [
-        "2026-04-21",
-        "2026-05-18"
+        "2026-05-03",
+        "2026-05-30"
       ],
       "scored_on": "lost",
-      "score": 12,
+      "score": 11,
       "window": [
-        "2026-10-20",
-        "2026-11-16"
+        "2026-11-01",
+        "2026-11-28"
       ]
     },
     "effort": "S",
@@ -4406,10 +4856,433 @@
     "superseded_by": null,
     "detected_at": "2026-11-18",
     "first_seen_run": "link-audit-run104",
-    "last_seen_run": "link-audit-run122",
+    "last_seen_run": "link-audit-run128",
     "resolved_run": null,
     "resolved_at": null,
     "check": "link_differs_from_original",
+    "notes": []
+  },
+  {
+    "id": "intl-261201-1",
+    "key": "intl/translation_taxonomy_differs/blog.conholdate.com/post",
+    "source": "repo-audit",
+    "tenant": "conholdate.com",
+    "subdomain": "blog.conholdate.com",
+    "template": "post",
+    "dimension": "intl",
+    "type": "incorrect",
+    "title": "Translations whose tags or category differ from the English post",
+    "evidence": {
+      "urls": [
+        "https://blog.conholdate.com/ar/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+        "https://blog.conholdate.com/de/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+        "https://blog.conholdate.com/es/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+        "https://blog.conholdate.com/fr/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+        "https://blog.conholdate.com/id/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+        "https://blog.conholdate.com/it/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+        "https://blog.conholdate.com/ja/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+        "https://blog.conholdate.com/ko/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+        "https://blog.conholdate.com/nl/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+        "https://blog.conholdate.com/pt/total/compare-pdf-files-and-highlight-differences-using-csharp/"
+      ],
+      "observed": "837 entries or files; tags differ: 837",
+      "expected": "A translation has exactly the English post's tags and categories, under the keys 'tags' and 'categories'",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ar/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-04-14-compare-pdf-files-and-highlight-differences-using-csharp/index.ar.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/de/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-04-14-compare-pdf-files-and-highlight-differences-using-csharp/index.de.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/es/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-04-14-compare-pdf-files-and-highlight-differences-using-csharp/index.es.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fr/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-04-14-compare-pdf-files-and-highlight-differences-using-csharp/index.fr.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/id/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-04-14-compare-pdf-files-and-highlight-differences-using-csharp/index.id.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/it/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-04-14-compare-pdf-files-and-highlight-differences-using-csharp/index.it.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ja/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-04-14-compare-pdf-files-and-highlight-differences-using-csharp/index.ja.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ko/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-04-14-compare-pdf-files-and-highlight-differences-using-csharp/index.ko.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/nl/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-04-14-compare-pdf-files-and-highlight-differences-using-csharp/index.nl.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pt/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-04-14-compare-pdf-files-and-highlight-differences-using-csharp/index.pt.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ru/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-04-14-compare-pdf-files-and-highlight-differences-using-csharp/index.ru.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/th/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-04-14-compare-pdf-files-and-highlight-differences-using-csharp/index.th.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/tr/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-04-14-compare-pdf-files-and-highlight-differences-using-csharp/index.tr.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/vi/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-04-14-compare-pdf-files-and-highlight-differences-using-csharp/index.vi.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/zh/total/compare-pdf-files-and-highlight-differences-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-04-14-compare-pdf-files-and-highlight-differences-using-csharp/index.zh.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ar/total/combine-multiple-excel-files-into-one-using-java/",
+          "file": "content/Conholdate.Total/total/2021-09-02-combine-multiple-excel-files-into-one-using-java/index.ar.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/de/total/combine-multiple-excel-files-into-one-using-java/",
+          "file": "content/Conholdate.Total/total/2021-09-02-combine-multiple-excel-files-into-one-using-java/index.de.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/es/total/combine-multiple-excel-files-into-one-using-java/",
+          "file": "content/Conholdate.Total/total/2021-09-02-combine-multiple-excel-files-into-one-using-java/index.es.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fr/total/combine-multiple-excel-files-into-one-using-java/",
+          "file": "content/Conholdate.Total/total/2021-09-02-combine-multiple-excel-files-into-one-using-java/index.fr.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/it/total/combine-multiple-excel-files-into-one-using-java/",
+          "file": "content/Conholdate.Total/total/2021-09-02-combine-multiple-excel-files-into-one-using-java/index.it.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ja/total/combine-multiple-excel-files-into-one-using-java/",
+          "file": "content/Conholdate.Total/total/2021-09-02-combine-multiple-excel-files-into-one-using-java/index.ja.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ko/total/combine-multiple-excel-files-into-one-using-java/",
+          "file": "content/Conholdate.Total/total/2021-09-02-combine-multiple-excel-files-into-one-using-java/index.ko.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pt/total/combine-multiple-excel-files-into-one-using-java/",
+          "file": "content/Conholdate.Total/total/2021-09-02-combine-multiple-excel-files-into-one-using-java/index.pt.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ru/total/combine-multiple-excel-files-into-one-using-java/",
+          "file": "content/Conholdate.Total/total/2021-09-02-combine-multiple-excel-files-into-one-using-java/index.ru.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/zh/total/combine-multiple-excel-files-into-one-using-java/",
+          "file": "content/Conholdate.Total/total/2021-09-02-combine-multiple-excel-files-into-one-using-java/index.zh.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ar/total/convert-pdf-to-html-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-12-07-convert-pdf-to-html-using-csharp/index.ar.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/de/total/convert-pdf-to-html-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-12-07-convert-pdf-to-html-using-csharp/index.de.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/es/total/convert-pdf-to-html-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-12-07-convert-pdf-to-html-using-csharp/index.es.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fr/total/convert-pdf-to-html-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-12-07-convert-pdf-to-html-using-csharp/index.fr.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "82e16439 2026-11-18 Front matter: ** removed from the descriptions of 77 current translations (shown as is in meta description, Open Graph, JSON-LD)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/id/total/convert-pdf-to-html-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-12-07-convert-pdf-to-html-using-csharp/index.id.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "82e16439 2026-11-18 Front matter: ** removed from the descriptions of 77 current translations (shown as is in meta description, Open Graph, JSON-LD)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/it/total/convert-pdf-to-html-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-12-07-convert-pdf-to-html-using-csharp/index.it.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ja/total/convert-pdf-to-html-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-12-07-convert-pdf-to-html-using-csharp/index.ja.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ko/total/convert-pdf-to-html-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-12-07-convert-pdf-to-html-using-csharp/index.ko.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/nl/total/convert-pdf-to-html-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-12-07-convert-pdf-to-html-using-csharp/index.nl.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "82e16439 2026-11-18 Front matter: ** removed from the descriptions of 77 current translations (shown as is in meta description, Open Graph, JSON-LD)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pt/total/convert-pdf-to-html-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-12-07-convert-pdf-to-html-using-csharp/index.pt.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ru/total/convert-pdf-to-html-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-12-07-convert-pdf-to-html-using-csharp/index.ru.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/th/total/convert-pdf-to-html-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-12-07-convert-pdf-to-html-using-csharp/index.th.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/tr/total/convert-pdf-to-html-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-12-07-convert-pdf-to-html-using-csharp/index.tr.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/vi/total/convert-pdf-to-html-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-12-07-convert-pdf-to-html-using-csharp/index.vi.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/zh/total/convert-pdf-to-html-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-12-07-convert-pdf-to-html-using-csharp/index.zh.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        }
+      ]
+    },
+    "affected_pages": 837,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 8,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 102,
+      "lost_clicks": 0,
+      "lost_impressions": 94,
+      "past_window": [
+        "2026-05-03",
+        "2026-05-30"
+      ],
+      "scored_on": "lost",
+      "score": 2,
+      "window": [
+        "2026-11-01",
+        "2026-11-28"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-01",
+    "first_seen_run": "repo-audit-run129",
+    "last_seen_run": "repo-audit-run129",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "translation_taxonomy_differs",
     "notes": []
   },
   {
@@ -4425,7 +5298,7 @@
     "evidence": {
       "urls": [
         "https://blog.conholdate.com/total/convert-mpp-to-mpx-in-csharp/",
-        "https://blog.conholdate.com/es/total/scrub-metadata-online/",
+        "https://blog.conholdate.com/id/total/convert-pptx-to-markdown-in-java/",
         "https://blog.conholdate.com/ar/search/",
         "https://blog.conholdate.com/ar/total/convert-pptx-to-markdown-in-java/",
         "https://blog.conholdate.com/archives/",
@@ -4435,7 +5308,7 @@
         "https://blog.conholdate.com/ja/search/",
         "https://blog.conholdate.com/ja/total/convert-pptx-to-markdown-in-java/"
       ],
-      "observed": "2 of 25 sampled pages (by template: post 2/22); 49 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/total/convert-mpp-to-mpx-in-csharp/: width 194: 'Learn how to convert MPP to MPX in C# using Conholdate.Total for .NET SDK. Export Microsof'; https://blog.conholdate.com/es/total/scrub-metadata-online/: width 172: 'Elimine los metadatos de PDF, Word, Excel y otros archivos en línea de forma gratuita. Eli'; https://blog.conholdate.com/ar/search/: width 3: 'بحث'; https://blog.conholdate.com/ar/total/convert-pptx-to-markdown-in-java/: width 174: 'تعلم كيفية تحويل ملفات PPTX إلى Markdown في Java باستخدام Conholdate.Total for Java SDK. ح'; https://blog.conholdate.com/archives/: width 8: 'archives'",
+      "observed": "2 of 25 sampled pages (by template: post 2/22); 49 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/total/convert-mpp-to-mpx-in-csharp/: width 194: 'Learn how to convert MPP to MPX in C# using Conholdate.Total for .NET SDK. Export Microsof'; https://blog.conholdate.com/id/total/convert-pptx-to-markdown-in-java/: width 223: 'Pelajari cara mengonversi PPTX ke Markdown dalam Java menggunakan Conholdate.Total for Jav'; https://blog.conholdate.com/ar/search/: width 3: 'بحث'; https://blog.conholdate.com/ar/total/convert-pptx-to-markdown-in-java/: width 174: 'تعلم كيفية تحويل ملفات PPTX إلى Markdown في Java باستخدام Conholdate.Total for Java SDK. ح'; https://blog.conholdate.com/archives/: width 8: 'archives'",
       "expected": "50-170 characters (CJK count double)",
       "locations": [
         {
@@ -4445,8 +5318,8 @@
         },
         {
           "role": "page",
-          "url": "https://blog.conholdate.com/es/total/scrub-metadata-online/",
-          "note": "width 172: 'Elimine los metadatos de PDF, Word, Excel y otros archivos en línea de forma gratuita. Eli'"
+          "url": "https://blog.conholdate.com/id/total/convert-pptx-to-markdown-in-java/",
+          "note": "width 223: 'Pelajari cara mengonversi PPTX ke Markdown dalam Java menggunakan Conholdate.Total for Jav'"
         },
         {
           "role": "page",
@@ -4473,7 +5346,7 @@
         },
         {
           "role": "listed in",
-          "url": "https://blog.conholdate.com/es/sitemap.xml"
+          "url": "https://blog.conholdate.com/id/sitemap.xml"
         },
         {
           "role": "listed in",
@@ -4487,25 +5360,25 @@
         ]
       }
     },
-    "affected_pages": 916,
+    "affected_pages": 923,
     "impact": {
-      "clicks_28d": 243,
-      "impressions_28d": 13036,
+      "clicks_28d": 253,
+      "impressions_28d": 13499,
       "source": "gsc-template",
       "share": null,
-      "past_clicks": 523,
-      "past_impressions": 14504,
-      "lost_clicks": 280,
-      "lost_impressions": 1468,
+      "past_clicks": 461,
+      "past_impressions": 14509,
+      "lost_clicks": 208,
+      "lost_impressions": 1010,
       "past_window": [
-        "2026-04-21",
-        "2026-05-18"
+        "2026-05-03",
+        "2026-05-30"
       ],
       "scored_on": "at stake",
       "score": 10,
       "window": [
-        "2026-10-20",
-        "2026-11-16"
+        "2026-11-01",
+        "2026-11-28"
       ]
     },
     "effort": "S",
@@ -4516,7 +5389,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-02",
     "first_seen_run": "crawl-audit-run1",
-    "last_seen_run": "crawl-audit-run118",
+    "last_seen_run": "crawl-audit-run124",
     "resolved_run": null,
     "resolved_at": null,
     "check": "description_length",
@@ -4536,7 +5409,7 @@
       "urls": [
         "https://blog.conholdate.com/",
         "https://blog.conholdate.com/ar/",
-        "https://blog.conholdate.com/nl/",
+        "https://blog.conholdate.com/de/",
         "https://blog.conholdate.com/es/",
         "https://blog.conholdate.com/fa/",
         "https://blog.conholdate.com/fr/",
@@ -4545,7 +5418,7 @@
         "https://blog.conholdate.com/it/",
         "https://blog.conholdate.com/ja/"
       ],
-      "observed": "3 of 25 sampled pages (by template: home 3/3); 16 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/: no non-empty <h1>; https://blog.conholdate.com/ar/: no non-empty <h1>; https://blog.conholdate.com/nl/: no non-empty <h1>; https://blog.conholdate.com/es/: no non-empty <h1>; https://blog.conholdate.com/fa/: no non-empty <h1>",
+      "observed": "3 of 25 sampled pages (by template: home 3/3); 17 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/: no non-empty <h1>; https://blog.conholdate.com/ar/: no non-empty <h1>; https://blog.conholdate.com/de/: no non-empty <h1>; https://blog.conholdate.com/es/: no non-empty <h1>; https://blog.conholdate.com/fa/: no non-empty <h1>",
       "expected": "one H1 that states the page topic",
       "locations": [
         {
@@ -4560,7 +5433,7 @@
         },
         {
           "role": "page",
-          "url": "https://blog.conholdate.com/nl/",
+          "url": "https://blog.conholdate.com/de/",
           "note": "no non-empty <h1>"
         },
         {
@@ -4587,7 +5460,7 @@
         },
         {
           "role": "listed in",
-          "url": "https://blog.conholdate.com/nl/sitemap.xml"
+          "url": "https://blog.conholdate.com/de/sitemap.xml"
         },
         {
           "role": "listed in",
@@ -4605,25 +5478,25 @@
         ]
       }
     },
-    "affected_pages": 19,
+    "affected_pages": 20,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 8,
+      "impressions_28d": 9,
       "source": "gsc-template",
       "share": null,
-      "past_clicks": 1,
-      "past_impressions": 95,
-      "lost_clicks": 1,
-      "lost_impressions": 87,
+      "past_clicks": 0,
+      "past_impressions": 122,
+      "lost_clicks": 0,
+      "lost_impressions": 113,
       "past_window": [
-        "2026-04-21",
-        "2026-05-18"
+        "2026-05-03",
+        "2026-05-30"
       ],
       "scored_on": "lost",
       "score": 1,
       "window": [
-        "2026-10-20",
-        "2026-11-16"
+        "2026-11-01",
+        "2026-11-28"
       ]
     },
     "effort": "S",
@@ -4634,7 +5507,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-02",
     "first_seen_run": "crawl-audit-run1",
-    "last_seen_run": "crawl-audit-run118",
+    "last_seen_run": "crawl-audit-run124",
     "resolved_run": null,
     "resolved_at": null,
     "check": "h1_missing",
@@ -4735,7 +5608,6 @@
     "title": "Titles are too long or too short",
     "evidence": {
       "urls": [
-        "https://blog.conholdate.com/es/total/scrub-metadata-online/",
         "https://blog.conholdate.com/ar/search/",
         "https://blog.conholdate.com/archives/",
         "https://blog.conholdate.com/de/total/convert-pptx-to-markdown-in-java/",
@@ -4744,16 +5616,12 @@
         "https://blog.conholdate.com/ko/search/",
         "https://blog.conholdate.com/nl/total/convert-pptx-to-markdown-in-java/",
         "https://blog.conholdate.com/pl/total/convert-pptx-to-markdown-in-java/",
-        "https://blog.conholdate.com/pt/search/"
+        "https://blog.conholdate.com/pt/search/",
+        "https://blog.conholdate.com/pt/total/convert-pptx-to-markdown-in-java/"
       ],
-      "observed": "1 of 25 sampled pages (by template: post 1/22); 18 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/es/total/scrub-metadata-online/: width 79: 'Eliminar metadatos de archivos en línea | Eliminar metadatos de PDF, DOCX, XLSX'; https://blog.conholdate.com/ar/search/: width 4: 'يبحث'; https://blog.conholdate.com/archives/: width 7: 'Archive'; https://blog.conholdate.com/de/total/convert-pptx-to-markdown-in-java/: width 77: 'PPTX nach Markdown in Java konvertieren | PowerPoint als Markdown exportieren'; https://blog.conholdate.com/fa/total/convert-pptx-to-markdown-in-java/: width 81: 'PPTX را به Markdown در Java تبدیل کنید | PowerPoint را به صورت Markdown صادر کنید'",
+      "observed": "0 of 25 sampled pages (by template: -); 18 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/ar/search/: width 4: 'يبحث'; https://blog.conholdate.com/archives/: width 7: 'Archive'; https://blog.conholdate.com/de/total/convert-pptx-to-markdown-in-java/: width 77: 'PPTX nach Markdown in Java konvertieren | PowerPoint als Markdown exportieren'; https://blog.conholdate.com/fa/total/convert-pptx-to-markdown-in-java/: width 81: 'PPTX را به Markdown در Java تبدیل کنید | PowerPoint را به صورت Markdown صادر کنید'; https://blog.conholdate.com/ja/search/: width 4: '探す'",
       "expected": "10-70 characters (CJK count double)",
       "locations": [
-        {
-          "role": "page",
-          "url": "https://blog.conholdate.com/es/total/scrub-metadata-online/",
-          "note": "width 79: 'Eliminar metadatos de archivos en línea | Eliminar metadatos de PDF, DOCX, XLSX'"
-        },
         {
           "role": "page",
           "url": "https://blog.conholdate.com/ar/search/",
@@ -4775,8 +5643,13 @@
           "note": "width 81: 'PPTX را به Markdown در Java تبدیل کنید | PowerPoint را به صورت Markdown صادر کنید'"
         },
         {
+          "role": "page",
+          "url": "https://blog.conholdate.com/ja/search/",
+          "note": "width 4: '探す'"
+        },
+        {
           "role": "listed in",
-          "url": "https://blog.conholdate.com/es/sitemap.xml"
+          "url": "https://blog.conholdate.com/de/sitemap.xml"
         },
         {
           "role": "sitemap index",
@@ -4784,39 +5657,30 @@
         },
         {
           "role": "listed in",
-          "url": "https://blog.conholdate.com/de/sitemap.xml"
-        },
-        {
-          "role": "listed in",
           "url": "https://blog.conholdate.com/fa/sitemap.xml"
         }
       ],
-      "sample": {
-        "post": [
-          1,
-          22
-        ]
-      }
+      "sample": {}
     },
-    "affected_pages": 458,
+    "affected_pages": 18,
     "impact": {
-      "clicks_28d": 121,
-      "impressions_28d": 6518,
-      "source": "gsc-template",
-      "share": null,
-      "past_clicks": 262,
-      "past_impressions": 7252,
-      "lost_clicks": 141,
-      "lost_impressions": 734,
+      "clicks_28d": 5,
+      "impressions_28d": 271,
+      "source": "gsc-host",
+      "share": 0.002,
+      "past_clicks": 9,
+      "past_impressions": 294,
+      "lost_clicks": 4,
+      "lost_impressions": 23,
       "past_window": [
-        "2026-04-21",
-        "2026-05-18"
+        "2026-05-03",
+        "2026-05-30"
       ],
       "scored_on": "at stake",
-      "score": 9,
+      "score": 4,
       "window": [
-        "2026-10-20",
-        "2026-11-16"
+        "2026-11-01",
+        "2026-11-28"
       ]
     },
     "effort": "S",
@@ -4827,7 +5691,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-02",
     "first_seen_run": "crawl-audit-run1",
-    "last_seen_run": "crawl-audit-run118",
+    "last_seen_run": "crawl-audit-run124",
     "resolved_run": null,
     "resolved_at": null,
     "check": "title_length",
@@ -5028,8 +5892,6 @@
     "title": "Post descriptions too long or too short",
     "evidence": {
       "urls": [
-        "https://blog.conholdate.com/de/total/build-your-own-google-docs-like-app/",
-        "https://blog.conholdate.com/pl/total/build-your-own-google-docs-like-app/",
         "https://blog.conholdate.com/de/total/build-your-own-google-docs-like-app-part-two/",
         "https://blog.conholdate.com/pl/total/build-your-own-google-docs-like-app-part-two/",
         "https://blog.conholdate.com/de/total/create-asp.net-pdf-editor-with-barcode-features/",
@@ -5037,29 +5899,13 @@
         "https://blog.conholdate.com/fr/total/create-asp.net-pdf-editor-with-barcode-features/",
         "https://blog.conholdate.com/it/total/create-asp.net-pdf-editor-with-barcode-features/",
         "https://blog.conholdate.com/pl/total/create-asp.net-pdf-editor-with-barcode-features/",
-        "https://blog.conholdate.com/tr/total/create-asp.net-pdf-editor-with-barcode-features/"
+        "https://blog.conholdate.com/tr/total/create-asp.net-pdf-editor-with-barcode-features/",
+        "https://blog.conholdate.com/pl/total/export-data-to-excel-in-csharp/",
+        "https://blog.conholdate.com/ar/total/conholdate-offers-discount/"
       ],
-      "observed": "4,963 entries or files; too short (width 0): '': 3, too long (width 177): 'Folgen Sie diesem Blogbeitrag, um zu erfahren, wie Sie mithilfe einer einfach zu': 2, too long (width 174): 'Śledź ten post na blogu, aby dowiedzieć się, jak tworzyć własne Dokumenty Google': 2, too long (width 182): 'Folgen Sie diesem Blogbeitrag, um zu erfahren, wie Sie ASP.NET PDF Editor mit Ba': 1",
+      "observed": "4,595 entries or files; too short (width 0): '': 3, too long (width 177): 'Folgen Sie diesem Blogbeitrag, um zu erfahren, wie Sie mithilfe einer einfach zu': 1, too long (width 174): 'Śledź ten post na blogu, aby dowiedzieć się, jak tworzyć własne Dokumenty Google': 1, too long (width 182): 'Folgen Sie diesem Blogbeitrag, um zu erfahren, wie Sie ASP.NET PDF Editor mit Ba': 1",
       "expected": "Every post's description (description, else summary) is 50-170 characters wide",
       "locations": [
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/de/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.de.md",
-          "line": 1,
-          "note": "too long (width 177): 'Folgen Sie diesem Blogbeitrag, um zu erfahren, wie Sie mithilfe einer einfach zu'",
-          "fix": null,
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/pl/total/build-your-own-google-docs-like-app/",
-          "file": "content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.pl.md",
-          "line": 1,
-          "note": "too long (width 174): 'Śledź ten post na blogu, aby dowiedzieć się, jak tworzyć własne Dokumenty Google'",
-          "fix": null,
-          "commit": "4b9a76d1 2025-06-20 localized internal link FIX"
-        },
         {
           "role": "file",
           "url": "https://blog.conholdate.com/de/total/build-your-own-google-docs-like-app-part-two/",
@@ -5401,28 +6247,46 @@
           "note": "too long (width 258): 'W tym artykule wyjaśnię, jak usunąć puste wiersze i kolumny w pliku Excela przy '",
           "fix": null,
           "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pt/total/delete-blank-rows-and-columns-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.pt.md",
+          "line": 1,
+          "note": "too long (width 257): 'Neste artigo, explicarei como excluir linhas e colunas em branco em um arquivo d'",
+          "fix": null,
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ru/total/delete-blank-rows-and-columns-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2020-12-25-delete-blank-rows-and-columns-in-excel-using-csharp/index.ru.md",
+          "line": 1,
+          "note": "too long (width 239): 'В этой статье я объясню, как удалить пустые строки и столбцы в файле Excel с пом'",
+          "fix": null,
+          "commit": "fb943ef0 2025-02-11 Restructured category"
         }
       ]
     },
-    "affected_pages": 4963,
+    "affected_pages": 4595,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 5,
+      "impressions_28d": 1,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 40,
+      "past_impressions": 2,
       "lost_clicks": 0,
-      "lost_impressions": 35,
+      "lost_impressions": 1,
       "past_window": [
-        "2026-04-21",
-        "2026-05-18"
+        "2026-05-03",
+        "2026-05-30"
       ],
-      "scored_on": "lost",
+      "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-10-20",
-        "2026-11-16"
+        "2026-11-01",
+        "2026-11-28"
       ]
     },
     "effort": "S",
@@ -5433,7 +6297,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-13",
     "first_seen_run": "repo-audit-run27",
-    "last_seen_run": "repo-audit-run123",
+    "last_seen_run": "repo-audit-run129",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_description_length",
@@ -5462,7 +6326,7 @@
         "https://blog.conholdate.com/nl/total/discount-offer-ends-soon/",
         "https://blog.conholdate.com/pl/total/discount-offer-ends-soon/"
       ],
-      "observed": "1,777 entries or files; too long (width 82): 'Remove PDF Pages | Java PDF Page Remover - Java Library & Free Online Tool (Bonu': 11, too long (width 75): 'Strikethrough Text in Documents using C# | Strikethrough PDF DOCX Documents': 3, too long (width 95): 'C# Berbagai Cara untuk Mengekspor Data ke Excel (XLSX, XLS) - Panduan Langkah de': 1, too long (width 101): 'C# Meerdere manieren om gegevens naar Excel te exporteren (XLSX, XLS) - Stap voo': 1",
+      "observed": "1,586 entries or files; too long (width 82): 'Remove PDF Pages | Java PDF Page Remover - Java Library & Free Online Tool (Bonu': 11, too long (width 95): 'C# Berbagai Cara untuk Mengekspor Data ke Excel (XLSX, XLS) - Panduan Langkah de': 1, too long (width 101): 'C# Meerdere manieren om gegevens naar Excel te exporteren (XLSX, XLS) - Stap voo': 1, too long (width 96): 'Eksport do C# Excel: Przewodnik krok po kroku dotyczący eksportowania danych do ': 1",
       "expected": "Every post's search title (seoTitle, else title) is 10-70 characters wide (CJK count double)",
       "locations": [
         {
@@ -5827,25 +6691,25 @@
         }
       ]
     },
-    "affected_pages": 1777,
+    "affected_pages": 1586,
     "impact": {
-      "clicks_28d": 2,
-      "impressions_28d": 39,
+      "clicks_28d": 1,
+      "impressions_28d": 28,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 3,
-      "past_impressions": 48,
+      "past_clicks": 2,
+      "past_impressions": 50,
       "lost_clicks": 1,
-      "lost_impressions": 9,
+      "lost_impressions": 22,
       "past_window": [
-        "2026-04-21",
-        "2026-05-18"
+        "2026-05-03",
+        "2026-05-30"
       ],
       "scored_on": "at stake",
-      "score": 2,
+      "score": 1,
       "window": [
-        "2026-10-20",
-        "2026-11-16"
+        "2026-11-01",
+        "2026-11-28"
       ]
     },
     "effort": "S",
@@ -5856,7 +6720,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-13",
     "first_seen_run": "repo-audit-run27",
-    "last_seen_run": "repo-audit-run123",
+    "last_seen_run": "repo-audit-run129",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_title_length",
@@ -6015,7 +6879,7 @@
         "https://blog.conholdate.com/nl/total/compare-pdf-files-and-highlight-differences-using-csharp/",
         "https://blog.conholdate.com/total/sign-documents-with-digital-signatures-using-java/"
       ],
-      "observed": "470 entries or files; description: 'Learn how to remove a page from a PDF in Java using **PDF Page Remover** (free online tool': 11, description: 'قم بتثبيت ** C # XPS conversion API ** لمعالجة ملفات مواصفات ورق XML. بمجرد الانتهاء من ذل': 2, description: 'Installieren Sie diese **C# XPS-Konvertierungs-API**, um XML Paper Specifications-Dateien ': 2, description: 'Instale esta **API de conversión C# XPS** para manipular archivos de especificaciones de p': 2",
+      "observed": "463 entries or files; description: 'Learn how to remove a page from a PDF in Java using **PDF Page Remover** (free online tool': 11, description: 'قم بتثبيت ** C # XPS conversion API ** لمعالجة ملفات مواصفات ورق XML. بمجرد الانتهاء من ذل': 2, description: 'Installieren Sie diese **C# XPS-Konvertierungs-API**, um XML Paper Specifications-Dateien ': 2, description: 'Instale esta **API de conversión C# XPS** para manipular archivos de especificaciones de p': 2",
       "expected": "title, seoTitle, description and summary are plain text: no **, __, ` or [x](url)",
       "locations": [
         {
@@ -6344,61 +7208,61 @@
         },
         {
           "role": "file",
-          "url": "https://blog.conholdate.com/fr/total/create-encrypted-zip-files-using-csharp/",
-          "file": "content/Conholdate.Total/total/2021-09-18-create-encrypted-zip-files-using-csharp/index.fr.md",
-          "line": 1,
-          "note": "summary: 'En tant que développeur C#, vous pouvez facilement créer par programmation des archives ZI'",
-          "fix": "remove ** from summary",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/id/total/create-encrypted-zip-files-using-csharp/",
-          "file": "content/Conholdate.Total/total/2021-09-18-create-encrypted-zip-files-using-csharp/index.id.md",
-          "line": 1,
-          "note": "description: 'Sebagai pengembang C#, Anda dapat dengan mudah membuat arsip ZIP yang dienkripsi atau dili'",
-          "fix": "remove ** from description",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/nl/total/create-encrypted-zip-files-using-csharp/",
-          "file": "content/Conholdate.Total/total/2021-09-18-create-encrypted-zip-files-using-csharp/index.nl.md",
-          "line": 1,
-          "note": "description: 'Als C#-ontwikkelaar kunt u eenvoudig programmatisch gecodeerde of met een wachtwoord bevei'",
-          "fix": "remove ** from description",
-          "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
           "url": "https://blog.conholdate.com/total/convert-pdf-to-images-using-csharp/",
           "file": "content/Conholdate.Total/total/2021-09-23-convert-pdf-to-images-using-csharp/index.md",
           "line": 1,
           "note": "description: 'As a C# developer, you can easily convert all the pages of a PDF file to PNG, JPG, TIFF, o'",
           "fix": "remove ** from description",
           "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/id/total/hide-and-show-rows-or-columns-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-09-28-hide-and-show-rows-or-columns-in-excel-using-csharp/index.id.md",
+          "line": 1,
+          "note": "description: 'Sebagai pengembang C#, Anda dapat dengan mudah menyembunyikan dan menampilkan baris atau k'",
+          "fix": "remove ** from description",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/nl/total/hide-and-show-rows-or-columns-in-excel-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-09-28-hide-and-show-rows-or-columns-in-excel-using-csharp/index.nl.md",
+          "line": 1,
+          "note": "description: 'Als C#-ontwikkelaar kunt u eenvoudig de rijen of kolommen in de Excel-werkbladen programma'",
+          "fix": "remove ** from description",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/id/total/compare-two-or-more-word-documents-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-10-01-compare-two-or-more-word-documents-using-csharp/index.id.md",
+          "line": 1,
+          "note": "description: 'Sebagai pengembang C#, Anda dapat dengan mudah membandingkan dua atau lebih dokumen Word a'",
+          "fix": "remove ** from description",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
         }
       ]
     },
-    "affected_pages": 470,
+    "affected_pages": 463,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 236,
+      "impressions_28d": 359,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 92,
+      "past_impressions": 98,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-04-21",
-        "2026-05-18"
+        "2026-05-03",
+        "2026-05-30"
       ],
       "scored_on": "at stake",
-      "score": 2,
+      "score": 3,
       "window": [
-        "2026-10-20",
-        "2026-11-16"
+        "2026-11-01",
+        "2026-11-28"
       ]
     },
     "effort": "S",
@@ -6409,7 +7273,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-18",
     "first_seen_run": "repo-audit-run103",
-    "last_seen_run": "repo-audit-run123",
+    "last_seen_run": "repo-audit-run129",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_front_matter_markup",
@@ -6827,14 +7691,14 @@
     "effort": "S",
     "fix_tier": 1,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run111",
     "last_seen_run": "repo-audit-run123",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "repo-audit-run129",
+    "resolved_at": "2026-12-01T16:23:33+00:00",
     "check": "post_front_matter_escaped",
     "notes": []
   },
@@ -7250,15 +8114,285 @@
     "effort": "S",
     "fix_tier": 1,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run111",
     "last_seen_run": "repo-audit-run123",
+    "resolved_run": "repo-audit-run129",
+    "resolved_at": "2026-12-01T16:23:33+00:00",
+    "check": "post_cover_lost",
+    "notes": []
+  },
+  {
+    "id": "onpage-261201-1",
+    "key": "onpage/code_fence_misplaced/blog.conholdate.com/post",
+    "source": "repo-audit",
+    "tenant": "conholdate.com",
+    "subdomain": "blog.conholdate.com",
+    "template": "post",
+    "dimension": "onpage",
+    "type": "broken",
+    "title": "Code fences that shift the code blocks after them",
+    "evidence": {
+      "urls": [
+        "https://blog.conholdate.com/fa/total/how-to-convert-email-to-html-in-java/",
+        "https://blog.conholdate.com/ko/total/convert-xml-to-pdf-csharp/",
+        "https://blog.conholdate.com/ko/total/convert-pptx-to-xml-java/",
+        "https://blog.conholdate.com/tr/total/convert-pptx-to-xml-java/",
+        "https://blog.conholdate.com/tr/total/create-z-archive-in-csharp/",
+        "https://blog.conholdate.com/tr/total/convert-cdr-to-psd-in-java/",
+        "https://blog.conholdate.com/fa/total/convert-cmyk-to-rgb-online/",
+        "https://blog.conholdate.com/ko/total/convert-mpp-to-mpx-in-csharp/",
+        "https://blog.conholdate.com/ar/total/add-barcode-to-pdf-in-java/",
+        "https://blog.conholdate.com/de/total/add-barcode-to-pdf-in-java/"
+      ],
+      "observed": "23 entries or files; a code block is never closed: 22, bare ``` right after a closing fence opens a stray block: 1",
+      "expected": "Every code block opens and closes once: no bare ``` right after a closing fence, no text after a closing ```",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/how-to-convert-email-to-html-in-java/",
+          "file": "content/Conholdate.Total/total/2022-07-01-how-to-convert-email-to-html-in-java/index.fa.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ko/total/convert-xml-to-pdf-csharp/",
+          "file": "content/Conholdate.Total/total/2024-03-06-convert-xml-to-pdf-csharp/index.ko.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a3cf13cf 2025-02-24 Translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ko/total/convert-pptx-to-xml-java/",
+          "file": "content/Conholdate.Total/total/2024-12-02-convert-pptx-to-xml-java/index.ko.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "7251c0ec 2025-02-14 Translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/tr/total/convert-pptx-to-xml-java/",
+          "file": "content/Conholdate.Total/total/2024-12-02-convert-pptx-to-xml-java/index.tr.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "7251c0ec 2025-02-14 Translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/tr/total/create-z-archive-in-csharp/",
+          "file": "content/Conholdate.Total/total/2024-12-18-create-z-archive-in-csharp/index.tr.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "c49b7358 2026-11-18 Translations: 151 titles, seoTitles and descriptions left in English translated in 125 current translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/tr/total/convert-cdr-to-psd-in-java/",
+          "file": "content/Conholdate.Total/total/2025-03-04-convert-cdr-to-psd-in-java/index.tr.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a2c2efe1 2025-03-26 Translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/convert-cmyk-to-rgb-online/",
+          "file": "content/Conholdate.Total/total/2025-03-27-convert-cmyk-to-rgb-online/index.fa.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "75ee459b 2025-05-14 Translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ko/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.ko.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ar/total/add-barcode-to-pdf-in-java/",
+          "file": "content/Conholdate.Total/total/2026-04-22-add-barcode-to-pdf-in-java/index.ar.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a09f7cfd 2026-04-23 Daily Blogs Translation: blog.conholdate.com"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/de/total/add-barcode-to-pdf-in-java/",
+          "file": "content/Conholdate.Total/total/2026-04-22-add-barcode-to-pdf-in-java/index.de.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a09f7cfd 2026-04-23 Daily Blogs Translation: blog.conholdate.com"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/es/total/add-barcode-to-pdf-in-java/",
+          "file": "content/Conholdate.Total/total/2026-04-22-add-barcode-to-pdf-in-java/index.es.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a09f7cfd 2026-04-23 Daily Blogs Translation: blog.conholdate.com"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/add-barcode-to-pdf-in-java/",
+          "file": "content/Conholdate.Total/total/2026-04-22-add-barcode-to-pdf-in-java/index.fa.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a09f7cfd 2026-04-23 Daily Blogs Translation: blog.conholdate.com"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/id/total/add-barcode-to-pdf-in-java/",
+          "file": "content/Conholdate.Total/total/2026-04-22-add-barcode-to-pdf-in-java/index.id.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a09f7cfd 2026-04-23 Daily Blogs Translation: blog.conholdate.com"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/it/total/add-barcode-to-pdf-in-java/",
+          "file": "content/Conholdate.Total/total/2026-04-22-add-barcode-to-pdf-in-java/index.it.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a09f7cfd 2026-04-23 Daily Blogs Translation: blog.conholdate.com"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ja/total/add-barcode-to-pdf-in-java/",
+          "file": "content/Conholdate.Total/total/2026-04-22-add-barcode-to-pdf-in-java/index.ja.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a09f7cfd 2026-04-23 Daily Blogs Translation: blog.conholdate.com"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ko/total/add-barcode-to-pdf-in-java/",
+          "file": "content/Conholdate.Total/total/2026-04-22-add-barcode-to-pdf-in-java/index.ko.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a09f7cfd 2026-04-23 Daily Blogs Translation: blog.conholdate.com"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/nl/total/add-barcode-to-pdf-in-java/",
+          "file": "content/Conholdate.Total/total/2026-04-22-add-barcode-to-pdf-in-java/index.nl.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a09f7cfd 2026-04-23 Daily Blogs Translation: blog.conholdate.com"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pl/total/add-barcode-to-pdf-in-java/",
+          "file": "content/Conholdate.Total/total/2026-04-22-add-barcode-to-pdf-in-java/index.pl.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a09f7cfd 2026-04-23 Daily Blogs Translation: blog.conholdate.com"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pl/total/add-barcode-to-pdf-in-java/",
+          "file": "content/Conholdate.Total/total/2026-04-22-add-barcode-to-pdf-in-java/index.pl.md",
+          "line": 91,
+          "note": "bare ``` right after a closing fence opens a stray block",
+          "fix": "remove the stray ``` / put the text on its own line",
+          "commit": "a09f7cfd 2026-04-23 Daily Blogs Translation: blog.conholdate.com"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pt/total/add-barcode-to-pdf-in-java/",
+          "file": "content/Conholdate.Total/total/2026-04-22-add-barcode-to-pdf-in-java/index.pt.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a09f7cfd 2026-04-23 Daily Blogs Translation: blog.conholdate.com"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ru/total/add-barcode-to-pdf-in-java/",
+          "file": "content/Conholdate.Total/total/2026-04-22-add-barcode-to-pdf-in-java/index.ru.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a09f7cfd 2026-04-23 Daily Blogs Translation: blog.conholdate.com"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/th/total/add-barcode-to-pdf-in-java/",
+          "file": "content/Conholdate.Total/total/2026-04-22-add-barcode-to-pdf-in-java/index.th.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a09f7cfd 2026-04-23 Daily Blogs Translation: blog.conholdate.com"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/vi/total/add-barcode-to-pdf-in-java/",
+          "file": "content/Conholdate.Total/total/2026-04-22-add-barcode-to-pdf-in-java/index.vi.md",
+          "line": 1,
+          "note": "a code block is never closed",
+          "fix": "retranslate, or close the block as in the English post",
+          "commit": "a09f7cfd 2026-04-23 Daily Blogs Translation: blog.conholdate.com"
+        }
+      ]
+    },
+    "affected_pages": 23,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 24,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 10,
+      "past_impressions": 73,
+      "lost_clicks": 10,
+      "lost_impressions": 49,
+      "past_window": [
+        "2026-05-03",
+        "2026-05-30"
+      ],
+      "scored_on": "lost",
+      "score": 16,
+      "window": [
+        "2026-11-01",
+        "2026-11-28"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-01",
+    "first_seen_run": "repo-audit-run129",
+    "last_seen_run": "repo-audit-run129",
     "resolved_run": null,
     "resolved_at": null,
-    "check": "post_cover_lost",
+    "check": "code_fence_misplaced",
     "notes": []
   },
   {

@@ -1,0 +1,175 @@
+{
+  "tenant": "groupdocs.cloud",
+  "auditor": "text-audit",
+  "run_id": 66,
+  "params": {
+    "hosts": [
+      "blog.groupdocs.cloud"
+    ],
+    "crawl_runs": [
+      12,
+      19,
+      27,
+      33,
+      46,
+      63
+    ],
+    "model": "gpt-oss",
+    "prompt_version": 2
+  },
+  "duration_s": 721.0,
+  "stopped_early": false,
+  "pages_checked": 98,
+  "unchecked": [],
+  "incomplete": false,
+  "llm": {
+    "calls": 1,
+    "prompt_tokens": 1840,
+    "completion_tokens": 991,
+    "cache_hits": 86
+  },
+  "ignored": 1,
+  "summary": {
+    "blog.groupdocs.cloud": {
+      "checked": 98,
+      "pages_with_issues": 3,
+      "issues": {
+        "text_typo": 5
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "onpage-0001",
+      "tenant": "groupdocs.cloud",
+      "subdomain": "blog.groupdocs.cloud",
+      "template": "page",
+      "dimension": "onpage",
+      "check": "text_typo",
+      "type": "improvable",
+      "title": "Typos in titles, headings or descriptions",
+      "evidence": {
+        "urls": [
+          "https://blog.groupdocs.cloud/viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/",
+          "https://blog.groupdocs.cloud/comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/",
+          "https://blog.groupdocs.cloud/annotation/first-public-release-next-generation-groupdocs.annotation-cloud/"
+        ],
+        "observed": "3 of 98 checked pages: /viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/ title: 'annoucing' → 'announcing'; /viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/ title: 'groupdcs' → 'groupdocs'; /comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/ meta description: 'manipulatation' → 'manipulation'; /comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/ meta description: 'alongwith' → 'along with'; /annotation/first-public-release-next-generation-groupdocs.annotation-cloud/ title: 'Clou' → 'Cloud'",
+        "expected": "Correctly spelled titles, H1s and meta descriptions",
+        "locations": [
+          {
+            "role": "page",
+            "url": "https://blog.groupdocs.cloud/viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/",
+            "note": "title: 'annoucing' → 'announcing'"
+          },
+          {
+            "role": "page",
+            "url": "https://blog.groupdocs.cloud/viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/",
+            "note": "title: 'groupdcs' → 'groupdocs'"
+          },
+          {
+            "role": "page",
+            "url": "https://blog.groupdocs.cloud/comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/",
+            "note": "meta description: 'manipulatation' → 'manipulation'"
+          },
+          {
+            "role": "page",
+            "url": "https://blog.groupdocs.cloud/comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/",
+            "note": "meta description: 'alongwith' → 'along with'"
+          },
+          {
+            "role": "page",
+            "url": "https://blog.groupdocs.cloud/annotation/first-public-release-next-generation-groupdocs.annotation-cloud/",
+            "note": "title: 'Clou' → 'Cloud'"
+          }
+        ]
+      },
+      "affected_pages": 3,
+      "impact": {
+        "clicks_28d": 0,
+        "impressions_28d": 0,
+        "score": 0
+      },
+      "effort": "S",
+      "fix_tier": 1,
+      "fix_channel": "git-pr",
+      "status": "open",
+      "detected_at": "2026-12-02"
+    }
+  ],
+  "flagged": [
+    {
+      "url": "https://blog.groupdocs.cloud/annotation/first-public-release-next-generation-groupdocs.annotation-cloud/",
+      "host": "blog.groupdocs.cloud"
+    },
+    {
+      "url": "https://blog.groupdocs.cloud/comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/",
+      "host": "blog.groupdocs.cloud"
+    },
+    {
+      "url": "https://blog.groupdocs.cloud/viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/",
+      "host": "blog.groupdocs.cloud"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://blog.groupdocs.cloud/annotation/first-public-release-next-generation-groupdocs.annotation-cloud/",
+      "host": "blog.groupdocs.cloud",
+      "section": "",
+      "lang": null,
+      "issues": [
+        {
+          "field": "title",
+          "kind": "misspelling",
+          "wrong": "Clou",
+          "fix": "Cloud",
+          "why": "incomplete word"
+        }
+      ]
+    },
+    {
+      "url": "https://blog.groupdocs.cloud/comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/",
+      "host": "blog.groupdocs.cloud",
+      "section": "",
+      "lang": null,
+      "issues": [
+        {
+          "field": "description",
+          "kind": "misspelling",
+          "wrong": "manipulatation",
+          "fix": "manipulation",
+          "why": "misspelled word"
+        },
+        {
+          "field": "description",
+          "kind": "misspelling",
+          "wrong": "alongwith",
+          "fix": "along with",
+          "why": "two words run together"
+        }
+      ]
+    },
+    {
+      "url": "https://blog.groupdocs.cloud/viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/",
+      "host": "blog.groupdocs.cloud",
+      "section": "",
+      "lang": null,
+      "issues": [
+        {
+          "field": "title",
+          "kind": "misspelling",
+          "wrong": "annoucing",
+          "fix": "announcing",
+          "why": "misspelled word"
+        },
+        {
+          "field": "title",
+          "kind": "misspelling",
+          "wrong": "groupdcs",
+          "fix": "groupdocs",
+          "why": "misspelled brand name"
+        }
+      ]
+    }
+  ]
+}

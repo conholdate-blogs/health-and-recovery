@@ -1,0 +1,1545 @@
+{
+ "tenant": "aspose.cloud",
+ "date": "2026-12-01",
+ "search_window": [
+  "2026-11-01",
+  "2026-11-28"
+ ],
+ "hosts": {
+  "blog.aspose.cloud": {
+   "paginate": 10,
+   "posts": 1258,
+   "posts_all_languages": 13832,
+   "languages": 22,
+   "tags": 3604,
+   "tags_one_post": 2761,
+   "tags_two_or_less": 3247,
+   "tags_per_post": 4.8,
+   "tag_pages_all_languages": 65948,
+   "top_tags": [
+    [
+     "aspose for cloud",
+     156
+    ],
+    [
+     "rest api",
+     122
+    ],
+    [
+     "sdk",
+     97
+    ],
+    [
+     "cloud api",
+     79
+    ],
+    [
+     "news release",
+     54
+    ],
+    [
+     "file format api",
+     40
+    ],
+    [
+     "rest",
+     22
+    ],
+    [
+     "api",
+     21
+    ],
+    [
+     "presentations",
+     21
+    ],
+    [
+     "word to pdf",
+     20
+    ]
+   ],
+   "categories": 16,
+   "listing_pages": 69095,
+   "tag_listing_pages": 66133,
+   "pages_beyond_cap": 286,
+   "cap": 50,
+   "discovery_run": 6,
+   "sitemap_urls": 13768,
+   "sitemap_tag_urls": 0,
+   "search": {
+    "clicks": 667,
+    "tag_clicks": 90,
+    "tag_impressions": 6219,
+    "tag_pages_with_clicks": 44,
+    "paged_clicks": 0,
+    "paged_impressions": 6,
+    "paged_pages_seen": 5,
+    "deep_paged_clicks": 0
+   },
+   "tag_robots": {
+    "pages": [
+     {
+      "url": "https://blog.aspose.cloud/tags/",
+      "status": 200,
+      "blocked": false,
+      "noindex": false
+     },
+     {
+      "url": "https://blog.aspose.cloud/tag/.glb-to-.fbx/",
+      "status": 301,
+      "blocked": false,
+      "noindex": false
+     },
+     {
+      "url": "https://blog.aspose.cloud/tag/.glb-to-.fbx-conversion/",
+      "status": 301,
+      "blocked": false,
+      "noindex": false
+     },
+     {
+      "url": "https://blog.aspose.cloud/tag/.net-api-for-jpg-to-png/",
+      "status": 301,
+      "blocked": false,
+      "noindex": false
+     },
+     {
+      "url": "https://blog.aspose.cloud/tag/.net-api-for-odg-conversion/",
+      "status": 301,
+      "blocked": false,
+      "noindex": false
+     },
+     {
+      "url": "https://blog.aspose.cloud/tag/.net-api-for-visio-file-conversion/",
+      "status": 301,
+      "blocked": false,
+      "noindex": false
+     },
+     {
+      "url": "https://blog.aspose.cloud/tag/.net-cloud-api-to-merge-ms-word-and-openoffice-documents/",
+      "status": 301,
+      "blocked": false,
+      "noindex": false
+     },
+     {
+      "url": "https://blog.aspose.cloud/tag/.net-excel-transformation/",
+      "status": 301,
+      "blocked": false,
+      "noindex": false
+     },
+     {
+      "url": "https://blog.aspose.cloud/tag/.net-json-transformation/",
+      "status": 301,
+      "blocked": false,
+      "noindex": false
+     },
+     {
+      "url": "https://blog.aspose.cloud/tag/.net-mpp-conversion/",
+      "status": 404,
+      "blocked": false,
+      "noindex": false
+     },
+     {
+      "url": "https://blog.aspose.cloud/tag/.net-rest-api-for-fbx-to-obj-conversion/",
+      "status": 301,
+      "blocked": false,
+      "noindex": false
+     }
+    ],
+    "all_noindex": false
+   },
+   "section_robots": {
+    "sections": [
+     "Aspose.Cloud"
+    ],
+    "url": "https://blog.aspose.cloud/aspose.cloud/",
+    "status": 200,
+    "noindex": false
+   },
+   "taxonomy_feeds": {
+    "config": "config.yml",
+    "taxonomy": true,
+    "term": true
+   },
+   "known_junk": {
+    "urls": 532,
+    "checked": 400,
+    "by_kind": {
+     "escaped": {
+      "urls": 290,
+      "clicks": 180,
+      "impressions": 8228,
+      "live": {
+       "404": 110,
+       "200": 121
+      }
+     },
+     "non_english": {
+      "urls": 242,
+      "clicks": 62,
+      "impressions": 3405,
+      "live": {
+       "404": 65,
+       "200": 104
+      }
+     }
+    },
+    "served": [
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%5C%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D8%A7%DA%A9%D8%B3%D9%84-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86%5C/",
+      "kind": "escaped",
+      "clicks": 67,
+      "impressions": 1573
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%5C%D9%81%D8%A7%DB%8C%D9%84-%D8%A7%DA%A9%D8%B3%D9%84-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%5C/",
+      "kind": "escaped",
+      "clicks": 76,
+      "impressions": 840
+     },
+     {
+      "page": "https://blog.aspose.cloud/ru/tag/%5C%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C-excel-%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D1%83-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD%5C/",
+      "kind": "escaped",
+      "clicks": 3,
+      "impressions": 384
+     },
+     {
+      "page": "https://blog.aspose.cloud/ru/tag/%5C%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80-excel%5C/",
+      "kind": "escaped",
+      "clicks": 8,
+      "impressions": 358
+     },
+     {
+      "page": "https://blog.aspose.cloud/ru/tag/%5Cexcel-sheet-open-online%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 344
+     },
+     {
+      "page": "https://blog.aspose.cloud/da/tag/tilf%C3%B8j-vandm%C3%A6rke-i-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 148
+     },
+     {
+      "page": "https://blog.aspose.cloud/de/tag/%5Cexcel-spreadsheet-online-anzeigen%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 139
+     },
+     {
+      "page": "https://blog.aspose.cloud/ru/tag/%5C%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-xls-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 128
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%5C%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D8%A7%DA%A9%D8%B3%D9%84-%D8%A8%D9%87-%D8%B3%DB%8C%D8%A7%D8%B3%D9%88%DB%8C%5C/",
+      "kind": "escaped",
+      "clicks": 4,
+      "impressions": 127
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%D7%94%D7%A1%D7%A8%D7%AA-%D7%A8%D7%95%D7%95%D7%97%D7%99%D7%9D-%D7%91%D7%90%D7%A7%D7%A1%D7%9C/",
+      "kind": "non_english",
+      "clicks": 1,
+      "impressions": 109
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%5C%E5%9C%A8%E7%B7%9A%E6%9F%A5%E7%9C%8B-excel-%E8%A9%A6%E7%AE%97%E8%A1%A8%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 92
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%5C%E5%9C%A8%E7%BA%BF%E6%9F%A5%E7%9C%8B-excel-%E7%94%B5%E5%AD%90%E8%A1%A8%E6%A0%BC%5C/",
+      "kind": "escaped",
+      "clicks": 1,
+      "impressions": 61
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%D7%A2%D7%99%D7%91%D7%95%D7%93-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 60
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%5Conline-excel-open%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 56
+     },
+     {
+      "page": "https://blog.aspose.cloud/pt/tag/%5Cinserir-marca-d%C3%A1gua-no-excel-365%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 55
+     },
+     {
+      "page": "https://blog.aspose.cloud/ru/tag/%5Conline-excel-open%5C/",
+      "kind": "escaped",
+      "clicks": 1,
+      "impressions": 53
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%5C%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%97%91%EC%85%80-%EB%B7%B0%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 42
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%97%90%EC%84%9C-%EC%97%91%EC%85%80-%EC%8A%A4%ED%94%84%EB%A0%88%EB%93%9C%EC%8B%9C%ED%8A%B8-%EB%B3%B4%EA%B8%B0/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 42
+     },
+     {
+      "page": "https://blog.aspose.cloud/ru/tag/%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-mpp-%D0%B2-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 39
+     },
+     {
+      "page": "https://blog.aspose.cloud/uk/tag/%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BB%D1%8F%D0%B4%D0%B0%D1%82%D0%B8-%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%83-%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D1%8E-excel-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/",
+      "kind": "non_english",
+      "clicks": 1,
+      "impressions": 37
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%5Conline-excel-open%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 35
+     },
+     {
+      "page": "https://blog.aspose.cloud/ar/tag/%5C%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D9%85%D9%81%D8%B5%D9%88%D9%84%D8%A9-%D8%A8%D9%81%D9%88%D8%A7%D8%B5%D9%84%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 27
+     },
+     {
+      "page": "https://blog.aspose.cloud/es/tag/conversi%C3%B3n-de-mpp-a-excel/",
+      "kind": "non_english",
+      "clicks": 1,
+      "impressions": 27
+     },
+     {
+      "page": "https://blog.aspose.cloud/es/tag/%5Cagregar-marca-de-agua-a-la-hoja-de-excel%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 26
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%5Cppt-to-html%5C/",
+      "kind": "escaped",
+      "clicks": 1,
+      "impressions": 26
+     },
+     {
+      "page": "https://blog.aspose.cloud/th/tag/%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%82%E0%B8%B6%E0%B9%89%E0%B8%99%E0%B8%9A%E0%B8%A3%E0%B8%A3%E0%B8%97%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B9%83%E0%B8%99-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 24
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%5Cexcel-sheet-open-online%5C/",
+      "kind": "escaped",
+      "clicks": 1,
+      "impressions": 24
+     },
+     {
+      "page": "https://blog.aspose.cloud/tr/tag/csv-virg%C3%BClle-ayr%C4%B1lm%C4%B1%C5%9F-de%C4%9Ferler/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 23
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%E5%B0%87-ms-project-%E5%8C%AF%E5%87%BA%E7%82%BA-pdf/",
+      "kind": "non_english",
+      "clicks": 2,
+      "impressions": 23
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%5Chtml-%E8%BD%89-pptx%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 21
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%5C%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%DB%8C%DA%A9-%D9%81%D8%A7%DB%8C%D9%84-%D8%A7%DA%A9%D8%B3%D9%84-%D8%A8%D9%87-csv%5C/",
+      "kind": "escaped",
+      "clicks": 1,
+      "impressions": 20
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%D7%9C%D7%94%D7%9B%D7%A0%D7%99%D7%A1-%D7%A1%D7%99%D7%9E%D7%9F-%D7%9E%D7%99%D7%9D-%D7%91%D7%90%D7%A7%D7%A1%D7%9C/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 20
+     },
+     {
+      "page": "https://blog.aspose.cloud/ar/tag/%5Ccsv-%D8%A7%D9%84%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D9%81%D8%B5%D9%88%D9%84%D8%A9-%D8%A8%D9%81%D9%88%D8%A7%D8%B5%D9%84%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 19
+     },
+     {
+      "page": "https://blog.aspose.cloud/da/tag/inds%C3%A6t-vandm%C3%A6rke-i-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 19
+     },
+     {
+      "page": "https://blog.aspose.cloud/ja/tag/%5Ccsv-%E3%82%AB%E3%83%B3%E3%83%9E%E5%8C%BA%E5%88%87%E3%82%8A%E5%80%A4%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 19
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%EC%98%A8%EB%9D%BC%EC%9D%B8-%EC%97%91%EC%85%80-%EC%97%B4%EA%B8%B0/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 18
+     },
+     {
+      "page": "https://blog.aspose.cloud/ja/tag/%5C%E3%83%91%E3%83%AF%E3%83%BC%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%82%92html%E3%81%AB%E5%A4%89%E6%8F%9B%E3%81%99%E3%82%8B%5C/",
+      "kind": "escaped",
+      "clicks": 1,
+      "impressions": 16
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%D8%A8%D9%87-%D8%B5%D9%88%D8%B1%D8%AA-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-pdf-%D8%B1%D8%A7-%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D9%87-%DA%A9%D9%86%DB%8C%D8%AF/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 14
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%D7%94%D7%9E%D7%A8%D7%AA-%D7%A7%D7%91%D7%A6%D7%99%D7%9D/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 14
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%5C%E5%9C%A8%E7%BA%BF-excel-%E6%89%93%E5%BC%80%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 14
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/ms-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-pdf%EB%A1%9C-%EB%82%B4%EB%B3%B4%EB%82%B4%EA%B8%B0/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 13
+     },
+     {
+      "page": "https://blog.aspose.cloud/pt/tag/remover-espa%C3%A7os-no-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 13
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/categories/aspose.pdf-%E9%9B%B2%E7%AB%AF%E7%94%A2%E5%93%81%E7%B3%BB%E5%88%97/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 13
+     },
+     {
+      "page": "https://blog.aspose.cloud/de/tag/wasserzeichen-in-excel-einf%C3%BCgen/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 12
+     },
+     {
+      "page": "https://blog.aspose.cloud/pt/tag/visualiza%C3%A7%C3%A3o-online-xls/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 12
+     },
+     {
+      "page": "https://blog.aspose.cloud/fr/tag/%5Cvoir-le-tableur-excel-en-ligne%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 11
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%5C%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%BE%D8%A7%D9%88%D8%B1%D9%BE%D9%88%DB%8C%D9%86%D8%AA-%D8%A8%D9%87-%D8%A7%DA%86-%D8%AA%DB%8C-%D8%A7%D9%85-%D8%A7%D9%84%5C/",
+      "kind": "escaped",
+      "clicks": 1,
+      "impressions": 10
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%D7%94%D7%9E%D7%A8%D7%94-%D7%A9%D7%9C-%D7%A4%D7%90%D7%95%D7%95%D7%A8%D7%A4%D7%95%D7%99%D7%A0%D7%98-%D7%9C-html/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 10
+     },
+     {
+      "page": "https://blog.aspose.cloud/it/tag/%5Ccome-creare-una-filigrana-in-excel%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 10
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%5C%E7%B7%9A%E4%B8%8A-excel-%E6%AA%A2%E8%A6%96%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 10
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/mpp-%E6%96%87%E4%BB%B6%E8%BD%89%E6%8F%9B%E7%82%BA-pdf/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 10
+     },
+     {
+      "page": "https://blog.aspose.cloud/ar/tag/%D8%B9%D8%B1%D8%B6-%D8%AC%D8%AF%D9%88%D9%84-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-excel-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA/",
+      "kind": "non_english",
+      "clicks": 1,
+      "impressions": 9
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%D7%97%D7%99%D7%AA%D7%95%D7%9A-%D7%A8%D7%95%D7%95%D7%97%D7%99%D7%9D-%D7%91%D7%90%D7%A7%D7%A1%D7%9C/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 9
+     },
+     {
+      "page": "https://blog.aspose.cloud/ru/tag/%5Cexcel-online-view%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 9
+     },
+     {
+      "page": "https://blog.aspose.cloud/vi/tag/%5Cxem-b%E1%BA%A3ng-t%C3%ADnh-excel-tr%E1%BB%B1c-tuy%E1%BA%BFn%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 9
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/categories/%5Caspose.cells-%E9%9B%B2%E7%AB%AF%E7%94%A2%E5%93%81%E7%B3%BB%E5%88%97%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 9
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%E5%B0%87-xlsx-%E8%BD%89%E6%8F%9B%E7%82%BA-csv/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 9
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%E5%B0%86-ms-project-%E5%AF%BC%E5%87%BA%E4%B8%BA-pdf/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 9
+     },
+     {
+      "page": "https://blog.aspose.cloud/ar/tag/%5Cexcel-sheet-open-online%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 8
+     },
+     {
+      "page": "https://blog.aspose.cloud/de/tag/%5Cexcel-in-csv-umwandeln%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 8
+     },
+     {
+      "page": "https://blog.aspose.cloud/de/tag/%5Cwasserzeichen-in-excel-365-einf%C3%BCgen%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 8
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%D7%9C%D7%94%D7%9E%D7%99%D7%A8-ppt-%D7%9C-html/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 8
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%5C%EC%97%91%EC%85%80%EC%97%90%EC%84%9C-%EC%9B%8C%ED%84%B0%EB%A7%88%ED%81%AC%EB%A5%BC-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%B0%A9%EB%B2%95%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 8
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%5Chtml-to-pptx%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 8
+     },
+     {
+      "page": "https://blog.aspose.cloud/tr/tag/%5Conline-excel-view%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 8
+     },
+     {
+      "page": "https://blog.aspose.cloud/uk/tag/%D0%B4%D0%BE%D0%B4%D0%B0%D1%82%D0%B8-%D0%B2%D0%BE%D0%B4%D1%8F%D0%BD%D0%B8%D0%B9-%D0%B7%D0%BD%D0%B0%D0%BA-%D0%B2-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 8
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%5C%E5%B0%86-excel-%E8%BD%AC%E6%8D%A2%E4%B8%BA-csv%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 8
+     },
+     {
+      "page": "https://blog.aspose.cloud/ar/tag/%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%A8%D8%A7%D9%88%D8%B1%D8%A8%D9%88%D9%8A%D9%86%D8%AA-%D8%A5%D9%84%D9%89-html/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 7
+     },
+     {
+      "page": "https://blog.aspose.cloud/fr/tag/%5Cfeuille-excel-ouverte-en-ligne%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 7
+     },
+     {
+      "page": "https://blog.aspose.cloud/ka/tag/%5Ccsv-%E1%83%99%E1%83%9D%E1%83%9B%E1%83%98%E1%83%97-%E1%83%92%E1%83%90%E1%83%9B%E1%83%9D%E1%83%A7%E1%83%9D%E1%83%A4%E1%83%98%E1%83%9A%E1%83%98-%E1%83%9B%E1%83%9C%E1%83%98%E1%83%A8%E1%83%95%E1%83%9C%E1%83%94%E1%83%9A%E1%83%9D%E1%83%91%E1%83%94%E1%83%91%E1%83%98%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 7
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%5C%EC%97%91%EC%85%80%EC%9D%84-csv%EB%A1%9C-%EB%B3%80%ED%99%98%ED%95%98%EA%B8%B0%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 7
+     },
+     {
+      "page": "https://blog.aspose.cloud/tr/tag/%5Cvirg%C3%BClle-ayr%C4%B1lm%C4%B1%C5%9F-dosyalar%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 7
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%5Cexcel-%E8%BD%89-html%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 7
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/pptx-%E8%BD%89-html-%E8%BD%89%E6%8F%9B%E5%99%A8/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 7
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%5C%E5%B0%86-xml-%E8%BD%AC%E6%8D%A2%E4%B8%BA-csv%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 7
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%5Cexcel-online-view%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 6
+     },
+     {
+      "page": "https://blog.aspose.cloud/hu/tag/%5Cv%C3%ADzjel-be%C3%A1ll%C3%ADt%C3%A1sa-az-excelben%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 6
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%EC%97%91%EC%85%80-365%EC%97%90-%EC%9B%8C%ED%84%B0%EB%A7%88%ED%81%AC-%EC%82%BD%EC%9E%85%ED%95%98%EA%B8%B0/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 6
+     },
+     {
+      "page": "https://blog.aspose.cloud/ru/tag/%D0%B8%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D0%B5%D1%80%D0%B5%D0%BD%D0%BE%D1%81%D0%B0-%D1%81%D1%82%D1%80%D0%BE%D0%BA-%D0%B2-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 6
+     },
+     {
+      "page": "https://blog.aspose.cloud/es/tag/c%C3%B3mo-crear-una-marca-de-agua-en-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 5
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%5C%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%BE%D8%A7%D9%88%D8%B1%D9%BE%D9%88%DB%8C%D9%86%D8%AA-%D8%A8%D9%87-html%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 5
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%D7%AA%D7%99%D7%A7%D7%95%D7%9F-%D7%A9%D7%95%D7%A8%D7%95%D7%AA-%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%91%D7%90%D7%A7%D7%A1%D7%9C/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 5
+     },
+     {
+      "page": "https://blog.aspose.cloud/ja/categories/aspose.cells-cloud%E8%A3%BD%E5%93%81%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 5
+     },
+     {
+      "page": "https://blog.aspose.cloud/pt/tag/%5Ccsv-valores-separados-por-v%C3%ADrgula%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 5
+     },
+     {
+      "page": "https://blog.aspose.cloud/tr/tag/xmlyi-csvye-%C3%A7evir/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 5
+     },
+     {
+      "page": "https://blog.aspose.cloud/uk/tag/%5Cexcel-online-view%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 5
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%5C%E5%B0%87-excel-%E8%BD%89%E6%8F%9B%E7%82%BA-csv%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 5
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%5C%E5%B0%87-ppt-%E5%8F%A6%E5%AD%98%E7%82%BA-html%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 5
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%5Ccsv-%E9%80%97%E8%99%9F%E5%88%86%E9%9A%94%E5%80%BC%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 5
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%5C%E5%9C%A8%E7%BA%BF-json-%E8%BD%AC-xml-%E8%BD%AC%E6%8D%A2%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 5
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%5C%E5%9C%A8-excel-%E4%B8%AD%E6%B7%BB%E5%8A%A0%E6%B0%B4%E5%8D%B0%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 5
+     },
+     {
+      "page": "https://blog.aspose.cloud/el/tag/%CF%80%CF%81%CE%BF%CF%83%CE%B8%CE%AE%CE%BA%CE%B7-%CF%85%CE%B4%CE%B1%CF%84%CE%BF%CE%B3%CF%81%CE%B1%CF%86%CE%AE%CE%BC%CE%B1%CF%84%CE%BF%CF%82-%CF%83%CF%84%CE%BF-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%5C%D8%A2%D8%A8%D9%85%D8%A7%D8%B1%DA%A9-%D8%B1%D8%A7-%D8%AF%D8%B1-%D8%A7%DA%A9%D8%B3%D9%84-%DB%B3%DB%B6%DB%B5-%D9%88%D8%A7%D8%B1%D8%AF-%DA%A9%D9%86%DB%8C%D8%AF%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%5C%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%A7%DA%A9%D8%B3%D9%84%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/fr/tag/cr%C3%A9er-un-filigrane-dans-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/hu/tag/%5Ccsv-vessz%C5%91vel-elv%C3%A1lasztott-%C3%A9rt%C3%A9kek%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/ja/tag/%5C%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3-excel-%E3%83%93%E3%83%A5%E3%83%BC%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/ja/tag/excel%E3%81%AE%E6%94%B9%E8%A1%8C%E4%BF%AE%E6%AD%A3/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/ka/tag/%5C%E1%83%A0%E1%83%9D%E1%83%92%E1%83%9D%E1%83%A0-%E1%83%A3%E1%83%9C%E1%83%93%E1%83%90-%E1%83%A8%E1%83%94%E1%83%A5%E1%83%9B%E1%83%9C%E1%83%90%E1%83%97-%E1%83%AC%E1%83%A7%E1%83%9A%E1%83%98%E1%83%A1-%E1%83%9C%E1%83%98%E1%83%A8%E1%83%90%E1%83%9C%E1%83%98-excel-%E1%83%A8%E1%83%98%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%5C%EC%97%91%EC%85%80%EC%97%90-%EC%9B%8C%ED%84%B0%EB%A7%88%ED%81%AC-%EC%82%BD%EC%9E%85%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%5Ccsv-%EC%89%BC%ED%91%9C%EB%A1%9C-%EA%B5%AC%EB%B6%84%EB%90%9C-%EA%B0%92%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%EC%97%91%EC%85%80%EC%97%90%EC%84%9C-%EC%A4%84-%EB%B0%94%EA%BF%88-%EC%88%98%EC%A0%95/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/mpp%EB%A5%BC-%EC%97%91%EC%85%80%EB%A1%9C-%EB%82%B4%EB%B3%B4%EB%82%B4%EA%B8%B0/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/pdf-%EB%B7%B0%EC%96%B4-%EA%B0%9C%EB%B0%9C/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/pt/tag/%5Ccomo-criar-uma-marca-d%C3%A1gua-no-excel%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/pt/tag/%5Cdefinir-marca-d%C3%A1gua-no-excel%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/th/tag/%5Cexcel-sheet-open-online%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/tr/tag/excelde-nas%C4%B1l-bir-filigran-olu%C5%9Fturulur/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/uk/tag/%D0%B2%D0%B8%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D1%8F-%D0%BF%D0%B5%D1%80%D0%B5%D0%BD%D0%BE%D1%81%D1%83-%D1%80%D1%8F%D0%B4%D0%BA%D0%B0-%D0%B2-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/categories/%5Caspose.cells-%E9%9B%B2%E7%AB%AF%E7%94%A2%E5%93%81%E5%AE%B6%E6%97%8F%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/categories/%5Caspose.slides-cloud-%E7%94%A2%E5%93%81%E7%B3%BB%E5%88%97%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%5Cxlsx-%E8%BD%89-csv%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/categories/aspose.cells-cloud%E4%BA%A7%E5%93%81%E7%B3%BB%E5%88%97/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%5C%E5%B0%86-ppt-%E4%BF%9D%E5%AD%98%E4%B8%BA-html%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 4
+     },
+     {
+      "page": "https://blog.aspose.cloud/ar/tag/%5C%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%AC%D9%8A%D8%B3%D9%88%D9%86-%D8%A5%D9%84%D9%89-%D8%A5%D9%83%D8%B3-%D8%A5%D9%85-%D8%A5%D9%84%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/da/tag/%5Ckomma-separerede-filer%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/de/tag/%5Cwasserzeichen-zu-excel-blatt-hinzuf%C3%BCgen%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/es/tag/%5Cconvertir-xls-a-csv%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/es/tag/%5Cver-hoja-de-c%C3%A1lculo-de-excel-en-l%C3%ADnea%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/es/tag/vista-xls-en-l%C3%ADnea/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/fr/categories/%5Caspose.cells-cloud-product-family%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/fr/tag/ins%C3%A9rer-un-filigrane-dans-excel-365/",
+      "kind": "non_english",
+      "clicks": 1,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/j%C4%9Feg-to-pdf/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/ja/tag/excel%E3%82%92csv%E3%81%AB%E5%A4%89%E6%8F%9B/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/ka/tag/%5Ctranslate-json-to-xml%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%EC%97%91%EC%85%80%EC%9D%84-csv%EB%A1%9C-%EB%B3%80%ED%99%98/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/ru/tag/%D1%83%D0%B4%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BF%D1%80%D0%BE%D0%B1%D0%B5%D0%BB%D0%BE%D0%B2-%D0%B2-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/th/tag/%E0%B8%A5%E0%B8%9A%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%83%E0%B8%99-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/th/tag/%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C-excel-%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/th/tag/%E0%B9%81%E0%B8%9B%E0%B8%A5%E0%B8%87-mpp-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99-xls/",
+      "kind": "non_english",
+      "clicks": 1,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/tr/tag/csvyi-xmle-d%C3%B6n%C3%BC%C5%9Ft%C3%BCr/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/tr/tag/mppden-excele-d%C3%B6n%C3%BC%C5%9F%C3%BCm/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%E5%B0%87-mpp-%E8%BD%89%E6%8F%9B%E7%82%BA-xls/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%E6%B0%B4%E5%8D%B0-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%E4%BF%AE%E5%A4%8Dexcel%E4%B8%AD%E7%9A%84%E6%8D%A2%E8%A1%8C%E7%AC%A6/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%E5%B0%86-xlsx-%E8%BD%AC%E6%8D%A2%E4%B8%BA-csv/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 3
+     },
+     {
+      "page": "https://blog.aspose.cloud/ar/tag/%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D9%85%D9%84%D9%81-%D8%A5%D9%83%D8%B3%D9%84-%D8%A5%D9%84%D9%89-csv/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/da/tag/%5Cs%C3%A6t-vandm%C3%A6rke-i-excel%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/da/tag/inds%C3%A6t-vandm%C3%A6rke-i-excel-365/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/de/tag/%5Conline-excel-view%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/de/tag/%5Cwasserzeichen-in-excel-setzen%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/de/tag/%5Cwie-man-ein-wasserzeichen-in-excel-erstellt%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/es/tag/%5Carchivos-delimitados-por-comas%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/es/tag/corregir-salto-de-l%C3%ADnea-en-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%5Ccsv-%D9%85%D9%82%D8%A7%D8%AF%DB%8C%D8%B1-%D8%AC%D8%AF%D8%A7-%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%D9%88%DB%8C%D8%B1%DA%AF%D9%88%D9%84%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-json-%D8%A8%D9%87-xml-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%A8%D9%87-api-%D8%A7%DA%A9%D8%B3%D9%84/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/mpp-%D8%B1%D8%A7-%D8%A8%D9%87-xls-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%DA%A9%D9%86%DB%8C%D8%AF/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/fr/tag/%5Cajouter-un-filigrane-%C3%A0-une-feuille-excel%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/fr/tag/%5Cconvertir-excel-en-csv%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/fr/tag/%5Cins%C3%A9rer-un-filigrane-dans-excel%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/categories/%D7%9E%D7%A9%D7%A4%D7%97%D7%AA-%D7%9E%D7%95%D7%A6%D7%A8%D7%99%D7%9D-%D7%A9%D7%9C-aspose.cells-cloud/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%5C%D7%90%D7%99%D7%9A-%D7%9C%D7%99%D7%A6%D7%95%D7%A8-%D7%A1%D7%99%D7%9E%D7%9F-%D7%9E%D7%99%D7%9D-%D7%91%D7%90%D7%A7%D7%A1%D7%9C%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%5C%D7%94%D7%9B%D7%A0%D7%A1-%D7%A1%D7%99%D7%9E%D7%9F-%D7%9E%D7%99%D7%9D-%D7%91-excel-365%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%5C%D7%9C%D7%A6%D7%A4%D7%95%D7%AA-%D7%91%D7%92%D7%9C%D7%99%D7%95%D7%9F-%D7%90%D7%9C%D7%A7%D7%98%D7%A8%D7%95%D7%A0%D7%99-%D7%91%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%5Chtml-to-pptx%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%5Cjson-to-xml%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/hu/tag/%5Cn%C3%A9zd-meg-az-excel-t%C3%A1bl%C3%A1zatot-online%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/hu/tag/%5Cxlsx-t-csv-v%C3%A1-konvert%C3%A1l%C3%A1s%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ja/tag/%5Ccsv%E3%82%92xml%E3%81%AB%E5%A4%89%E6%8F%9B%E3%81%99%E3%82%8B%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ja/tag/%5Ccsv%E3%82%92xml%E5%BD%A2%E5%BC%8F%E3%81%AB%E5%A4%89%E6%8F%9B%E3%81%99%E3%82%8B%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ja/tag/%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%83%89%E3%82%B7%E3%83%BC%E3%83%88%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0api/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ja/tag/json%E3%82%92xml%E3%81%AB%E5%A4%89%E6%8F%9B%E3%81%99%E3%82%8B/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ja/tag/mpp%E3%82%92pdf%E3%81%AB%E5%A4%89%E6%8F%9B%E3%81%97%E3%81%BE%E3%81%99/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ka/tag/%5C%E1%83%98%E1%83%AE%E1%83%98%E1%83%9A%E1%83%94%E1%83%97-%E1%83%94%E1%83%A5%E1%83%A1%E1%83%94%E1%83%9A%E1%83%98%E1%83%A1-%E1%83%AA%E1%83%AE%E1%83%A0%E1%83%98%E1%83%9A%E1%83%98-%E1%83%9D%E1%83%9C%E1%83%9A%E1%83%90%E1%83%98%E1%83%9C%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ka/tag/%5Cexcel-online-view%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ka/tag/%5Cxls-%E1%83%A4%E1%83%90%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1-csv-%E1%83%A4%E1%83%9D%E1%83%A0%E1%83%9B%E1%83%90%E1%83%A2%E1%83%A8%E1%83%98-%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%A2%E1%83%90%E1%83%9C%E1%83%90%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ka/tag/%E1%83%94%E1%83%A5%E1%83%A1%E1%83%9E%E1%83%9D%E1%83%A0%E1%83%A2%E1%83%98-csv-%E1%83%A8%E1%83%98-xml-%E1%83%A8%E1%83%98/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ka/tag/mpp-%E1%83%A4%E1%83%90%E1%83%98%E1%83%9A%E1%83%98-pdf-%E1%83%A8%E1%83%98/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ka/tag/pdf-%E1%83%A4%E1%83%90%E1%83%98%E1%83%9A%E1%83%98%E1%83%A1-%E1%83%A1%E1%83%90%E1%83%9C%E1%83%90%E1%83%AE%E1%83%95%E1%83%90-%E1%83%9D%E1%83%9C%E1%83%9A%E1%83%90%E1%83%98%E1%83%9C%E1%83%A8%E1%83%98/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%5C%EC%97%91%EC%85%80%EC%97%90-%EC%9B%8C%ED%84%B0%EB%A7%88%ED%81%AC-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%5Conline-xls-view%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%EC%97%91%EC%85%80-%EC%8B%9C%ED%8A%B8%EC%97%90-%EC%9B%8C%ED%84%B0%EB%A7%88%ED%81%AC-%EC%B6%94%EA%B0%80%ED%95%98%EA%B8%B0/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%BC%80%EC%9D%B4%EC%8A%A4/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/%ED%94%BC%EB%B2%97-%ED%85%8C%EC%9D%B4%EB%B8%94/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ko/tag/xlsx%EB%A5%BC-csv%EB%A1%9C-%EB%B3%80%ED%99%98/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/pt/tag/%5Ccriar-marca-d%C3%A1gua-no-excel%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/pt/tag/trim-espa%C3%A7os-no-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ru/tag/%D0%BA%D0%BE%D0%BD%D0%B2%D0%B5%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-csv-%D0%B2-xml/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ru/tag/%D0%BF%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-json-%D0%B2-xml/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/th/tag/%5C%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%9B%E0%B8%A5%E0%B8%87-powerpoint-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99-html%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/th/tag/%5C%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%84%E0%B9%88%E0%B8%B2%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%83%E0%B8%99-excel%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/vi/categories/%5Caspose.slides-cloud-product-family%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/vi/tag/ch%C3%A8n-h%C3%ACnh-m%E1%BB%9D-trong-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/vi/tag/l%C6%B0u-pdf-d%C6%B0%E1%BB%9Bi-d%E1%BA%A1ng-html/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/%5C%E5%9C%A8-excel-%E4%B8%AD%E6%B7%BB%E5%8A%A0%E6%B0%B4%E5%8D%B0%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/mpp-%E8%BD%89%E6%8F%9B%E7%82%BA-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh-tw/tag/pdf-%E6%AA%A2%E8%A6%96%E5%99%A8/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%5C%E5%B0%86-csv-%E5%AF%BC%E5%87%BA%E4%B8%BA-xml%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%5C%E5%B0%86-csv-%E8%BD%AC%E6%8D%A2%E4%B8%BA-xml-%E6%A0%BC%E5%BC%8F%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%5C%E5%B0%86-json-%E8%BD%AC%E6%8D%A2%E4%B8%BA-xml%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%5C%E5%B0%86-xlsx-%E8%BD%AC%E6%8D%A2%E4%B8%BA-csv%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%5C%E5%B0%86csv%E8%BD%AC%E6%8D%A2%E4%B8%BAxml%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%E4%BF%AE%E5%89%AAexcel%E4%B8%AD%E7%9A%84%E7%A9%BA%E6%A0%BC/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/zh/tag/%E5%B0%86-xls-%E8%BD%AC%E6%8D%A2%E4%B8%BA-csv/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 2
+     },
+     {
+      "page": "https://blog.aspose.cloud/ar/categories/%5C%D8%B9%D8%A7%D8%A6%D9%84%D8%A9-%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA-aspose.cells-cloud%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/ar/tag/%D8%A7%D8%AD%D9%81%D8%B8-%D8%A7%D9%84%D8%B9%D8%B1%D8%B6-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85%D9%8A-%D9%83%D9%80-html/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/ar/tag/%D8%AA%D8%AD%D9%88%D9%8A%D9%84-json-%D8%A5%D9%84%D9%89-xml/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/ar/tag/%D8%AA%D8%AD%D9%88%D9%8A%D9%84-mpp-%D8%A5%D9%84%D9%89-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/ar/tag/%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%86%D8%B5/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/ar/tag/%D8%B9%D8%A7%D8%B1%D8%B6-pdf/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/ar/tag/%D9%82%D8%B5-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%81%D8%A7%D8%AA-%D9%81%D9%8A-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/da/tag/%5Ccsv-komma-adskilte-v%C3%A6rdier%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/da/tag/hvordan-man-opretter-et-vandm%C3%A6rke-i-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/de/tag/%5Cexcel-sheet-open-online%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/de/tag/%5Cjson-in-xml-konvertieren%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/de/tag/%5Cppt-to-html%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/de/tag/%5Cxlsx-zu-csv%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/el/tag/%CE%B5%CE%B9%CF%83%CE%AC%CE%B3%CE%B5%CF%84%CE%B5-%CF%85%CE%B4%CE%B1%CF%84%CE%BF%CE%B3%CF%81%CE%AC%CF%86%CE%B7%CE%BC%CE%B1-%CF%83%CF%84%CE%BF-excel-365/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/el/tag/%CF%80%CF%8E%CF%82-%CE%BD%CE%B1-%CE%B4%CE%B7%CE%BC%CE%B9%CE%BF%CF%85%CF%81%CE%B3%CE%AE%CF%83%CE%B5%CF%84%CE%B5-%CE%AD%CE%BD%CE%B1-%CF%85%CE%B4%CE%B1%CF%84%CE%BF%CE%B3%CF%81%CE%AC%CF%86%CE%B7%CE%BC%CE%B1-%CF%83%CF%84%CE%BF-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/es/tag/%5Cconvert-csv-to-xml-format%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%5C%D9%81%D8%A7%DB%8C%D9%84%D9%87%D8%A7%DB%8C-%D8%AC%D8%AF%D8%A7%D8%B4%D8%AF%D9%87-%D8%A8%D8%A7-%DA%A9%D8%A7%D9%85%D8%A7%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%D8%B4%DA%A9%D8%B3%D8%AA-%D8%AE%D8%B7-%D8%AF%D8%B1-excel/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%D8%A7%DA%A9%D8%B3%D9%84-%D8%A8%D9%87-%D8%A7%DA%86-%D8%AA%DB%8C-%D8%A7%D9%85-%D8%A7%D9%84/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-csv-%D8%A8%D9%87-xml/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-ppt-%D8%A8%D9%87-html/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%D8%AA%D8%B1%D8%AC%D9%85%D9%87-xml-%D8%A8%D9%87-csv/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-xlsx-%D8%A8%D9%87-csv/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-mpp-%D8%A8%D9%87-%D8%A7%DA%A9%D8%B3%D9%84/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/%D9%88%D8%A7%D8%AA%D8%B1%D9%85%D8%A7%D8%B1%DA%A9-%D8%A7%DA%A9%D8%B3%D9%84/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/fa/tag/api-%D8%A7%D8%A8%D8%B1/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/fr/tag/%5Cxlsx-to-csv%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%5C%D7%9C%D7%94%D7%9E%D7%99%D7%A8-xls-%D7%9C-csv%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%5C%D7%9C%D7%94%D7%9E%D7%99%D7%A8-xlsx-%D7%9C-csv%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
+      "page": "https://blog.aspose.cloud/he/tag/%5Cppt-to-html-converter%5C/",
+      "kind": "escaped",
+      "clicks": 0,
+      "impressions": 1
+     }
+    ],
+    "window": [
+     "2025-08-05",
+     "2026-11-28"
+    ]
+   }
+  }
+ }
+}

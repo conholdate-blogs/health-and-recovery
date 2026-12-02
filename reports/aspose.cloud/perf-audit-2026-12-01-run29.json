@@ -1,0 +1,543 @@
+{
+  "tenant": "aspose.cloud",
+  "auditor": "perf-audit",
+  "run_id": 29,
+  "params": {
+    "hosts": [
+      "blog.aspose.cloud"
+    ],
+    "sections": null,
+    "per_template": 2,
+    "strategy": "mobile",
+    "max_pages": null
+  },
+  "requests": 14,
+  "duration_s": 57.2,
+  "pages_planned": 14,
+  "stopped_early": false,
+  "incomplete": false,
+  "origins": {},
+  "summary": {
+    "blog.aspose.cloud": {
+      "pages": 14,
+      "errors": 0,
+      "not_loaded": 0,
+      "field": 0,
+      "issues": {},
+      "median_score": 71
+    }
+  },
+  "findings": [],
+  "pages": [
+    {
+      "url": "https://blog.aspose.cloud/es/aspose.cloud/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "template": "category",
+      "group_urls": 22,
+      "clicks": 1.0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 72,
+      "lab": {
+        "lcp": 7221.812362752566,
+        "tbt": 180,
+        "cls": 0.07290400972053462,
+        "fcp": 1676.1817480051316,
+        "si": 2418.595270945064
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          1050
+        ],
+        [
+          "Reduce unused JavaScript",
+          900
+        ],
+        [
+          "Improve image delivery",
+          300
+        ]
+      ],
+      "final_url": "https://blog.aspose.cloud/es/aspose.cloud/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.aspose.cloud/ar/aspose.cloud/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "template": "category",
+      "group_urls": 22,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 55,
+      "lab": {
+        "lcp": 9398.134612385737,
+        "tbt": 360,
+        "cls": 0.07290400972053462,
+        "fcp": 3692.4436457736592,
+        "si": 4720.240050543647
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          1050
+        ],
+        [
+          "Use efficient cache lifetimes",
+          450
+        ],
+        [
+          "Improve image delivery",
+          150
+        ]
+      ],
+      "final_url": "https://blog.aspose.cloud/ar/aspose.cloud/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "template": "generic:/{section}/*/*",
+      "group_urls": 44,
+      "clicks": 0.0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 86,
+      "lab": {
+        "lcp": 2373.848487236939,
+        "tbt": 324.5,
+        "cls": 0.07290400972053462,
+        "fcp": 2373.848487236939,
+        "si": 3041.710951045673
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          1800
+        ]
+      ],
+      "final_url": "https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.aspose.cloud/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "template": "generic:/{section}/*/*",
+      "group_urls": 44,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 69,
+      "lab": {
+        "lcp": 4246.241094270069,
+        "tbt": 250,
+        "cls": 0.07290400972053462,
+        "fcp": 4246.241094270069,
+        "si": 4282.8901674171575
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          750
+        ],
+        [
+          "Reduce unused JavaScript",
+          300
+        ],
+        [
+          "Use efficient cache lifetimes",
+          150
+        ]
+      ],
+      "final_url": "https://blog.aspose.cloud/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.aspose.cloud/2014/08/01/announcing-aspose.imaging-for-cloud-other-news-august-2014/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "template": "generic:/{section}/*/*/*",
+      "group_urls": 4,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 85,
+      "lab": {
+        "lcp": 811.8972968448438,
+        "tbt": 431,
+        "cls": 0.07290400972053462,
+        "fcp": 811.8972968448438,
+        "si": 5210.617083066131
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          100
+        ]
+      ],
+      "final_url": "https://blog.aspose.cloud/2014/08/01/announcing-aspose.imaging-for-cloud-other-news-august-2014/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.aspose.cloud/2015/09/01/aspose.pdf-for-.net-10.7-aspose.email-for-java-5.6-and-more-news-from-aspose-this-september/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "template": "generic:/{section}/*/*/*",
+      "group_urls": 4,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 82,
+      "lab": {
+        "lcp": 807.2830038621664,
+        "tbt": 562,
+        "cls": 0.07290400972053462,
+        "fcp": 807.2830038621664,
+        "si": 4777.4043300691665
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          100
+        ]
+      ],
+      "final_url": "https://blog.aspose.cloud/2015/09/01/aspose.pdf-for-.net-10.7-aspose.email-for-java-5.6-and-more-news-from-aspose-this-september/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.aspose.cloud/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "template": "home",
+      "group_urls": 24,
+      "clicks": 0.0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 61,
+      "lab": {
+        "lcp": 10019.065317649118,
+        "tbt": 323,
+        "cls": 0.07290400972053462,
+        "fcp": 1658.8998226491187,
+        "si": 5708.041812225698
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          1350
+        ],
+        [
+          "Render-blocking requests",
+          750
+        ],
+        [
+          "Use efficient cache lifetimes",
+          450
+        ]
+      ],
+      "final_url": "https://blog.aspose.cloud/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.aspose.cloud/ka/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "template": "home",
+      "group_urls": 24,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 71,
+      "lab": {
+        "lcp": 8466.390688685928,
+        "tbt": 200,
+        "cls": 0,
+        "fcp": 1693.4524536859271,
+        "si": 3176.939245496721
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          1050
+        ],
+        [
+          "Render-blocking requests",
+          750
+        ],
+        [
+          "Improve image delivery",
+          150
+        ]
+      ],
+      "final_url": "https://blog.aspose.cloud/ka/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.aspose.cloud/archives/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "template": "listing",
+      "group_urls": 44,
+      "clicks": 1.0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 74,
+      "lab": {
+        "lcp": 3998.5250762941646,
+        "tbt": 424.5,
+        "cls": 0.07290400972053462,
+        "fcp": 1988.0642279389292,
+        "si": 2168.9480992138933
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          750
+        ],
+        [
+          "Reduce unused JavaScript",
+          300
+        ]
+      ],
+      "final_url": "https://blog.aspose.cloud/archives/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.aspose.cloud/es/archives/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "template": "listing",
+      "group_urls": 44,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 89,
+      "lab": {
+        "lcp": 1782.7278839266596,
+        "tbt": 380,
+        "cls": 0.07290400972053462,
+        "fcp": 1782.7278839266596,
+        "si": 2025.8668694238777
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          750
+        ]
+      ],
+      "final_url": "https://blog.aspose.cloud/es/archives/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.aspose.cloud/fr/page/2/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "template": "paginated",
+      "group_urls": 1,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 65,
+      "lab": {
+        "lcp": 9046.43011275647,
+        "tbt": 295,
+        "cls": 0.07290400972053462,
+        "fcp": 1647.8882627564703,
+        "si": 4112.760084314993
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          1050
+        ],
+        [
+          "Render-blocking requests",
+          750
+        ],
+        [
+          "Use efficient cache lifetimes",
+          300
+        ]
+      ],
+      "final_url": "https://blog.aspose.cloud/fr/page/2/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.aspose.cloud/page/2/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "template": "paginated",
+      "group_urls": 1,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 69,
+      "lab": {
+        "lcp": 9478.09054699474,
+        "tbt": 177,
+        "cls": 0.07290400972053462,
+        "fcp": 1636.0158669947427,
+        "si": 4210.334517681864
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          1050
+        ],
+        [
+          "Render-blocking requests",
+          750
+        ],
+        [
+          "Improve image delivery",
+          150
+        ]
+      ],
+      "final_url": "https://blog.aspose.cloud/page/2/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.aspose.cloud/fa/cells/convert-excel-to-txt-in-csharp/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "template": "post",
+      "group_urls": 13630,
+      "clicks": 48.0,
+      "source": "search",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 60,
+      "lab": {
+        "lcp": 8791.731461515712,
+        "tbt": 430.9999999999991,
+        "cls": 0,
+        "fcp": 1798.0212415157132,
+        "si": 5093.635545718282
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          900
+        ],
+        [
+          "Render-blocking requests",
+          750
+        ],
+        [
+          "Use efficient cache lifetimes",
+          300
+        ]
+      ],
+      "final_url": "https://blog.aspose.cloud/fa/cells/convert-excel-to-txt-in-csharp/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.aspose.cloud/fa/cells/set-excel-watermark-csharp/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "template": "post",
+      "group_urls": 13630,
+      "clicks": 21.0,
+      "source": "search",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 58,
+      "lab": {
+        "lcp": 5795.532994638003,
+        "tbt": 785,
+        "cls": 0,
+        "fcp": 1729.6829441668278,
+        "si": 3055.5734754621394
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          750
+        ],
+        [
+          "Reduce unused JavaScript",
+          600
+        ],
+        [
+          "Use efficient cache lifetimes",
+          600
+        ]
+      ],
+      "final_url": "https://blog.aspose.cloud/fa/cells/set-excel-watermark-csharp/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    }
+  ]
+}

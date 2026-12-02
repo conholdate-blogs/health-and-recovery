@@ -1,9 +1,9 @@
 {
  "tenant": "groupdocs.cloud",
- "date": "2026-11-28",
+ "date": "2026-12-02",
  "search_window": [
-  "2026-10-29",
-  "2026-11-25"
+  "2026-11-02",
+  "2026-11-29"
  ],
  "hosts": {
   "blog.groupdocs.cloud": {
@@ -63,16 +63,16 @@
    "tag_listing_pages": 43016,
    "pages_beyond_cap": 171,
    "cap": 50,
-   "discovery_run": 16,
+   "discovery_run": 17,
    "sitemap_urls": 11115,
    "sitemap_tag_urls": 0,
    "search": {
-    "clicks": 861,
-    "tag_clicks": 25,
-    "tag_impressions": 2493,
-    "tag_pages_with_clicks": 17,
+    "clicks": 880,
+    "tag_clicks": 28,
+    "tag_impressions": 2622,
+    "tag_pages_with_clicks": 19,
     "paged_clicks": 0,
-    "paged_impressions": 51,
+    "paged_impressions": 54,
     "paged_pages_seen": 4,
     "deep_paged_clicks": 0
    },
@@ -113,30 +113,30 @@
     "term": false
    },
    "known_junk": {
-    "urls": 398,
-    "checked": 398,
+    "urls": 399,
+    "checked": 399,
     "by_kind": {
      "non_english": {
       "urls": 179,
       "clicks": 38,
-      "impressions": 3643,
+      "impressions": 3661,
       "live": {
        "404": 179
       }
      },
      "escaped": {
-      "urls": 219,
+      "urls": 220,
       "clicks": 75,
-      "impressions": 2444,
+      "impressions": 2514,
       "live": {
-       "404": 219
+       "404": 220
       }
      }
     },
     "served": [],
     "window": [
-     "2025-08-02",
-     "2026-11-25"
+     "2025-08-06",
+     "2026-11-29"
     ]
    }
   }

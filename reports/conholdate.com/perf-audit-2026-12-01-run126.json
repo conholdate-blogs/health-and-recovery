@@ -1,0 +1,644 @@
+{
+  "tenant": "conholdate.com",
+  "auditor": "perf-audit",
+  "run_id": 126,
+  "params": {
+    "hosts": [
+      "blog.conholdate.com"
+    ],
+    "sections": null,
+    "per_template": 2,
+    "strategy": "mobile",
+    "max_pages": null
+  },
+  "requests": 14,
+  "duration_s": 51.0,
+  "pages_planned": 14,
+  "stopped_early": false,
+  "incomplete": false,
+  "origins": {
+    "blog.conholdate.com": {
+      "id": "https://blog.conholdate.com",
+      "metrics": {
+        "lcp": 1976,
+        "inp": 143,
+        "cls": 0.09,
+        "fcp": 1999,
+        "ttfb": 1138
+      }
+    }
+  },
+  "summary": {
+    "blog.conholdate.com": {
+      "pages": 14,
+      "errors": 0,
+      "not_loaded": 0,
+      "field": 0,
+      "issues": {},
+      "median_score": 72
+    }
+  },
+  "findings": [],
+  "pages": [
+    {
+      "url": "https://blog.conholdate.com/ar/conholdate.total/",
+      "host": "blog.conholdate.com",
+      "section": "",
+      "template": "category",
+      "group_urls": 1,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.conholdate.com",
+        "metrics": {
+          "lcp": 1976,
+          "inp": 143,
+          "cls": 0.09,
+          "fcp": 1999,
+          "ttfb": 1138
+        }
+      },
+      "lab_score": 69,
+      "lab": {
+        "lcp": 7307.182101797258,
+        "tbt": 290.5,
+        "cls": 0,
+        "fcp": 1745.182101797258,
+        "si": 2846.767919589188
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          1050
+        ],
+        [
+          "Render-blocking requests",
+          750
+        ]
+      ],
+      "final_url": "https://blog.conholdate.com/ar/conholdate.total/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.com/conholdate.total/",
+      "host": "blog.conholdate.com",
+      "section": "",
+      "template": "category",
+      "group_urls": 1,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.conholdate.com",
+        "metrics": {
+          "lcp": 1976,
+          "inp": 143,
+          "cls": 0.09,
+          "fcp": 1999,
+          "ttfb": 1138
+        }
+      },
+      "lab_score": 64,
+      "lab": {
+        "lcp": 7576.958997084827,
+        "tbt": 376,
+        "cls": 0.07290400972053462,
+        "fcp": 1753.958997084827,
+        "si": 3043.92895844524
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          1050
+        ],
+        [
+          "Reduce unused JavaScript",
+          1050
+        ]
+      ],
+      "final_url": "https://blog.conholdate.com/conholdate.total/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.com/ko/tag/hide/unhide-rows-and-columns/",
+      "host": "blog.conholdate.com",
+      "section": "",
+      "template": "generic:/{section}/*/*",
+      "group_urls": 1,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.conholdate.com",
+        "metrics": {
+          "lcp": 1976,
+          "inp": 143,
+          "cls": 0.09,
+          "fcp": 1999,
+          "ttfb": 1138
+        }
+      },
+      "lab_score": 87,
+      "lab": {
+        "lcp": 1594.9102449752654,
+        "tbt": 435.5,
+        "cls": 0.07290400972053462,
+        "fcp": 1594.9102449752654,
+        "si": 2363.2700295885297
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          1000
+        ]
+      ],
+      "final_url": "https://blog.conholdate.com/ko/tag/hide/unhide-rows-and-columns/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.com/pl/tag/hide/unhide-rows-and-columns/",
+      "host": "blog.conholdate.com",
+      "section": "",
+      "template": "generic:/{section}/*/*",
+      "group_urls": 1,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.conholdate.com",
+        "metrics": {
+          "lcp": 1976,
+          "inp": 143,
+          "cls": 0.09,
+          "fcp": 1999,
+          "ttfb": 1138
+        }
+      },
+      "lab_score": 87,
+      "lab": {
+        "lcp": 1621.1389748924116,
+        "tbt": 457,
+        "cls": 0.07290400972053462,
+        "fcp": 1621.1389748924116,
+        "si": 2438.842431180017
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          1050
+        ]
+      ],
+      "final_url": "https://blog.conholdate.com/pl/tag/hide/unhide-rows-and-columns/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.com/",
+      "host": "blog.conholdate.com",
+      "section": "",
+      "template": "home",
+      "group_urls": 18,
+      "clicks": 0.0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.conholdate.com",
+        "metrics": {
+          "lcp": 1976,
+          "inp": 143,
+          "cls": 0.09,
+          "fcp": 1999,
+          "ttfb": 1138
+        }
+      },
+      "lab_score": 72,
+      "lab": {
+        "lcp": 8220.243529359297,
+        "tbt": 131,
+        "cls": 0,
+        "fcp": 1621.5770390936825,
+        "si": 4061.163379590396
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          1050
+        ],
+        [
+          "Render-blocking requests",
+          1000
+        ]
+      ],
+      "final_url": "https://blog.conholdate.com/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.com/ar/",
+      "host": "blog.conholdate.com",
+      "section": "",
+      "template": "home",
+      "group_urls": 18,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.conholdate.com",
+        "metrics": {
+          "lcp": 1976,
+          "inp": 143,
+          "cls": 0.09,
+          "fcp": 1999,
+          "ttfb": 1138
+        }
+      },
+      "lab_score": 66,
+      "lab": {
+        "lcp": 7003.37439601302,
+        "tbt": 419.5,
+        "cls": 0,
+        "fcp": 1620.2926895260389,
+        "si": 2301.027159557326
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          1200
+        ],
+        [
+          "Render-blocking requests",
+          1000
+        ]
+      ],
+      "final_url": "https://blog.conholdate.com/ar/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.com/ar/search/",
+      "host": "blog.conholdate.com",
+      "section": "",
+      "template": "listing",
+      "group_urls": 1,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.conholdate.com",
+        "metrics": {
+          "lcp": 1976,
+          "inp": 143,
+          "cls": 0.09,
+          "fcp": 1999,
+          "ttfb": 1138
+        }
+      },
+      "lab_score": 57,
+      "lab": {
+        "lcp": 10962.675975159776,
+        "tbt": 608,
+        "cls": 0,
+        "fcp": 1553.1314671565522,
+        "si": 4017.293640743313
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          1060
+        ],
+        [
+          "Render-blocking requests",
+          700
+        ]
+      ],
+      "final_url": "https://blog.conholdate.com/ar/search/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.com/archives/",
+      "host": "blog.conholdate.com",
+      "section": "",
+      "template": "listing",
+      "group_urls": 1,
+      "clicks": 0.0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.conholdate.com",
+        "metrics": {
+          "lcp": 1976,
+          "inp": 143,
+          "cls": 0.09,
+          "fcp": 1999,
+          "ttfb": 1138
+        }
+      },
+      "lab_score": 59,
+      "lab": {
+        "lcp": 7601.4062794981455,
+        "tbt": 526,
+        "cls": 0,
+        "fcp": 1688.9175401101304,
+        "si": 4730.858358885527
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          1050
+        ],
+        [
+          "Render-blocking requests",
+          650
+        ],
+        [
+          "Use efficient cache lifetimes",
+          150
+        ]
+      ],
+      "final_url": "https://blog.conholdate.com/archives/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.com/fr/page/2/",
+      "host": "blog.conholdate.com",
+      "section": "",
+      "template": "paginated",
+      "group_urls": 1,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.conholdate.com",
+        "metrics": {
+          "lcp": 1976,
+          "inp": 143,
+          "cls": 0.09,
+          "fcp": 1999,
+          "ttfb": 1138
+        }
+      },
+      "lab_score": 70,
+      "lab": {
+        "lcp": 7972.74303670327,
+        "tbt": 163,
+        "cls": 0.07290400972053462,
+        "fcp": 1594.521208959945,
+        "si": 3968.0382412525496
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          1050
+        ],
+        [
+          "Render-blocking requests",
+          750
+        ]
+      ],
+      "final_url": "https://blog.conholdate.com/fr/page/2/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.com/page/2/",
+      "host": "blog.conholdate.com",
+      "section": "",
+      "template": "paginated",
+      "group_urls": 1,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.conholdate.com",
+        "metrics": {
+          "lcp": 1976,
+          "inp": 143,
+          "cls": 0.09,
+          "fcp": 1999,
+          "ttfb": 1138
+        }
+      },
+      "lab_score": 61,
+      "lab": {
+        "lcp": 4577.6621001379835,
+        "tbt": 908.5,
+        "cls": 0.07290400972053462,
+        "fcp": 1587.7479751379835,
+        "si": 2458.163424891906
+      },
+      "savings": [
+        [
+          "Reduce JavaScript execution time",
+          1000
+        ],
+        [
+          "Render-blocking requests",
+          750
+        ],
+        [
+          "Reduce unused JavaScript",
+          300
+        ]
+      ],
+      "final_url": "https://blog.conholdate.com/page/2/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.com/id/total/unlock-zip-online/",
+      "host": "blog.conholdate.com",
+      "section": "",
+      "template": "post",
+      "group_urls": 10152,
+      "clicks": 170.0,
+      "source": "search",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.conholdate.com",
+        "metrics": {
+          "lcp": 1976,
+          "inp": 143,
+          "cls": 0.09,
+          "fcp": 1999,
+          "ttfb": 1138
+        }
+      },
+      "lab_score": 76,
+      "lab": {
+        "lcp": 1636.9327319556182,
+        "tbt": 596.5,
+        "cls": 0.17258034833482924,
+        "fcp": 1636.9327319556182,
+        "si": 2377.5340068132764
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          1050
+        ]
+      ],
+      "final_url": "https://blog.conholdate.com/id/total/unlock-zip-online/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.com/ko/total/unlock-zip-online/",
+      "host": "blog.conholdate.com",
+      "section": "",
+      "template": "post",
+      "group_urls": 10152,
+      "clicks": 96.0,
+      "source": "search",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.conholdate.com",
+        "metrics": {
+          "lcp": 1976,
+          "inp": 143,
+          "cls": 0.09,
+          "fcp": 1999,
+          "ttfb": 1138
+        }
+      },
+      "lab_score": 90,
+      "lab": {
+        "lcp": 1586.211103683701,
+        "tbt": 110,
+        "cls": 0.17831312476719124,
+        "fcp": 1586.211103683701,
+        "si": 1839.6610013744794
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          750
+        ]
+      ],
+      "final_url": "https://blog.conholdate.com/ko/total/unlock-zip-online/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.com/ko/tag/remove-ppt-password-online/",
+      "host": "blog.conholdate.com",
+      "section": "",
+      "template": "tag",
+      "group_urls": 1,
+      "clicks": 6.0,
+      "source": "search",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.conholdate.com",
+        "metrics": {
+          "lcp": 1976,
+          "inp": 143,
+          "cls": 0.09,
+          "fcp": 1999,
+          "ttfb": 1138
+        }
+      },
+      "lab_score": 94,
+      "lab": {
+        "lcp": 1604.3615173261524,
+        "tbt": 234,
+        "cls": 0,
+        "fcp": 1604.3615173261524,
+        "si": 3591.3389856647527
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          750
+        ]
+      ],
+      "final_url": "https://blog.conholdate.com/ko/tag/remove-ppt-password-online/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.com/ru/tag/zip-to-pdf-online-free/",
+      "host": "blog.conholdate.com",
+      "section": "",
+      "template": "tag",
+      "group_urls": 1,
+      "clicks": 4.0,
+      "source": "search",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.conholdate.com",
+        "metrics": {
+          "lcp": 1976,
+          "inp": 143,
+          "cls": 0.09,
+          "fcp": 1999,
+          "ttfb": 1138
+        }
+      },
+      "lab_score": 90,
+      "lab": {
+        "lcp": 1554.8338656099775,
+        "tbt": 365,
+        "cls": 0.07290400972053462,
+        "fcp": 1554.8338656099775,
+        "si": 1554.8338656099775
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          750
+        ]
+      ],
+      "final_url": "https://blog.conholdate.com/ru/tag/zip-to-pdf-online-free/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    }
+  ]
+}
