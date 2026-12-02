@@ -132,5 +132,17 @@
     "date": "2026-11-19 (6)",
     "label": "Final scan 19 Nov: optimizer-cut posts restored, English of queued posts cleaned, ** in 365 translations",
     "runs": "discovery run 11, crawl audit run 118, speed audit run 120, AI audit run 119, text check run 121, link check run 122, repo file check run 123"
+  },
+  {
+    "file": "2026-12-02.html",
+    "date": "2026-12-02",
+    "label": "Live page before the 1\u20132 Dec full scans (downloaded)",
+    "runs": "discovery run 11, crawl audit run 118, speed audit run 120, AI audit run 119, text check run 121, link check run 122, repo file check run 123"
+  },
+  {
+    "file": "2026-12-02-2.html",
+    "date": "2026-12-02 (2)",
+    "label": "Full scan 1\u20132 Dec, improved scanner (new checks: API keys in posts, unsafe tag URLs, junk URLs, tag lists, code fences)",
+    "runs": "discovery run 12, crawl audit run 124, speed audit run 126, AI audit run 125, text check run 127, link check run 128, repo file check run 129"
   }
 ]

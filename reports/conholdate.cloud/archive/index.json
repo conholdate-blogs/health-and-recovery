@@ -221,5 +221,17 @@
     "date": "2026-11-19 (2)",
     "label": "Scan after the 19 Nov deploy: cover images in 62 translations (F23); new checks",
     "runs": "discovery run 13, crawl audit run 86, speed audit run 88, AI audit run 87, text check run 89, link check run 90, repo file check run 91"
+  },
+  {
+    "file": "2026-12-02.html",
+    "date": "2026-12-02",
+    "label": "Live page before the 1\u20132 Dec full scans (downloaded)",
+    "runs": "discovery run 13, crawl audit run 86, speed audit run 88, AI audit run 87, text check run 89, link check run 90, repo file check run 91"
+  },
+  {
+    "file": "2026-12-02-2.html",
+    "date": "2026-12-02 (2)",
+    "label": "Full scan 1\u20132 Dec, improved scanner (new checks: API keys in posts, unsafe tag URLs, junk URLs, tag lists, code fences)",
+    "runs": "discovery run 14, crawl audit run 92, speed audit run 94, AI audit run 93, text check run 95, link check run 96, repo file check run 97"
   }
 ]

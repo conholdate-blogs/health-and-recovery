@@ -232,5 +232,17 @@
     "date": "2026-11-28 (5)",
     "label": "Re-run: related-article links fixed (agent fix)",
     "runs": "discovery run 16, crawl audit run 46, speed audit run 48, AI audit run 47, text check run 52, link check run 61, repo file check run 62"
+  },
+  {
+    "file": "2026-12-02.html",
+    "date": "2026-12-02",
+    "label": "Live page before the 1\u20132 Dec full scans (downloaded)",
+    "runs": "discovery run 16, crawl audit run 46, speed audit run 48, AI audit run 47, text check run 52, link check run 61, repo file check run 62"
+  },
+  {
+    "file": "2026-12-02-2.html",
+    "date": "2026-12-02 (2)",
+    "label": "Full scan 1\u20132 Dec, improved scanner (new checks: API keys in posts, unsafe tag URLs, junk URLs, tag lists, code fences)",
+    "runs": "discovery run 17, crawl audit run 63, speed audit run 65, AI audit run 64, text check run 66, link check run 67, repo file check run 68"
   }
 ]
