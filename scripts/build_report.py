@@ -551,7 +551,11 @@ def issue_log_summary(tenant: str, host: str, history_path: Path) -> dict:
                        "fixed": sum(1 for r in found if r["status"] in fixed_states and closed(r)),
                        # the rest of the count, so open + fixed + resolved + reviewed = all found (SK, 2026-11-13)
                        "resolved": sum(1 for r in found if r["status"] == "Resolved" and closed(r)),
-                       "reviewed": sum(1 for r in found if r["status"] in ("Reviewed", "Won't fix") and closed(r))})
+                       "reviewed": sum(1 for r in found if r["status"] in ("Reviewed", "Won't fix") and closed(r)),
+                       # the home card's rule: any status but Open counts as closed from its date, also a reviewed
+                       # issue whose finding is still open (SK, 2026-12-02: chart and card must agree)
+                       "not_closed": sum(1 for r in found if r["status"] == "Open"
+                                         or not (r["fixed"] or "")[:10] or (r["fixed"] or "")[:10] > d)})
     return {"total": len(rows), "open": n["Open"], "verified": n["✓ Verified live"],
             "pushed": n["Pushed, waiting for deploy"], "resolved": n["Resolved"],
             "reviewed": n["Reviewed"] + n["Won't fix"], "series": series}

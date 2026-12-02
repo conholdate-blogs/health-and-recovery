@@ -87,6 +87,18 @@ a { color: var(--accent) }
 .card .scan { color: var(--muted); font-size: 12px; margin-top: 2px } .card .scan.old { color: var(--notopt); font-weight: 600 }
 .card .bar { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden } .card .bar i { display: block; height: 100%; background: var(--good) }
 .card .pct { font-weight: 700; color: var(--good) } .card .pct.zero { color: var(--muted) }
+.card .sparks { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 2px 0 }
+.card .spark { display: grid; gap: 2px; min-width: 0 } .card .spark .sl { font-size: 12px; color: var(--muted); white-space: nowrap }
+.card .spark .sl b { color: var(--fg); font-variant-numeric: tabular-nums }
+.card .spark svg { width: 100%; height: auto; display: block; overflow: visible }
+.card .spark .base { stroke: var(--line); stroke-width: 1 }
+.card .spark polyline { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round }
+.card { --sp-h: #1d6fc2; --sp-c: #15803d }  /* validated (dataviz validator, light + dark, 2 Dec 2026) */
+@media (prefers-color-scheme: dark) { .card { --sp-h: #4a9ae6; --sp-c: #2fb562 } }
+.card .spark.h polyline { stroke: var(--sp-h) } .card .spark.h .end { fill: var(--sp-h) }
+.card .spark.c polyline { stroke: var(--sp-c) } .card .spark.c .end { fill: var(--sp-c) }
+.card .spark .end { stroke: var(--surface) !important; stroke-width: 1.5 }
+.card .spark .hit { fill: transparent; stroke: none } .card .spark .hit:hover { fill: var(--muted); fill-opacity: .25 }
 .card.alerted { border-color: var(--broken); border-top-color: var(--broken) }
 .card .alert { color: var(--broken); font-size: 13px; font-weight: 600 }
 </style>
@@ -357,8 +369,10 @@ def sub_tile(host: str, scores: dict[str, tuple[int, str]], alerts: dict[str, li
         closed = st["total"] - st["open"]
         pct = round(100 * closed / st["total"])
         # one line each for issues and items, "open of all · share" (SK, 2026-11-16: four lines were too many)
-        body = (f'<span class="bar" aria-hidden="true"><i style="width:{pct}%"></i></span>'
-                f'<span class="line">Issues: <b>{st["open"]:,}</b> open of {st["total"]:,} · '
+        # the trend charts replace the single closed bar once there is a series (SK, 2026-12-02)
+        graph = sparks(st.get("series") or []) or (f'<span class="bar" aria-hidden="true">'
+                                                    f'<i style="width:{pct}%"></i></span>')
+        body = (f'{graph}<span class="line">Issues: <b>{st["open"]:,}</b> open of {st["total"]:,} · '
                 f'<span class="pct{"" if closed else " zero"}">{share(closed, st["total"])}</span> closed</span>')
     if st.get("items_total"):
         fx = st.get("items_fixed") or 0
@@ -384,7 +398,41 @@ def host_stats(tenant: str, host: str, items: dict | None) -> dict:
     s = build_report.issue_log_summary(tenant, host, tenant_paths(tenant).health_history)
     items = items or {}
     return {"total": s["total"], "open": s["open"], "items_open": items.get("open"),
-            "items_total": items.get("issues"), "items_fixed": items.get("fixed")}
+            "items_total": items.get("issues"), "items_fixed": items.get("fixed"), "series": s["series"]}
+
+
+def spark(points: list[tuple[str, float]], name: str, cls: str) -> str:
+    """A small line chart for a home card (SK, 2026-12-02): one series on a fixed 0-100 scale, dates spaced by time,
+    the last point marked; each point names its date and value on hover. Two measures get two charts, never one
+    chart with two scales."""
+    if not points:
+        return ""
+    w, h, pad = 120, 34, 4
+    ds = [date.fromisoformat(d) for d, _ in points]
+    span = max((ds[-1] - ds[0]).days, 1)
+    xy = [(pad + (w - 2 * pad) * ((d - ds[0]).days / span if len(points) > 1 else 1),
+           pad + (h - 2 * pad) * (1 - max(0, min(100, v)) / 100)) for d, (_, v) in zip(ds, points, strict=True)]
+    line = " ".join(f"{x:.1f},{y:.1f}" for x, y in xy)
+    hits = "".join(f'<circle class="hit" cx="{x:.1f}" cy="{y:.1f}" r="6"><title>{day(d)}: {name} {v:.0f}'
+                   f'{"%" if "%" in name else ""}</title></circle>' for (x, y), (d, v) in zip(xy, points, strict=True))
+    first, last = points[0][1], points[-1][1]
+    unit = "%" if "%" in name else ""
+    label = (f"{name}: {first:.0f}{unit} on {day(points[0][0])} to {last:.0f}{unit} on {day(points[-1][0])}"
+             if len(points) > 1 else f"{name}: {last:.0f}{unit} on {day(points[-1][0])}")
+    trend = f"{first:.0f} → {last:.0f}{unit}" if len(points) > 1 else f"{last:.0f}{unit}"
+    lx, ly = xy[-1]
+    return (f'<span class="spark {cls}"><span class="sl">{name} <b>{trend}</b></span>'
+            f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="{html.escape(label)}">'
+            f'<line class="base" x1="{pad}" y1="{h - pad}" x2="{w - pad}" y2="{h - pad}"/>'
+            f'<polyline points="{line}"/><circle class="end" cx="{lx:.1f}" cy="{ly:.1f}" r="3"/>{hits}</svg></span>')
+
+
+def sparks(series: list[dict]) -> str:
+    """Health and the share of issues closed per run day, as two small charts side by side."""
+    hp = [(s["date"], s["health"]) for s in series if s.get("health") is not None]
+    cp = [(s["date"], 100 * (s["total"] - s.get("not_closed", s["open"])) / s["total"])
+          for s in series if s.get("total")]
+    return f'<span class="sparks">{spark(hp, "Health", "h")}{spark(cp, "Closed %", "c")}</span>' if hp or cp else ""
 
 
 def host_scores(tenant: str, hosts: list[str]) -> dict[str, tuple[int, str]]:
