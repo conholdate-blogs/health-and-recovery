@@ -87,18 +87,21 @@ a { color: var(--accent) }
 .card .scan { color: var(--muted); font-size: 12px; margin-top: 2px } .card .scan.old { color: var(--notopt); font-weight: 600 }
 .card .bar { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden } .card .bar i { display: block; height: 100%; background: var(--good) }
 .card .pct { font-weight: 700; color: var(--good) } .card .pct.zero { color: var(--muted) }
-.card .sparks { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 2px 0 }
-.card .spark { display: grid; gap: 2px; min-width: 0 } .card .spark .sl { font-size: 12px; color: var(--muted); white-space: nowrap }
-.card .spark .sl b { color: var(--fg); font-variant-numeric: tabular-nums }
-.card .spark svg { width: 100%; height: auto; display: block; overflow: visible }
-.card .spark .base { stroke: var(--line); stroke-width: 1 }
-.card .spark polyline { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round }
 .card { --sp-h: #1d6fc2; --sp-c: #15803d }  /* validated (dataviz validator, light + dark, 2 Dec 2026) */
 @media (prefers-color-scheme: dark) { .card { --sp-h: #4a9ae6; --sp-c: #2fb562 } }
-.card .spark.h polyline { stroke: var(--sp-h) } .card .spark.h .end { fill: var(--sp-h) }
-.card .spark.c polyline { stroke: var(--sp-c) } .card .spark.c .end { fill: var(--sp-c) }
-.card .spark .end { stroke: var(--surface) !important; stroke-width: 1.5 }
-.card .spark .hit { fill: transparent; stroke: none } .card .spark .hit:hover { fill: var(--muted); fill-opacity: .25 }
+.card .spark { display: grid; gap: 3px; margin: 2px 0; min-width: 0 }
+.card .spark .keys { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--muted) }
+.card .spark .k b { color: var(--fg); font-variant-numeric: tabular-nums }
+.card .spark .k i { display: inline-block; width: 12px; height: 2px; border-radius: 1px; vertical-align: middle;
+  margin-right: 5px } .card .spark .k.h i { background: var(--sp-h) } .card .spark .k.c i { background: var(--sp-c) }
+.card .spark svg { width: 100%; height: auto; display: block; overflow: visible }
+.card .spark .base { stroke: var(--line); stroke-width: 1 }
+.card .spark .grid { stroke: var(--line); stroke-dasharray: 2 3 }
+.card .spark polyline { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round }
+.card .spark polyline.h { stroke: var(--sp-h) } .card .spark polyline.c { stroke: var(--sp-c) }
+.card .spark .end { stroke: var(--surface); stroke-width: 2 } .card .spark .end.h { fill: var(--sp-h) }
+.card .spark .end.c { fill: var(--sp-c) }
+.card .spark .hit { fill: transparent } .card .spark .hit:hover { fill: var(--muted); fill-opacity: .12 }
 .card.alerted { border-color: var(--broken); border-top-color: var(--broken) }
 .card .alert { color: var(--broken); font-size: 13px; font-weight: 600 }
 </style>
@@ -401,38 +404,47 @@ def host_stats(tenant: str, host: str, items: dict | None) -> dict:
             "items_total": items.get("issues"), "items_fixed": items.get("fixed"), "series": s["series"]}
 
 
-def spark(points: list[tuple[str, float]], name: str, cls: str) -> str:
-    """A small line chart for a home card (SK, 2026-12-02): one series on a fixed 0-100 scale, dates spaced by time,
-    the last point marked; each point names its date and value on hover. Two measures get two charts, never one
-    chart with two scales."""
-    if not points:
-        return ""
-    w, h, pad = 120, 34, 4
-    ds = [date.fromisoformat(d) for d, _ in points]
-    span = max((ds[-1] - ds[0]).days, 1)
-    xy = [(pad + (w - 2 * pad) * ((d - ds[0]).days / span if len(points) > 1 else 1),
-           pad + (h - 2 * pad) * (1 - max(0, min(100, v)) / 100)) for d, (_, v) in zip(ds, points, strict=True)]
-    line = " ".join(f"{x:.1f},{y:.1f}" for x, y in xy)
-    hits = "".join(f'<circle class="hit" cx="{x:.1f}" cy="{y:.1f}" r="6"><title>{day(d)}: {name} {v:.0f}'
-                   f'{"%" if "%" in name else ""}</title></circle>' for (x, y), (d, v) in zip(xy, points, strict=True))
-    first, last = points[0][1], points[-1][1]
-    unit = "%" if "%" in name else ""
-    label = (f"{name}: {first:.0f}{unit} on {day(points[0][0])} to {last:.0f}{unit} on {day(points[-1][0])}"
-             if len(points) > 1 else f"{name}: {last:.0f}{unit} on {day(points[-1][0])}")
-    trend = f"{first:.0f} → {last:.0f}{unit}" if len(points) > 1 else f"{last:.0f}{unit}"
-    lx, ly = xy[-1]
-    return (f'<span class="spark {cls}"><span class="sl">{name} <b>{trend}</b></span>'
-            f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="{html.escape(label)}">'
-            f'<line class="base" x1="{pad}" y1="{h - pad}" x2="{w - pad}" y2="{h - pad}"/>'
-            f'<polyline points="{line}"/><circle class="end" cx="{lx:.1f}" cy="{ly:.1f}" r="3"/>{hits}</svg></span>')
-
-
 def sparks(series: list[dict]) -> str:
-    """Health and the share of issues closed per run day, as two small charts side by side."""
-    hp = [(s["date"], s["health"]) for s in series if s.get("health") is not None]
-    cp = [(s["date"], 100 * (s["total"] - s.get("not_closed", s["open"])) / s["total"])
-          for s in series if s.get("total")]
-    return f'<span class="sparks">{spark(hp, "Health", "h")}{spark(cp, "Closed %", "c")}</span>' if hp or cp else ""
+    """One small chart for a home card (SK, 2026-12-02: health and closed % together, both are 0-100): two lines on
+    one fixed 0-100 axis (same scale, so no second axis), dates spaced by time, a faint 50 line, the last points
+    marked; a legend with each line's first -> last value, so identity is never colour alone; each point names its
+    date and both values on hover."""
+    rows = [(s["date"], s.get("health"),
+             100 * (s["total"] - s.get("not_closed", s["open"])) / s["total"] if s.get("total") else None)
+            for s in series]
+    rows = [r for r in rows if r[1] is not None or r[2] is not None]
+    if not rows:
+        return ""
+    w, h, pad = 240, 44, 4
+    ds = [date.fromisoformat(d) for d, *_ in rows]
+    span = max((ds[-1] - ds[0]).days, 1)
+    xs = [pad + (w - 2 * pad) * ((d - ds[0]).days / span if len(rows) > 1 else 1) for d in ds]
+    y = lambda v: pad + (h - 2 * pad) * (1 - max(0, min(100, v)) / 100)  # noqa: E731
+    parts, legend = [], []
+    for i, (cls, name, unit) in enumerate((("h", "Health", ""), ("c", "Closed", "%")), 1):
+        pts = [(x, y(r[i]), r[i]) for x, r in zip(xs, rows, strict=True) if r[i] is not None]
+        if not pts:
+            continue
+        parts.append(f'<polyline class="{cls}" points="{" ".join(f"{x:.1f},{yy:.1f}" for x, yy, _ in pts)}"/>'
+                     f'<circle class="end {cls}" cx="{pts[-1][0]:.1f}" cy="{pts[-1][1]:.1f}" r="3"/>')
+        a, b = pts[0][2], pts[-1][2]
+        legend.append(f'<span class="k {cls}"><i></i>{name} <b>{f"{a:.0f} → " if len(pts) > 1 else ""}'
+                      f'{b:.0f}{unit}</b></span>')
+    band = (w - 2 * pad) / max(len(rows) - 1, 1) / 2 if len(rows) > 1 else w / 2
+    hits = "".join(
+        f'<rect class="hit" x="{x - band:.1f}" y="0" width="{2 * band:.1f}" height="{h}"><title>{day(d)}: '
+        + " · ".join(t for t in (f"health {hv:.0f}" if hv is not None else "",
+                                 f"closed {cv:.0f}%" if cv is not None else "") if t)
+        + "</title></rect>" for x, (d, hv, cv) in zip(xs, rows, strict=True))
+    first, last = rows[0], rows[-1]
+    n = lambda v: "–" if v is None else f"{v:.0f}"  # noqa: E731
+    label = (f"Health and issues closed from {day(first[0])} to {day(last[0])}: health {n(first[1])} to "
+             f"{n(last[1])}, closed {n(first[2])}% to {n(last[2])}%")
+    return (f'<span class="spark"><span class="keys">{"".join(legend)}</span>'
+            f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="{html.escape(label)}">'
+            f'<line class="grid" x1="{pad}" y1="{y(50):.1f}" x2="{w - pad}" y2="{y(50):.1f}"/>'
+            f'<line class="base" x1="{pad}" y1="{h - pad}" x2="{w - pad}" y2="{h - pad}"/>'
+            f'{"".join(parts)}{hits}</svg></span>')
 
 
 def host_scores(tenant: str, hosts: list[str]) -> dict[str, tuple[int, str]]:
