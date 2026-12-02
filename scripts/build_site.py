@@ -87,13 +87,18 @@ a { color: var(--accent) }
 .card .scan { color: var(--muted); font-size: 12px; margin-top: 2px } .card .scan.old { color: var(--notopt); font-weight: 600 }
 .card .bar { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden } .card .bar i { display: block; height: 100%; background: var(--good) }
 .card .pct { font-weight: 700; color: var(--good) } .card .pct.zero { color: var(--muted) }
-.card { --sp-h: #1d6fc2; --sp-c: #15803d }  /* validated (dataviz validator, light + dark, 2 Dec 2026) */
-@media (prefers-color-scheme: dark) { .card { --sp-h: #4a9ae6; --sp-c: #2fb562 } }
+/* health red, closed green (SK, 2 Dec 2026); validated with the dataviz validator: light passes (CVD 8.6), dark is
+   in the 6-8 band (7.9), so each line also has its own end mark (circle / square) shown in the legend */
+.card { --sp-h: #d92d20; --sp-c: #15803d }
+@media (prefers-color-scheme: dark) { .card { --sp-h: #f05252; --sp-c: #0e9f6e } }
 .card .spark { display: grid; gap: 3px; margin: 2px 0; min-width: 0 }
 .card .spark .keys { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--muted) }
 .card .spark .k b { color: var(--fg); font-variant-numeric: tabular-nums }
-.card .spark .k i { display: inline-block; width: 12px; height: 2px; border-radius: 1px; vertical-align: middle;
-  margin-right: 5px } .card .spark .k.h i { background: var(--sp-h) } .card .spark .k.c i { background: var(--sp-c) }
+.card .spark .k i { display: inline-block; position: relative; width: 14px; height: 2px; vertical-align: middle;
+  margin-right: 6px } .card .spark .k.h i { background: var(--sp-h) } .card .spark .k.c i { background: var(--sp-c) }
+.card .spark .k i::after { content: ""; position: absolute; left: 4px; top: -2px; width: 6px; height: 6px;
+  background: inherit } .card .spark .k.h i::after { border-radius: 50% }
+.card .spark .k.c i::after { border-radius: 1px }
 .card .spark svg { width: 100%; height: auto; display: block; overflow: visible }
 .card .spark .base { stroke: var(--line); stroke-width: 1 }
 .card .spark .grid { stroke: var(--line); stroke-dasharray: 2 3 }
@@ -426,7 +431,9 @@ def sparks(series: list[dict]) -> str:
         if not pts:
             continue
         parts.append(f'<polyline class="{cls}" points="{" ".join(f"{x:.1f},{yy:.1f}" for x, yy, _ in pts)}"/>'
-                     f'<circle class="end {cls}" cx="{pts[-1][0]:.1f}" cy="{pts[-1][1]:.1f}" r="3"/>')
+                     + (f'<circle class="end h" cx="{pts[-1][0]:.1f}" cy="{pts[-1][1]:.1f}" r="3.5"/>' if cls == "h"
+                        else f'<rect class="end c" x="{pts[-1][0] - 3.5:.1f}" y="{pts[-1][1] - 3.5:.1f}" '
+                             f'width="7" height="7" rx="1"/>'))
         a, b = pts[0][2], pts[-1][2]
         legend.append(f'<span class="k {cls}"><i></i>{name} <b>{f"{a:.0f} → " if len(pts) > 1 else ""}'
                       f'{b:.0f}{unit}</b></span>')
