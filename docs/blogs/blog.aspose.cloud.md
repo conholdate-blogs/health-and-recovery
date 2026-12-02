@@ -74,7 +74,7 @@ body check not run yet.
   18 posts (broken_sentence 20, misspelling 4, repeated_word 2, stray_word 2, copied anchor 1); review by hand
   before fixing (several broken_sentence rows are list labels such as "When using **.NET CLI**:", not errors).
 
-## Fix batch 1: English of queued posts (2 Dec 2026, local, waiting for Shoaib Khan's push)
+## Fix batch 1: English of queued posts (2 Dec 2026, pushed 0c7501143d..4d26031cb7; waits for deploy + live check)
 
 English body check reviewed in context: 20 real, 9 false (list labels before code, one sentence the model
 invented, "bottom, or foot,", MailMerge = API name); verdicts in the CSV `review` column (f4b23b4). Three commits
