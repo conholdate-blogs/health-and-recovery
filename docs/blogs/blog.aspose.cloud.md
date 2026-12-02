@@ -74,7 +74,7 @@ body check not run yet.
   18 posts (broken_sentence 20, misspelling 4, repeated_word 2, stray_word 2, copied anchor 1); review by hand
   before fixing (several broken_sentence rows are list labels such as "When using **.NET CLI**:", not errors).
 
-## Fix batch 1: English of queued posts (2 Dec 2026, pushed 0c7501143d..4d26031cb7; waits for deploy + live check)
+## Fix batch 1: English of queued posts (2 Dec 2026, pushed 0c7501143d..4d26031cb7; deployed and verified live 2 Dec)
 
 English body check reviewed in context: 20 real, 9 false (list labels before code, one sentence the model
 invented, "bottom, or foot,", MailMerge = API name); verdicts in the CSV `review` column (f4b23b4). Three commits
@@ -88,6 +88,13 @@ on top of 0c7501143d, rebased after the translation agent pushed 3 retranslation
 
 Checks: `body_cut_off` and fence parity clean on all 7; front matter parses in all 52 files; queue state per
 touched post as intended (retranslation expected for glb-to-fbx java 21, barcode 17, csv-to-xlsx 3, pdf header 11).
+
+**Verified live 2 Dec** (after Shoaib Khan's deploy; curl of every touched page): all 14 wording fixes on the
+English pages, old text gone; all 39 pages of commit 2 render every `##` heading as `<h2>` and the expected number
+of code blocks (glb-to-fbx java 7/7 sections, mail-merge ruby 85 blocks, the 32 translations no longer swallowed
+into a code block); the 6 tag-fixed posts link clean `/tag/…/` pages that answer 200. 3 rows in
+`reports/aspose.cloud/agent-fixes.json` (new file). Check trap: Hugo renders `'` as `&rsquo;`, so a plain text
+match of a heading with an apostrophe fails; compare the heading count instead.
 
 **Held (would make current translations OUTDATED):** pdf-to-html ruby (#25 "we are will", #26 "After sign into",
 #27 copied anchor; 18/21 current), combine-word C# (#28, #29; retranslated 1 Dec), crop-image java description

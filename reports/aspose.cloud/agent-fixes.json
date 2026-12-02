@@ -1,0 +1,44 @@
+[
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-02",
+  "verified": "2026-12-02",
+  "found": "2026-12-02",
+  "found_by": "Health and Recovery Agent",
+  "check": "english_body_check",
+  "commits": [
+   "2eab17d360"
+  ],
+  "issue": "14 typos and broken sentences in 11 English posts whose translations were all queued (e.g. 'cRUL command', 'create create an instance', 'Start a Free Trial Today Start a free trial today')",
+  "result": "Live: all 14 corrected texts on the English pages, old wording gone (e.g. 'cURL command' heading on /words/mail-merge-using-php-cloud-api/); translations follow from the translation agent"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-02",
+  "verified": "2026-12-02",
+  "found": "2026-11-19",
+  "found_by": "Health and Recovery Agent",
+  "check": "post_body_cut_off",
+  "commits": [
+   "251001e6cb"
+  ],
+  "issue": "7 posts cut off: glb-to-fbx java and mail-merge ruby 2014 cut by the optimizer; a stray code fence left the rest of barcode healthcare .NET, csv-to-xlsx nodejs and pdf header C# inside a code block (English + 32 translations); 2015 imaging SDK glued fence; wordpress exporter [7] link reference without colon",
+  "result": "Live: every heading renders as a heading and code blocks match the source on all 39 pages (e.g. /3d/glb-to-fbx-in-java/ 7 of 7 sections, /words/execute-mail-merge-and-fill-merge-fields-in-word-documents-in-ruby/ 5 sections, 85 code blocks)"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-02",
+  "verified": "2026-12-02",
+  "found": "2026-12-01",
+  "found_by": "Health and Recovery Agent",
+  "check": "url_part_unsafe",
+  "commits": [
+   "4d26031cb7"
+  ],
+  "issue": "Tags with '#' or a leading dot in 6 queued English posts (C# tags, '#Free Java SDK for PDF processing', '.NET API for ODG conversion', '.GLB to .FBX conversion') built broken tag URLs",
+  "result": "Live: the 6 posts link /tag/csharp-api-for-pdf-to-html/, /tag/free-java-sdk-for-pdf-processing/, /tag/glb-to-fbx-conversion/ etc., all 200; no tag link with '#' or a leading dot left on them"
+ }
+]
