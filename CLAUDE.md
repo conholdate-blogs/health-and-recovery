@@ -26,7 +26,9 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 | blog.conholdate.com drop = tag findings expected from the dry run (`url_part_unsafe` 2,854 = `#` tags, −11.2; tag lists 837; junk tag URLs 22; fences 23) | — | waits for the tag clean-up go |
 | Translation runs 28 Nov–1 Dec checked (529 files): code-block fix holds; **51 headings left in English** (technical-only headings excluded, Shoaib Khan) | cba5a1a, 052e04d | handoff [docs/handoffs/translation-agent-untranslated-headings.md](docs/handoffs/translation-agent-untranslated-headings.md) for the agent's developer; tool `scripts/ops/translation_commit_check.py` |
 | Home cards: two small trend charts per subdomain (health, issues closed %), validated colours light + dark; chart closed % = card rule | cb8acc6 | live on both Pages sites (verified) |
-| blog.aspose.cloud queue report + English body check | this commit | 711 queued in 35 posts, 17 fix-here posts; 29 English findings in 18 posts to review |
+| Home chart: health and closed % in **one** chart (both 0–100, one axis; Shoaib Khan) | c10a3a6 | live |
+| **Light/dark switch on every page, dark by default** (Shoaib Khan): `core/theme.py` applied by `build_site.py` to all built pages except frozen snapshots; dark media blocks keyed to `data-theme`; choice in localStorage `theme`; tags inside `<script>`/`<style>` (page data such as "land in `<body>`") are never taken for real tags | this commit | tests `tests/test_theme.py` |
+| blog.aspose.cloud queue report + English body check | 10f4e07 | 711 queued in 35 posts, 17 fix-here posts; 29 English findings in 18 posts to review |
 
 **Next on blog.aspose.cloud (Shoaib Khan: "sure"):** review the 29 English-body rows in context, show findings with
 samples, then batches in the groupdocs.cloud order (English of queued posts first, template fixes, links, tags,

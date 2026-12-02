@@ -26,7 +26,7 @@ from urllib.parse import urlsplit
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 
-from core import brand  # noqa: E402
+from core import brand, theme  # noqa: E402
 from core.fix_guide import AREAS, GUIDE, guide_key, mark_terms  # noqa: E402
 from core.paths import published_tenants, tenant_paths  # noqa: E402
 from core.tenant import load_tenant  # noqa: E402
@@ -594,6 +594,14 @@ def build(out: Path, tenants: list[str]) -> None:
     items = domain_block(tenants, scores, alerts, stats)
     (out / "index.html").write_text(LANDING.replace("__LEGACY__", legacy).replace("__ITEMS__", items)
                                     .replace("__SUBDOMAINS__", "\n".join(blocks)), encoding="utf-8")
+    themed = 0  # light/dark switch, dark by default, on every page but the frozen snapshots (SK, 2026-12-02)
+    for p in out.rglob("*.html"):
+        rel = p.relative_to(out).parts
+        if len(rel) > 2 and rel[-3] == "archive":
+            continue  # a snapshot under /<tenant>/archive/<date>/ stays as it was published
+        p.write_text(theme.apply(p.read_text(encoding="utf-8")), encoding="utf-8")
+        themed += 1
+    print(f"Theme switch: {themed} pages")
     if legacy:  # /archive/ and /archive/<date>/ from before the subfolders
         (out / "archive").mkdir(exist_ok=True)
         (out / "archive" / "index.html").write_text(redirect_page(f"../{legacy}/archive/"), encoding="utf-8")
