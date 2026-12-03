@@ -31,11 +31,11 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 | blog.aspose.cloud queue report + English body check | 10f4e07 | 711 queued in 35 posts, 17 fix-here posts; 29 English findings in 18 posts to review |
 
 | blog.aspose.cloud batch 1 (English of queued posts: 14 wording fixes, 7 cut-off posts, 6 posts' `#`/dot tags) | blog 2eab17d360, 251001e6cb, 4d26031cb7; ours c7e654d | deployed, **verified live 2 Dec**, 3 agent-fixes rows |
-| blog.aspose.cloud batch 2 (15 template/config commits: head order, x-default, noindex tags/search/archives/section/page 2+, section titles, llms.txt, language names, RTL, zh-tw menu, home descriptions, tag feeds off, **cs/id removed**, **home title per language**) | blog 4d26031cb7..177b3b614c | **pushed 3 Dec, waits for Shoaib Khan's deploy**, then live check (as groupdocs.cloud `live_b2`), agent-fixes rows, rescan + snapshot |
+| blog.aspose.cloud batch 2 (15 template/config commits, incl. **cs/id removed**, **home title per language**) | blog 4d26031cb7..177b3b614c; ours 591072a + this commit | deployed, **verified live 3 Dec** (33 of 33), 15 agent-fixes rows; rescan: **health 8 → 33**, findings 52 → 37, snapshot 2026-12-03-2 |
 | New check `title_keyword_list` (Shoaib Khan: "flag it"); playbook rows 32 (language without posts), 33 (keyword home title) | this commit | supported languages per blog = "config" tab of the translation queue sheet (memory) |
 
-**Next on blog.aspose.cloud:** after the deploy: live check of batch 2, agent-fixes rows, rescan (archive the live
-page first), impact record; then links (800 missing-translation, 71 broken), repo-wide tag clean-up, duplicate
+**Next on blog.aspose.cloud (batch 3, needs approval):** llms.txt `charset=utf-8` (missed in batch 2), "Home" label per
+language, held English fixes; then links (800 missing-translation, 71 broken), repo-wide tag clean-up, duplicate
 titles/descriptions, keys → placeholders when Shoaib Khan says. Held English fixes (pdf-to-html ruby, combine-word
 C#, crop-image description) wait for their translations; patch in the 2 Dec session scratchpad (may be gone: the
 fixes are listed in the blog log). gitlab remote still not pushed (token expired).

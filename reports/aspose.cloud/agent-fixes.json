@@ -52,7 +52,7 @@
   "commits": [
    "b2059a5c6c"
   ],
-  "issue": "Open Graph, Twitter and JSON-LD landed in <body> on every page: the language switcher <div> came before them in <head>",
+  "issue": "Open Graph, Twitter and JSON-LD landed in <body> on translated pages (about 6,942 pages): the language switcher <div>, shown only there, came before them in <head>",
   "result": "Live: /de/3d/glb-to-fbx-in-java/ has 5 og tags and JSON-LD in <head>, none in <body>"
  },
  {

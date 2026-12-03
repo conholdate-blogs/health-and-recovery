@@ -61,14 +61,14 @@
     "effort": "M",
     "fix_tier": 2,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run3",
     "last_seen_run": "crawl-audit-run27",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "crawl-audit-run33",
+    "resolved_at": "2026-12-03T09:52:05+00:00",
     "check": "content_needs_js",
     "notes": []
   },
@@ -120,15 +120,78 @@
     "effort": "S",
     "fix_tier": 1,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "ai-audit-run4",
     "last_seen_run": "ai-audit-run28",
+    "resolved_run": "ai-audit-run34",
+    "resolved_at": "2026-12-03T09:52:28+00:00",
+    "check": "llms_txt_missing",
+    "notes": []
+  },
+  {
+    "id": "ai-261203-1",
+    "key": "ai/llms_txt_charset/blog.aspose.cloud/host",
+    "source": "repo-audit",
+    "tenant": "aspose.cloud",
+    "subdomain": "blog.aspose.cloud",
+    "template": "host",
+    "dimension": "ai",
+    "type": "improvable",
+    "title": "llms.txt served without charset=utf-8",
+    "evidence": {
+      "urls": [
+        "https://blog.aspose.cloud/llms.txt"
+      ],
+      "observed": "1 entries or files; content-type text/plain for a file with non-ASCII text: 1",
+      "expected": "llms.txt is served as text/plain; charset=utf-8 when it holds non-ASCII text",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/llms.txt",
+          "file": "llms.txt",
+          "line": 0,
+          "note": "content-type text/plain for a file with non-ASCII text",
+          "fix": "serve .txt as text/plain; charset=utf-8",
+          "commit": null
+        }
+      ]
+    },
+    "affected_pages": 1,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 0,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 0,
+      "lost_clicks": 0,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-05",
+        "2026-06-01"
+      ],
+      "scored_on": "at stake",
+      "score": 0,
+      "window": [
+        "2026-11-03",
+        "2026-11-30"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-03",
+    "first_seen_run": "repo-audit-run38",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
-    "check": "llms_txt_missing",
+    "check": "llms_txt_charset",
     "notes": []
   },
   {
@@ -187,22 +250,22 @@
     "affected_pages": 154,
     "impact": {
       "clicks_28d": 7,
-      "impressions_28d": 696,
+      "impressions_28d": 702,
       "source": "gsc-host",
       "share": 0.011,
-      "past_clicks": 15,
-      "past_impressions": 915,
-      "lost_clicks": 8,
-      "lost_impressions": 219,
+      "past_clicks": 14,
+      "past_impressions": 905,
+      "lost_clicks": 7,
+      "lost_impressions": 203,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 9,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -213,7 +276,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "discovery-run1",
-    "last_seen_run": "discovery-run6",
+    "last_seen_run": "discovery-run7",
     "resolved_run": null,
     "resolved_at": null,
     "check": "dup_in_file",
@@ -273,14 +336,14 @@
     "effort": "S",
     "fix_tier": 1,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "discovery-run1",
     "last_seen_run": "discovery-run6",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "discovery-run7",
+    "resolved_at": "2026-12-03T09:50:29+00:00",
     "check": "lastmod_missing",
     "notes": []
   },
@@ -312,14 +375,14 @@
       "lost_clicks": 0,
       "lost_impressions": 1,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -330,7 +393,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "discovery-run1",
-    "last_seen_run": "discovery-run6",
+    "last_seen_run": "discovery-run7",
     "resolved_run": null,
     "resolved_at": null,
     "check": "cross_sitemap_dups",
@@ -597,22 +660,22 @@
     "affected_pages": 71,
     "impact": {
       "clicks_28d": 5,
-      "impressions_28d": 260,
+      "impressions_28d": 252,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 6,
-      "past_impressions": 1504,
-      "lost_clicks": 1,
-      "lost_impressions": 1244,
+      "past_clicks": 5,
+      "past_impressions": 1489,
+      "lost_clicks": 0,
+      "lost_impressions": 1237,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 12,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "M",
@@ -623,7 +686,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "link-audit-run1",
-    "last_seen_run": "link-audit-run31",
+    "last_seen_run": "link-audit-run37",
     "resolved_run": null,
     "resolved_at": null,
     "check": "link_broken",
@@ -698,14 +761,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -716,7 +779,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-03",
     "first_seen_run": "repo-audit-run12",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "redirect_self_loop",
@@ -757,18 +820,18 @@
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 1,
-      "past_impressions": 111,
+      "past_impressions": 105,
       "lost_clicks": 1,
-      "lost_impressions": 102,
+      "lost_impressions": 96,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "lost",
       "score": 6,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -779,7 +842,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-03",
     "first_seen_run": "repo-audit-run12",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_front_matter_broken",
@@ -1946,23 +2009,23 @@
     },
     "affected_pages": 372,
     "impact": {
-      "clicks_28d": 8,
-      "impressions_28d": 1221,
+      "clicks_28d": 9,
+      "impressions_28d": 1204,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 23,
-      "past_impressions": 2887,
-      "lost_clicks": 15,
-      "lost_impressions": 1666,
+      "past_clicks": 21,
+      "past_impressions": 2865,
+      "lost_clicks": 12,
+      "lost_impressions": 1661,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 5,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -1973,7 +2036,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-06",
     "first_seen_run": "link-audit-run17",
-    "last_seen_run": "link-audit-run31",
+    "last_seen_run": "link-audit-run37",
     "resolved_run": null,
     "resolved_at": null,
     "check": "link_redirected",
@@ -2044,14 +2107,14 @@
     "effort": "S",
     "fix_tier": 2,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "crawl-audit-run20",
     "last_seen_run": "crawl-audit-run27",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "crawl-audit-run33",
+    "resolved_at": "2026-12-03T09:52:05+00:00",
     "check": "canonical_elsewhere",
     "notes": []
   },
@@ -2166,14 +2229,14 @@
     "effort": "S",
     "fix_tier": 1,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "crawl-audit-run20",
     "last_seen_run": "crawl-audit-run27",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "crawl-audit-run33",
+    "resolved_at": "2026-12-03T09:52:05+00:00",
     "check": "social_tags_in_body",
     "notes": []
   },
@@ -2200,7 +2263,7 @@
         "https://blog.aspose.cloud/2015/01/31/aspose.words-for-cloud-の紹介とその他のニュース-2015年-2月/",
         "https://blog.aspose.cloud/2013/11/01/aspose-ニュースレター-2013年-11月/"
       ],
-      "observed": "136 entries or files; non-English slug: 66, redirects to the home page (soft 404): 57, double slash: 9, upper-case copy of its target: 3",
+      "observed": "134 entries or files; non-English slug: 66, redirects to the home page (soft 404): 55, double slash: 9, upper-case copy of its target: 3",
       "expected": "Every source is a real blog URL: an English path starting with /, without a host, # fragment, query string, {{ placeholder }}, double slash or non-English slug, not a redirect to the home page or an upper-case copy of its target",
       "locations": [
         {
@@ -2565,7 +2628,7 @@
         }
       ]
     },
-    "affected_pages": 136,
+    "affected_pages": 134,
     "impact": {
       "clicks_28d": 0,
       "impressions_28d": 0,
@@ -2576,14 +2639,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -2594,7 +2657,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "redirect_key_malformed",
@@ -2999,14 +3062,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -3017,7 +3080,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_url_duplicate",
@@ -3062,18 +3125,18 @@
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 1360,
+      "past_impressions": 1224,
       "lost_clicks": 0,
-      "lost_impressions": 1340,
+      "lost_impressions": 1204,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "lost",
-      "score": 4,
+      "score": 3,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -3084,7 +3147,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "slash_redirect_temporary",
@@ -3122,27 +3185,27 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 6,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "M",
     "fix_tier": 3,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "structure-audit-2026-11-19",
     "last_seen_run": "structure-audit-2026-12-01",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "structure-audit-2026-12-03",
+    "resolved_at": "2026-12-03T10:28:00+00:00",
     "check": "tag_pages_thin",
     "notes": []
   },
@@ -3178,27 +3241,27 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 17,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
     "fix_tier": 3,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "structure-audit-2026-11-19",
     "last_seen_run": "structure-audit-2026-12-01",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "structure-audit-2026-12-03",
+    "resolved_at": "2026-12-03T10:28:00+00:00",
     "check": "section_lists_home_posts",
     "notes": []
   },
@@ -3225,7 +3288,7 @@
         "https://blog.aspose.cloud/hu/3d/glb-to-fbx-conversion-using-cloud-apis/",
         "https://blog.aspose.cloud/it/3d/glb-to-fbx-conversion-using-cloud-apis/"
       ],
-      "observed": "1,794 entries or files; tag 'C# TSV conversion': holds #: 44, tag 'data conversion C#': holds #: 44, tag '.GLB to .FBX conversion': starts with a dot: 22, tag '.NET REST API for FBX to OBJ conversion': starts with a dot: 22",
+      "observed": "1,786 entries or files; tag 'C# TSV conversion': holds #: 44, tag 'data conversion C#': holds #: 44, tag '.NET REST API for FBX to OBJ conversion': starts with a dot: 22, tag 'fbx to obj conversion in C#': holds #: 22",
       "expected": "No tag, category or post url starts a path part with a dot or holds #, a backslash or quotes ('.NET x' -> drop the dot, 'c# x' -> 'csharp x', \\\"x\\\" -> x)",
       "locations": [
         {
@@ -3344,15 +3407,6 @@
           "note": "tag '.GLB to .FBX conversion': starts with a dot",
           "fix": "drop the leading dot ('.NET x' -> 'NET x', or merge into an existing tag)",
           "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/3d/glb-to-fbx-conversion-using-cloud-apis/",
-          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.md",
-          "line": 1,
-          "note": "tag '.GLB to .FBX conversion': starts with a dot",
-          "fix": "drop the leading dot ('.NET x' -> 'NET x', or merge into an existing tag)",
-          "commit": "e0650d5fdf 2025-08-11 updated translations for hmtl to doc and redirection issues fixed"
         },
         {
           "role": "file",
@@ -3587,28 +3641,37 @@
           "note": "tag 'fbx to obj conversion in C#': holds #",
           "fix": "write it without '#' ('c# x' -> 'csharp x')",
           "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/it/3d/convert-fbx-to-obj-in-csharp/",
+          "file": "content/Aspose.Cloud/3d/2021-10-24-convert-fbx-to-obj-in-csharp/index.it.md",
+          "line": 1,
+          "note": "tag '.NET REST API for FBX to OBJ conversion': starts with a dot",
+          "fix": "drop the leading dot ('.NET x' -> 'NET x', or merge into an existing tag)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
         }
       ]
     },
-    "affected_pages": 1794,
+    "affected_pages": 1786,
     "impact": {
       "clicks_28d": 1,
-      "impressions_28d": 61,
+      "impressions_28d": 59,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 4,
-      "past_impressions": 74,
+      "past_impressions": 71,
       "lost_clicks": 3,
-      "lost_impressions": 13,
+      "lost_impressions": 12,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 8,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -3619,7 +3682,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "repo-audit-run32",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "url_part_unsafe",
@@ -3657,27 +3720,27 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 9,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
     "fix_tier": 3,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "structure-audit-2026-12-01",
     "last_seen_run": "structure-audit-2026-12-01",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "structure-audit-2026-12-03",
+    "resolved_at": "2026-12-03T10:28:00+00:00",
     "check": "taxonomy_feeds_built",
     "notes": []
   },
@@ -3700,8 +3763,8 @@
         "https://blog.aspose.cloud/ru/tag/%5Cexcel-sheet-open-online%5C/",
         "https://blog.aspose.cloud/da/tag/tilf%C3%B8j-vandm%C3%A6rke-i-excel/",
         "https://blog.aspose.cloud/de/tag/%5Cexcel-spreadsheet-online-anzeigen%5C/",
-        "https://blog.aspose.cloud/ru/tag/%5C%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-xls-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%5C/",
         "https://blog.aspose.cloud/fa/tag/%5C%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D8%A7%DA%A9%D8%B3%D9%84-%D8%A8%D9%87-%D8%B3%DB%8C%D8%A7%D8%B3%D9%88%DB%8C%5C/",
+        "https://blog.aspose.cloud/ru/tag/%5C%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-xls-%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%5C/",
         "https://blog.aspose.cloud/he/tag/%D7%94%D7%A1%D7%A8%D7%AA-%D7%A8%D7%95%D7%95%D7%97%D7%99%D7%9D-%D7%91%D7%90%D7%A7%D7%A1%D7%9C/",
         "https://blog.aspose.cloud/zh-tw/tag/%5C%E5%9C%A8%E7%B7%9A%E6%9F%A5%E7%9C%8B-excel-%E8%A9%A6%E7%AE%97%E8%A1%A8%5C/",
         "https://blog.aspose.cloud/zh/tag/%5C%E5%9C%A8%E7%BA%BF%E6%9F%A5%E7%9C%8B-excel-%E7%94%B5%E5%AD%90%E8%A1%A8%E6%A0%BC%5C/",
@@ -3714,32 +3777,32 @@
         "https://blog.aspose.cloud/ru/tag/%D1%8D%D0%BA%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C-mpp-%D0%B2-excel/",
         "https://blog.aspose.cloud/uk/tag/%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BB%D1%8F%D0%B4%D0%B0%D1%82%D0%B8-%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%83-%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D1%8E-excel-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/"
       ],
-      "observed": "225 of 400 junk URLs Search Console knows (['2025-08-05', '2026-11-28']) answer 200: escaped name (\\ or \") 121, non-English characters 104",
+      "observed": "224 of 400 junk URLs Search Console knows (['2025-08-07', '2026-11-30']) answer 200: escaped name (\\ or \") 121, non-English characters 103",
       "expected": "URLs left by old translations and broken generators (translated or escaped tag names, placeholders, double slashes, dropped feeds) answer 404, or 301 to the right page",
       "traffic": {
         "clicks": 173,
-        "impressions": 5821
+        "impressions": 5846
       }
     },
-    "affected_pages": 225,
+    "affected_pages": 224,
     "impact": {
       "clicks_28d": 173,
-      "impressions_28d": 5821,
+      "impressions_28d": 5846,
       "source": "gsc-tag-pages",
       "share": null,
       "past_clicks": 173,
-      "past_impressions": 5821,
+      "past_impressions": 5846,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 13,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "M",
@@ -3750,7 +3813,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "structure-audit-2026-12-01",
-    "last_seen_run": "structure-audit-2026-12-01",
+    "last_seen_run": "structure-audit-2026-12-03",
     "resolved_run": null,
     "resolved_at": null,
     "check": "url_junk_served",
@@ -7046,23 +7109,23 @@
     },
     "affected_pages": 800,
     "impact": {
-      "clicks_28d": 9,
-      "impressions_28d": 516,
+      "clicks_28d": 8,
+      "impressions_28d": 531,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 10,
-      "past_impressions": 495,
+      "past_clicks": 9,
+      "past_impressions": 520,
       "lost_clicks": 1,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
-      "score": 24,
+      "score": 23,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -7073,7 +7136,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "link-audit-run1",
-    "last_seen_run": "link-audit-run31",
+    "last_seen_run": "link-audit-run37",
     "resolved_run": null,
     "resolved_at": null,
     "check": "link_missing_translation",
@@ -7322,22 +7385,22 @@
     "affected_pages": 16,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 85,
+      "impressions_28d": 78,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 1,
-      "past_impressions": 158,
+      "past_impressions": 157,
       "lost_clicks": 1,
-      "lost_impressions": 73,
+      "lost_impressions": 79,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "lost",
-      "score": 5,
+      "score": 6,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -7348,7 +7411,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "link-audit-run1",
-    "last_seen_run": "link-audit-run31",
+    "last_seen_run": "link-audit-run37",
     "resolved_run": null,
     "resolved_at": null,
     "check": "link_damaged",
@@ -7459,22 +7522,22 @@
     "affected_pages": 16,
     "impact": {
       "clicks_28d": 2,
-      "impressions_28d": 33,
+      "impressions_28d": 39,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 27,
+      "past_impressions": 33,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 7,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -7485,7 +7548,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "link-audit-run1",
-    "last_seen_run": "link-audit-run31",
+    "last_seen_run": "link-audit-run37",
     "resolved_run": null,
     "resolved_at": null,
     "check": "link_wrong_language",
@@ -7528,18 +7591,18 @@
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 8,
+      "past_impressions": 10,
       "lost_clicks": 0,
-      "lost_impressions": 8,
+      "lost_impressions": 10,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "lost",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -7550,7 +7613,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "link-audit-run1",
-    "last_seen_run": "link-audit-run31",
+    "last_seen_run": "link-audit-run37",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translation_partial",
@@ -7610,14 +7673,14 @@
     "effort": "S",
     "fix_tier": 1,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "link-audit-run1",
     "last_seen_run": "link-audit-run31",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "link-audit-run37",
+    "resolved_at": "2026-12-03T10:23:12+00:00",
     "check": "language_unsupported",
     "notes": []
   },
@@ -7732,14 +7795,14 @@
     "effort": "S",
     "fix_tier": 2,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run3",
     "last_seen_run": "crawl-audit-run27",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "crawl-audit-run33",
+    "resolved_at": "2026-12-03T09:52:05+00:00",
     "check": "hreflang_no_xdefault",
     "notes": []
   },
@@ -7841,14 +7904,14 @@
     "effort": "S",
     "fix_tier": 1,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "crawl-audit-run20",
     "last_seen_run": "crawl-audit-run27",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "crawl-audit-run33",
+    "resolved_at": "2026-12-03T09:52:05+00:00",
     "check": "description_untranslated",
     "notes": []
   },
@@ -7887,18 +7950,18 @@
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 3,
+      "past_impressions": 2,
       "lost_clicks": 0,
-      "lost_impressions": 3,
+      "lost_impressions": 2,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "lost",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "M",
@@ -7909,7 +7972,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translated_url_mismatch",
@@ -7938,7 +8001,7 @@
         "https://blog.aspose.cloud/hu/3d/convert-glb-to-pdf-using-python.-convert-fbx-to-pdf-using-python/",
         "https://blog.aspose.cloud/it/3d/convert-glb-to-pdf-using-python.-convert-fbx-to-pdf-using-python/"
       ],
-      "observed": "462 entries or files; English rewritten 2026-11-02 after the translation (2025-06-20); seoTitle: '3D to PDf | 3d PDF maker | AutoCad 3d PDF | FBX to' -> 'Convert 3D, GLB, FBX to PDF with Python | Aspose 3'; description: '3D to PDF conversion using Python SDK. Convert 3D ' -> 'Use Aspose 3D Cloud Python SDK to convert GLB, FBX': 21, English rewritten 2026-10-23 after the translation (2025-06-20); seoTitle: 'C#: Convert STL to BMP| REST API for STL to BMP Co' -> 'C# STL to BMP Conversion via REST API'; description: 'Convert STL to BMP in C#. Free Cloud SDK for STL t' -> 'Convert STL files to BMP images in C# using Aspose': 21, English rewritten 2026-10-23 after the translation (2025-02-12); seoTitle: 'Convert XLSB to JPG in C# | Excel to JPG | XLS to ' -> 'Convert XLSB to JPG with C# | Aspose.Cells Cloud A'; description: 'XLSB to JPG. Convert Excel to JPG. XLS to JPG conv' -> 'Convert XLSB files to high‑quality JPG images usin': 21, English rewritten 2026-10-23 after the translation (2025-06-20); seoTitle: 'Streamline Excel to Word Conversion | XLS to Word ' -> 'Excel to Word Conversion in Java | XLS to DOC'; description: 'Convert Excel files to Word documents quickly and ' -> 'Quickly convert Excel (XLS/XLSX) to Word (DOC/DOCX': 21",
+      "observed": "405 entries or files; English rewritten 2026-11-02 after the translation (2025-06-20); seoTitle: '3D to PDf | 3d PDF maker | AutoCad 3d PDF | FBX to' -> 'Convert 3D, GLB, FBX to PDF with Python | Aspose 3'; description: '3D to PDF conversion using Python SDK. Convert 3D ' -> 'Use Aspose 3D Cloud Python SDK to convert GLB, FBX': 21, English rewritten 2026-10-23 after the translation (2025-06-20); seoTitle: 'C#: Convert STL to BMP| REST API for STL to BMP Co' -> 'C# STL to BMP Conversion via REST API'; description: 'Convert STL to BMP in C#. Free Cloud SDK for STL t' -> 'Convert STL files to BMP images in C# using Aspose': 21, English rewritten 2026-10-23 after the translation (2025-02-12); seoTitle: 'Convert XLSB to JPG in C# | Excel to JPG | XLS to ' -> 'Convert XLSB to JPG with C# | Aspose.Cells Cloud A'; description: 'XLSB to JPG. Convert Excel to JPG. XLS to JPG conv' -> 'Convert XLSB files to high‑quality JPG images usin': 21, English rewritten 2026-10-23 after the translation (2025-06-20); seoTitle: 'Streamline Excel to Word Conversion | XLS to Word ' -> 'Excel to Word Conversion in Java | XLS to DOC'; description: 'Convert Excel files to Word documents quickly and ' -> 'Quickly convert Excel (XLS/XLSX) to Word (DOC/DOCX': 21",
       "expected": "A translation is updated whenever the English title or description changes",
       "locations": [
         {
@@ -8303,25 +8366,25 @@
         }
       ]
     },
-    "affected_pages": 462,
+    "affected_pages": 405,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 17,
+      "impressions_28d": 19,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 37,
+      "past_impressions": 36,
       "lost_clicks": 0,
-      "lost_impressions": 20,
+      "lost_impressions": 17,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "M",
@@ -8332,7 +8395,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translation_stale",
@@ -8361,7 +8424,7 @@
         "https://blog.aspose.cloud/he/cells/replace-text-in-excel-with-csharp/",
         "https://blog.aspose.cloud/hu/cells/replace-text-in-excel-with-csharp/"
       ],
-      "observed": "243 entries or files; seoTitle in English: 'C#: Replace text in Excel | REST API for Replace text in Exc': 19, seoTitle in English: 'Convert Excel to PDF in Java | Free XLS to PDF Converter': 16, description in English: 'How to generate JWT token ? Obtain JWT access token for Clou': 11, description in English: 'How to convert Word to HTML using a .NET REST API. Perform D': 11",
+      "observed": "242 entries or files; seoTitle in English: 'C#: Replace text in Excel | REST API for Replace text in Exc': 19, seoTitle in English: 'Convert Excel to PDF in Java | Free XLS to PDF Converter': 16, description in English: 'How to generate JWT token ? Obtain JWT access token for Clou': 11, description in English: 'How to convert Word to HTML using a .NET REST API. Perform D': 11",
       "expected": "A translation's seoTitle, title and description are in its own language",
       "locations": [
         {
@@ -8726,25 +8789,25 @@
         }
       ]
     },
-    "affected_pages": 243,
+    "affected_pages": 242,
     "impact": {
       "clicks_28d": 1,
       "impressions_28d": 1,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 4,
+      "past_impressions": 5,
       "lost_clicks": 0,
-      "lost_impressions": 3,
+      "lost_impressions": 4,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 3,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "M",
@@ -8755,7 +8818,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_text_untranslated",
@@ -8800,14 +8863,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "M",
@@ -8818,7 +8881,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translation_text_garbled",
@@ -9056,14 +9119,14 @@
     "effort": "S",
     "fix_tier": 1,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
     "last_seen_run": "repo-audit-run32",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "repo-audit-run38",
+    "resolved_at": "2026-12-03T10:24:24+00:00",
     "check": "section_index_untranslated",
     "notes": []
   },
@@ -9173,14 +9236,14 @@
     "effort": "S",
     "fix_tier": 1,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
     "last_seen_run": "repo-audit-run32",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "repo-audit-run38",
+    "resolved_at": "2026-12-03T10:24:24+00:00",
     "check": "language_name_wrong",
     "notes": []
   },
@@ -9256,14 +9319,14 @@
     "effort": "S",
     "fix_tier": 1,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
     "last_seen_run": "repo-audit-run32",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "repo-audit-run38",
+    "resolved_at": "2026-12-03T10:24:24+00:00",
     "check": "rtl_direction_missing",
     "notes": []
   },
@@ -9279,33 +9342,213 @@
     "title": "Translations whose tags or category differ from the English post",
     "evidence": {
       "urls": [
-        "https://blog.aspose.cloud/vi/cells/how-to-convert-csv-to-excel-using-spreadsheet-api-in-python/",
-        "https://blog.aspose.cloud/vi/cells/convert-xlsb-to-pdf-in-python/",
-        "https://blog.aspose.cloud/vi/cells/convert-xlsm-to-csv-using-python/",
-        "https://blog.aspose.cloud/th/cells/convert-json-to-pdf-with-rest-api/",
-        "https://blog.aspose.cloud/vi/cells/convert-json-to-pdf-with-rest-api/",
-        "https://blog.aspose.cloud/ar/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-        "https://blog.aspose.cloud/de/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-        "https://blog.aspose.cloud/es/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-        "https://blog.aspose.cloud/fa/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-        "https://blog.aspose.cloud/fr/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
+        "https://blog.aspose.cloud/ar/3d/glb-to-fbx-conversion-using-cloud-apis/",
+        "https://blog.aspose.cloud/da/3d/glb-to-fbx-conversion-using-cloud-apis/",
+        "https://blog.aspose.cloud/de/3d/glb-to-fbx-conversion-using-cloud-apis/",
+        "https://blog.aspose.cloud/el/3d/glb-to-fbx-conversion-using-cloud-apis/",
+        "https://blog.aspose.cloud/es/3d/glb-to-fbx-conversion-using-cloud-apis/",
+        "https://blog.aspose.cloud/fa/3d/glb-to-fbx-conversion-using-cloud-apis/",
+        "https://blog.aspose.cloud/fr/3d/glb-to-fbx-conversion-using-cloud-apis/",
+        "https://blog.aspose.cloud/he/3d/glb-to-fbx-conversion-using-cloud-apis/",
+        "https://blog.aspose.cloud/hu/3d/glb-to-fbx-conversion-using-cloud-apis/",
+        "https://blog.aspose.cloud/it/3d/glb-to-fbx-conversion-using-cloud-apis/"
       ],
-      "observed": "722 entries or files; tags differ: 492, tags missing: 65, tags differ; category missing: 24, tags differ; category '\\\\\"Aspose.Cells Cloud Product Family\\\\\"': 15",
+      "observed": "831 entries or files; tags differ: 601, tags missing: 65, tags differ; category missing: 24, tags differ; category '\\\\\"Aspose.Cells Cloud Product Family\\\\\"': 15",
       "expected": "A translation has exactly the English post's tags and categories, under the keys 'tags' and 'categories'",
       "locations": [
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/vi/cells/how-to-convert-csv-to-excel-using-spreadsheet-api-in-python/",
-          "file": "content/Aspose.Cloud/cells/2022-04-18-convert-csv-to-excel-using-python/index.vi.md",
+          "url": "https://blog.aspose.cloud/ar/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.ar.md",
           "line": 1,
-          "note": "tags missing",
+          "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/vi/cells/convert-xlsb-to-pdf-in-python/",
-          "file": "content/Aspose.Cloud/cells/2022-05-19-convert-xlsb-to-pdf-in-python/index.vi.md",
+          "url": "https://blog.aspose.cloud/da/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.da.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/de/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.de.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/el/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.el.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/es/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.es.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/fa/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.fa.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/fr/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.fr.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/he/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.he.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/hu/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.hu.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/it/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.it.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ja/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.ja.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ka/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.ka.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ko/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.ko.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/pt/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.pt.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ru/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.ru.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/th/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.th.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/tr/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.tr.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/uk/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.uk.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/vi/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.vi.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/zh/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.zh.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/zh-tw/3d/glb-to-fbx-conversion-using-cloud-apis/",
+          "file": "content/Aspose.Cloud/3d/2020-07-22-glb-to-fbx-conversion-using-cloud-apis/index.zh-tw.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "c3ac5ba5e8 2025-02-13 Missing translations added for Aspose.Cells Cloud and Aspose.3D cloud"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ar/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.ar.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
@@ -9313,8 +9556,8 @@
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/vi/cells/convert-xlsm-to-csv-using-python/",
-          "file": "content/Aspose.Cloud/cells/2022-05-23-convert-xlsm-to-csv-using-python/index.vi.md",
+          "url": "https://blog.aspose.cloud/da/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.da.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
@@ -9322,358 +9565,178 @@
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/th/cells/convert-json-to-pdf-with-rest-api/",
-          "file": "content/Aspose.Cloud/cells/2024-01-11-convert-json-to-pdf-in-csharp/index.th.md",
+          "url": "https://blog.aspose.cloud/de/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.de.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "0036cfd47b 2025-02-13 Missing translations for Aspose.Cells cloud blogs added"
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/vi/cells/convert-json-to-pdf-with-rest-api/",
-          "file": "content/Aspose.Cloud/cells/2024-01-11-convert-json-to-pdf-in-csharp/index.vi.md",
+          "url": "https://blog.aspose.cloud/el/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.el.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "0036cfd47b 2025-02-13 Missing translations for Aspose.Cells cloud blogs added"
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/ar/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.ar.md",
-          "line": 1,
-          "note": "tags differ; category 'عائلة منتجات Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/de/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.de.md",
-          "line": 1,
-          "note": "tags differ; category 'Aspose.Cells Cloud Produktfamilie'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/es/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.es.md",
-          "line": 1,
-          "note": "tags differ; category 'Familia de Productos Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/fa/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.fa.md",
-          "line": 1,
-          "note": "tags differ; category 'خانواده محصول Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/fr/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.fr.md",
-          "line": 1,
-          "note": "tags differ; category 'Famille de produits Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/he/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.he.md",
-          "line": 1,
-          "note": "tags differ; category 'משפחת מוצרים של Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/it/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.it.md",
-          "line": 1,
-          "note": "tags differ; category 'Famiglia di Prodotti Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/ja/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.ja.md",
-          "line": 1,
-          "note": "tags differ; category 'Aspose.Cells Cloud製品ファミリー'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/ko/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.ko.md",
-          "line": 1,
-          "note": "tags differ; category 'Aspose.Cells Cloud 제품군'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/pt/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.pt.md",
-          "line": 1,
-          "note": "tags differ; category 'Família de Produtos Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/ru/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.ru.md",
-          "line": 1,
-          "note": "tags differ; category 'Семейство продуктов Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/th/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.th.md",
+          "url": "https://blog.aspose.cloud/es/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.es.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/tr/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.tr.md",
-          "line": 1,
-          "note": "tags differ; category 'Aspose.Cells Cloud Ürün Ailesi'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/uk/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.uk.md",
-          "line": 1,
-          "note": "tags differ; category 'Сімейство продуктів Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/vi/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.vi.md",
-          "line": 1,
-          "note": "tags differ; category 'Gia đình sản phẩm Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/zh/cells/aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing",
-          "file": "content/Aspose.Cloud/cells/2025-07-01-aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing/index.zh.md",
-          "line": 1,
-          "note": "tags differ; category 'Aspose.Cells Cloud产品系列'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "ebcbbb2ffa 2025-07-05 Fix lost API word for aspose-cells-cloud-40-major-upgrade-for-cloud-based-excel-processing"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/ar/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.ar.md",
-          "line": 1,
-          "note": "tags differ; category 'عائلة منتجات Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/de/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.de.md",
-          "line": 1,
-          "note": "tags differ; category 'Aspose.Cells Cloud Produktfamilie'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/es/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.es.md",
-          "line": 1,
-          "note": "tags differ; category 'Familia de Productos Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/fa/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.fa.md",
-          "line": 1,
-          "note": "tags differ; category 'خانواده محصولات Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/fr/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.fr.md",
-          "line": 1,
-          "note": "tags differ; category 'Famille de Produits Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/he/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.he.md",
-          "line": 1,
-          "note": "tags differ; category 'משפחת מוצרים של Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/it/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.it.md",
-          "line": 1,
-          "note": "tags differ; category 'Famiglia di Prodotti Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/ja/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.ja.md",
-          "line": 1,
-          "note": "tags differ; category 'Aspose.Cells Cloud製品ファミリー'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/ko/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.ko.md",
-          "line": 1,
-          "note": "tags differ; category 'Aspose.Cells Cloud 제품군'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/pt/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.pt.md",
-          "line": 1,
-          "note": "tags differ; category 'Família de Produtos Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/ru/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.ru.md",
-          "line": 1,
-          "note": "tags differ; category 'Семейство продуктов Aspose.Cells Cloud'",
-          "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/th/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.th.md",
+          "url": "https://blog.aspose.cloud/fa/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.fa.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/uk/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.uk.md",
+          "url": "https://blog.aspose.cloud/fr/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.fr.md",
           "line": 1,
-          "note": "tags differ; category 'Сімейство продуктів Aspose.Cells Cloud'",
+          "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/vi/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.vi.md",
+          "url": "https://blog.aspose.cloud/he/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.he.md",
           "line": 1,
-          "note": "tags differ; category 'Gia đình Sản phẩm Aspose.Cells Cloud'",
+          "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/zh/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.zh.md",
+          "url": "https://blog.aspose.cloud/hu/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.hu.md",
           "line": 1,
-          "note": "tags differ; category 'Aspose.Cells Cloud产品系列'",
+          "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/ar/cells/spreadsheet-text-formatting-api/excel-words-case-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-text-case-formatting-for-excel/index.ar.md",
+          "url": "https://blog.aspose.cloud/it/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.it.md",
           "line": 1,
-          "note": "tags differ; category 'عائلة منتجات Aspose.Cells Cloud'",
+          "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/de/cells/spreadsheet-text-formatting-api/excel-words-case-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-text-case-formatting-for-excel/index.de.md",
+          "url": "https://blog.aspose.cloud/ja/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.ja.md",
           "line": 1,
-          "note": "category 'Aspose.Cells Cloud Produktfamilie'",
+          "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/es/cells/spreadsheet-text-formatting-api/excel-words-case-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-text-case-formatting-for-excel/index.es.md",
+          "url": "https://blog.aspose.cloud/ka/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.ka.md",
           "line": 1,
-          "note": "tags differ; category 'Familia de Productos Aspose.Cells Cloud'",
+          "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/fr/cells/spreadsheet-text-formatting-api/excel-words-case-fix",
-          "file": "content/Aspose.Cloud/cells/2025-07-15-spreadsheet-cleaning-api-text-case-formatting-for-excel/index.fr.md",
+          "url": "https://blog.aspose.cloud/ko/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.ko.md",
           "line": 1,
-          "note": "tags differ; category 'Famille de produits Aspose.Cells Cloud'",
+          "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "2bc2588629 2025-07-18 Add two blog for Cells."
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/pt/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.pt.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ru/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.ru.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/th/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.th.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/tr/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.tr.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/uk/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.uk.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/vi/cad/convert-stl-to-bmp-in-csharp/",
+          "file": "content/Aspose.Cloud/cad/2021-10-31-convert-stl-to-bmp-in-csharp/index.vi.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
         }
       ]
     },
-    "affected_pages": 722,
+    "affected_pages": 831,
     "impact": {
-      "clicks_28d": 0,
-      "impressions_28d": 2,
+      "clicks_28d": 1,
+      "impressions_28d": 59,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 0,
-      "past_impressions": 7,
-      "lost_clicks": 0,
-      "lost_impressions": 5,
+      "past_clicks": 4,
+      "past_impressions": 71,
+      "lost_clicks": 3,
+      "lost_impressions": 12,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
-      "scored_on": "lost",
-      "score": 0,
+      "scored_on": "at stake",
+      "score": 6,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -9684,7 +9747,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "repo-audit-run32",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translation_taxonomy_differs",
@@ -9706,14 +9769,14 @@
         "https://blog.aspose.cloud/2016/04/30/aspose.total-for-.net-java-%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%81%A8%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2016%E5%B9%B4-5%E6%9C%88/",
         "https://blog.aspose.cloud/2014/08/01/announcing-aspose.imaging-for-cloud-other-news-august-2014/",
         "https://blog.aspose.cloud/total/aspose-cloud-python-sdk-unit-tests-enhanced/",
-        "https://blog.aspose.cloud/total/use-laravel-package-for-aspose-cloud-to-process-word-processing-documents-spreadsheets-presentations-and-email-messages/",
-        "https://blog.aspose.cloud/total/new-release-of-aspose-cloud-for-laravel-now-with-laravel-5-support/",
-        "https://blog.aspose.cloud/pdf/create-edit-and-convert-pdf-files-in-ios-apps-using-aspose.pdf-cloud-sdk-for-objective-c/",
-        "https://blog.aspose.cloud/total/aspose.cells-cloud-sdk-for-perl-solution-for-integrating-microsoft-excel-and-openoffice-spreadsheet-in-perl-using-powerful-aspose.cells-cloud-apis/",
+        "https://blog.aspose.cloud/total/saaspose-rest-api-features-implemented-in-sdks-during-the-month-of-march-2013/",
+        "https://blog.aspose.cloud/total/saaspose-rest-api-documentation-changes-introduced-during-the-month-of-march-2013/",
+        "https://blog.aspose.cloud/barcode/perl-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
         "https://blog.aspose.cloud/omr/support-of-pdf-barcodes-and-qr-codes-in-template-generation-with-aspose.omr-cloud-18.6/",
-        "https://blog.aspose.cloud/words/provided-new-saveoptions-and-support-for-preserving-bookmarks-in-pdf-to-word-conversion-in-aspose.words-cloud-18.6/"
+        "https://blog.aspose.cloud/pdf/create-edit-and-convert-pdf-files-in-ios-apps-using-aspose.pdf-cloud-sdk-for-objective-c/",
+        "https://blog.aspose.cloud/slides/create-modify-and-convert-presentations-with-aspose-for-cloud-ios-sdk/"
       ],
-      "observed": "10 of 40 sampled pages (by template: generic:/{section}/*/*/* 3/4, post 7/22); 6 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/2015/09/01/aspose.pdf-for-.net-10.7-aspose.email-for-java-5.6-and-more-news-from-aspose-this-september/: 'Create or edit Text, Images, Bookmarks, Annotations, Links a' also on https://blog.aspose.cloud/total/spotlight-on-aspose.total-and-news-from-aspose-august-2015/; https://blog.aspose.cloud/2016/04/30/aspose.total-for-.net-java-%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%81%A8%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2016%E5%B9%B4-5%E6%9C%88/: 'You can find and replace text in word documents with Regex. ' also on https://blog.aspose.cloud/total/aspose.cells-cloud-sdk-for-perl-solution-for-integrating-microsoft-excel-and-openoffice-spreadsheet-in-perl-using-powerful-aspose.cells-cloud-apis/, https://blog.aspose.cloud/barcode/perl-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/; https://blog.aspose.cloud/2014/08/01/announcing-aspose.imaging-for-cloud-other-news-august-2014/: 'Aspose.Words Cloud Mail Merge allows you to generate documen' also on https://blog.aspose.cloud/total/use-laravel-package-for-aspose-cloud-to-process-word-processing-documents-spreadsheets-presentations-and-email-messages/; https://blog.aspose.cloud/total/aspose-cloud-python-sdk-unit-tests-enhanced/: 'Import wordpress posts or export wordpress posts to PDF or W' also on https://blog.aspose.cloud/slides/create-modify-and-convert-presentations-with-aspose-for-cloud-ios-sdk/, https://blog.aspose.cloud/total/added-eventdispatcher-for-events-handling-to-aspose-for-cloud-php-sdk/; https://blog.aspose.cloud/total/use-laravel-package-for-aspose-cloud-to-process-word-processing-documents-spreadsheets-presentations-and-email-messages/: 'Aspose.Words Cloud Mail Merge allows you to generate documen' also on https://blog.aspose.cloud/2014/08/01/announcing-aspose.imaging-for-cloud-other-news-august-2014/",
+      "observed": "6 of 33 sampled pages (by template: generic:/{section}/*/*/* 3/4, post 3/22); 12 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/2015/09/01/aspose.pdf-for-.net-10.7-aspose.email-for-java-5.6-and-more-news-from-aspose-this-september/: 'Create or edit Text, Images, Bookmarks, Annotations, Links a' also on https://blog.aspose.cloud/total/spotlight-on-aspose.total-and-news-from-aspose-august-2015/; https://blog.aspose.cloud/2016/04/30/aspose.total-for-.net-java-%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%81%A8%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2016%E5%B9%B4-5%E6%9C%88/: 'You can find and replace text in word documents with Regex. ' also on https://blog.aspose.cloud/barcode/perl-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/, https://blog.aspose.cloud/total/a-complete-solution-for-barcode-generation-and-recognition-in-android-using-powerful-aspose.barcode-cloud-apis/; https://blog.aspose.cloud/2014/08/01/announcing-aspose.imaging-for-cloud-other-news-august-2014/: 'Aspose.Words Cloud Mail Merge allows you to generate documen' also on https://blog.aspose.cloud/total/use-laravel-package-for-aspose-cloud-to-process-word-processing-documents-spreadsheets-presentations-and-email-messages/; https://blog.aspose.cloud/total/aspose-cloud-python-sdk-unit-tests-enhanced/: 'Import wordpress posts or export wordpress posts to PDF or W' also on https://blog.aspose.cloud/slides/create-modify-and-convert-presentations-with-aspose-for-cloud-ios-sdk/, https://blog.aspose.cloud/total/added-eventdispatcher-for-events-handling-to-aspose-for-cloud-php-sdk/; https://blog.aspose.cloud/total/saaspose-rest-api-features-implemented-in-sdks-during-the-month-of-march-2013/: 'You can find and replace text in PDF documents. Create, edit' also on https://blog.aspose.cloud/total/saaspose-rest-api-documentation-changes-introduced-during-the-month-of-march-2013/",
       "expected": "a unique meta description per page and language",
       "locations": [
         {
@@ -9724,7 +9787,7 @@
         {
           "role": "page",
           "url": "https://blog.aspose.cloud/2016/04/30/aspose.total-for-.net-java-%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%81%A8%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2016%E5%B9%B4-5%E6%9C%88/",
-          "note": "'You can find and replace text in word documents with Regex. ' also on https://blog.aspose.cloud/total/aspose.cells-cloud-sdk-for-perl-solution-for-integrating-microsoft-excel-and-openoffice-spreadshe"
+          "note": "'You can find and replace text in word documents with Regex. ' also on https://blog.aspose.cloud/barcode/perl-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-c"
         },
         {
           "role": "page",
@@ -9738,8 +9801,8 @@
         },
         {
           "role": "page",
-          "url": "https://blog.aspose.cloud/total/use-laravel-package-for-aspose-cloud-to-process-word-processing-documents-spreadsheets-presentations-and-email-messages/",
-          "note": "'Aspose.Words Cloud Mail Merge allows you to generate documen' also on https://blog.aspose.cloud/2014/08/01/announcing-aspose.imaging-for-cloud-other-news-august-2014/"
+          "url": "https://blog.aspose.cloud/total/saaspose-rest-api-features-implemented-in-sdks-during-the-month-of-march-2013/",
+          "note": "'You can find and replace text in PDF documents. Create, edit' also on https://blog.aspose.cloud/total/saaspose-rest-api-documentation-changes-introduced-during-the-month-of-march-2013/"
         },
         {
           "role": "listed in",
@@ -9756,30 +9819,30 @@
           4
         ],
         "post": [
-          7,
+          3,
           22
         ]
       }
     },
-    "affected_pages": 4340,
+    "affected_pages": 1862,
     "impact": {
-      "clicks_28d": 183,
-      "impressions_28d": 17789,
+      "clicks_28d": 72,
+      "impressions_28d": 7623,
       "source": "gsc-template",
       "share": null,
-      "past_clicks": 359,
-      "past_impressions": 21887,
-      "lost_clicks": 176,
-      "lost_impressions": 4098,
+      "past_clicks": 145,
+      "past_impressions": 9279,
+      "lost_clicks": 73,
+      "lost_impressions": 1656,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
-      "score": 14,
+      "score": 12,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "M",
@@ -9790,7 +9853,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run3",
-    "last_seen_run": "crawl-audit-run27",
+    "last_seen_run": "crawl-audit-run33",
     "resolved_run": null,
     "resolved_at": null,
     "check": "description_duplicate",
@@ -9809,17 +9872,17 @@
     "evidence": {
       "urls": [
         "https://blog.aspose.cloud/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
-        "https://blog.aspose.cloud/",
-        "https://blog.aspose.cloud/archives/",
         "https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
-        "https://blog.aspose.cloud/ka/",
-        "https://blog.aspose.cloud/search/",
         "https://blog.aspose.cloud/cells/convert-csv-to-html-with-dotnet-cloud-sdk/",
         "https://blog.aspose.cloud/he/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
-        "https://blog.aspose.cloud/tr/",
-        "https://blog.aspose.cloud/es/archives/"
+        "https://blog.aspose.cloud/ko/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
+        "https://blog.aspose.cloud/cells/combine-excel-files-using-csharp/",
+        "https://blog.aspose.cloud/slides/watermark-powerpoint-with-dotnet-rest-api/",
+        "https://blog.aspose.cloud/tr/barcode/generate-barcode-in-jpg-dotnet-rest-api/",
+        "https://blog.aspose.cloud/archives/",
+        "https://blog.aspose.cloud/cells/convert-json-to-html-with-dotnet-cloud-sdk/"
       ],
-      "observed": "15 of 40 sampled pages (by template: generic:/{section}/*/* 4/4, home 3/3, listing 4/4, post 4/22); 8 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/cells/spreadsheet-text-formatting-api/excel-words-case-fix/: width 265: 'Managing inconsistent text case in spreadsheets (Excel, Google Sheets, CSV) can be frustra'; https://blog.aspose.cloud/: width 238: 'C# .NET Core, Java, Python, PHP, Node.js, Python, JavaScript, C++, Android, Swift, Go, Rub'; https://blog.aspose.cloud/archives/: width 8: 'archives'; https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: width 264: 'Aspose.Cells Cloud's PostTrimContent API automates spreadsheet cleaning: removes extra spa'; https://blog.aspose.cloud/ka/: width 238: 'C# .NET Core, Java, Python, PHP, Node.js, Python, JavaScript, C++, Android, Swift, Go, Rub'",
+      "observed": "8 of 33 sampled pages (by template: generic:/{section}/*/* 4/4, post 4/22); 11 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/cells/spreadsheet-text-formatting-api/excel-words-case-fix/: width 265: 'Managing inconsistent text case in spreadsheets (Excel, Google Sheets, CSV) can be frustra'; https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: width 264: 'Aspose.Cells Cloud's PostTrimContent API automates spreadsheet cleaning: removes extra spa'; https://blog.aspose.cloud/cells/convert-csv-to-html-with-dotnet-cloud-sdk/: width 175: 'Discover the simplicity of transforming CSV data into dynamic HTML content with our compre'; https://blog.aspose.cloud/he/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: width 241: 'API PostTrimContent של Aspose.Cells Cloud אוטומטית מנקה גיליונות אלקטרוניים: מסיר רווחים מ'; https://blog.aspose.cloud/ko/cells/spreadsheet-text-formatting-api/excel-words-case-fix/: width 271: '스프레드시트(엑셀, 구글 시트, CSV)에서 일관성 없는 텍스트 케이스를 관리하는 것은 특히 대규모 데이터 세트에서 실망스러울 수 있습니다. Aspose.Cell'",
       "expected": "50-170 characters (CJK count double)",
       "locations": [
         {
@@ -9829,23 +9892,23 @@
         },
         {
           "role": "page",
-          "url": "https://blog.aspose.cloud/",
-          "note": "width 238: 'C# .NET Core, Java, Python, PHP, Node.js, Python, JavaScript, C++, Android, Swift, Go, Rub'"
-        },
-        {
-          "role": "page",
-          "url": "https://blog.aspose.cloud/archives/",
-          "note": "width 8: 'archives'"
-        },
-        {
-          "role": "page",
           "url": "https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
           "note": "width 264: 'Aspose.Cells Cloud's PostTrimContent API automates spreadsheet cleaning: removes extra spa'"
         },
         {
           "role": "page",
-          "url": "https://blog.aspose.cloud/ka/",
-          "note": "width 238: 'C# .NET Core, Java, Python, PHP, Node.js, Python, JavaScript, C++, Android, Swift, Go, Rub'"
+          "url": "https://blog.aspose.cloud/cells/convert-csv-to-html-with-dotnet-cloud-sdk/",
+          "note": "width 175: 'Discover the simplicity of transforming CSV data into dynamic HTML content with our compre'"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.aspose.cloud/he/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
+          "note": "width 241: 'API PostTrimContent של Aspose.Cells Cloud אוטומטית מנקה גיליונות אלקטרוניים: מסיר רווחים מ'"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.aspose.cloud/ko/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
+          "note": "width 271: '스프레드시트(엑셀, 구글 시트, CSV)에서 일관성 없는 텍스트 케이스를 관리하는 것은 특히 대규모 데이터 세트에서 실망스러울 수 있습니다. Aspose.Cell'"
         },
         {
           "role": "listed in",
@@ -9857,19 +9920,15 @@
         },
         {
           "role": "listed in",
-          "url": "https://blog.aspose.cloud/ka/sitemap.xml"
+          "url": "https://blog.aspose.cloud/he/sitemap.xml"
+        },
+        {
+          "role": "listed in",
+          "url": "https://blog.aspose.cloud/ko/sitemap.xml"
         }
       ],
       "sample": {
         "generic:/{section}/*/*": [
-          4,
-          4
-        ],
-        "home": [
-          3,
-          3
-        ],
-        "listing": [
           4,
           4
         ],
@@ -9879,25 +9938,25 @@
         ]
       }
     },
-    "affected_pages": 2590,
+    "affected_pages": 2522,
     "impact": {
-      "clicks_28d": 106,
-      "impressions_28d": 10328,
+      "clicks_28d": 96,
+      "impressions_28d": 10219,
       "source": "gsc-template",
       "share": null,
-      "past_clicks": 206,
-      "past_impressions": 17067,
-      "lost_clicks": 100,
-      "lost_impressions": 6739,
+      "past_clicks": 193,
+      "past_impressions": 12383,
+      "lost_clicks": 97,
+      "lost_impressions": 2164,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 9,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -9908,7 +9967,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run3",
-    "last_seen_run": "crawl-audit-run27",
+    "last_seen_run": "crawl-audit-run33",
     "resolved_run": null,
     "resolved_at": null,
     "check": "description_length",
@@ -9928,13 +9987,14 @@
       "urls": [
         "https://blog.aspose.cloud/",
         "https://blog.aspose.cloud/ka/",
-        "https://blog.aspose.cloud/tr/",
+        "https://blog.aspose.cloud/vi/",
         "https://blog.aspose.cloud/fr/page/2/",
         "https://blog.aspose.cloud/page/2/",
         "https://blog.aspose.cloud/pt/",
+        "https://blog.aspose.cloud/tr/",
         "https://blog.aspose.cloud/zh/"
       ],
-      "observed": "3 of 40 sampled pages (by template: home 3/3); 4 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/: no non-empty <h1>; https://blog.aspose.cloud/ka/: no non-empty <h1>; https://blog.aspose.cloud/tr/: no non-empty <h1>; https://blog.aspose.cloud/fr/page/2/: no non-empty <h1>; https://blog.aspose.cloud/page/2/: no non-empty <h1>",
+      "observed": "3 of 33 sampled pages (by template: home 3/3); 5 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/: no non-empty <h1>; https://blog.aspose.cloud/ka/: no non-empty <h1>; https://blog.aspose.cloud/vi/: no non-empty <h1>; https://blog.aspose.cloud/fr/page/2/: no non-empty <h1>; https://blog.aspose.cloud/page/2/: no non-empty <h1>",
       "expected": "one H1 that states the page topic",
       "locations": [
         {
@@ -9949,7 +10009,7 @@
         },
         {
           "role": "page",
-          "url": "https://blog.aspose.cloud/tr/",
+          "url": "https://blog.aspose.cloud/vi/",
           "note": "no non-empty <h1>"
         },
         {
@@ -9976,7 +10036,7 @@
         },
         {
           "role": "listed in",
-          "url": "https://blog.aspose.cloud/tr/sitemap.xml"
+          "url": "https://blog.aspose.cloud/vi/sitemap.xml"
         }
       ],
       "sample": {
@@ -9986,25 +10046,25 @@
         ]
       }
     },
-    "affected_pages": 24,
+    "affected_pages": 22,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 16,
+      "impressions_28d": 18,
       "source": "gsc-template",
       "share": null,
       "past_clicks": 1,
-      "past_impressions": 194,
+      "past_impressions": 196,
       "lost_clicks": 1,
       "lost_impressions": 178,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "lost",
       "score": 2,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -10015,7 +10075,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run3",
-    "last_seen_run": "crawl-audit-run27",
+    "last_seen_run": "crawl-audit-run33",
     "resolved_run": null,
     "resolved_at": null,
     "check": "h1_missing",
@@ -10038,13 +10098,13 @@
         "https://blog.aspose.cloud/2017/02/07/%E8%81%9A%E7%84%A6aspose.total%E5%92%8C%E6%96%B0%E9%97%BB%E6%9D%A5%E8%87%AAaspose%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F%E7%9A%84apis%EF%BC%8C2017%E5%B9%B42%E6%9C%88/",
         "https://blog.aspose.cloud/2014/08/01/announcing-aspose.imaging-for-cloud-other-news-august-2014/",
         "https://blog.aspose.cloud/total/aspose-cloud-python-sdk-unit-tests-enhanced/",
-        "https://blog.aspose.cloud/total/use-laravel-package-for-aspose-cloud-to-process-word-processing-documents-spreadsheets-presentations-and-email-messages/",
-        "https://blog.aspose.cloud/total/new-release-of-aspose-cloud-for-laravel-now-with-laravel-5-support/",
-        "https://blog.aspose.cloud/pdf/create-edit-and-convert-pdf-files-in-ios-apps-using-aspose.pdf-cloud-sdk-for-objective-c/",
-        "https://blog.aspose.cloud/total/aspose.cells-cloud-sdk-for-perl-solution-for-integrating-microsoft-excel-and-openoffice-spreadsheet-in-perl-using-powerful-aspose.cells-cloud-apis/",
-        "https://blog.aspose.cloud/omr/support-of-pdf-barcodes-and-qr-codes-in-template-generation-with-aspose.omr-cloud-18.6/"
+        "https://blog.aspose.cloud/total/new-release-of-aspose-cloud-sdk-for-ruby-introduces-new-features-to-work-with-presentation-microsoft-project-and-email-documents/",
+        "https://blog.aspose.cloud/total/create-convert-split-and-merge-presentations-using-aspose-cloud-sdk-for-nodjs/",
+        "https://blog.aspose.cloud/total/saaspose-rest-api-features-implemented-in-sdks-during-the-month-of-march-2013/",
+        "https://blog.aspose.cloud/total/saaspose-rest-api-documentation-changes-introduced-during-the-month-of-march-2013/",
+        "https://blog.aspose.cloud/barcode/perl-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/"
       ],
-      "observed": "11 of 40 sampled pages (by template: generic:/{section}/*/*/* 4/4, post 7/22); 5 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/2015/09/01/aspose.pdf-for-.net-10.7-aspose.email-for-java-5.6-and-more-news-from-aspose-this-september/: 'Text, Images, Bookmarks, Annotations, Links and Watermarks i' also on https://blog.aspose.cloud/total/spotlight-on-aspose.total-and-news-from-aspose-august-2015/; https://blog.aspose.cloud/2016/04/30/aspose.total-for-.net-java-%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%81%A8%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2016%E5%B9%B4-5%E6%9C%88/: 'Insert Image, Find and Replace Text in Word document using R' also on https://blog.aspose.cloud/2017/02/07/%E8%81%9A%E7%84%A6aspose.total%E5%92%8C%E6%96%B0%E9%97%BB%E6%9D%A5%E8%87%AAaspose%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F%E7%9A%84apis%EF%BC%8C2017%E5%B9%B42%E6%9C%88/, https://blog.aspose.cloud/total/aspose.cells-cloud-sdk-for-perl-solution-for-integrating-microsoft-excel-and-openoffice-spreadsheet-in-perl-using-powerful-aspose.cells-cloud-apis/; https://blog.aspose.cloud/2017/02/07/%E8%81%9A%E7%84%A6aspose.total%E5%92%8C%E6%96%B0%E9%97%BB%E6%9D%A5%E8%87%AAaspose%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F%E7%9A%84apis%EF%BC%8C2017%E5%B9%B42%E6%9C%88/: 'Insert Image, Find and Replace Text in Word document using R' also on https://blog.aspose.cloud/2016/04/30/aspose.total-for-.net-java-%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%81%A8%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2016%E5%B9%B4-5%E6%9C%88/, https://blog.aspose.cloud/total/aspose.cells-cloud-sdk-for-perl-solution-for-integrating-microsoft-excel-and-openoffice-spreadsheet-in-perl-using-powerful-aspose.cells-cloud-apis/; https://blog.aspose.cloud/2014/08/01/announcing-aspose.imaging-for-cloud-other-news-august-2014/: 'Execute Mail Merge and Fill Merge Fields in Microsoft Word D' also on https://blog.aspose.cloud/total/use-laravel-package-for-aspose-cloud-to-process-word-processing-documents-spreadsheets-presentations-and-email-messages/; https://blog.aspose.cloud/total/aspose-cloud-python-sdk-unit-tests-enhanced/: 'Import and Export WordPress Posts from/to PDF and Word Docum' also on https://blog.aspose.cloud/slides/create-modify-and-convert-presentations-with-aspose-for-cloud-ios-sdk/, https://blog.aspose.cloud/total/added-eventdispatcher-for-events-handling-to-aspose-for-cloud-php-sdk/",
+      "observed": "9 of 33 sampled pages (by template: generic:/{section}/*/*/* 4/4, post 5/22); 11 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/2015/09/01/aspose.pdf-for-.net-10.7-aspose.email-for-java-5.6-and-more-news-from-aspose-this-september/: 'Text, Images, Bookmarks, Annotations, Links and Watermarks i' also on https://blog.aspose.cloud/total/spotlight-on-aspose.total-and-news-from-aspose-august-2015/; https://blog.aspose.cloud/2016/04/30/aspose.total-for-.net-java-%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%81%A8%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2016%E5%B9%B4-5%E6%9C%88/: 'Insert Image, Find and Replace Text in Word document using R' also on https://blog.aspose.cloud/2017/02/07/%E8%81%9A%E7%84%A6aspose.total%E5%92%8C%E6%96%B0%E9%97%BB%E6%9D%A5%E8%87%AAaspose%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F%E7%9A%84apis%EF%BC%8C2017%E5%B9%B42%E6%9C%88/, https://blog.aspose.cloud/barcode/perl-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/; https://blog.aspose.cloud/2017/02/07/%E8%81%9A%E7%84%A6aspose.total%E5%92%8C%E6%96%B0%E9%97%BB%E6%9D%A5%E8%87%AAaspose%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F%E7%9A%84apis%EF%BC%8C2017%E5%B9%B42%E6%9C%88/: 'Insert Image, Find and Replace Text in Word document using R' also on https://blog.aspose.cloud/2016/04/30/aspose.total-for-.net-java-%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%81%A8%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2016%E5%B9%B4-5%E6%9C%88/, https://blog.aspose.cloud/barcode/perl-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/; https://blog.aspose.cloud/2014/08/01/announcing-aspose.imaging-for-cloud-other-news-august-2014/: 'Execute Mail Merge and Fill Merge Fields in Microsoft Word D' also on https://blog.aspose.cloud/total/use-laravel-package-for-aspose-cloud-to-process-word-processing-documents-spreadsheets-presentations-and-email-messages/; https://blog.aspose.cloud/total/aspose-cloud-python-sdk-unit-tests-enhanced/: 'Import and Export WordPress Posts from/to PDF and Word Docum' also on https://blog.aspose.cloud/slides/create-modify-and-convert-presentations-with-aspose-for-cloud-ios-sdk/, https://blog.aspose.cloud/total/added-eventdispatcher-for-events-handling-to-aspose-for-cloud-php-sdk/",
       "expected": "a unique title per page and language",
       "locations": [
         {
@@ -10087,30 +10147,30 @@
           4
         ],
         "post": [
-          7,
+          5,
           22
         ]
       }
     },
-    "affected_pages": 4341,
+    "affected_pages": 3102,
     "impact": {
-      "clicks_28d": 183,
-      "impressions_28d": 17792,
+      "clicks_28d": 120,
+      "impressions_28d": 12702,
       "source": "gsc-template",
       "share": null,
-      "past_clicks": 359,
-      "past_impressions": 21897,
-      "lost_clicks": 176,
-      "lost_impressions": 4105,
+      "past_clicks": 241,
+      "past_impressions": 15457,
+      "lost_clicks": 121,
+      "lost_impressions": 2755,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
-      "score": 14,
+      "score": 13,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "M",
@@ -10121,7 +10181,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run3",
-    "last_seen_run": "crawl-audit-run27",
+    "last_seen_run": "crawl-audit-run33",
     "resolved_run": null,
     "resolved_at": null,
     "check": "title_duplicate",
@@ -10140,17 +10200,17 @@
     "evidence": {
       "urls": [
         "https://blog.aspose.cloud/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
-        "https://blog.aspose.cloud/archives/",
         "https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
-        "https://blog.aspose.cloud/search/",
         "https://blog.aspose.cloud/he/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
-        "https://blog.aspose.cloud/es/archives/",
-        "https://blog.aspose.cloud/fr/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
-        "https://blog.aspose.cloud/fa/archives/",
+        "https://blog.aspose.cloud/ko/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
         "https://blog.aspose.cloud/slides/create-and-modify-charts-in-powerpoint-presentation-using-cloud-api/",
-        "https://blog.aspose.cloud/tr/barcode/generate-barcode-in-jpg-dotnet-rest-api/"
+        "https://blog.aspose.cloud/slides/watermark-powerpoint-with-dotnet-rest-api/",
+        "https://blog.aspose.cloud/tr/barcode/generate-barcode-in-jpg-dotnet-rest-api/",
+        "https://blog.aspose.cloud/archives/",
+        "https://blog.aspose.cloud/es/archives/",
+        "https://blog.aspose.cloud/fa/archives/"
       ],
-      "observed": "10 of 40 sampled pages (by template: generic:/{section}/*/* 4/4, listing 4/4, post 2/22); 4 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/cells/spreadsheet-text-formatting-api/excel-words-case-fix/: width 84: 'Spreadsheet Text Formatting API: Text Case Formatting for Excel | Aspose.Cells Cloud'; https://blog.aspose.cloud/archives/: width 7: 'Archive'; https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: width 77: 'Spreadsheet Cleaning API: Fix Excel Spaces & Line Breaks | Aspose.Cells Cloud'; https://blog.aspose.cloud/search/: width 6: 'Search'; https://blog.aspose.cloud/he/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: width 84: 'API לניקוי גיליונות אלקטרוניים: תיקון רווחים ושורות חדשות באקסל | Aspose.Cells Cloud'",
+      "observed": "7 of 33 sampled pages (by template: generic:/{section}/*/* 4/4, post 3/22); 9 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/cells/spreadsheet-text-formatting-api/excel-words-case-fix/: width 84: 'Spreadsheet Text Formatting API: Text Case Formatting for Excel | Aspose.Cells Cloud'; https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: width 77: 'Spreadsheet Cleaning API: Fix Excel Spaces & Line Breaks | Aspose.Cells Cloud'; https://blog.aspose.cloud/he/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: width 84: 'API לניקוי גיליונות אלקטרוניים: תיקון רווחים ושורות חדשות באקסל | Aspose.Cells Cloud'; https://blog.aspose.cloud/ko/cells/spreadsheet-text-formatting-api/excel-words-case-fix/: width 78: '스프레드시트 텍스트 포맷팅 API: 엑셀 텍스트 케이스 포맷팅 | Aspose.Cells Cloud'; https://blog.aspose.cloud/slides/create-and-modify-charts-in-powerpoint-presentation-using-cloud-api/: width 74: 'Manipulate Excel cells formatting using Cloud API | Create Excel workbooks'",
       "expected": "10-70 characters (CJK count double)",
       "locations": [
         {
@@ -10160,23 +10220,23 @@
         },
         {
           "role": "page",
-          "url": "https://blog.aspose.cloud/archives/",
-          "note": "width 7: 'Archive'"
-        },
-        {
-          "role": "page",
           "url": "https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
           "note": "width 77: 'Spreadsheet Cleaning API: Fix Excel Spaces & Line Breaks | Aspose.Cells Cloud'"
         },
         {
           "role": "page",
-          "url": "https://blog.aspose.cloud/search/",
-          "note": "width 6: 'Search'"
+          "url": "https://blog.aspose.cloud/he/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
+          "note": "width 84: 'API לניקוי גיליונות אלקטרוניים: תיקון רווחים ושורות חדשות באקסל | Aspose.Cells Cloud'"
         },
         {
           "role": "page",
-          "url": "https://blog.aspose.cloud/he/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
-          "note": "width 84: 'API לניקוי גיליונות אלקטרוניים: תיקון רווחים ושורות חדשות באקסל | Aspose.Cells Cloud'"
+          "url": "https://blog.aspose.cloud/ko/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
+          "note": "width 78: '스프레드시트 텍스트 포맷팅 API: 엑셀 텍스트 케이스 포맷팅 | Aspose.Cells Cloud'"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.aspose.cloud/slides/create-and-modify-charts-in-powerpoint-presentation-using-cloud-api/",
+          "note": "width 74: 'Manipulate Excel cells formatting using Cloud API | Create Excel workbooks'"
         },
         {
           "role": "listed in",
@@ -10189,6 +10249,10 @@
         {
           "role": "listed in",
           "url": "https://blog.aspose.cloud/he/sitemap.xml"
+        },
+        {
+          "role": "listed in",
+          "url": "https://blog.aspose.cloud/ko/sitemap.xml"
         }
       ],
       "sample": {
@@ -10196,35 +10260,31 @@
           4,
           4
         ],
-        "listing": [
-          4,
-          4
-        ],
         "post": [
-          2,
+          3,
           22
         ]
       }
     },
-    "affected_pages": 1327,
+    "affected_pages": 1903,
     "impact": {
-      "clicks_28d": 53,
-      "impressions_28d": 5231,
+      "clicks_28d": 72,
+      "impressions_28d": 7680,
       "source": "gsc-template",
       "share": null,
-      "past_clicks": 103,
-      "past_impressions": 10628,
-      "lost_clicks": 50,
-      "lost_impressions": 5397,
+      "past_clicks": 145,
+      "past_impressions": 9298,
+      "lost_clicks": 73,
+      "lost_impressions": 1618,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
-      "score": 8,
+      "score": 9,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -10235,7 +10295,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run3",
-    "last_seen_run": "crawl-audit-run27",
+    "last_seen_run": "crawl-audit-run33",
     "resolved_run": null,
     "resolved_at": null,
     "check": "title_length",
@@ -10264,7 +10324,7 @@
         "https://blog.aspose.cloud/tasks/make-changes-in-project-extended-attribute-with-aspose.tasks-cloud-18.9/",
         "https://blog.aspose.cloud/barcode/perl-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/"
       ],
-      "observed": "23 of 72 checked pages: /total/aspose.email-for-cloud-is-released-and-other-news-from-aspose/ title: 'Execute Mail Merge of Any Type to Create Documents' → 'Aspose.Email Cloud Release and Other News'; /total/aspose.email-for-cloud-is-released-and-other-news-from-aspose/ meta description: 'Execute mail merge and generate documents from a template and XML. Mail merge can be executed in any language as per your preference.' → 'Announcing Aspose.Email Cloud release and related updates.'; /2016/04/30/aspose.total-for-.net-java-%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%81%A8%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2016%E5%B9%B4-5%E6%9C%88/ title: 'Insert Image, Find and Replace Text in Word document using Regex' → 'Aspose.Total for .NET/Java Introduction and News (April 2016)'; /2016/04/30/aspose.total-for-.net-java-%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%81%A8%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2016%E5%B9%B4-5%E6%9C%88/ meta description: 'You can find and replace text in word documents with Regex. Search text in DOCX or DOC file and replace that text in word documents.' → 'Overview of Aspose.Total for .NET/Java features and recent news.'; /2017/02/07/%E8%81%9A%E7%84%A6aspose.total%E5%92%8C%E6%96%B0%E9%97%BB%E6%9D%A5%E8%87%AAaspose%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F%E7%9A%84apis%EF%BC%8C2017%E5%B9%B42%E6%9C%88/ title: 'Insert Image, Find and Replace Text in Word document using Regex' → 'Aspose.Imaging Cloud Announcement and August 2014 News'; and 28 more",
+      "observed": "28 of 85 checked pages: /total/aspose.email-for-cloud-is-released-and-other-news-from-aspose/ title: 'Execute Mail Merge of Any Type to Create Documents' → 'Aspose.Email Cloud Release and Other News'; /total/aspose.email-for-cloud-is-released-and-other-news-from-aspose/ meta description: 'Execute mail merge and generate documents from a template and XML. Mail merge can be executed in any language as per your preference.' → 'Announcing Aspose.Email Cloud release and related updates.'; /2016/04/30/aspose.total-for-.net-java-%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%81%A8%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2016%E5%B9%B4-5%E6%9C%88/ title: 'Insert Image, Find and Replace Text in Word document using Regex' → 'Aspose.Total for .NET/Java Introduction and News (April 2016)'; /2016/04/30/aspose.total-for-.net-java-%E3%81%AE%E7%B4%B9%E4%BB%8B%E3%81%A8%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-2016%E5%B9%B4-5%E6%9C%88/ meta description: 'You can find and replace text in word documents with Regex. Search text in DOCX or DOC file and replace that text in word documents.' → 'Overview of Aspose.Total for .NET/Java features and recent news.'; /2017/02/07/%E8%81%9A%E7%84%A6aspose.total%E5%92%8C%E6%96%B0%E9%97%BB%E6%9D%A5%E8%87%AAaspose%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F%E7%9A%84apis%EF%BC%8C2017%E5%B9%B42%E6%9C%88/ title: 'Insert Image, Find and Replace Text in Word document using Regex' → 'Aspose.Imaging Cloud Announcement and August 2014 News'; and 36 more",
       "expected": "Title and meta description describe the page's own product, like its H1",
       "locations": [
         {
@@ -10419,25 +10479,25 @@
         }
       ]
     },
-    "affected_pages": 23,
+    "affected_pages": 28,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 46,
+      "impressions_28d": 48,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 2,
-      "past_impressions": 66,
+      "past_impressions": 61,
       "lost_clicks": 2,
-      "lost_impressions": 20,
+      "lost_impressions": 13,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "lost",
-      "score": 5,
+      "score": 4,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -10448,7 +10508,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "text-audit-run7",
-    "last_seen_run": "text-audit-run30",
+    "last_seen_run": "text-audit-run36",
     "resolved_run": null,
     "resolved_at": null,
     "check": "text_topic_mismatch",
@@ -10477,7 +10537,7 @@
         "https://blog.aspose.cloud/el/3d/glb-to-fbx-conversion-using-cloud-apis/",
         "https://blog.aspose.cloud/es/3d/glb-to-fbx-conversion-using-cloud-apis/"
       ],
-      "observed": "5,599 entries or files; too long (width 173): 'Effortlessly convert PowerPoint presentations to HTML using Java Cloud SDK. Tran': 4, too long (width 181): 'A comprehensive guide to split PowerPoint Presentations into multiple files usin': 4, too long (width 175): 'Apprenez la conversion DOCX vers HTML haute fidélité en PHP avec Aspose.HTML Clo': 2, too long (width 174): 'Ismerje meg a magas hűségű DOCX‑ről HTML‑re konvertálást PHP‑ben az Aspose.HTML ': 2",
+      "observed": "5,559 entries or files; too long (width 173): 'Effortlessly convert PowerPoint presentations to HTML using Java Cloud SDK. Tran': 4, too long (width 181): 'A comprehensive guide to split PowerPoint Presentations into multiple files usin': 4, too long (width 175): 'Apprenez la conversion DOCX vers HTML haute fidélité en PHP avec Aspose.HTML Clo': 2, too long (width 174): 'Ismerje meg a magas hűségű DOCX‑ről HTML‑re konvertálást PHP‑ben az Aspose.HTML ': 2",
       "expected": "Every post's description (description, else summary) is 50-170 characters wide",
       "locations": [
         {
@@ -10842,7 +10902,7 @@
         }
       ]
     },
-    "affected_pages": 5599,
+    "affected_pages": 5559,
     "impact": {
       "clicks_28d": 0,
       "impressions_28d": 0,
@@ -10853,14 +10913,14 @@
       "lost_clicks": 0,
       "lost_impressions": 4,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "lost",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -10871,7 +10931,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_description_length",
@@ -10900,7 +10960,7 @@
         "https://blog.aspose.cloud/vi/3d/how-to-install-glb-to-fbx-python-library-in-your-project/",
         "https://blog.aspose.cloud/ar/3d/convert-glb-to-pdf-using-python.-convert-fbx-to-pdf-using-python/"
       ],
-      "observed": "2,779 entries or files; too long (width 74): 'Manipulate Excel cells formatting using Cloud API | Create Excel workbooks': 10, too long (width 75): 'إرسال البريد الإلكتروني باستخدام Aspose.Email Cloud في تطبيق Heroku Node.js': 10, too long (width 79): \"Envoi d'e-mails à l'aide d'Aspose.Email Cloud dans l'application Heroku Node.js\": 10, too long (width 71): 'Μετατροπή PDF σε PowerPoint χρησιμοποιώντας C# .NET | PDF σε PPT Online': 8",
+      "observed": "2,754 entries or files; too long (width 74): 'Manipulate Excel cells formatting using Cloud API | Create Excel workbooks': 10, too long (width 75): 'إرسال البريد الإلكتروني باستخدام Aspose.Email Cloud في تطبيق Heroku Node.js': 10, too long (width 79): \"Envoi d'e-mails à l'aide d'Aspose.Email Cloud dans l'application Heroku Node.js\": 10, too long (width 71): 'Μετατροπή PDF σε PowerPoint χρησιμοποιώντας C# .NET | PDF σε PPT Online': 8",
       "expected": "Every post's search title (seoTitle, else title) is 10-70 characters wide (CJK count double)",
       "locations": [
         {
@@ -11265,7 +11325,7 @@
         }
       ]
     },
-    "affected_pages": 2779,
+    "affected_pages": 2754,
     "impact": {
       "clicks_28d": 0,
       "impressions_28d": 11,
@@ -11276,14 +11336,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -11294,7 +11354,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_title_length",
@@ -11412,14 +11472,14 @@
     "effort": "S",
     "fix_tier": 1,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
     "last_seen_run": "repo-audit-run32",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "repo-audit-run38",
+    "resolved_at": "2026-12-03T10:24:24+00:00",
     "check": "post_body_cut_off",
     "notes": []
   },
@@ -11446,7 +11506,7 @@
         "https://blog.aspose.cloud/fa/barcode/step-by-step-guide-for-csv-to-html-conversion-in-python/",
         "https://blog.aspose.cloud/fa/barcode/step-by-step-guide-for-csv-to-html-conversion-in-python/"
       ],
-      "observed": "1,103 entries or files; # -------------------------------------------------------------------------: 240, # -------------------------------------------------: 120, # 3. Request CSV to JSON conversion (hypothetical endpoint): 17, # MS Project to PDF using cURL{#project-to-pdf-curl}: 17",
+      "observed": "1,101 entries or files; # -------------------------------------------------------------------------: 240, # -------------------------------------------------: 120, # 3. Request CSV to JSON conversion (hypothetical endpoint): 17, # MS Project to PDF using cURL{#project-to-pdf-curl}: 17",
       "expected": "A post body starts its headings at ## (the theme renders the title as the only H1)",
       "locations": [
         {
@@ -11811,10 +11871,10 @@
         }
       ]
     },
-    "affected_pages": 1103,
+    "affected_pages": 1101,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 0,
+      "impressions_28d": 2,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
@@ -11822,14 +11882,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -11840,7 +11900,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_body_h1",
@@ -12245,14 +12305,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -12263,7 +12323,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_front_matter_escaped",
@@ -12328,14 +12388,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -12346,7 +12406,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_front_matter_markup",
@@ -12751,14 +12811,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -12769,7 +12829,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_cover_lost",
@@ -12789,7 +12849,7 @@
       "urls": [
         "https://blog.aspose.cloud/total/new-release-of-aspose.imaging-cloud-sdk-for-python-a-cloud-sdk-to-work-with-image-conversion-manipulation-properties-and-tiff-frames-in-python-using-powerful-aspose.imaging-cloud-apis/"
       ],
-      "observed": "1 of 72 checked pages: /total/new-release-of-aspose.imaging-cloud-sdk-for-python-a-cloud-sdk-to-work-with-image-conversion-manipulation-properties-and-tiff-frames-in-python-using-powerful-aspose.imaging-cloud-apis/ meta description: 'PTTX' → 'PPTX'",
+      "observed": "1 of 85 checked pages: /total/new-release-of-aspose.imaging-cloud-sdk-for-python-a-cloud-sdk-to-work-with-image-conversion-manipulation-properties-and-tiff-frames-in-python-using-powerful-aspose.imaging-cloud-apis/ meta description: 'PTTX' → 'PPTX'",
       "expected": "Correctly spelled titles, H1s and meta descriptions",
       "locations": [
         {
@@ -12810,14 +12870,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -12828,7 +12888,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "text-audit-run30",
-    "last_seen_run": "text-audit-run30",
+    "last_seen_run": "text-audit-run36",
     "resolved_run": null,
     "resolved_at": null,
     "check": "text_typo",
@@ -12857,7 +12917,7 @@
         "https://blog.aspose.cloud/hu/3d/glb-to-fbx-conversion-using-cloud-apis/",
         "https://blog.aspose.cloud/it/3d/glb-to-fbx-conversion-using-cloud-apis/"
       ],
-      "observed": "19,747 entries or files; client_id = <value>: 7,085, clientSecret = <value>: 5,458, clientID = <value>: 3,445, clientId = <value>: 2,118",
+      "observed": "19,577 entries or files; client_id = <value>: 7,085, clientSecret = <value>: 5,373, clientID = <value>: 3,385, clientId = <value>: 2,093",
       "expected": "Code samples use placeholders (YOUR_CLIENT_ID, YOUR_CLIENT_SECRET), never a real id or secret",
       "locations": [
         {
@@ -12984,7 +13044,7 @@
           "line": 48,
           "note": "client_id = <value>",
           "fix": "replace with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET; rotate the key",
-          "commit": "e0650d5fdf 2025-08-11 updated translations for hmtl to doc and redirection issues fixed"
+          "commit": "4d26031cb7 2026-12-02 Make tags openable in 6 English posts awaiting translation"
         },
         {
           "role": "file",
@@ -13222,25 +13282,25 @@
         }
       ]
     },
-    "affected_pages": 19747,
+    "affected_pages": 19577,
     "impact": {
       "clicks_28d": 1,
-      "impressions_28d": 61,
+      "impressions_28d": 59,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 4,
-      "past_impressions": 74,
+      "past_impressions": 71,
       "lost_clicks": 3,
-      "lost_impressions": 13,
+      "lost_impressions": 12,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "at stake",
       "score": 8,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -13251,7 +13311,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "repo-audit-run32",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_secret_literal",
@@ -13280,7 +13340,7 @@
         "https://blog.aspose.cloud/hu/3d/glb-to-fbx-in-java",
         "https://blog.aspose.cloud/it/3d/glb-to-fbx-in-java"
       ],
-      "observed": "414 entries or files; a code block is never closed: 148, closing fence with text after it: '```bash': 77, bare ``` right after a closing fence opens a stray block: 58, closing fence with text after it: '```csharp': 35",
+      "observed": "312 entries or files; a code block is never closed: 116, closing fence with text after it: '```bash': 76, bare ``` right after a closing fence opens a stray block: 23, closing fence with text after it: '```csharp': 20",
       "expected": "Every code block opens and closes once: no bare ``` right after a closing fence, no text after a closing ```",
       "locations": [
         {
@@ -13645,25 +13705,25 @@
         }
       ]
     },
-    "affected_pages": 414,
+    "affected_pages": 312,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 14,
+      "impressions_28d": 12,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 1,
-      "past_impressions": 29,
+      "past_impressions": 28,
       "lost_clicks": 1,
-      "lost_impressions": 15,
+      "lost_impressions": 16,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "lost",
       "score": 4,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -13674,7 +13734,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "repo-audit-run32",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "code_fence_misplaced",
@@ -14075,18 +14135,18 @@
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 30,
+      "past_impressions": 32,
       "lost_clicks": 0,
-      "lost_impressions": 30,
+      "lost_impressions": 32,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-05",
+        "2026-06-01"
       ],
       "scored_on": "lost",
       "score": 1,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-03",
+        "2026-11-30"
       ]
     },
     "effort": "S",
@@ -14097,7 +14157,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "repo-audit-run32",
-    "last_seen_run": "repo-audit-run32",
+    "last_seen_run": "repo-audit-run38",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_seo_title_copied",
@@ -14155,14 +14215,14 @@
     "effort": "S",
     "fix_tier": 1,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
     "last_seen_run": "repo-audit-run32",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "repo-audit-run38",
+    "resolved_at": "2026-12-03T10:24:24+00:00",
     "check": "menu_id_invalid",
     "notes": []
   }

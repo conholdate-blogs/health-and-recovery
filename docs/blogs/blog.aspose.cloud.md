@@ -128,7 +128,7 @@ fixes uncommitted (crop-image, pdf-to-html ruby): saved as a patch in the sessio
 Build diff (Hugo 0.101, `config.yml` only as the AWS deploy; base 260,695 files, new 194,391): robots changes are
 all `index, follow → noindex, follow` on tags (/tags/, tag pages and their page 2+), page 2+ of home, section and
 categories, /search/, /archives/, the section page (23,815 rows); no post or home page changed. **SEO tags in
-`<body>`: none** (was OG ×5 in body on every page). x-default on 82,562 of 150,689 pages (the rest have no
+`<body>`: none** (was OG ×5 in body on translated pages; the language switcher that caused it shows only there). x-default on 82,562 of 150,689 pages (the rest have no
 hreflang: English-only posts, tag pages). Sitemaps: per language only `/archives/`, `/search/`, `/aspose.cloud/`
 removed, ~600 x-default lines added. Spot checks: page 2 self canonical, ar `dir="rtl"`, zh-tw `'asposecloud-zht'`,
 native language names in the switcher, fr section title "Blog Aspose Cloud", de home description German, tag pages
@@ -147,8 +147,23 @@ left. 15 agent-fixes rows (18 in all). Seen: the theme's "Home" label stays Engl
 (blog.groupdocs.cloud fixed it in batch 3a): next batch.
 
 **New check from this batch (Shoaib Khan, 3 Dec: "flag it"):** `title_keyword_list` (crawl, not optimized,
-group titles): a title of ≥ 6 formats/platforms/abbreviations and ≥ 3 of them per other word. The old home title
+group titles; home pages `/` and `/<lang>/` only since 3 Dec, because post titles may list formats): a title of ≥ 6 formats/platforms/abbreviations and ≥ 3 of them per other word. The old home title
 passed `title_untranslated` because every word is a keep-in-English term, so nothing flagged it.
+
+## Scan 3: rescan after batches 1–2 (3 Dec 2026)
+
+- **Health 8 → 33**, open findings 52 → 37, open items 36,810 → 36,470; areas: crawl 70 → 82, on-page 51 → 52,
+  languages 78 → 85, AI 95 → 100. Snapshot 2026-12-03-2; runs: discovery 7, crawl 33, AI 34, speed 35, text 36,
+  links 37, repo 38. Still the biggest loss: `post_secret_literal` (19,577 files, 40 points).
+- **New finding:** `llms_txt_charset`: llms.txt served without `charset=utf-8`. Missed in batch 2 although the fix
+  was known (blog.groupdocs.cloud bef704c7); the batch 2 live check accepted a bare `text/plain`. Next batch.
+- **False positive, deleted before publishing:** `title_keyword_list` on a Chinese post (only Latin words were
+  counted). Fixed: non-Latin words count, and the check covers home pages only. 24 home pages on the four blogs
+  checked, 0 flagged; the old home title is still caught. Tests added.
+- **Went up, explained:** `translation_taxonomy_differs` 722 → 831: +126 items are the 6 posts × 21 languages of
+  4d26031cb7 (English tags changed; translations queued). `title_length` 1,327 → 1,903: sample changed (posts 2 of 22
+  → 3 of 22). `text_topic_mismatch` 23 → 28: sample changed; the 28 pages reviewed by hand, copied seoTitle or
+  description; borderline: object-detection ("Image OCR Online" added) and tasks extended-attribute (MPP to HTML).
 
 ## Plan (same order as blog.conholdate.com; SK's rules apply)
 

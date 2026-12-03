@@ -20,8 +20,10 @@ have improved our blogs"). Every figure has a date and a source; fixes have comm
 | blog.conholdate.com | 11–19 Nov (+ feeds 28 Nov) | 58 (13 Nov) → **92** (19 Nov) | 31 → 14 | 11,697 → 11,478 ¹ | 1,531 | 33 |
 | blog.groupdocs.cloud | 19–28 Nov | 54 (19 Nov) → **97** (28 Nov) | 39 → 13 | 9,950 → 7,335 | 2,932 | 46 |
 | blog.aspose.com | 3 + 7 Nov (2 outage fixes) | 50 → 69 (11 Nov) | 24 → 23 | — | 47 | 2 |
-| blog.aspose.cloud | next (scan 19 Nov) | 49 | 44 | 14,780 | — | — |
+| blog.aspose.cloud | 2 Dec – (batches 1–2 so far) | 8 (2 Dec, after new checks; 49 on 19 Nov) → **33** (3 Dec) | 52 → 37 | 36,810 → 36,470 ² | 1,950 | 18 |
 | blog.groupdocs.com | monitor only | 50 | 39 | 19,141 | — | — |
+
+² 19,577 of these are post files holding API keys (placeholders later, Shoaib Khan, 2 Dec); this finding alone costs 40 points.
 
 ¹ most of the rest sits in translations waiting in the translation queue (retranslation fixes them).
 

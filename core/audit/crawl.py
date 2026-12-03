@@ -131,6 +131,9 @@ def _is_html(rec: dict) -> bool:
     return "html" in (rec.get("content_type") or "").lower()
 
 
+HOME_PATH = re.compile(r"^https?://[^/]+/(?:[a-z]{2}(?:-[a-z]{2,4})?/?)?$", re.I)
+
+
 def page_issues(rec: dict, facts, localized: bool) -> list[tuple[str, str]]:
     """Per-page checks -> [(check, note)]. Duplicate titles/descriptions are checked across pages later."""
     issues: list[tuple[str, str]] = []
@@ -202,7 +205,8 @@ def page_issues(rec: dict, facts, localized: bool) -> list[tuple[str, str]]:
             issues.append(("title_multiple", " | ".join(facts.titles[:3])))
         if not TITLE_LEN[0] <= display_len(title) <= TITLE_LEN[1]:
             issues.append(("title_length", f"width {display_len(title)}: '{title[:90]}'"))
-        if keyword_list(title, rec.get("host", "")):
+        # home pages only (/ and /<lang>/): post titles legitimately list formats ("Annotate PDF with Node.js REST API")
+        if HOME_PATH.search(rec["url"]) and keyword_list(title, rec.get("host", "")):
             issues.append(("title_keyword_list", f"'{title[:90]}'"))
     desc = facts.descriptions[0] if facts.descriptions else ""
     if not head:

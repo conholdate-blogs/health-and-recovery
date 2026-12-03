@@ -472,3 +472,14 @@ def test_title_keyword_list():
     assert not keyword_list("Aspose Cloud Blog: REST APIs and SDKs for Document Processing", "blog.aspose.cloud")
     assert not keyword_list("Convert PDF to DOCX in C# .NET using REST API", "blog.aspose.cloud")
     assert not keyword_list("Aspose Cloud ブログ：ドキュメント処理のための REST API と SDK", "blog.aspose.cloud")
+    # words in other scripts count (false positive, 3 Dec 2026)
+    assert not keyword_list("使用 Java REST API 将 ODT 转换为 DOC |在线将 ODT 转换为 Word", "blog.aspose.cloud")
+    assert not keyword_list("Конвертация PDF в DOCX на C# .NET через REST API", "blog.aspose.cloud")
+
+
+def test_title_keyword_list_home_pages_only():
+    from core.audit.crawl import HOME_PATH
+    for u in ("https://b.example/", "https://b.example/zh-tw/", "https://b.example/de"):
+        assert HOME_PATH.search(u)
+    for u in ("https://b.example/pdf/annotate-pdf/", "https://b.example/de/pdf/x/", "https://b.example/tags/"):
+        assert not HOME_PATH.search(u)
