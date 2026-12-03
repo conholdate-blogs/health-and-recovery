@@ -499,3 +499,16 @@ def test_merge_conflict_markers(tmp_path):
     audit = RepoAudit(make_tenant(repo), FakeFetcher(), AuditStore(":memory:"), sample=0, log=None)
     got = [(i["file"].split("/")[-1], i["line"]) for i in audit.check_posts(HOST)[0] if i["check"] == "post_merge_conflict"]
     assert got == [("index.de.md", 5), ("index.de.md", 8)]
+
+
+def test_secret_literals_unnamed_pair_and_placeholder_tool():
+    from core.audit.repo import secret_literals
+    from scripts.ops.key_placeholders import replace
+    u, h = "0a1b2c3d-1111-2222-3333-444455556666", "0123456789abcdef0123456789abcdef"
+    assert secret_literals(f'api = new PdfApi("{h}", "{u}");') == [(1, "PdfApi")]
+    assert secret_literals('api = new PdfApi("YOUR_CLIENT_SECRET", "YOUR_CLIENT_ID");') == []
+    text = f'x = PdfApi("{h}", "{u}")\r\n-d "client_id={u}&client_secret={h}"\n{{{{< gist a {h} >}}}}\n'
+    new, n = replace(text, {u, h})
+    assert n == 4 and f"gist a {h}" in new and "\r\n" in new
+    assert 'PdfApi("YOUR_CLIENT_SECRET", "YOUR_CLIENT_ID")' in new
+    assert "client_id=YOUR_CLIENT_ID&client_secret=YOUR_CLIENT_SECRET" in new

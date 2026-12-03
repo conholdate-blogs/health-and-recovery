@@ -343,10 +343,20 @@ _SECRET = re.compile(r"""(?i)\b\w*(?:secret|client_?id|app_?sid|app_?key|api_?ke
                      r"([0-9a-f]{32}|[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\b")
 
 
+_KEY = r"(?:[0-9a-f]{32}|[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})"
+# two keys passed to an API client without names: PdfApi("<id>", "<secret>")
+_SECRET_PAIR = re.compile(rf"""(?i)\b(\w*Api(?:Client)?)\(\s*["']{_KEY}["']\s*,\s*["']{_KEY}["']""")
+
+
 def secret_literals(body: str) -> list[tuple[int, str]]:
     """(line, name) where a credential-like name is given a real-looking id or secret (32 hex or a UUID)."""
-    return [(n, m.group(0).split("=")[0].split(":")[0].strip()[:40]) for n, ln in enumerate(body.split("\n"), 1)
-            for m in [_SECRET.search(ln)] if m]
+    out = []
+    for n, ln in enumerate(body.split("\n"), 1):
+        if m := _SECRET.search(ln):
+            out.append((n, m.group(0).split("=")[0].split(":")[0].strip()[:40]))
+        elif m := _SECRET_PAIR.search(ln):
+            out.append((n, m.group(1)[:40]))
+    return out
 
 
 def raw_html_dropped(body: str) -> list[tuple[int, str]]:
