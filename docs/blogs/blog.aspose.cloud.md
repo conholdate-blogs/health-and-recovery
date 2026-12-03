@@ -101,7 +101,7 @@ match of a heading with an apostrophe fails; compare the heading count instead.
 "or circles" (#11; retranslated 2 Dec 12:24). Fix together with their translations in one commit, or when they
 are next queued.
 
-## Fix batch 2: template and config fixes, one commit per fix (2–3 Dec 2026, pushed 4d26031cb7..177b3b614c 3 Dec; waits for deploy + live check)
+## Fix batch 2: template and config fixes, one commit per fix (2–3 Dec 2026, pushed 4d26031cb7..177b3b614c 3 Dec; deployed and verified live 3 Dec)
 
 Shoaib Khan: "yes, start batch 2". Ported from blog.groupdocs.cloud batch 2 (its theme copy is newer, so by hand;
 `head.html` has CRLF line endings, kept). Base 4d26031cb7. Before the work the clone held the 3 held English
@@ -137,6 +137,14 @@ without the RSS link.
 Each of the 15 commits builds alone with Hugo 0.101 (no errors; 260,695 files through commit 12, 194,385 after
 13, 194,367 after 14). Commits 14–15 vs 13: only /cs/ and /id/ gone (9 files each), home hreflang without cs/id,
 sitemap index 22 entries, home `<title>`/JSON-LD name per language, llms.txt "# Aspose Cloud Blog … 22 languages".
+
+**Verified live 3 Dec** after Shoaib Khan's deploy (scratch `live_b2.py`): **33 of 33 pass** (head order,
+x-default in pages and sitemaps, robots of tags/search/archives/section/page 2+ incl. categories, self canonicals,
+home and posts still `index, follow`, fr section title, llms.txt en/de text/plain, native language names, `dir=rtl`
+ar/he, zh-tw `-zht`, home titles and descriptions, tag feed 404 / home feed 200, /cs/ and /id/ 404, sitemap index
+22, retargeted /id/ key 301 → English). Screenshots: /zh-tw/ company bar in Traditional Chinese, /ar/ right to
+left. 15 agent-fixes rows (18 in all). Seen: the theme's "Home" label stays English on translated pages
+(blog.groupdocs.cloud fixed it in batch 3a): next batch.
 
 **New check from this batch (Shoaib Khan, 3 Dec: "flag it"):** `title_keyword_list` (crawl, not optimized,
 group titles): a title of ≥ 6 formats/platforms/abbreviations and ≥ 3 of them per other word. The old home title

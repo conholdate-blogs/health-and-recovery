@@ -40,5 +40,215 @@
   ],
   "issue": "Tags with '#' or a leading dot in 6 queued English posts (C# tags, '#Free Java SDK for PDF processing', '.NET API for ODG conversion', '.GLB to .FBX conversion') built broken tag URLs",
   "result": "Live: the 6 posts link /tag/csharp-api-for-pdf-to-html/, /tag/free-java-sdk-for-pdf-processing/, /tag/glb-to-fbx-conversion/ etc., all 200; no tag link with '#' or a leading dot left on them"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-03",
+  "verified": "2026-12-03",
+  "found": "2026-11-19",
+  "found_by": "Health and Recovery Agent",
+  "check": "social_tags_in_body",
+  "commits": [
+   "b2059a5c6c"
+  ],
+  "issue": "Open Graph, Twitter and JSON-LD landed in <body> on every page: the language switcher <div> came before them in <head>",
+  "result": "Live: /de/3d/glb-to-fbx-in-java/ has 5 og tags and JSON-LD in <head>, none in <body>"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-03",
+  "verified": "2026-12-03",
+  "found": "2026-11-19",
+  "found_by": "Health and Recovery Agent",
+  "check": "hreflang_no_xdefault",
+  "commits": [
+   "8162e8f25f"
+  ],
+  "issue": "No x-default hreflang on any page or sitemap (13,768 sitemap URLs)",
+  "result": "Live: x-default → English page on translated posts and home; ~600 x-default lines per language sitemap"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-03",
+  "verified": "2026-12-03",
+  "found": "2026-11-19",
+  "found_by": "Health and Recovery Agent",
+  "check": "tag_pages_thin",
+  "commits": [
+   "896a61e5a9"
+  ],
+  "issue": "Tag pages (mostly one post each) were indexable",
+  "result": "Live: /tags/ and /tag/glb-to-fbx-conversion/ answer noindex, follow"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-03",
+  "verified": "2026-12-03",
+  "found": "2026-11-19",
+  "found_by": "Health and Recovery Agent",
+  "check": "content_needs_js",
+  "commits": [
+   "5b369a835a"
+  ],
+  "issue": "/search/ and /archives/ were indexable and in the sitemaps",
+  "result": "Live: noindex, follow; gone from every language sitemap"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-03",
+  "verified": "2026-12-03",
+  "found": "2026-11-19",
+  "found_by": "Health and Recovery Agent",
+  "check": "section_lists_home_posts",
+  "commits": [
+   "fb169b6f22"
+  ],
+  "issue": "/aspose.cloud/ section pages repeated the home list and were in the sitemaps (22)",
+  "result": "Live: /aspose.cloud/, /fr/aspose.cloud/ noindex, follow; out of the sitemaps"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-03",
+  "verified": "2026-12-03",
+  "found": "2026-11-19",
+  "found_by": "Health and Recovery Agent",
+  "check": "section_index_untranslated",
+  "commits": [
+   "ce1bb3efe2"
+  ],
+  "issue": "Translated section pages were titled 'Aspose.Clouds' (21)",
+  "result": "Live: /fr/aspose.cloud/ titled 'Blog Aspose Cloud'"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-03",
+  "verified": "2026-12-03",
+  "found": "2026-11-19",
+  "found_by": "Health and Recovery Agent",
+  "check": "canonical_elsewhere",
+  "commits": [
+   "46368b49cc"
+  ],
+  "issue": "Listing pages 2+ were index, follow with a canonical to page 1",
+  "result": "Live: /page/2/, /de/page/3/, /categories/…/page/2/ noindex, follow with a self canonical; home and posts index, follow"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-03",
+  "verified": "2026-12-03",
+  "found": "2026-11-19",
+  "found_by": "Health and Recovery Agent",
+  "check": "llms_txt_missing",
+  "commits": [
+   "0003cf7044"
+  ],
+  "issue": "No llms.txt",
+  "result": "Live: /llms.txt and /de/llms.txt text/plain, '# Aspose Cloud Blog', 30 most read then newest"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-03",
+  "verified": "2026-12-03",
+  "found": "2026-11-19",
+  "found_by": "Health and Recovery Agent",
+  "check": "language_name_wrong",
+  "commits": [
+   "0af24f88d1"
+  ],
+  "issue": "Language menu names wrong (ja 日本, ko 한국인, zh-tw 中國傳統的, vi/id English, tr Türk, he vowelled); zh-tw defined three times in config.yml",
+  "result": "Live: switcher shows 日本語, 한국어, 繁體中文, Tiếng Việt, Türkçe, עברית"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-03",
+  "verified": "2026-12-03",
+  "found": "2026-11-19",
+  "found_by": "Health and Recovery Agent",
+  "check": "rtl_direction_missing",
+  "commits": [
+   "1041daa68c"
+  ],
+  "issue": "Arabic, Persian and Hebrew rendered left to right",
+  "result": "Live: /ar/, /he/ <html dir=\"rtl\">; /ar/ screenshot right to left"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-03",
+  "verified": "2026-12-03",
+  "found": "2026-11-19",
+  "found_by": "Health and Recovery Agent",
+  "check": "menu_id_invalid",
+  "commits": [
+   "2dd31a873c"
+  ],
+  "issue": "No company menu bar on /zh-tw/ (menu id asposecloud-zh-tw)",
+  "result": "Live: 'asposecloud-zht'; screenshot shows the bar in Traditional Chinese"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-03",
+  "verified": "2026-12-03",
+  "found": "2026-11-19",
+  "found_by": "Health and Recovery Agent",
+  "check": "description_untranslated",
+  "commits": [
+   "e373c1efcf"
+  ],
+  "issue": "Translated home pages kept the English description (a 238-character keyword list)",
+  "result": "Live: English 142-character sentence; /de/ German description"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-03",
+  "verified": "2026-12-03",
+  "found": "2026-12-01",
+  "found_by": "Health and Recovery Agent",
+  "check": "taxonomy_feeds_built",
+  "commits": [
+   "a82953fbde"
+  ],
+  "issue": "An RSS feed for every tag and category in every language (66,334 files)",
+  "result": "Live: /tag/glb-to-fbx-conversion/index.xml 404; home feed /index.xml 200; tag pages without the RSS link"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-03",
+  "verified": "2026-12-03",
+  "found": "2026-11-19",
+  "found_by": "Health and Recovery Agent",
+  "check": "language_unsupported",
+  "commits": [
+   "f44fbdabe8"
+  ],
+  "issue": "cs and id configured without posts: empty /cs/, /id/ homes and sitemaps in hreflang and the sitemap index",
+  "result": "Live: /cs/, /id/ 404; sitemap index 22 entries; home hreflang 23 without cs/id; /id/pdf/convert-excel-to-json-in-csharp/ 301 → English post"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-03",
+  "verified": "2026-12-03",
+  "found": "2026-12-02",
+  "found_by": "Health and Recovery Agent",
+  "check": "title_keyword_list",
+  "commits": [
+   "177b3b614c"
+  ],
+  "issue": "Home <title> was 'DOC PDF PPT Excel Conversion REST APIs: C# .NET Python Java' in every language",
+  "result": "Live: 'Aspose Cloud Blog: REST APIs and SDKs for Document Processing'; /ja/ 'Aspose Cloud ブログ：…'"
  }
 ]
