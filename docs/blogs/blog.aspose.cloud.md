@@ -165,16 +165,20 @@ passed `title_untranslated` because every word is a keep-in-English term, so not
   → 3 of 22). `text_topic_mismatch` 23 → 28: sample changed; the 28 pages reviewed by hand, copied seoTitle or
   description; borderline: object-detection ("Image OCR Online" added) and tasks extended-attribute (MPP to HTML).
 
-## Fix batch 3 (4 Dec 2026; 3 local commits, wait for push approval)
+## Fix batch 3 (4 Dec 2026; 5 commits pushed, 177b3b614c..2637f70ed1; waits for deploy)
 
 | Commit | What |
 |---|---|
 | cb47f7cfcd | llms.txt / robots.txt `charset=utf-8` (`deployment.matchers`; AWS deploy only) |
 | 8aafa1aa01 | "Home" label in each of the 21 languages |
 | ae3588e4ed | 39 API keys → placeholders: 24,946 places, 291 English posts + 6,019 translations (`scripts/ops/key_placeholders.py`; Shoaib Khan, 3 Dec: keys take preference) |
+| 7689378fce | request signature beside the app id in one CAD post (22 files; found by Shoaib Khan) |
+| 2637f70ed1 | keys in the 510 queued translations of 25 posts (Shoaib Khan, 4 Dec: clean now) |
 
-Built with Hugo 0.101 (all three together): no errors, 194,367 files, as after batch 2. **Keys left: 510 translations
-of 25 posts queued for retranslation** (touching them would drop it). csv-to-excel-using-python (vi) becomes outdated:
+Built with Hugo 0.101 (all three together): no errors, 194,367 files, as after batch 2. Keys left in
+`content/`: 0. The 25 posts drop off the queue at the next scan (00:00 / 12:00 UTC): after it, run
+`docs/handoffs/blog.aspose.cloud-issue-rows.sh` from the translation agent repo (before it, queue_add skips the
+languages as already queued). csv-to-excel-using-python (vi) becomes outdated:
 its file is 117 lines against 153 in German and holds no key, so it needs the retranslation. The keys stay in git
 history: owners must rotate them. `post_secret_literal` now also finds unnamed pairs (`PdfApi("…", "…")`). Key dry run on
 the three fixed blogs: 0. Languages checked 4 Dec: config tab = config.yml = translation files on all six blogs.

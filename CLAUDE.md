@@ -34,8 +34,8 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 | blog.aspose.cloud batch 2 (15 template/config commits, incl. **cs/id removed**, **home title per language**) | blog 4d26031cb7..177b3b614c; ours 591072a + this commit | deployed, **verified live 3 Dec** (33 of 33), 15 agent-fixes rows; rescan: **health 8 → 33**, findings 52 → 37, snapshot 2026-12-03-2 |
 | New check `title_keyword_list` (Shoaib Khan: "flag it"); playbook rows 32 (language without posts), 33 (keyword home title) | this commit | supported languages per blog = "config" tab of the translation queue sheet (memory) |
 
-**blog.aspose.cloud batch 3** (cb47f7cfcd llms.txt charset, 8aafa1aa01 Home label, ae3588e4ed API keys): local, waits for
-push approval. Keys left in 510 queued translations (25 posts); then links (800 missing-translation, 71 broken), repo-wide tag clean-up, duplicate
+**blog.aspose.cloud batch 3** (177b3b614c..2637f70ed1: llms.txt charset, Home label, all API keys, one signature):
+pushed 4 Dec, waits for deploy + live check. After the next scan: Shoaib Khan runs `docs/handoffs/blog.aspose.cloud-issue-rows.sh`; then links (800 missing-translation, 71 broken), repo-wide tag clean-up, duplicate
 titles/descriptions. Held English fixes (pdf-to-html ruby, combine-word
 C#, crop-image description) wait for their translations; 4 edits in
 docs/handoffs/blog.aspose.cloud-held-english-fixes.patch; the combine-word C# fixes are in the blog log only. gitlab remote still not pushed (token expired).
