@@ -101,6 +101,47 @@ match of a heading with an apostrophe fails; compare the heading count instead.
 "or circles" (#11; retranslated 2 Dec 12:24). Fix together with their translations in one commit, or when they
 are next queued.
 
+## Fix batch 2: template and config fixes, one commit per fix (2–3 Dec 2026, pushed 4d26031cb7..177b3b614c 3 Dec; waits for deploy + live check)
+
+Shoaib Khan: "yes, start batch 2". Ported from blog.groupdocs.cloud batch 2 (its theme copy is newer, so by hand;
+`head.html` has CRLF line endings, kept). Base 4d26031cb7. Before the work the clone held the 3 held English
+fixes uncommitted (crop-image, pdf-to-html ruby): saved as a patch in the session scratchpad and reverted.
+
+| # | Fix (catalogue row) |
+|---|---|
+| 1 | head order: language switcher last, OG/Twitter/JSON-LD in `<head>` (1) |
+| 2 | x-default in head and sitemaps (2) |
+| 3 | tag pages `noindex, follow` (3) |
+| 4 | /search/, /archives/ `noindex, follow`, out of sitemaps (4) |
+| 5 | /aspose.cloud/ section page `noindex, follow`, out of sitemaps (16) |
+| 6 | 21 section `_index.<lang>.md` (were titled "Aspose.Clouds"); none for cs/id (no posts: a file would add a new empty section page, seen in the first build diff) |
+| 7 | listing pages 2+ `noindex, follow` + self canonical (25); also category and tag lists (`term` kind, same `.Paginate` input) |
+| 8 | llms.txt at build, 30 most read + newest (7); `data/llms_popular.json` written 2 Dec; heading = the section title ("Aspose Cloud Blog", not the keyword site title), language count/list only languages with posts |
+| 9 | language names ja, ko, zh-tw, vi, tr, he, id (11); two dead duplicate `zh-tw:` blocks removed (YAML keeps the last; one was a copy of the Ukrainian block) |
+| 10 | RTL ar, fa, he (14) |
+| 11 | zh-tw menu id `asposecloud-zht` (15) |
+| 12 | home description per language (24), English 238 → 142 characters (12) |
+| 13 | no RSS for tag/category pages: 66,334 feed files (30); deploy has `--maxDeletes -1` |
+| 14 | only the 21 supported languages: cs and id removed from config.yml (blocks + menu ids) and Redirects.json (4 keys to the home/tag list removed, 1 retargeted from /id/cells/… to English); Shoaib Khan, 3 Dec: config and folders hold only supported languages (list = the "config" tab of the translation queue sheet, which matches) |
+| 15 | home title per language, "Aspose Cloud Blog: REST APIs and SDKs for Document Processing" (49–68 wide) instead of the keyword string (Shoaib Khan, 3 Dec: "write a proper title") |
+
+Build diff (Hugo 0.101, `config.yml` only as the AWS deploy; base 260,695 files, new 194,391): robots changes are
+all `index, follow → noindex, follow` on tags (/tags/, tag pages and their page 2+), page 2+ of home, section and
+categories, /search/, /archives/, the section page (23,815 rows); no post or home page changed. **SEO tags in
+`<body>`: none** (was OG ×5 in body on every page). x-default on 82,562 of 150,689 pages (the rest have no
+hreflang: English-only posts, tag pages). Sitemaps: per language only `/archives/`, `/search/`, `/aspose.cloud/`
+removed, ~600 x-default lines added. Spot checks: page 2 self canonical, ar `dir="rtl"`, zh-tw `'asposecloud-zht'`,
+native language names in the switcher, fr section title "Blog Aspose Cloud", de home description German, tag pages
+without the RSS link.
+
+Each of the 15 commits builds alone with Hugo 0.101 (no errors; 260,695 files through commit 12, 194,385 after
+13, 194,367 after 14). Commits 14–15 vs 13: only /cs/ and /id/ gone (9 files each), home hreflang without cs/id,
+sitemap index 22 entries, home `<title>`/JSON-LD name per language, llms.txt "# Aspose Cloud Blog … 22 languages".
+
+**New check from this batch (Shoaib Khan, 3 Dec: "flag it"):** `title_keyword_list` (crawl, not optimized,
+group titles): a title of ≥ 6 formats/platforms/abbreviations and ≥ 3 of them per other word. The old home title
+passed `title_untranslated` because every word is a keep-in-English term, so nothing flagged it.
+
 ## Plan (same order as blog.conholdate.com; SK's rules apply)
 
 1. ~~Full scan with all checks~~ done (Scan 1). ~~Queue report~~ done.

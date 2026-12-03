@@ -464,3 +464,11 @@ def test_noindex_page_skips_hreflang_and_noindex_checks():
     got = checks(page_issues(rec(url, source="extra"), facts, localized=True))
     assert not got & {"hreflang_no_self", "hreflang_no_xdefault", "noindex"}
     assert "noindex" in checks(page_issues(rec(url, source="sitemap"), facts, localized=True))  # listed: still flagged
+
+
+def test_title_keyword_list():
+    from core.audit.keep_terms import keyword_list
+    assert keyword_list("DOC PDF PPT Excel Conversion REST APIs: C# .NET Python Java", "blog.aspose.cloud")
+    assert not keyword_list("Aspose Cloud Blog: REST APIs and SDKs for Document Processing", "blog.aspose.cloud")
+    assert not keyword_list("Convert PDF to DOCX in C# .NET using REST API", "blog.aspose.cloud")
+    assert not keyword_list("Aspose Cloud ブログ：ドキュメント処理のための REST API と SDK", "blog.aspose.cloud")

@@ -235,6 +235,15 @@ _ROWS = [
      "Long titles get cut in results; very short ones say little.",
      "Rewrite to state the task and the format, within the limit.",
      "Next crawl audit has no finding."),
+    ("title_keyword_list", "Titles & descriptions", "Keyword-list title",
+     "The title is a string of formats, platforms and abbreviations ('DOC PDF PPT Excel Conversion REST APIs: C# "
+     ".NET Python Java') rather than a phrase; often a site title set once in the config and used on the home "
+     "page of every language.",
+     "Search engines treat it as keyword stuffing and often rewrite it; it does not say whose site it is, and "
+     "translated home pages show it unchanged.",
+     "Write a title that names the site and its topic, within 70 characters, per language (Hugo: title and "
+     "languages.<lang>.title).",
+     "Next crawl audit has no finding."),
     ("title_duplicate", "Titles & descriptions", "Duplicate titles",
      "Different pages of the same host and language share one title.",
      "Pages compete with each other; Google may pick the wrong one.",

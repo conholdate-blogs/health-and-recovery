@@ -18,7 +18,7 @@ from collections import defaultdict, deque
 from datetime import date
 from urllib.parse import urlsplit, urlunsplit
 
-from core.audit.keep_terms import looks_untranslated
+from core.audit.keep_terms import keyword_list, looks_untranslated
 from core.audit.page import parse_page
 from core.audit.sample import FULL_MAX, SampledUrl, group_langs, sample_inventory
 from core.discovery.classify import LANG_CODES, classify_url, compile_templates
@@ -71,6 +71,8 @@ CHECKS = {
     "title_multiple": ("onpage", "incorrect", "Pages have more than one <title>", "one <title> in <head>", 1, "S"),
     "title_length": ("onpage", "improvable", "Titles are too long or too short",
                      f"{TITLE_LEN[0]}-{TITLE_LEN[1]} characters (CJK count double)", 1, "S"),
+    "title_keyword_list": ("onpage", "not_optimized", "Titles are a list of keywords, not a title",
+                           "a phrase that names the site or page and its topic", 1, "S"),
     "title_duplicate": ("onpage", "not_optimized", "Different pages share the same title",
                         "a unique title per page and language", 1, "M"),
     "description_missing": ("onpage", "improvable", "Pages have no meta description",
@@ -200,6 +202,8 @@ def page_issues(rec: dict, facts, localized: bool) -> list[tuple[str, str]]:
             issues.append(("title_multiple", " | ".join(facts.titles[:3])))
         if not TITLE_LEN[0] <= display_len(title) <= TITLE_LEN[1]:
             issues.append(("title_length", f"width {display_len(title)}: '{title[:90]}'"))
+        if keyword_list(title, rec.get("host", "")):
+            issues.append(("title_keyword_list", f"'{title[:90]}'"))
     desc = facts.descriptions[0] if facts.descriptions else ""
     if not head:
         pass

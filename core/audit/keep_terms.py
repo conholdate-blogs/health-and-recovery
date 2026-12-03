@@ -36,3 +36,17 @@ def translatable_words(text: str, host: str = "", extra: list[str] | None = None
 def looks_untranslated(value: str, host: str = "", extra: list[str] | None = None) -> bool:
     """True when the value has at least MIN_WORDS words a translation should have translated."""
     return len(translatable_words(value, host, extra)) >= MIN_WORDS
+
+
+def keyword_list(text: str, host: str = "") -> bool:
+    """True when a title is a string of keywords (formats, platforms, abbreviations) instead of a phrase: at least
+    6 such terms and at least 3 of them per other word, e.g. 'DOC PDF PPT Excel Conversion REST APIs: C# .NET
+    Python Java' (10 terms, 1 word). A tutorial title such as 'Convert PDF to DOCX in C# .NET using REST API'
+    (6 terms, 4 words) is not one (Shoaib Khan, 3 Dec 2026: "write a proper title", "flag it")."""
+    terms = len(ABBREVIATION.findall(text))
+    rest = ABBREVIATION.sub(" ", text)
+    words = WORD.findall(rest)
+    skip = {w.lower() for w in host.split(".") if w}
+    terms += sum(1 for w in words if w.lower() in PLATFORMS)
+    others = [w for w in words if w.lower() not in PLATFORMS and w.lower() not in skip]
+    return terms >= 6 and terms >= 3 * max(1, len(others))

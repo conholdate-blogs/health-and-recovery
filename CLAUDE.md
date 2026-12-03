@@ -30,9 +30,15 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 | **Light/dark switch on every page, dark by default** (Shoaib Khan): `core/theme.py` applied by `build_site.py` to all built pages except frozen snapshots; dark media blocks keyed to `data-theme`; choice in localStorage `theme`; tags inside `<script>`/`<style>` (page data such as "land in `<body>`") are never taken for real tags | this commit | tests `tests/test_theme.py` |
 | blog.aspose.cloud queue report + English body check | 10f4e07 | 711 queued in 35 posts, 17 fix-here posts; 29 English findings in 18 posts to review |
 
-**Next on blog.aspose.cloud (Shoaib Khan: "sure"):** review the 29 English-body rows in context, show findings with
-samples, then batches in the groupdocs.cloud order (English of queued posts first, template fixes, links, tags,
-keys → placeholders when Shoaib Khan says). gitlab remote still not pushed (token expired).
+| blog.aspose.cloud batch 1 (English of queued posts: 14 wording fixes, 7 cut-off posts, 6 posts' `#`/dot tags) | blog 2eab17d360, 251001e6cb, 4d26031cb7; ours c7e654d | deployed, **verified live 2 Dec**, 3 agent-fixes rows |
+| blog.aspose.cloud batch 2 (15 template/config commits: head order, x-default, noindex tags/search/archives/section/page 2+, section titles, llms.txt, language names, RTL, zh-tw menu, home descriptions, tag feeds off, **cs/id removed**, **home title per language**) | blog 4d26031cb7..177b3b614c | **pushed 3 Dec, waits for Shoaib Khan's deploy**, then live check (as groupdocs.cloud `live_b2`), agent-fixes rows, rescan + snapshot |
+| New check `title_keyword_list` (Shoaib Khan: "flag it"); playbook rows 32 (language without posts), 33 (keyword home title) | this commit | supported languages per blog = "config" tab of the translation queue sheet (memory) |
+
+**Next on blog.aspose.cloud:** after the deploy: live check of batch 2, agent-fixes rows, rescan (archive the live
+page first), impact record; then links (800 missing-translation, 71 broken), repo-wide tag clean-up, duplicate
+titles/descriptions, keys → placeholders when Shoaib Khan says. Held English fixes (pdf-to-html ruby, combine-word
+C#, crop-image description) wait for their translations; patch in the 2 Dec session scratchpad (may be gone: the
+fixes are listed in the blog log). gitlab remote still not pushed (token expired).
 
 ## Session handoff (Sat 2026-11-28; next session Mon 30 Nov)
 
