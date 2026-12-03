@@ -1,0 +1,44 @@
+diff --git a/content/Aspose.Cloud/imaging/2022-10-27-crop-image-in-java/index.md b/content/Aspose.Cloud/imaging/2022-10-27-crop-image-in-java/index.md
+index d06792a6fc..52a1e17e17 100644
+--- a/content/Aspose.Cloud/imaging/2022-10-27-crop-image-in-java/index.md
++++ b/content/Aspose.Cloud/imaging/2022-10-27-crop-image-in-java/index.md
+@@ -1,7 +1,7 @@
+ ---
+ title: "Crop Image in Java. Crop Photo Crop Picture Crop PNG Online"
+ seoTitle: "Crop Image in Java – Photo, Picture & GIF Cropping"
+-description: "Use Aspose Imaging Cloud SDK for Java to crop GIF, JPEG, PNG, TIFF, or circles online. Learn step‑by‑step how to crop images with code and cURL."
++description: "Use Aspose Imaging Cloud SDK for Java to crop GIF, JPEG, PNG or TIFF images online. Learn step‑by‑step how to crop images with code and cURL."
+ date: Thu, 27 Oct 2022 18:00:07 +0000
+ lastmod: 2026-11-21
+ draft: false
+diff --git a/content/Aspose.Cloud/words/2022-04-04-convert-pdf-to-html-using-file-format-conversion-ruby-library/index.md b/content/Aspose.Cloud/words/2022-04-04-convert-pdf-to-html-using-file-format-conversion-ruby-library/index.md
+index d579af2cc5..cb3ec21714 100644
+--- a/content/Aspose.Cloud/words/2022-04-04-convert-pdf-to-html-using-file-format-conversion-ruby-library/index.md
++++ b/content/Aspose.Cloud/words/2022-04-04-convert-pdf-to-html-using-file-format-conversion-ruby-library/index.md
+@@ -20,7 +20,7 @@ categories: ['Aspose.Words Cloud Product Family']
+ 
+ [PDF][17] to [HTML][18] is one of the most widely used document file format that contains text, images, data etc. Converting the PDF to HTML using Aspose.Words Conversion Services API is very easy and simple process. There are plenty of benefits of converting PDF to HTML documents using Aspose.Words Cloud API. Aspose.words Cloud REST API performs an easy and quick file format conversions.
+ 
+-Do you want to convert a PDF to HTML? You can quickly convert a PDF to HTML file in high quality using Aspose Cloud API. Use our PDF to HTML that helps developers to use it on their sites. Our pdf converter is the best choice for your file conversion needs to turn a PDF to HTML file. In this article, we are will explain how to use best PDF to HTML converter tool.
++Do you want to convert a PDF to HTML? You can quickly convert a PDF to HTML file in high quality using Aspose Cloud API. Use our PDF to HTML that helps developers to use it on their sites. Our pdf converter is the best choice for your file conversion needs to turn a PDF to HTML file. In this article, we will explain how to use the best PDF to HTML converter.
+ 
+ *   **Aspose.Words API for PDF to HTML**
+ *   **How to Install Aspose.Words Ruby SDK?**
+@@ -62,7 +62,7 @@ This SDK for Ruby supports more than 20 document-related formats with full read
+ 
+ After installing all dependency packages of Ruby environment, the next step is to obtain ClientID and ClientSecret details to make calls to the Aspose.Words cloud APIs for PDF to HTML conversion. There are two options to consume the REST APIs directly via some rest client like cURL or using cloud SDKs. So, the first step is to create an account by navigating [Aspose.Cloud dashboard][4]. If you have Google or Microsoft account then simply click Google or Microsoft button to Sign Up. Otherwise click Sign Up link to [create new account][5] by providing the required information.
+ 
+-After sign into the cloud space dashboard and click the Applications tab in the left sidebar. Now scroll down, click **Create New Application** button. Next, create your new application by selecting your default storage as shown in the image below. You can also configure third-party storage to upload your data files by following [how to configure 3rd party cloud storage][6] guide. Now, scroll down towards the **Client Credentials** section to copy Client Id and Client Secret as shown in the image below.
++Sign in to the cloud dashboard and click the Applications tab in the left sidebar. Now scroll down, click **Create New Application** button. Next, create your new application by selecting your default storage as shown in the image below. You can also configure third-party storage to upload your data files by following [how to configure 3rd party cloud storage][6] guide. Now, scroll down towards the **Client Credentials** section to copy Client Id and Client Secret as shown in the image below.
+ 
+ 
+ 
+@@ -80,7 +80,7 @@ Aspose.Words has a [user-friendly interface][7] where you can test APIs in real-
+ 
+ Next, we will see how to convert a PDF to HTML by using Aspose.Words Document Processing Cloud API in Ruby.
+ 
+-## How to Convert PDF Documents into HTML? {#DOCX-to-PDF-conversion-in-Ruby}
++## How to Convert PDF Documents into HTML? {#PDF-to-HTML-conversion-in-Ruby}
+ 
+ The following code below illustrates how simple it is to convert PDF to HTML documents. Follow the instructions below to do the PDF to HTML file conversion using Aspose Ruby SDK in ruby on rails application.
+ 

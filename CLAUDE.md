@@ -35,10 +35,10 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 | New check `title_keyword_list` (Shoaib Khan: "flag it"); playbook rows 32 (language without posts), 33 (keyword home title) | this commit | supported languages per blog = "config" tab of the translation queue sheet (memory) |
 
 **Next on blog.aspose.cloud (batch 3, needs approval):** llms.txt `charset=utf-8` (missed in batch 2), "Home" label per
-language, held English fixes; then links (800 missing-translation, 71 broken), repo-wide tag clean-up, duplicate
+language; then links (800 missing-translation, 71 broken), repo-wide tag clean-up, duplicate
 titles/descriptions, keys → placeholders when Shoaib Khan says. Held English fixes (pdf-to-html ruby, combine-word
-C#, crop-image description) wait for their translations; patch in the 2 Dec session scratchpad (may be gone: the
-fixes are listed in the blog log). gitlab remote still not pushed (token expired).
+C#, crop-image description) wait for their translations; 4 edits in
+docs/handoffs/blog.aspose.cloud-held-english-fixes.patch; the combine-word C# fixes are in the blog log only. gitlab remote still not pushed (token expired).
 
 ## Session handoff (Sat 2026-11-28; next session Mon 30 Nov)
 
