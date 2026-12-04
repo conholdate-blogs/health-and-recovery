@@ -437,5 +437,19 @@
   ],
   "issue": "20 English posts had – ® ’ in their URL: removed (posts written in Japanese/Chinese keep their URL)",
   "result": "Live: /imaging/whats-new-in-aspose.imaging-cloud-19.7/ 200, old 404"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-04",
+  "found_by": "Health and Recovery Agent",
+  "verified": "2026-12-04",
+  "found": "2026-11-19",
+  "check": "redirect_key_malformed",
+  "commits": [
+   "51cdd63404"
+  ],
+  "issue": "161 junk Redirects.json entries removed (236 -> 75): glued URLs, self-redirects, unsupported languages, tag/archive keys, typos, scanner probes; /feed -> /index.xml",
+  "result": "Live: /wp-login.php, /zhsearch/, /tag/.glb-to-.fbx/, /video/ 404; /ar/pdf/convert-excel-to-html-in-csharp/ 301 to /ar/cells/…; /feed/ 301 to /index.xml (200, RSS)"
  }
 ]
