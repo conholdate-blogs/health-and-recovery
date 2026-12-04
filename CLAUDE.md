@@ -35,7 +35,7 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 | New check `title_keyword_list` (Shoaib Khan: "flag it"); playbook rows 32 (language without posts), 33 (keyword home title) | this commit | supported languages per blog = "config" tab of the translation queue sheet (memory) |
 
 **blog.aspose.cloud batch 3** (177b3b614c..2637f70ed1: llms.txt charset, Home label, all API keys, one signature):
-pushed 4 Dec, **verified live 4 Dec** (keys gone on 85 sampled pages, Home label; llms.txt charset waits for its next content change). After the next scan: Shoaib Khan runs `docs/handoffs/blog.aspose.cloud-issue-rows.sh`; then links (800 missing-translation, 71 broken), repo-wide tag clean-up, duplicate
+pushed 4 Dec, **verified live 4 Dec** (keys gone on 85 sampled pages, Home label; llms.txt charset waits for its next content change). After the next scan: Shoaib Khan runs `docs/handoffs/blog.aspose.cloud-issue-rows.sh`. **Batch 4 links** (109e004a20..af5d667684, 1,616 links): local, waits for push approval; 5 English posts held (see blog log), repo-wide tag clean-up, duplicate
 titles/descriptions. Held English fixes (pdf-to-html ruby, combine-word
 C#, crop-image description) wait for their translations; 4 edits in
 docs/handoffs/blog.aspose.cloud-held-english-fixes.patch; the combine-word C# fixes are in the blog log only. gitlab remote still not pushed (token expired).

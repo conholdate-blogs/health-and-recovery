@@ -187,6 +187,21 @@ its file is 117 lines against 153 in German and holds no key, so it needs the re
 history: owners must rotate them. `post_secret_literal` now also finds unnamed pairs (`PdfApi("…", "…")`). Key dry run on
 the three fixed blogs: 0. Languages checked 4 Dec: config tab = config.yml = translation files on all six blogs.
 
+## Fix batch 4: links (4 Dec 2026; 5 local commits, wait for push approval)
+
+| Commit | What | Links |
+|---|---|---|
+| 109e004a20 | double slash (`blog.aspose.cloud//…`, `/pt//…`) in 2 English posts + translations of 2 email posts | 78 (incl. 62 missing-translation links of the same posts) |
+| e24f8da6c8 | links to translations that don't exist now point to the English article | 1,019 |
+| 5cfdf90058 | old addresses that only redirect → current address (110 targets, all 200) | 417 |
+| b6c2f9ceea | English post linked although the translation exists → translated post | 32 |
+| af5d667684 | truly broken: JSON to XML address (2 English posts + 42 translations), WordPress editor links (21), 2015 email slugs (3), 2 typos | 70 |
+
+Built with Hugo 0.101: no errors, 194,367 files. **Held:** 5 English posts whose links are broken but whose
+translations are already right (fbx-to-obj C#, create-edit-excel, xlsx-to-pdf Java, word-to-tiff Python: double slash;
+manipulate-charts 2020: `//categories/`): an English-only change would queue all their translations (~105 files).
+**Left:** 80 links in translations waiting for retranslation (mostly barcode-for-healthcare, Heroku Java app).
+
 ## Plan (same order as blog.conholdate.com; SK's rules apply)
 
 1. ~~Full scan with all checks~~ done (Scan 1). ~~Queue report~~ done.
