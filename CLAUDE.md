@@ -173,7 +173,9 @@ any fix). Check `git config --local user.email` in each repo first (it vanished 
    tested:** `GetUserSites` lists all six blogs verified (+ www.groupdocs.cloud); `GetLinkCounts` (inbound links
    per page) returns data for blog.aspose.com (175 pages with links, home 9) but 0 for blog.conholdate.cloud and
    blog.conholdate.com (small blogs, or data still building): Bing's link data is thin, a floor, not Ahrefs-like.
-   Note: old dated URLs (`/2019/01/13/...`) still have backlinks: keep their Redirects.json entries. Build step 2
+   Note: old dated URLs (`/2019/01/13/...`) on blog.aspose.com still have backlinks: check them before removing its
+   dated Redirects.json entries (blog.aspose.cloud: all removed 4 Dec, 0 clicks; Shoaib Khan: remove such
+   redirections; fix post links first). Build step 2
    (referring domains via `GetUrlLinks`, Bing clicks via `GetQueryStats`/`GetRankAndTrafficStats`),
    `AHREFS_API_KEY` for the script, keywords on the Blogs page rows.
 4. Parked until the domains are fixed: commit watch + site map plan

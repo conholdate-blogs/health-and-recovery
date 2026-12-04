@@ -202,7 +202,17 @@ translations are already right (fbx-to-obj C#, create-edit-excel, xlsx-to-pdf Ja
 manipulate-charts 2020: `//categories/`): an English-only change would queue all their translations (~105 files).
 **Left:** 80 links in translations waiting for retranslation (mostly barcode-for-healthcare, Heroku Java app).
 
-**Batch 4b (local, waits for push approval):** dda65f4d4f the 5 held English posts (Shoaib Khan, 4 Dec: fix even if
+**Batch 4c, dated addresses removed (4 Dec, local, waits for push approval; Shoaib Khan: "no need for such non
+sense redirections, we should actually remove those all"):** Search Console Aug 2025 – Nov 2026: 0 clicks to any
+dated address (220 impressions); no post links one.
+- 04607af839: the 4 posts whose own `url:` was dated (2014–2017 newsletters, two Japanese/Chinese) get English
+  `/imaging/…`, `/total/…` URLs; **no** redirect added, 2 aliases removed.
+- c9e30128ec: Redirects.json 1,179 → 236 (943 dated keys removed; the rest byte-identical).
+- faab418d0a: dated `aliases:` removed from 60 English-only posts (no translation queued).
+- Build 194,304 files (−61 alias pages), no `/20xx/` folder left. Old addresses answer 404 after the deploy.
+- Left: the other 236 keys (e.g. `/bg/archives/`, 3 junk keys with a URL glued on), to review with Shoaib Khan.
+
+**Batch 4b (pushed 4 Dec):** dda65f4d4f the 5 held English posts (Shoaib Khan, 4 Dec: fix even if
 their translations get retranslated); a2fd61457a trailing slash (epub-to-pdf, 22 files); 295feed83a links the scan
 missed (9 email links with spaces in the URL, 1 cut-off French link); 95bdc07f23 last dated links (66, 2 posts). Build
 194,367 files, no errors. After it: 0 dated links and 0 slash-less links in content/.
