@@ -250,5 +250,62 @@
   ],
   "issue": "Home <title> was 'DOC PDF PPT Excel Conversion REST APIs: C# .NET Python Java' in every language",
   "result": "Live: 'Aspose Cloud Blog: REST APIs and SDKs for Document Processing'; /ja/ 'Aspose Cloud ブログ：…'"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-04",
+  "found_by": "Health and Recovery Agent",
+  "verified": null,
+  "found": "2026-12-03",
+  "check": "llms_txt_charset",
+  "commits": [
+   "cb47f7cfcd"
+  ],
+  "issue": "llms.txt served as text/plain without charset=utf-8 (language names garbled in browsers)",
+  "result": "Pushed and deployed 4 Dec; live still 'text/plain': hugo deploy re-uploads llms.txt only when its content changes (next new post)"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-04",
+  "found_by": "Health and Recovery Agent",
+  "verified": "2026-12-04",
+  "found": "2026-12-02",
+  "check": "theme_label_untranslated",
+  "commits": [
+   "8aafa1aa01"
+  ],
+  "issue": "The header 'Home' link stayed English on all 21 translated sites",
+  "result": "Live: /de/ 'Startseite', /ja/ 'ホーム', /zh-tw/ '首頁', /he/ 'דף הבית', /ar/ 'الرئيسية'; English 'Home'"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-04",
+  "found_by": "Health and Recovery Agent",
+  "verified": "2026-12-04",
+  "found": "2026-12-01",
+  "check": "post_secret_literal",
+  "commits": [
+   "ae3588e4ed",
+   "2637f70ed1"
+  ],
+  "issue": "39 real API client ids and secrets written out in code examples: 291 English posts, 6,529 translations",
+  "result": "Live: 85 sampled pages (10 English, 15 of the queued translations) show YOUR_CLIENT_ID / YOUR_CLIENT_SECRET and none of the 40 removed values; 0 left in content/. Keys stay in git history: owners must rotate"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-04",
+  "found_by": "Shoaib Khan",
+  "verified": "2026-12-04",
+  "found": "2026-12-04",
+  "check": "post_secret_literal",
+  "commits": [
+   "7689378fce"
+  ],
+  "issue": "A real request signature beside the app id in an old CAD API URL (1 post, 22 files)",
+  "result": "Live: /ar/cad/rest-api-to-convert-flip-or-rotate-autocad-dwg-dxf-dwf-files/ shows appsid=YOUR_CLIENT_ID&signature=YOUR_SIGNATURE"
  }
 ]

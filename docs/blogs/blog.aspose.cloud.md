@@ -165,7 +165,7 @@ passed `title_untranslated` because every word is a keep-in-English term, so not
   → 3 of 22). `text_topic_mismatch` 23 → 28: sample changed; the 28 pages reviewed by hand, copied seoTitle or
   description; borderline: object-detection ("Image OCR Online" added) and tasks extended-attribute (MPP to HTML).
 
-## Fix batch 3 (4 Dec 2026; 5 commits pushed, 177b3b614c..2637f70ed1; waits for deploy)
+## Fix batch 3 (4 Dec 2026; 5 commits pushed, 177b3b614c..2637f70ed1; deployed and verified live 4 Dec)
 
 | Commit | What |
 |---|---|
@@ -178,7 +178,11 @@ passed `title_untranslated` because every word is a keep-in-English term, so not
 Built with Hugo 0.101 (all three together): no errors, 194,367 files, as after batch 2. Keys left in
 `content/`: 0. The 25 posts drop off the queue at the next scan (00:00 / 12:00 UTC): after it, run
 `docs/handoffs/blog.aspose.cloud-issue-rows.sh` from the translation agent repo (before it, queue_add skips the
-languages as already queued). csv-to-excel-using-python (vi) becomes outdated:
+languages as already queued). **Verified live 4 Dec:** Home label on /de/, /ja/, /zh-tw/, /he/, /ar/; 85 sampled pages (10 English, 15 queued
+translations) with placeholders and none of the 40 removed values; the CAD signature gone. **llms.txt still `text/plain`
+without charset:** its content is unchanged since 2 Dec, so hugo deploy did not re-upload it; the header comes with the
+next new post (recheck then). Python's urllib fails TLS on this Mac (self-signed certificate in the chain): use curl
+for live checks. 4 agent-fixes rows (22). csv-to-excel-using-python (vi) becomes outdated:
 its file is 117 lines against 153 in German and holds no key, so it needs the retranslation. The keys stay in git
 history: owners must rotate them. `post_secret_literal` now also finds unnamed pairs (`PdfApi("…", "…")`). Key dry run on
 the three fixed blogs: 0. Languages checked 4 Dec: config tab = config.yml = translation files on all six blogs.
