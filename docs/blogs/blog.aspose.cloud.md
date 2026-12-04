@@ -202,7 +202,7 @@ translations are already right (fbx-to-obj C#, create-edit-excel, xlsx-to-pdf Ja
 manipulate-charts 2020: `//categories/`): an English-only change would queue all their translations (~105 files).
 **Left:** 80 links in translations waiting for retranslation (mostly barcode-for-healthcare, Heroku Java app).
 
-**Batch 4d, junk redirects (4 Dec, local 51cdd63404, waits for push approval):** Redirects.json 236 → 75. Removed
+**Batch 4d, junk redirects (4 Dec, pushed 51cdd63404, waits for Deploy Production - AWS):** Redirects.json 236 → 75. Removed
 161: glued URLs, self-redirects, unsupported languages (79), tag/archive/search keys, non-English keys, typos and
 scanner probes, image-file keys, /video/… → home. Kept: real post moves, old category/section addresses,
 /zh-hant/ and one /zh-cn/; /feed → /index.xml; one chain collapsed. All 75 targets 200 live. The 943 dated keys
