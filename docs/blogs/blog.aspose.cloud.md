@@ -202,7 +202,13 @@ translations are already right (fbx-to-obj C#, create-edit-excel, xlsx-to-pdf Ja
 manipulate-charts 2020: `//categories/`): an English-only change would queue all their translations (~105 files).
 **Left:** 80 links in translations waiting for retranslation (mostly barcode-for-healthcare, Heroku Java app).
 
-**Batch 4c, dated addresses removed (4 Dec, local, waits for push approval; Shoaib Khan: "no need for such non
+**Batch 4c pushed 4 Dec (04607af839..b91844e452), waits for Deploy Production - AWS.** Also b91844e452: 20 English
+posts lose `– ® ’` in their `url:` (3 clicks in 16 months, no redirects; Chinese April 2017 newsletter →
+`/total/aspose-newsletter-april-2017-chinese-version/`, its URL would have matched the English one). **Rule (Shoaib
+Khan, 4 Dec):** a post written in Japanese or Chinese keeps its Japanese or Chinese URL (41 posts checked: all written
+in that language); only English posts must have English URLs.
+
+**Batch 4c, dated addresses removed (4 Dec; Shoaib Khan: "no need for such non
 sense redirections, we should actually remove those all"):** Search Console Aug 2025 – Nov 2026: 0 clicks to any
 dated address (220 impressions); no post links one.
 - 04607af839: the 4 posts whose own `url:` was dated (2014–2017 newsletters, two Japanese/Chinese) get English
