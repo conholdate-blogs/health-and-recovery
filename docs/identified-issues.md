@@ -14,6 +14,13 @@ Old WordPress URLs look like `/2021/12/16/slug/` (sometimes with a language pref
 | 2. Posts whose own `url:` is a date URL | 41 | 0 | 0 | 4 | 0 | 0 | **Change** to the English slug URL; translations follow; one redirect old → new each (rule RED-1) |
 | 3. Redirects.json keys for old date URLs | 15,934 | 2,638 | 1,311 | 943 | 344 | 0 | **Keep** (they catch old links from other sites and search results); only fix keys whose target 404s or chains |
 
+Recount 4 Dec 2026 (repo): links to dated URLs: blog.aspose.com 20,986 in 11,139 files, blog.groupdocs.com 314,
+blog.groupdocs.cloud 114, blog.aspose.cloud 0 (fixed 4 Dec); posts with a dated `url:` blog.aspose.com 2,
+blog.aspose.cloud 4 (2 with Hugo aliases). Internal links without a trailing slash (302 first): blog.aspose.com 510,
+blog.conholdate.com 416, blog.groupdocs.com 149, blog.groupdocs.cloud 67, blog.aspose.cloud 0 (fixed 4 Dec).
+`url:` without a trailing slash: blog.conholdate.com 215, blog.groupdocs.cloud 105, blog.aspose.com 34,
+blog.aspose.cloud 31: harmless (Hugo writes the slash in canonical, hreflang, sitemaps; checked live 4 Dec), tidy only.
+
 Plan:
 1. New exact checks so every fix counts: `link_date_url` (item per link, with the current URL as `fix`) and
    `post_url_dated` (item per post). Today such links count only as `link_redirected` / `link_broken`.

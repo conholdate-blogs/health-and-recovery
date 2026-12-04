@@ -187,7 +187,7 @@ its file is 117 lines against 153 in German and holds no key, so it needs the re
 history: owners must rotate them. `post_secret_literal` now also finds unnamed pairs (`PdfApi("…", "…")`). Key dry run on
 the three fixed blogs: 0. Languages checked 4 Dec: config tab = config.yml = translation files on all six blogs.
 
-## Fix batch 4: links (4 Dec 2026; 5 local commits, wait for push approval)
+## Fix batch 4: links (4 Dec 2026; 109e004a20..af5d667684 pushed 4 Dec, waits for deploy)
 
 | Commit | What | Links |
 |---|---|---|
@@ -201,6 +201,14 @@ Built with Hugo 0.101: no errors, 194,367 files. **Held:** 5 English posts whose
 translations are already right (fbx-to-obj C#, create-edit-excel, xlsx-to-pdf Java, word-to-tiff Python: double slash;
 manipulate-charts 2020: `//categories/`): an English-only change would queue all their translations (~105 files).
 **Left:** 80 links in translations waiting for retranslation (mostly barcode-for-healthcare, Heroku Java app).
+
+**Batch 4b (local, waits for push approval):** dda65f4d4f the 5 held English posts (Shoaib Khan, 4 Dec: fix even if
+their translations get retranslated); a2fd61457a trailing slash (epub-to-pdf, 22 files); 295feed83a links the scan
+missed (9 email links with spaces in the URL, 1 cut-off French link); 95bdc07f23 last dated links (66, 2 posts). Build
+194,367 files, no errors. After it: 0 dated links and 0 slash-less links in content/.
+**Scan gaps found:** links with spaces in the URL or cut off before `)` are not parsed; dated links whose live fetch
+did not redirect were not counted. New checks needed: `link_date_url`, `link_no_trailing_slash` (both exact, from
+the repo).
 
 ## Plan (same order as blog.conholdate.com; SK's rules apply)
 
