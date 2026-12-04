@@ -244,5 +244,17 @@
     "date": "2026-12-02 (2)",
     "label": "Full scan 1\u20132 Dec, improved scanner (new checks: API keys in posts, unsafe tag URLs, junk URLs, tag lists, code fences)",
     "runs": "discovery run 17, crawl audit run 63, speed audit run 65, AI audit run 64, text check run 66, link check run 67, repo file check run 68"
+  },
+  {
+    "file": "2026-12-04.html",
+    "date": "2026-12-04",
+    "label": "Live version before the 4 Dec rescan (downloaded)",
+    "runs": "discovery run 17, crawl audit run 63, speed audit run 65, AI audit run 64, text check run 66, link check run 67, repo file check run 68"
+  },
+  {
+    "file": "2026-12-04-2.html",
+    "date": "2026-12-04 (2)",
+    "label": "Rescan 4 Dec",
+    "runs": "discovery run 18, crawl audit run 69, speed audit run 71, AI audit run 70, text check run 72, link check run 73, repo file check run 74"
   }
 ]

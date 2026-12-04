@@ -240,14 +240,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -258,7 +258,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-12",
     "first_seen_run": "repo-audit-run45",
-    "last_seen_run": "repo-audit-run97",
+    "last_seen_run": "repo-audit-run103",
     "resolved_run": null,
     "resolved_at": null,
     "check": "slash_redirect_temporary",

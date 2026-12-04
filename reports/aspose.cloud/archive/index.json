@@ -196,5 +196,17 @@
     "date": "2026-12-03 (2)",
     "label": "After batches 1\u20132 (3 Dec rescan)",
     "runs": "discovery run 7, crawl audit run 33, speed audit run 35, AI audit run 34, text check run 36, link check run 37, repo file check run 38"
+  },
+  {
+    "file": "2026-12-04.html",
+    "date": "2026-12-04",
+    "label": "Live version before the 4 Dec rescan (downloaded)",
+    "runs": "discovery run 7, crawl audit run 33, speed audit run 35, AI audit run 34, text check run 36, link check run 37, repo file check run 38"
+  },
+  {
+    "file": "2026-12-04-2.html",
+    "date": "2026-12-04 (2)",
+    "label": "After batches 3\u20134c: keys, links, dated URLs and redirects (4 Dec rescan)",
+    "runs": "discovery run 8, crawl audit run 39, speed audit run 41, AI audit run 40, text check run 42, link check run 43, repo file check run 44"
   }
 ]

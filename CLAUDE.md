@@ -34,6 +34,14 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 | blog.aspose.cloud batch 2 (15 template/config commits, incl. **cs/id removed**, **home title per language**) | blog 4d26031cb7..177b3b614c; ours 591072a + this commit | deployed, **verified live 3 Dec** (33 of 33), 15 agent-fixes rows; rescan: **health 8 → 33**, findings 52 → 37, snapshot 2026-12-03-2 |
 | New check `title_keyword_list` (Shoaib Khan: "flag it"); playbook rows 32 (language without posts), 33 (keyword home title) | this commit | supported languages per blog = "config" tab of the translation queue sheet (memory) |
 
+**4 Dec, evening: batches 4 (links), 4b, 4c (dated URLs: 4 posts + 943 Redirects.json keys + 60 aliases removed, no
+redirects; 20 English URLs without – ® ’) pushed, deployed, verified live; rescan: blog.aspose.cloud health 33 → 68**,
+findings 37 → 33, open items 36,470 → 14,881, 31 agent-fixes rows; snapshot 2026-12-04-2. Other fixed blogs rescanned
+the same day, unchanged (conholdate.cloud 100, conholdate.com 79, groupdocs.cloud 97). Rule (Shoaib Khan): posts
+written in Japanese/Chinese keep their URLs; no redirects for old URLs (memory `old-urls-no-redirects`). Next: the
+other 236 Redirects.json keys, samples of slash/dated links on the other blogs, new checks `link_date_url`,
+`link_no_trailing_slash`, `post_url_dated` (agent-fixes rows already use the last two names).
+
 **blog.aspose.cloud batch 3** (177b3b614c..2637f70ed1: llms.txt charset, Home label, all API keys, one signature):
 pushed 4 Dec, **verified live 4 Dec** (keys gone on 85 sampled pages, Home label; llms.txt charset waits for its next content change). After the next scan: Shoaib Khan runs `docs/handoffs/blog.aspose.cloud-issue-rows.sh`. **Batch 4 links** (109e004a20..af5d667684, 1,616 links): local, waits for push approval; 5 English posts held (see blog log), repo-wide tag clean-up, duplicate
 titles/descriptions. Held English fixes (pdf-to-html ruby, combine-word

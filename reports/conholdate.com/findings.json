@@ -1067,14 +1067,14 @@
       "lost_clicks": 0,
       "lost_impressions": 6,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "lost",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -1085,7 +1085,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-13",
     "first_seen_run": "repo-audit-run27",
-    "last_seen_run": "repo-audit-run129",
+    "last_seen_run": "repo-audit-run135",
     "resolved_run": null,
     "resolved_at": null,
     "check": "slash_redirect_temporary",
@@ -1982,22 +1982,22 @@
     "affected_pages": 2854,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 36,
+      "impressions_28d": 33,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 24,
+      "past_impressions": 30,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
-      "score": 3,
+      "score": 2,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -2008,7 +2008,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "repo-audit-run129",
-    "last_seen_run": "repo-audit-run129",
+    "last_seen_run": "repo-audit-run135",
     "resolved_run": null,
     "resolved_at": null,
     "check": "url_part_unsafe",
@@ -2047,32 +2047,32 @@
         "https://blog.conholdate.com/ja/tag/2-%E3%81%A4%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E6%AF%94%E8%BC%83%E3%81%97%E3%81%A6%E9%81%95%E3%81%84%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B%E7%94%BB%E5%83%8F%E3%82%92%E6%AF%94%E8%BC%83%E3%81%99%E3%82%8B%E7%84%A1%E6%96%99%E3%81%AE%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3-%E3%83%84%E3%83%BC%E3%83%AB2-%E3%81%A4%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%A7%E6%AF%94%E8%BC%83%E3%81%97%E3%81%A6%E9%81%95%E3%81%84%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B/",
         "https://blog.conholdate.com/ko/tag/%EB%91%90-%EC%82%AC%EC%A7%84%EC%9D%84-%EB%B9%84%EA%B5%90%ED%95%98%EC%97%AC-%EC%B0%A8%EC%9D%B4%EC%A0%90-%EC%B0%BE%EA%B8%B0/"
       ],
-      "observed": "22 of 26 junk URLs Search Console knows (['2025-08-05', '2026-11-28']) answer 200: non-English characters 22",
+      "observed": "22 of 25 junk URLs Search Console knows (['2025-08-08', '2026-12-01']) answer 200: non-English characters 22",
       "expected": "URLs left by old translations and broken generators (translated or escaped tag names, placeholders, double slashes, dropped feeds) answer 404, or 301 to the right page",
       "traffic": {
         "clicks": 0,
-        "impressions": 751
+        "impressions": 734
       }
     },
     "affected_pages": 22,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 751,
+      "impressions_28d": 734,
       "source": "gsc-tag-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 751,
+      "past_impressions": 734,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
       "score": 5,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "M",
@@ -2083,7 +2083,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "structure-audit-2026-12-01",
-    "last_seen_run": "structure-audit-2026-12-01",
+    "last_seen_run": "structure-audit-2026-12-04",
     "resolved_run": null,
     "resolved_at": null,
     "check": "url_junk_served",
@@ -3451,7 +3451,7 @@
         "https://blog.conholdate.com/nl/total/build-your-own-google-docs-like-app-part-two/",
         "https://blog.conholdate.com/pl/total/build-your-own-google-docs-like-app-part-two/"
       ],
-      "observed": "2,917 entries or files; English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel': 17, English rewritten 2026-03-24 after the translation (2025-02-11); description: 'Follow this blog post to learn how to achieve Imag' -> 'Learn to convert images (JPEG, PNG, BMP, GIF, TIFF': 17, English rewritten 2026-04-13 after the translation (2025-02-11); description: 'You can add a custom XMP metadata package to your ' -> 'Learn how to programmatically add, read, and remov': 17, English rewritten 2026-03-26 after the translation (2025-02-11); description: 'Easily extract text from Word or PDF documents pro' -> 'Programmatically extract text from Word (DOC/DOCX)': 17",
+      "observed": "2,899 entries or files; English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel': 17, English rewritten 2026-03-24 after the translation (2025-02-11); description: 'Follow this blog post to learn how to achieve Imag' -> 'Learn to convert images (JPEG, PNG, BMP, GIF, TIFF': 17, English rewritten 2026-04-13 after the translation (2025-02-11); description: 'You can add a custom XMP metadata package to your ' -> 'Learn how to programmatically add, read, and remov': 17, English rewritten 2026-03-26 after the translation (2025-02-11); description: 'Easily extract text from Word or PDF documents pro' -> 'Programmatically extract text from Word (DOC/DOCX)': 17",
       "expected": "A translation is updated whenever the English title or description changes",
       "locations": [
         {
@@ -3816,7 +3816,7 @@
         }
       ]
     },
-    "affected_pages": 2917,
+    "affected_pages": 2899,
     "impact": {
       "clicks_28d": 0,
       "impressions_28d": 0,
@@ -3827,14 +3827,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "M",
@@ -3845,7 +3845,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-13",
     "first_seen_run": "repo-audit-run27",
-    "last_seen_run": "repo-audit-run129",
+    "last_seen_run": "repo-audit-run135",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translation_stale",
@@ -4228,18 +4228,18 @@
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 2,
+      "past_impressions": 3,
       "lost_clicks": 0,
-      "lost_impressions": 0,
+      "lost_impressions": 1,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "M",
@@ -4250,7 +4250,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-13",
     "first_seen_run": "repo-audit-run27",
-    "last_seen_run": "repo-audit-run129",
+    "last_seen_run": "repo-audit-run135",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_text_untranslated",
@@ -4674,14 +4674,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "M",
@@ -4692,7 +4692,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-18",
     "first_seen_run": "repo-audit-run103",
-    "last_seen_run": "repo-audit-run129",
+    "last_seen_run": "repo-audit-run135",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translation_text_garbled",
@@ -4830,22 +4830,22 @@
     "affected_pages": 23,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 21,
+      "impressions_28d": 22,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 6,
-      "past_impressions": 475,
-      "lost_clicks": 6,
-      "lost_impressions": 454,
+      "past_clicks": 5,
+      "past_impressions": 431,
+      "lost_clicks": 5,
+      "lost_impressions": 409,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "lost",
-      "score": 11,
+      "score": 10,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -4856,7 +4856,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-18",
     "first_seen_run": "link-audit-run104",
-    "last_seen_run": "link-audit-run128",
+    "last_seen_run": "link-audit-run134",
     "resolved_run": null,
     "resolved_at": null,
     "check": "link_differs_from_original",
@@ -5253,22 +5253,22 @@
     "affected_pages": 837,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 8,
+      "impressions_28d": 7,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 102,
+      "past_impressions": 97,
       "lost_clicks": 0,
-      "lost_impressions": 94,
+      "lost_impressions": 90,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "lost",
       "score": 2,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -5279,7 +5279,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "repo-audit-run129",
-    "last_seen_run": "repo-audit-run129",
+    "last_seen_run": "repo-audit-run135",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translation_taxonomy_differs",
@@ -5298,17 +5298,17 @@
     "evidence": {
       "urls": [
         "https://blog.conholdate.com/total/convert-mpp-to-mpx-in-csharp/",
-        "https://blog.conholdate.com/id/total/convert-pptx-to-markdown-in-java/",
+        "https://blog.conholdate.com/ru/total/convert-pptx-to-markdown-in-java/",
         "https://blog.conholdate.com/ar/search/",
         "https://blog.conholdate.com/ar/total/convert-pptx-to-markdown-in-java/",
         "https://blog.conholdate.com/archives/",
         "https://blog.conholdate.com/de/total/convert-pptx-to-markdown-in-java/",
         "https://blog.conholdate.com/fa/total/convert-pptx-to-markdown-in-java/",
+        "https://blog.conholdate.com/id/total/convert-pptx-to-markdown-in-java/",
         "https://blog.conholdate.com/it/total/convert-pptx-to-markdown-in-java/",
-        "https://blog.conholdate.com/ja/search/",
-        "https://blog.conholdate.com/ja/total/convert-pptx-to-markdown-in-java/"
+        "https://blog.conholdate.com/ja/search/"
       ],
-      "observed": "2 of 25 sampled pages (by template: post 2/22); 49 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/total/convert-mpp-to-mpx-in-csharp/: width 194: 'Learn how to convert MPP to MPX in C# using Conholdate.Total for .NET SDK. Export Microsof'; https://blog.conholdate.com/id/total/convert-pptx-to-markdown-in-java/: width 223: 'Pelajari cara mengonversi PPTX ke Markdown dalam Java menggunakan Conholdate.Total for Jav'; https://blog.conholdate.com/ar/search/: width 3: 'بحث'; https://blog.conholdate.com/ar/total/convert-pptx-to-markdown-in-java/: width 174: 'تعلم كيفية تحويل ملفات PPTX إلى Markdown في Java باستخدام Conholdate.Total for Java SDK. ح'; https://blog.conholdate.com/archives/: width 8: 'archives'",
+      "observed": "2 of 25 sampled pages (by template: post 2/22); 50 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/total/convert-mpp-to-mpx-in-csharp/: width 194: 'Learn how to convert MPP to MPX in C# using Conholdate.Total for .NET SDK. Export Microsof'; https://blog.conholdate.com/ru/total/convert-pptx-to-markdown-in-java/: width 221: 'Узнайте, как конвертировать PPTX в Markdown на Java с помощью Conholdate.Total for Java SD'; https://blog.conholdate.com/ar/search/: width 3: 'بحث'; https://blog.conholdate.com/ar/total/convert-pptx-to-markdown-in-java/: width 174: 'تعلم كيفية تحويل ملفات PPTX إلى Markdown في Java باستخدام Conholdate.Total for Java SDK. ح'; https://blog.conholdate.com/archives/: width 8: 'archives'",
       "expected": "50-170 characters (CJK count double)",
       "locations": [
         {
@@ -5318,8 +5318,8 @@
         },
         {
           "role": "page",
-          "url": "https://blog.conholdate.com/id/total/convert-pptx-to-markdown-in-java/",
-          "note": "width 223: 'Pelajari cara mengonversi PPTX ke Markdown dalam Java menggunakan Conholdate.Total for Jav'"
+          "url": "https://blog.conholdate.com/ru/total/convert-pptx-to-markdown-in-java/",
+          "note": "width 221: 'Узнайте, как конвертировать PPTX в Markdown на Java с помощью Conholdate.Total for Java SD'"
         },
         {
           "role": "page",
@@ -5346,7 +5346,7 @@
         },
         {
           "role": "listed in",
-          "url": "https://blog.conholdate.com/id/sitemap.xml"
+          "url": "https://blog.conholdate.com/ru/sitemap.xml"
         },
         {
           "role": "listed in",
@@ -5362,23 +5362,23 @@
     },
     "affected_pages": 923,
     "impact": {
-      "clicks_28d": 253,
-      "impressions_28d": 13499,
+      "clicks_28d": 247,
+      "impressions_28d": 13742,
       "source": "gsc-template",
       "share": null,
-      "past_clicks": 461,
-      "past_impressions": 14509,
-      "lost_clicks": 208,
-      "lost_impressions": 1010,
+      "past_clicks": 429,
+      "past_impressions": 14249,
+      "lost_clicks": 182,
+      "lost_impressions": 507,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
       "score": 10,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -5389,7 +5389,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-02",
     "first_seen_run": "crawl-audit-run1",
-    "last_seen_run": "crawl-audit-run124",
+    "last_seen_run": "crawl-audit-run130",
     "resolved_run": null,
     "resolved_at": null,
     "check": "description_length",
@@ -5409,8 +5409,8 @@
       "urls": [
         "https://blog.conholdate.com/",
         "https://blog.conholdate.com/ar/",
-        "https://blog.conholdate.com/de/",
         "https://blog.conholdate.com/es/",
+        "https://blog.conholdate.com/de/",
         "https://blog.conholdate.com/fa/",
         "https://blog.conholdate.com/fr/",
         "https://blog.conholdate.com/fr/page/2/",
@@ -5418,7 +5418,7 @@
         "https://blog.conholdate.com/it/",
         "https://blog.conholdate.com/ja/"
       ],
-      "observed": "3 of 25 sampled pages (by template: home 3/3); 17 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/: no non-empty <h1>; https://blog.conholdate.com/ar/: no non-empty <h1>; https://blog.conholdate.com/de/: no non-empty <h1>; https://blog.conholdate.com/es/: no non-empty <h1>; https://blog.conholdate.com/fa/: no non-empty <h1>",
+      "observed": "3 of 25 sampled pages (by template: home 3/3); 17 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/: no non-empty <h1>; https://blog.conholdate.com/ar/: no non-empty <h1>; https://blog.conholdate.com/es/: no non-empty <h1>; https://blog.conholdate.com/de/: no non-empty <h1>; https://blog.conholdate.com/fa/: no non-empty <h1>",
       "expected": "one H1 that states the page topic",
       "locations": [
         {
@@ -5433,12 +5433,12 @@
         },
         {
           "role": "page",
-          "url": "https://blog.conholdate.com/de/",
+          "url": "https://blog.conholdate.com/es/",
           "note": "no non-empty <h1>"
         },
         {
           "role": "page",
-          "url": "https://blog.conholdate.com/es/",
+          "url": "https://blog.conholdate.com/de/",
           "note": "no non-empty <h1>"
         },
         {
@@ -5460,11 +5460,11 @@
         },
         {
           "role": "listed in",
-          "url": "https://blog.conholdate.com/de/sitemap.xml"
+          "url": "https://blog.conholdate.com/es/sitemap.xml"
         },
         {
           "role": "listed in",
-          "url": "https://blog.conholdate.com/es/sitemap.xml"
+          "url": "https://blog.conholdate.com/de/sitemap.xml"
         },
         {
           "role": "listed in",
@@ -5481,22 +5481,22 @@
     "affected_pages": 20,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 9,
+      "impressions_28d": 10,
       "source": "gsc-template",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 122,
+      "past_impressions": 112,
       "lost_clicks": 0,
-      "lost_impressions": 113,
+      "lost_impressions": 102,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "lost",
       "score": 1,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -5507,7 +5507,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-02",
     "first_seen_run": "crawl-audit-run1",
-    "last_seen_run": "crawl-audit-run124",
+    "last_seen_run": "crawl-audit-run130",
     "resolved_run": null,
     "resolved_at": null,
     "check": "h1_missing",
@@ -5608,6 +5608,7 @@
     "title": "Titles are too long or too short",
     "evidence": {
       "urls": [
+        "https://blog.conholdate.com/ru/total/convert-pptx-to-markdown-in-java/",
         "https://blog.conholdate.com/ar/search/",
         "https://blog.conholdate.com/archives/",
         "https://blog.conholdate.com/de/total/convert-pptx-to-markdown-in-java/",
@@ -5616,12 +5617,16 @@
         "https://blog.conholdate.com/ko/search/",
         "https://blog.conholdate.com/nl/total/convert-pptx-to-markdown-in-java/",
         "https://blog.conholdate.com/pl/total/convert-pptx-to-markdown-in-java/",
-        "https://blog.conholdate.com/pt/search/",
-        "https://blog.conholdate.com/pt/total/convert-pptx-to-markdown-in-java/"
+        "https://blog.conholdate.com/pt/search/"
       ],
-      "observed": "0 of 25 sampled pages (by template: -); 18 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/ar/search/: width 4: 'يبحث'; https://blog.conholdate.com/archives/: width 7: 'Archive'; https://blog.conholdate.com/de/total/convert-pptx-to-markdown-in-java/: width 77: 'PPTX nach Markdown in Java konvertieren | PowerPoint als Markdown exportieren'; https://blog.conholdate.com/fa/total/convert-pptx-to-markdown-in-java/: width 81: 'PPTX را به Markdown در Java تبدیل کنید | PowerPoint را به صورت Markdown صادر کنید'; https://blog.conholdate.com/ja/search/: width 4: '探す'",
+      "observed": "1 of 25 sampled pages (by template: post 1/22); 18 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/ru/total/convert-pptx-to-markdown-in-java/: width 77: 'Конвертировать PPTX в Markdown на Java | Экспортировать PowerPoint в Markdown'; https://blog.conholdate.com/ar/search/: width 4: 'يبحث'; https://blog.conholdate.com/archives/: width 7: 'Archive'; https://blog.conholdate.com/de/total/convert-pptx-to-markdown-in-java/: width 77: 'PPTX nach Markdown in Java konvertieren | PowerPoint als Markdown exportieren'; https://blog.conholdate.com/fa/total/convert-pptx-to-markdown-in-java/: width 81: 'PPTX را به Markdown در Java تبدیل کنید | PowerPoint را به صورت Markdown صادر کنید'",
       "expected": "10-70 characters (CJK count double)",
       "locations": [
+        {
+          "role": "page",
+          "url": "https://blog.conholdate.com/ru/total/convert-pptx-to-markdown-in-java/",
+          "note": "width 77: 'Конвертировать PPTX в Markdown на Java | Экспортировать PowerPoint в Markdown'"
+        },
         {
           "role": "page",
           "url": "https://blog.conholdate.com/ar/search/",
@@ -5643,13 +5648,8 @@
           "note": "width 81: 'PPTX را به Markdown در Java تبدیل کنید | PowerPoint را به صورت Markdown صادر کنید'"
         },
         {
-          "role": "page",
-          "url": "https://blog.conholdate.com/ja/search/",
-          "note": "width 4: '探す'"
-        },
-        {
           "role": "listed in",
-          "url": "https://blog.conholdate.com/de/sitemap.xml"
+          "url": "https://blog.conholdate.com/ru/sitemap.xml"
         },
         {
           "role": "sitemap index",
@@ -5657,30 +5657,39 @@
         },
         {
           "role": "listed in",
+          "url": "https://blog.conholdate.com/de/sitemap.xml"
+        },
+        {
+          "role": "listed in",
           "url": "https://blog.conholdate.com/fa/sitemap.xml"
         }
       ],
-      "sample": {}
+      "sample": {
+        "post": [
+          1,
+          22
+        ]
+      }
     },
-    "affected_pages": 18,
+    "affected_pages": 461,
     "impact": {
-      "clicks_28d": 5,
-      "impressions_28d": 271,
-      "source": "gsc-host",
-      "share": 0.002,
-      "past_clicks": 9,
-      "past_impressions": 294,
-      "lost_clicks": 4,
-      "lost_impressions": 23,
+      "clicks_28d": 123,
+      "impressions_28d": 6871,
+      "source": "gsc-template",
+      "share": null,
+      "past_clicks": 214,
+      "past_impressions": 7125,
+      "lost_clicks": 91,
+      "lost_impressions": 254,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
-      "score": 4,
+      "score": 9,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -5691,7 +5700,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-02",
     "first_seen_run": "crawl-audit-run1",
-    "last_seen_run": "crawl-audit-run124",
+    "last_seen_run": "crawl-audit-run130",
     "resolved_run": null,
     "resolved_at": null,
     "check": "title_length",
@@ -5903,7 +5912,7 @@
         "https://blog.conholdate.com/pl/total/export-data-to-excel-in-csharp/",
         "https://blog.conholdate.com/ar/total/conholdate-offers-discount/"
       ],
-      "observed": "4,595 entries or files; too short (width 0): '': 3, too long (width 177): 'Folgen Sie diesem Blogbeitrag, um zu erfahren, wie Sie mithilfe einer einfach zu': 1, too long (width 174): 'Śledź ten post na blogu, aby dowiedzieć się, jak tworzyć własne Dokumenty Google': 1, too long (width 182): 'Folgen Sie diesem Blogbeitrag, um zu erfahren, wie Sie ASP.NET PDF Editor mit Ba': 1",
+      "observed": "4,589 entries or files; too short (width 0): '': 3, too long (width 177): 'Folgen Sie diesem Blogbeitrag, um zu erfahren, wie Sie mithilfe einer einfach zu': 1, too long (width 174): 'Śledź ten post na blogu, aby dowiedzieć się, jak tworzyć własne Dokumenty Google': 1, too long (width 182): 'Folgen Sie diesem Blogbeitrag, um zu erfahren, wie Sie ASP.NET PDF Editor mit Ba': 1",
       "expected": "Every post's description (description, else summary) is 50-170 characters wide",
       "locations": [
         {
@@ -6268,7 +6277,7 @@
         }
       ]
     },
-    "affected_pages": 4595,
+    "affected_pages": 4589,
     "impact": {
       "clicks_28d": 0,
       "impressions_28d": 1,
@@ -6279,14 +6288,14 @@
       "lost_clicks": 0,
       "lost_impressions": 1,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -6297,7 +6306,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-13",
     "first_seen_run": "repo-audit-run27",
-    "last_seen_run": "repo-audit-run129",
+    "last_seen_run": "repo-audit-run135",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_description_length",
@@ -6694,22 +6703,22 @@
     "affected_pages": 1586,
     "impact": {
       "clicks_28d": 1,
-      "impressions_28d": 28,
+      "impressions_28d": 29,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 2,
+      "past_clicks": 1,
       "past_impressions": 50,
-      "lost_clicks": 1,
-      "lost_impressions": 22,
+      "lost_clicks": 0,
+      "lost_impressions": 21,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
       "score": 1,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -6720,7 +6729,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-13",
     "first_seen_run": "repo-audit-run27",
-    "last_seen_run": "repo-audit-run129",
+    "last_seen_run": "repo-audit-run135",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_title_length",
@@ -7247,22 +7256,22 @@
     "affected_pages": 463,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 359,
+      "impressions_28d": 371,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 98,
+      "past_impressions": 106,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
       "score": 3,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -7273,7 +7282,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-18",
     "first_seen_run": "repo-audit-run103",
-    "last_seen_run": "repo-audit-run129",
+    "last_seen_run": "repo-audit-run135",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_front_matter_markup",
@@ -8363,22 +8372,22 @@
     "affected_pages": 23,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 24,
+      "impressions_28d": 32,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 10,
-      "past_impressions": 73,
-      "lost_clicks": 10,
-      "lost_impressions": 49,
+      "past_clicks": 9,
+      "past_impressions": 64,
+      "lost_clicks": 9,
+      "lost_impressions": 32,
       "past_window": [
-        "2026-05-03",
-        "2026-05-30"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "lost",
-      "score": 16,
+      "score": 15,
       "window": [
-        "2026-11-01",
-        "2026-11-28"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -8389,7 +8398,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "repo-audit-run129",
-    "last_seen_run": "repo-audit-run129",
+    "last_seen_run": "repo-audit-run135",
     "resolved_run": null,
     "resolved_at": null,
     "check": "code_fence_misplaced",

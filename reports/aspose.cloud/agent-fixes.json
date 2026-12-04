@@ -307,5 +307,135 @@
   ],
   "issue": "A real request signature beside the app id in an old CAD API URL (1 post, 22 files)",
   "result": "Live: /ar/cad/rest-api-to-convert-flip-or-rotate-autocad-dwg-dxf-dwf-files/ shows appsid=YOUR_CLIENT_ID&signature=YOUR_SIGNATURE"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-04",
+  "found_by": "Health and Recovery Agent",
+  "verified": "2026-12-04",
+  "found": "2026-11-19",
+  "check": "link_damaged",
+  "commits": [
+   "109e004a20"
+  ],
+  "issue": "Links with a double slash (blog.aspose.cloud//…, /pt//…)",
+  "result": "Rescan 4 Dec: damaged-link finding resolved"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-04",
+  "found_by": "Health and Recovery Agent",
+  "verified": "2026-12-04",
+  "found": "2026-11-19",
+  "check": "link_missing_translation",
+  "commits": [
+   "e24f8da6c8"
+  ],
+  "issue": "Translated posts linked to translations that don't exist: they now link the English article",
+  "result": "Rescan 4 Dec: 800 → 59 (the rest in translations waiting for retranslation)"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-04",
+  "found_by": "Health and Recovery Agent",
+  "verified": "2026-12-04",
+  "found": "2026-11-19",
+  "check": "link_redirected",
+  "commits": [
+   "5cfdf90058",
+   "95bdc07f23"
+  ],
+  "issue": "Links to old addresses (incl. dated 2022 links) now go to the current address",
+  "result": "Rescan 4 Dec: 372 → 21"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-04",
+  "found_by": "Health and Recovery Agent",
+  "verified": "2026-12-04",
+  "found": "2026-11-19",
+  "check": "link_wrong_language",
+  "commits": [
+   "b6c2f9ceea"
+  ],
+  "issue": "Translations link the translated post where it exists",
+  "result": "Rescan 4 Dec: finding resolved"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-04",
+  "found_by": "Health and Recovery Agent",
+  "verified": "2026-12-04",
+  "found": "2026-11-19",
+  "check": "link_broken",
+  "commits": [
+   "af5d667684",
+   "dda65f4d4f",
+   "295feed83a"
+  ],
+  "issue": "Broken links (404): wrong addresses, WordPress editor links, damaged slugs, double-slash and //categories/ links in 5 English posts, links with spaces, a cut-off link",
+  "result": "Rescan 4 Dec: finding resolved; 384 links on 30 sampled pages all 200"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-04",
+  "found_by": "Shoaib Khan",
+  "verified": "2026-12-04",
+  "found": "2026-12-04",
+  "check": "link_no_trailing_slash",
+  "commits": [
+   "a2fd61457a"
+  ],
+  "issue": "Links without a trailing slash (epub-to-pdf C#: English + 21 translations)",
+  "result": "0 slash-less links left in content/"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-04",
+  "found_by": "Shoaib Khan",
+  "verified": "2026-12-04",
+  "found": "2026-12-04",
+  "check": "post_url_dated",
+  "commits": [
+   "04607af839"
+  ],
+  "issue": "4 old newsletters had dated URLs (two Japanese/Chinese): English URLs, no redirects",
+  "result": "Live: new URLs 200, old 404"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-04",
+  "found_by": "Shoaib Khan",
+  "verified": "2026-12-04",
+  "found": "2026-12-04",
+  "check": "redirect_key_malformed",
+  "commits": [
+   "c9e30128ec",
+   "faab418d0a"
+  ],
+  "issue": "943 Redirects.json keys and 60 Hugo aliases for old dated URLs removed (0 search clicks)",
+  "result": "Live: /2021/06/09/… and /2019/09/11/… answer 404; Redirects.json 1,179 → 236; junk-entry finding 134 → 70"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-04",
+  "found_by": "Shoaib Khan",
+  "verified": "2026-12-04",
+  "found": "2026-12-04",
+  "check": "url_part_unsafe",
+  "commits": [
+   "b91844e452"
+  ],
+  "issue": "20 English posts had – ® ’ in their URL: removed (posts written in Japanese/Chinese keep their URL)",
+  "result": "Live: /imaging/whats-new-in-aspose.imaging-cloud-19.7/ 200, old 404"
  }
 ]

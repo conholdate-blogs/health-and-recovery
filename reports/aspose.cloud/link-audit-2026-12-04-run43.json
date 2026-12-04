@@ -1,0 +1,2144 @@
+{
+  "tenant": "aspose.cloud",
+  "auditor": "link-audit",
+  "run_id": 43,
+  "params": {
+    "hosts": [
+      "blog.aspose.cloud"
+    ],
+    "max_live": 5000,
+    "blame": true
+  },
+  "requests": 105,
+  "duration_s": 177.9,
+  "stopped_early": false,
+  "summary": {
+    "blog.aspose.cloud": {
+      "repo": {
+        "commit": "b91844e452",
+        "date": "2026-12-04",
+        "stale": false
+      },
+      "posts": 13833,
+      "links": 41591,
+      "live_checked": 104,
+      "not_checked": 0,
+      "by_check": {
+        "link_missing_translation": 76,
+        "link_redirected": 21
+      },
+      "by_translation_commit": 34,
+      "partial": 2,
+      "unsupported": [],
+      "posts_without_url": 0
+    }
+  },
+  "findings": [
+    {
+      "id": "intl-0001",
+      "tenant": "aspose.cloud",
+      "subdomain": "blog.aspose.cloud",
+      "template": "post",
+      "dimension": "intl",
+      "check": "link_missing_translation",
+      "type": "broken",
+      "title": "Translated posts link to translations that do not exist",
+      "evidence": {
+        "urls": [
+          "https://blog.aspose.cloud/ar/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/ar/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/ar/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/da/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/da/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/da/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/de/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/de/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/de/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/el/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/el/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/el/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/es/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/es/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/fa/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/fa/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/fa/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/fr/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/fr/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/fr/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/he/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/he/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/he/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/hu/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/hu/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/hu/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/it/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/it/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/it/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/ja/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/ja/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/ja/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/ka/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/ka/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/ka/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/ko/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/ko/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/pt/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/pt/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/ru/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/ru/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/ru/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/th/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/th/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/tr/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/tr/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/tr/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/uk/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/uk/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/uk/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/vi/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/vi/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/vi/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/zh-tw/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/zh-tw/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/zh-tw/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "https://blog.aspose.cloud/zh/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "https://blog.aspose.cloud/zh/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/zh/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/"
+        ],
+        "observed": "76 links on 59 pages (55 distinct targets); by language: ar 4, da 4, de 4, el 4, fa 4, fr 4, he 4, hu 4, ...; 34 written by translation commits",
+        "expected": "Links to the default-language post when the target has no translation",
+        "locations": [
+          {
+            "role": "link",
+            "url": "https://blog.aspose.cloud/ar/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+            "page": "https://blog.aspose.cloud/ar/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+            "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.ar.md",
+            "line": 205,
+            "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+            "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+            "copies": 16,
+            "copy_langs": [
+              "da",
+              "de",
+              "el",
+              "fa",
+              "fr",
+              "he",
+              "hu",
+              "it",
+              "ja",
+              "ka",
+              "ru",
+              "tr",
+              "uk",
+              "vi",
+              "zh",
+              "zh-tw"
+            ],
+            "origin": "translations",
+            "no_translation": [
+              "ar",
+              "da",
+              "de",
+              "el",
+              "fa",
+              "fr",
+              "he",
+              "hu",
+              "it",
+              "ja",
+              "ka",
+              "ru",
+              "tr",
+              "uk",
+              "vi",
+              "zh",
+              "zh-tw"
+            ],
+            "history": {
+              "english_line": "2026-06-05",
+              "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+              "translated": "2026-06-15",
+              "english_newer": false
+            }
+          },
+          {
+            "role": "link",
+            "url": "https://blog.aspose.cloud/ar/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+            "page": "https://blog.aspose.cloud/ar/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+            "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.ar.md",
+            "line": 206,
+            "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+            "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+            "copies": 16,
+            "copy_langs": [
+              "da",
+              "de",
+              "el",
+              "fa",
+              "fr",
+              "he",
+              "hu",
+              "it",
+              "ja",
+              "ka",
+              "ru",
+              "tr",
+              "uk",
+              "vi",
+              "zh",
+              "zh-tw"
+            ],
+            "origin": "translations",
+            "no_translation": [
+              "ar",
+              "da",
+              "de",
+              "el",
+              "fa",
+              "fr",
+              "he",
+              "hu",
+              "it",
+              "ja",
+              "ka",
+              "ru",
+              "tr",
+              "uk",
+              "vi",
+              "zh",
+              "zh-tw"
+            ],
+            "history": {
+              "english_line": "2026-06-05",
+              "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+              "translated": "2026-06-15",
+              "english_newer": false
+            }
+          },
+          {
+            "role": "link",
+            "url": "https://blog.aspose.cloud/ar/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+            "page": "https://blog.aspose.cloud/ar/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+            "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.ar.md",
+            "line": 191,
+            "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+            "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+            "copies": 20,
+            "copy_langs": [
+              "da",
+              "de",
+              "el",
+              "es",
+              "fa",
+              "fr",
+              "he",
+              "hu",
+              "it",
+              "ja",
+              "ka",
+              "ko",
+              "pt",
+              "ru",
+              "th",
+              "tr",
+              "uk",
+              "vi",
+              "zh",
+              "zh-tw"
+            ],
+            "origin": "translations",
+            "no_translation": [
+              "ar",
+              "da",
+              "de",
+              "el",
+              "es",
+              "fa",
+              "fr",
+              "he",
+              "hu",
+              "it",
+              "ja",
+              "ka",
+              "ko",
+              "pt",
+              "ru",
+              "th",
+              "tr",
+              "uk",
+              "vi",
+              "zh",
+              "zh-tw"
+            ]
+          },
+          {
+            "role": "link",
+            "url": "https://blog.aspose.cloud/ar/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+            "page": "https://blog.aspose.cloud/ar/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+            "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.ar.md",
+            "line": 163,
+            "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+            "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+            "copies": 20,
+            "copy_langs": [
+              "da",
+              "de",
+              "el",
+              "es",
+              "fa",
+              "fr",
+              "he",
+              "hu",
+              "it",
+              "ja",
+              "ka",
+              "ko",
+              "pt",
+              "ru",
+              "th",
+              "tr",
+              "uk",
+              "vi",
+              "zh",
+              "zh-tw"
+            ],
+            "origin": "translations",
+            "no_translation": [
+              "ar",
+              "da",
+              "de",
+              "el",
+              "es",
+              "fa",
+              "fr",
+              "he",
+              "hu",
+              "it",
+              "ja",
+              "ka",
+              "ko",
+              "pt",
+              "ru",
+              "th",
+              "tr",
+              "uk",
+              "vi",
+              "zh",
+              "zh-tw"
+            ],
+            "history": {
+              "english_line": "2022-10-06",
+              "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+              "translated": "2022-12-27",
+              "english_newer": false
+            }
+          }
+        ]
+      },
+      "affected_pages": 59,
+      "impact": {
+        "clicks_28d": 0,
+        "impressions_28d": 0,
+        "score": 0
+      },
+      "effort": "S",
+      "fix_tier": 1,
+      "fix_channel": "git-pr",
+      "status": "open",
+      "detected_at": "2026-12-04"
+    },
+    {
+      "id": "crawl-0001",
+      "tenant": "aspose.cloud",
+      "subdomain": "blog.aspose.cloud",
+      "template": "post",
+      "dimension": "crawl",
+      "check": "link_redirected",
+      "type": "improvable",
+      "title": "Posts link to old URLs that redirect",
+      "evidence": {
+        "urls": [
+          "https://blog.aspose.cloud/ar/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/da/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/de/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/el/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/es/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/fa/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/fr/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/he/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/hu/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/it/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/ja/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/ka/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/ko/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/pt/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/ru/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/th/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/tr/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/uk/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/vi/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/zh-tw/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "https://blog.aspose.cloud/zh/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/"
+        ],
+        "observed": "21 links on 21 pages (21 distinct targets); by language: ar 1, da 1, de 1, el 1, es 1, fa 1, fr 1, he 1, ...; 0 written by translation commits",
+        "expected": "Every internal link points at the page's current URL, not one that redirects",
+        "locations": [
+          {
+            "role": "link",
+            "url": "https://blog.aspose.cloud/ar/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+            "page": "https://blog.aspose.cloud/ar/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+            "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.ar.md",
+            "line": 194,
+            "fix": "https://blog.aspose.cloud/ar/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+            "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+            "copies": 20,
+            "copy_langs": [
+              "da",
+              "de",
+              "el",
+              "es",
+              "fa",
+              "fr",
+              "he",
+              "hu",
+              "it",
+              "ja",
+              "ka",
+              "ko",
+              "pt",
+              "ru",
+              "th",
+              "tr",
+              "uk",
+              "vi",
+              "zh",
+              "zh-tw"
+            ],
+            "origin": "translations",
+            "history": {
+              "english_line": "2022-10-06",
+              "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+              "translated": "2025-01-31",
+              "english_newer": false
+            }
+          }
+        ]
+      },
+      "affected_pages": 21,
+      "impact": {
+        "clicks_28d": 0,
+        "impressions_28d": 0,
+        "score": 0
+      },
+      "effort": "S",
+      "fix_tier": 1,
+      "fix_channel": "git-pr",
+      "status": "open",
+      "detected_at": "2026-12-04"
+    },
+    {
+      "id": "intl-0002",
+      "tenant": "aspose.cloud",
+      "subdomain": "blog.aspose.cloud",
+      "template": "post",
+      "dimension": "intl",
+      "check": "translation_partial",
+      "type": "incorrect",
+      "title": "Posts translated into only some supported languages",
+      "evidence": {
+        "urls": [
+          "https://blog.aspose.cloud/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
+          "https://blog.aspose.cloud/total/spotlight-on-aspose.cells-and-news-from-aspose-february-2016/"
+        ],
+        "observed": "2 posts lack some supported languages (missing: th 2, vi 2)",
+        "expected": "A translated post exists in every supported language",
+        "locations": [
+          {
+            "role": "post",
+            "url": "https://blog.aspose.cloud/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
+            "note": "missing th, vi"
+          },
+          {
+            "role": "post",
+            "url": "https://blog.aspose.cloud/total/spotlight-on-aspose.cells-and-news-from-aspose-february-2016/",
+            "note": "missing th, vi"
+          }
+        ]
+      },
+      "affected_pages": 2,
+      "impact": {
+        "clicks_28d": 0,
+        "impressions_28d": 0,
+        "score": 0
+      },
+      "effort": "S",
+      "fix_tier": 1,
+      "fix_channel": "git-pr",
+      "status": "open",
+      "detected_at": "2026-12-04"
+    }
+  ],
+  "hosts": {
+    "blog.aspose.cloud": {
+      "repo": {
+        "path": "/Users/Apple/Work/Aspose/GitHub/blog.aspose.cloud-PROD/aspose-cloud-blog",
+        "commit": "b91844e452",
+        "date": "2026-12-04",
+        "subject": "20 old English posts: special characters removed from their URLs (– ® ’)",
+        "age_days": 0.1,
+        "stale": false
+      },
+      "discovery_run": 8,
+      "sitemap_paths": 13700,
+      "posts": 13833,
+      "posts_without_url": [],
+      "links": 41591,
+      "live_checked": 104,
+      "not_checked": 0,
+      "issues": [
+        {
+          "check": "link_missing_translation",
+          "lang": "ar",
+          "page": "https://blog.aspose.cloud/ar/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.ar.md",
+          "line": 205,
+          "link": "https://blog.aspose.cloud/ar/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no ar translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ar",
+          "page": "https://blog.aspose.cloud/ar/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.ar.md",
+          "line": 206,
+          "link": "https://blog.aspose.cloud/ar/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no ar translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "da",
+          "page": "https://blog.aspose.cloud/da/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.da.md",
+          "line": 207,
+          "link": "https://blog.aspose.cloud/da/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no da translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "da",
+          "page": "https://blog.aspose.cloud/da/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.da.md",
+          "line": 208,
+          "link": "https://blog.aspose.cloud/da/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no da translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "de",
+          "page": "https://blog.aspose.cloud/de/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.de.md",
+          "line": 208,
+          "link": "https://blog.aspose.cloud/de/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no de translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "de",
+          "page": "https://blog.aspose.cloud/de/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.de.md",
+          "line": 209,
+          "link": "https://blog.aspose.cloud/de/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no de translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "el",
+          "page": "https://blog.aspose.cloud/el/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.el.md",
+          "line": 212,
+          "link": "https://blog.aspose.cloud/el/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no el translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "el",
+          "page": "https://blog.aspose.cloud/el/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.el.md",
+          "line": 213,
+          "link": "https://blog.aspose.cloud/el/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no el translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "fa",
+          "page": "https://blog.aspose.cloud/fa/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.fa.md",
+          "line": 208,
+          "link": "https://blog.aspose.cloud/fa/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no fa translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "fa",
+          "page": "https://blog.aspose.cloud/fa/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.fa.md",
+          "line": 209,
+          "link": "https://blog.aspose.cloud/fa/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no fa translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "fr",
+          "page": "https://blog.aspose.cloud/fr/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.fr.md",
+          "line": 216,
+          "link": "https://blog.aspose.cloud/fr/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no fr translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "fr",
+          "page": "https://blog.aspose.cloud/fr/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.fr.md",
+          "line": 217,
+          "link": "https://blog.aspose.cloud/fr/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no fr translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "he",
+          "page": "https://blog.aspose.cloud/he/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.he.md",
+          "line": 204,
+          "link": "https://blog.aspose.cloud/he/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no he translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "he",
+          "page": "https://blog.aspose.cloud/he/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.he.md",
+          "line": 205,
+          "link": "https://blog.aspose.cloud/he/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no he translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "hu",
+          "page": "https://blog.aspose.cloud/hu/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.hu.md",
+          "line": 210,
+          "link": "https://blog.aspose.cloud/hu/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no hu translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "hu",
+          "page": "https://blog.aspose.cloud/hu/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.hu.md",
+          "line": 211,
+          "link": "https://blog.aspose.cloud/hu/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no hu translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "it",
+          "page": "https://blog.aspose.cloud/it/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.it.md",
+          "line": 214,
+          "link": "https://blog.aspose.cloud/it/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no it translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "it",
+          "page": "https://blog.aspose.cloud/it/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.it.md",
+          "line": 215,
+          "link": "https://blog.aspose.cloud/it/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no it translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ja",
+          "page": "https://blog.aspose.cloud/ja/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.ja.md",
+          "line": 201,
+          "link": "https://blog.aspose.cloud/ja/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no ja translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ja",
+          "page": "https://blog.aspose.cloud/ja/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.ja.md",
+          "line": 202,
+          "link": "https://blog.aspose.cloud/ja/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no ja translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ka",
+          "page": "https://blog.aspose.cloud/ka/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.ka.md",
+          "line": 210,
+          "link": "https://blog.aspose.cloud/ka/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no ka translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ka",
+          "page": "https://blog.aspose.cloud/ka/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.ka.md",
+          "line": 211,
+          "link": "https://blog.aspose.cloud/ka/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no ka translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ru",
+          "page": "https://blog.aspose.cloud/ru/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.ru.md",
+          "line": 209,
+          "link": "https://blog.aspose.cloud/ru/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no ru translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ru",
+          "page": "https://blog.aspose.cloud/ru/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.ru.md",
+          "line": 210,
+          "link": "https://blog.aspose.cloud/ru/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no ru translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "tr",
+          "page": "https://blog.aspose.cloud/tr/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.tr.md",
+          "line": 208,
+          "link": "https://blog.aspose.cloud/tr/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no tr translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "tr",
+          "page": "https://blog.aspose.cloud/tr/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.tr.md",
+          "line": 209,
+          "link": "https://blog.aspose.cloud/tr/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no tr translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "uk",
+          "page": "https://blog.aspose.cloud/uk/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.uk.md",
+          "line": 209,
+          "link": "https://blog.aspose.cloud/uk/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no uk translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "uk",
+          "page": "https://blog.aspose.cloud/uk/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.uk.md",
+          "line": 210,
+          "link": "https://blog.aspose.cloud/uk/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no uk translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "vi",
+          "page": "https://blog.aspose.cloud/vi/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.vi.md",
+          "line": 208,
+          "link": "https://blog.aspose.cloud/vi/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no vi translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "vi",
+          "page": "https://blog.aspose.cloud/vi/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.vi.md",
+          "line": 209,
+          "link": "https://blog.aspose.cloud/vi/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no vi translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "zh-tw",
+          "page": "https://blog.aspose.cloud/zh-tw/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.zh-tw.md",
+          "line": 195,
+          "link": "https://blog.aspose.cloud/zh-tw/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no zh-tw translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "zh-tw",
+          "page": "https://blog.aspose.cloud/zh-tw/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.zh-tw.md",
+          "line": 196,
+          "link": "https://blog.aspose.cloud/zh-tw/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no zh-tw translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "zh",
+          "page": "https://blog.aspose.cloud/zh/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.zh.md",
+          "line": 193,
+          "link": "https://blog.aspose.cloud/zh/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "fix": "https://blog.aspose.cloud/barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "note": "no zh translation of /barcode/create-read-and-recognize-barcodes-using-saaspose-barcode/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "zh",
+          "page": "https://blog.aspose.cloud/zh/barcode/generate-barcode-for-healthcare-applications-in-dotnet/",
+          "file": "content/Aspose.Cloud/barcode/2026-06-05-generate-barcode-for-healthcare-applications-in-net/index.zh.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/zh/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "fix": "https://blog.aspose.cloud/total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "note": "no zh translation of /total/generate-and-recognize-barcode-using-new-aspose.barcode-cloud-sdk-for-csharp/",
+          "commit": "862f7424 2026-06-15: Daily Blogs Translation: blog.aspose.cloud",
+          "by_translation_commit": true,
+          "history": {
+            "english_line": "2026-06-05",
+            "english_commit": "7c0993af57 2026-06-05: Auto-merge: 2026-06-05-generate-barcode-for-healthcare-applications-in-net",
+            "translated": "2026-06-15",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ar",
+          "page": "https://blog.aspose.cloud/ar/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.ar.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/ar/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no ar translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "da",
+          "page": "https://blog.aspose.cloud/da/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.da.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/da/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no da translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "de",
+          "page": "https://blog.aspose.cloud/de/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.de.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/de/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no de translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "el",
+          "page": "https://blog.aspose.cloud/el/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.el.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/el/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no el translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "es",
+          "page": "https://blog.aspose.cloud/es/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.es.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/es/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no es translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "fa",
+          "page": "https://blog.aspose.cloud/fa/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.fa.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/fa/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no fa translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "fr",
+          "page": "https://blog.aspose.cloud/fr/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.fr.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/fr/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no fr translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "he",
+          "page": "https://blog.aspose.cloud/he/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.he.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/he/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no he translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "hu",
+          "page": "https://blog.aspose.cloud/hu/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.hu.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/hu/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no hu translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "it",
+          "page": "https://blog.aspose.cloud/it/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.it.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/it/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no it translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ja",
+          "page": "https://blog.aspose.cloud/ja/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.ja.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/ja/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no ja translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ka",
+          "page": "https://blog.aspose.cloud/ka/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.ka.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/ka/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no ka translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ko",
+          "page": "https://blog.aspose.cloud/ko/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.ko.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/ko/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no ko translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "pt",
+          "page": "https://blog.aspose.cloud/pt/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.pt.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/pt/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no pt translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ru",
+          "page": "https://blog.aspose.cloud/ru/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.ru.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/ru/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no ru translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "th",
+          "page": "https://blog.aspose.cloud/th/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.th.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/th/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no th translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "tr",
+          "page": "https://blog.aspose.cloud/tr/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.tr.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/tr/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no tr translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "uk",
+          "page": "https://blog.aspose.cloud/uk/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.uk.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/uk/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no uk translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "vi",
+          "page": "https://blog.aspose.cloud/vi/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.vi.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/vi/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no vi translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "zh-tw",
+          "page": "https://blog.aspose.cloud/zh-tw/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.zh-tw.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/zh-tw/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no zh-tw translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "zh",
+          "page": "https://blog.aspose.cloud/zh/email/email-sending-using-aspose.email-cloud-in-heroku-node.js-app/",
+          "file": "content/Aspose.Cloud/email/2022-03-02-email-sending-using-aspose.email-cloud-in-heroku-node.js-app/index.zh.md",
+          "line": 163,
+          "link": "https://blog.aspose.cloud/zh/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no zh translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "92c9b8b7 2025-06-20: localized internal link FIX",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2022-12-27",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ar",
+          "page": "https://blog.aspose.cloud/ar/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.ar.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/ar/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no ar translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "ar",
+          "page": "https://blog.aspose.cloud/ar/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.ar.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/ar/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/ar/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "da",
+          "page": "https://blog.aspose.cloud/da/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.da.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/da/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no da translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "da",
+          "page": "https://blog.aspose.cloud/da/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.da.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/da/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/da/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "de",
+          "page": "https://blog.aspose.cloud/de/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.de.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/de/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no de translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "de",
+          "page": "https://blog.aspose.cloud/de/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.de.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/de/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/de/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "el",
+          "page": "https://blog.aspose.cloud/el/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.el.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/el/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no el translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "el",
+          "page": "https://blog.aspose.cloud/el/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.el.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/el/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/el/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "es",
+          "page": "https://blog.aspose.cloud/es/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.es.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/es/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no es translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "es",
+          "page": "https://blog.aspose.cloud/es/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.es.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/es/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/es/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "fa",
+          "page": "https://blog.aspose.cloud/fa/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.fa.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/fa/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no fa translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "fa",
+          "page": "https://blog.aspose.cloud/fa/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.fa.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/fa/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/fa/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "fr",
+          "page": "https://blog.aspose.cloud/fr/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.fr.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/fr/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no fr translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "fr",
+          "page": "https://blog.aspose.cloud/fr/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.fr.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/fr/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/fr/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "he",
+          "page": "https://blog.aspose.cloud/he/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.he.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/he/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no he translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "he",
+          "page": "https://blog.aspose.cloud/he/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.he.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/he/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/he/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "hu",
+          "page": "https://blog.aspose.cloud/hu/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.hu.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/hu/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no hu translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "hu",
+          "page": "https://blog.aspose.cloud/hu/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.hu.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/hu/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/hu/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "it",
+          "page": "https://blog.aspose.cloud/it/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.it.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/it/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no it translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "it",
+          "page": "https://blog.aspose.cloud/it/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.it.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/it/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/it/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ja",
+          "page": "https://blog.aspose.cloud/ja/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.ja.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/ja/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no ja translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "ja",
+          "page": "https://blog.aspose.cloud/ja/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.ja.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/ja/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/ja/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ka",
+          "page": "https://blog.aspose.cloud/ka/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.ka.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/ka/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no ka translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "ka",
+          "page": "https://blog.aspose.cloud/ka/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.ka.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/ka/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/ka/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ko",
+          "page": "https://blog.aspose.cloud/ko/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.ko.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/ko/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no ko translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "ko",
+          "page": "https://blog.aspose.cloud/ko/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.ko.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/ko/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/ko/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "pt",
+          "page": "https://blog.aspose.cloud/pt/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.pt.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/pt/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no pt translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "pt",
+          "page": "https://blog.aspose.cloud/pt/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.pt.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/pt/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/pt/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "ru",
+          "page": "https://blog.aspose.cloud/ru/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.ru.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/ru/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no ru translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "ru",
+          "page": "https://blog.aspose.cloud/ru/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.ru.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/ru/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/ru/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "th",
+          "page": "https://blog.aspose.cloud/th/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.th.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/th/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no th translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "th",
+          "page": "https://blog.aspose.cloud/th/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.th.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/th/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/th/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "tr",
+          "page": "https://blog.aspose.cloud/tr/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.tr.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/tr/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no tr translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "tr",
+          "page": "https://blog.aspose.cloud/tr/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.tr.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/tr/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/tr/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "uk",
+          "page": "https://blog.aspose.cloud/uk/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.uk.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/uk/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no uk translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "uk",
+          "page": "https://blog.aspose.cloud/uk/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.uk.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/uk/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/uk/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "vi",
+          "page": "https://blog.aspose.cloud/vi/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.vi.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/vi/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no vi translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "vi",
+          "page": "https://blog.aspose.cloud/vi/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.vi.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/vi/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/vi/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "zh-tw",
+          "page": "https://blog.aspose.cloud/zh-tw/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.zh-tw.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/zh-tw/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no zh-tw translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "zh-tw",
+          "page": "https://blog.aspose.cloud/zh-tw/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.zh-tw.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/zh-tw/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/zh-tw/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_missing_translation",
+          "lang": "zh",
+          "page": "https://blog.aspose.cloud/zh/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.zh.md",
+          "line": 191,
+          "link": "https://blog.aspose.cloud/zh/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "fix": "https://blog.aspose.cloud/total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "note": "no zh translation of /total/easily-convert-your-email-files-into-wordpress-posts-using-aspose-cloud-email-to-post-plugin/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false
+        },
+        {
+          "check": "link_redirected",
+          "lang": "zh",
+          "page": "https://blog.aspose.cloud/zh/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
+          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.zh.md",
+          "line": 194,
+          "link": "https://blog.aspose.cloud/zh/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
+          "fix": "https://blog.aspose.cloud/zh/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "note": "old URL; /email/email-sending-using-aspose.email-cloud-in-heroku-php-app/ redirects to /email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
+          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2022-10-06",
+            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
+            "translated": "2025-01-31",
+            "english_newer": false
+          }
+        }
+      ],
+      "partial": [
+        {
+          "page": "https://blog.aspose.cloud/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
+          "folder": "content/Aspose.Cloud/tasks/2016-02-16-new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis",
+          "missing": [
+            "th",
+            "vi"
+          ],
+          "has": 19
+        },
+        {
+          "page": "https://blog.aspose.cloud/total/spotlight-on-aspose.cells-and-news-from-aspose-february-2016/",
+          "folder": "content/Aspose.Cloud/total/2016-01-31-spotlight-on-aspose.cells-and-news-from-aspose-february-2016",
+          "missing": [
+            "th",
+            "vi"
+          ],
+          "has": 19
+        }
+      ],
+      "unsupported": {}
+    }
+  }
+}

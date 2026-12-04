@@ -495,5 +495,32 @@
     }
    }
   }
+ },
+ {
+  "date": "2026-12-04",
+  "runs": "discovery run 18, crawl audit run 69, speed audit run 71, AI audit run 70, text check run 72, link check run 73, repo file check run 74",
+  "method": 3,
+  "hosts": {
+   "blog.groupdocs.cloud": {
+    "health": 97,
+    "areas": {
+     "crawl": 99,
+     "onpage": 98,
+     "intl": 100,
+     "ai": 100
+    },
+    "stats": {
+     "clicks": 771,
+     "impressions": 90742,
+     "traffic_to": "2026-12-01",
+     "issue_types": 12,
+     "open_issues": 7251,
+     "keywords": 7412,
+     "top10": 1540,
+     "ai_sessions": 3,
+     "dr": 30.0
+    }
+   }
+  }
  }
 ]

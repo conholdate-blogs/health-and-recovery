@@ -1,0 +1,53 @@
+{
+  "tenant": "conholdate.com",
+  "auditor": "text-audit",
+  "run_id": 133,
+  "params": {
+    "hosts": [
+      "blog.conholdate.com"
+    ],
+    "crawl_runs": [
+      16,
+      22,
+      28,
+      34,
+      40,
+      46,
+      52,
+      59,
+      66,
+      72,
+      79,
+      85,
+      105,
+      112,
+      118,
+      124,
+      130
+    ],
+    "model": "gpt-oss",
+    "prompt_version": 2
+  },
+  "duration_s": 504.1,
+  "stopped_early": false,
+  "pages_checked": 169,
+  "unchecked": [],
+  "incomplete": false,
+  "llm": {
+    "calls": 1,
+    "prompt_tokens": 750,
+    "completion_tokens": 187,
+    "cache_hits": 168
+  },
+  "ignored": 0,
+  "summary": {
+    "blog.conholdate.com": {
+      "checked": 169,
+      "pages_with_issues": 0,
+      "issues": {}
+    }
+  },
+  "findings": [],
+  "flagged": [],
+  "pages": []
+}

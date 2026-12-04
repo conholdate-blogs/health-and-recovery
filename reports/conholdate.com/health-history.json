@@ -304,5 +304,32 @@
     }
    }
   }
+ },
+ {
+  "date": "2026-12-04",
+  "runs": "discovery run 13, crawl audit run 130, speed audit run 132, AI audit run 131, text check run 133, link check run 134, repo file check run 135",
+  "method": 3,
+  "hosts": {
+   "blog.conholdate.com": {
+    "health": 79,
+    "areas": {
+     "crawl": 87,
+     "onpage": 98,
+     "intl": 93,
+     "ai": 100
+    },
+    "stats": {
+     "clicks": 2765,
+     "impressions": 155654,
+     "traffic_to": "2026-12-01",
+     "issue_types": 15,
+     "open_issues": 13326,
+     "keywords": 13842,
+     "top10": 3356,
+     "ai_sessions": 4,
+     "dr": 28.0
+    }
+   }
+  }
  }
 ]

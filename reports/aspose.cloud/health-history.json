@@ -225,5 +225,32 @@
     }
    }
   }
+ },
+ {
+  "date": "2026-12-04",
+  "runs": "discovery run 8, crawl audit run 39, speed audit run 41, AI audit run 40, text check run 42, link check run 43, repo file check run 44",
+  "method": 3,
+  "hosts": {
+   "blog.aspose.cloud": {
+    "health": 68,
+    "areas": {
+     "crawl": 91,
+     "onpage": 90,
+     "intl": 85,
+     "ai": 100
+    },
+    "stats": {
+     "clicks": 607,
+     "impressions": 62718,
+     "traffic_to": "2026-12-01",
+     "issue_types": 33,
+     "open_issues": 14881,
+     "keywords": 4514,
+     "top10": 1172,
+     "ai_sessions": 2,
+     "dr": 57.0
+    }
+   }
+  }
  }
 ]

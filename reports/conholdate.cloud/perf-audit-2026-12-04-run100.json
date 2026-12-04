@@ -1,0 +1,321 @@
+{
+  "tenant": "conholdate.cloud",
+  "auditor": "perf-audit",
+  "run_id": 100,
+  "params": {
+    "hosts": [
+      "blog.conholdate.cloud"
+    ],
+    "sections": null,
+    "per_template": 2,
+    "strategy": "mobile",
+    "max_pages": null
+  },
+  "requests": 8,
+  "duration_s": 28.5,
+  "pages_planned": 8,
+  "stopped_early": false,
+  "incomplete": false,
+  "origins": {},
+  "summary": {
+    "blog.conholdate.cloud": {
+      "pages": 8,
+      "errors": 0,
+      "not_loaded": 0,
+      "field": 0,
+      "issues": {},
+      "median_score": 72
+    }
+  },
+  "findings": [],
+  "pages": [
+    {
+      "url": "https://blog.conholdate.cloud/ar/conholdate.cloud/",
+      "host": "blog.conholdate.cloud",
+      "section": "",
+      "template": "category",
+      "group_urls": 24,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 70,
+      "lab": {
+        "lcp": 5733.173960702239,
+        "tbt": 123.5,
+        "cls": 0,
+        "fcp": 3547.486422851119,
+        "si": 3986.9455541643997
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          900
+        ],
+        [
+          "Use efficient cache lifetimes",
+          750
+        ],
+        [
+          "Improve image delivery",
+          600
+        ]
+      ],
+      "final_url": "https://blog.conholdate.cloud/ar/conholdate.cloud/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.cloud/conholdate.cloud/",
+      "host": "blog.conholdate.cloud",
+      "section": "",
+      "template": "category",
+      "group_urls": 24,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 80,
+      "lab": {
+        "lcp": 5080.91524577464,
+        "tbt": 123,
+        "cls": 0,
+        "fcp": 1585.4928457746394,
+        "si": 2138.3403127722995
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          750
+        ],
+        [
+          "Reduce unused JavaScript",
+          600
+        ],
+        [
+          "Improve image delivery",
+          150
+        ]
+      ],
+      "final_url": "https://blog.conholdate.cloud/conholdate.cloud/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.cloud/",
+      "host": "blog.conholdate.cloud",
+      "section": "",
+      "template": "home",
+      "group_urls": 23,
+      "clicks": 0.0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 66,
+      "lab": {
+        "lcp": 6022.93918663525,
+        "tbt": 144.5,
+        "cls": 0,
+        "fcp": 3431.2423745676247,
+        "si": 5147.9720600944665
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          750
+        ],
+        [
+          "Render-blocking requests",
+          150
+        ]
+      ],
+      "final_url": "https://blog.conholdate.cloud/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.cloud/ar/",
+      "host": "blog.conholdate.cloud",
+      "section": "",
+      "template": "home",
+      "group_urls": 23,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 70,
+      "lab": {
+        "lcp": 5628.976813964851,
+        "tbt": 131.5,
+        "cls": 0,
+        "fcp": 3441.2805807324257,
+        "si": 3590.1924494155614
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          900
+        ],
+        [
+          "Use efficient cache lifetimes",
+          300
+        ],
+        [
+          "Render-blocking requests",
+          150
+        ]
+      ],
+      "final_url": "https://blog.conholdate.cloud/ar/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.cloud/archives/",
+      "host": "blog.conholdate.cloud",
+      "section": "",
+      "template": "listing",
+      "group_urls": 46,
+      "clicks": 0.0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 96,
+      "lab": {
+        "lcp": 1549.2811925098288,
+        "tbt": 147.5,
+        "cls": 0,
+        "fcp": 1549.2811925098288,
+        "si": 4051.4073170022957
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          750
+        ]
+      ],
+      "final_url": "https://blog.conholdate.cloud/archives/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.cloud/ko/search/",
+      "host": "blog.conholdate.cloud",
+      "section": "",
+      "template": "listing",
+      "group_urls": 46,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 72,
+      "lab": {
+        "lcp": 5842.779247663502,
+        "tbt": 222,
+        "cls": 0,
+        "fcp": 1578.8160226635025,
+        "si": 4338.729894098527
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          1050
+        ],
+        [
+          "Render-blocking requests",
+          750
+        ]
+      ],
+      "final_url": "https://blog.conholdate.cloud/ko/search/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.cloud/fa/total/insert-header-footer-in-pdf/",
+      "host": "blog.conholdate.cloud",
+      "section": "",
+      "template": "post",
+      "group_urls": 115,
+      "clicks": 2.0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 96,
+      "lab": {
+        "lcp": 1806.4329075419741,
+        "tbt": 156.5,
+        "cls": 0,
+        "fcp": 1806.4329075419741,
+        "si": 2314.6491870462833
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          1050
+        ]
+      ],
+      "final_url": "https://blog.conholdate.cloud/fa/total/insert-header-footer-in-pdf/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.conholdate.cloud/ar/total/merge-pdf-documents-using-java-cloud-api/",
+      "host": "blog.conholdate.cloud",
+      "section": "",
+      "template": "post",
+      "group_urls": 115,
+      "clicks": 1.0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": null,
+      "lab_score": 69,
+      "lab": {
+        "lcp": 5460.612982960625,
+        "tbt": 108,
+        "cls": 0,
+        "fcp": 3587.5367795777674,
+        "si": 5055.198714290635
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          750
+        ],
+        [
+          "Render-blocking requests",
+          150
+        ],
+        [
+          "Use efficient cache lifetimes",
+          150
+        ]
+      ],
+      "final_url": "https://blog.conholdate.cloud/ar/total/merge-pdf-documents-using-java-cloud-api/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    }
+  ]
+}

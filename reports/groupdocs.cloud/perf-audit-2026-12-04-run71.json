@@ -1,0 +1,497 @@
+{
+  "tenant": "groupdocs.cloud",
+  "auditor": "perf-audit",
+  "run_id": 71,
+  "params": {
+    "hosts": [
+      "blog.groupdocs.cloud"
+    ],
+    "sections": null,
+    "per_template": 2,
+    "strategy": "mobile",
+    "max_pages": null
+  },
+  "requests": 10,
+  "duration_s": 36.9,
+  "pages_planned": 10,
+  "stopped_early": false,
+  "incomplete": false,
+  "origins": {
+    "blog.groupdocs.cloud": {
+      "id": "https://blog.groupdocs.cloud",
+      "metrics": {
+        "lcp": 1993,
+        "cls": 0.07,
+        "fcp": 2031,
+        "ttfb": 1060
+      }
+    }
+  },
+  "summary": {
+    "blog.groupdocs.cloud": {
+      "pages": 10,
+      "errors": 0,
+      "not_loaded": 0,
+      "field": 0,
+      "issues": {},
+      "median_score": 80
+    }
+  },
+  "findings": [],
+  "pages": [
+    {
+      "url": "https://blog.groupdocs.cloud/de/groupdocs.cloud/",
+      "host": "blog.groupdocs.cloud",
+      "section": "",
+      "template": "category",
+      "group_urls": 1,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.cloud",
+        "metrics": {
+          "lcp": 1993,
+          "cls": 0.07,
+          "fcp": 2031,
+          "ttfb": 1060
+        }
+      },
+      "lab_score": 75,
+      "lab": {
+        "lcp": 6378.036281462883,
+        "tbt": 112,
+        "cls": 0,
+        "fcp": 1543.9241114628844,
+        "si": 3767.99141571232
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          900
+        ],
+        [
+          "Render-blocking requests",
+          750
+        ],
+        [
+          "Use efficient cache lifetimes",
+          150
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.cloud/de/groupdocs.cloud/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.cloud/fa/groupdocs.cloud/",
+      "host": "blog.groupdocs.cloud",
+      "section": "",
+      "template": "category",
+      "group_urls": 1,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.cloud",
+        "metrics": {
+          "lcp": 1993,
+          "cls": 0.07,
+          "fcp": 2031,
+          "ttfb": 1060
+        }
+      },
+      "lab_score": 71,
+      "lab": {
+        "lcp": 5715.505413449331,
+        "tbt": 19,
+        "cls": 0,
+        "fcp": 3243.810696388355,
+        "si": 3943.888134277129
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          750
+        ],
+        [
+          "Render-blocking requests",
+          150
+        ],
+        [
+          "Use efficient cache lifetimes",
+          150
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.cloud/fa/groupdocs.cloud/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.cloud/",
+      "host": "blog.groupdocs.cloud",
+      "section": "",
+      "template": "home",
+      "group_urls": 19,
+      "clicks": 0.0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.cloud",
+        "metrics": {
+          "lcp": 1993,
+          "cls": 0.07,
+          "fcp": 2031,
+          "ttfb": 1060
+        }
+      },
+      "lab_score": 76,
+      "lab": {
+        "lcp": 6582.192367969439,
+        "tbt": 78.5,
+        "cls": 0,
+        "fcp": 1559.2957629694401,
+        "si": 2532.5435450721525
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          750
+        ],
+        [
+          "Reduce unused JavaScript",
+          600
+        ],
+        [
+          "Use efficient cache lifetimes",
+          450
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.cloud/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.cloud/fa/",
+      "host": "blog.groupdocs.cloud",
+      "section": "",
+      "template": "home",
+      "group_urls": 19,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.cloud",
+        "metrics": {
+          "lcp": 1993,
+          "cls": 0.07,
+          "fcp": 2031,
+          "ttfb": 1060
+        }
+      },
+      "lab_score": 71,
+      "lab": {
+        "lcp": 5748.02653138679,
+        "tbt": 15,
+        "cls": 0,
+        "fcp": 3243.331722879271,
+        "si": 3984.826071542362
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          750
+        ],
+        [
+          "Use efficient cache lifetimes",
+          300
+        ],
+        [
+          "Render-blocking requests",
+          150
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.cloud/fa/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.cloud/ar/archives/",
+      "host": "blog.groupdocs.cloud",
+      "section": "",
+      "template": "listing",
+      "group_urls": 1,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.cloud",
+        "metrics": {
+          "lcp": 1993,
+          "cls": 0.07,
+          "fcp": 2031,
+          "ttfb": 1060
+        }
+      },
+      "lab_score": 81,
+      "lab": {
+        "lcp": 3463.506342964703,
+        "tbt": 47.5,
+        "cls": 0.01215066828675577,
+        "fcp": 3463.506342964703,
+        "si": 5245.778601751928
+      },
+      "savings": [
+        [
+          "Reduce unused JavaScript",
+          300
+        ],
+        [
+          "Render-blocking requests",
+          150
+        ],
+        [
+          "Use efficient cache lifetimes",
+          150
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.cloud/ar/archives/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.cloud/archives/",
+      "host": "blog.groupdocs.cloud",
+      "section": "",
+      "template": "listing",
+      "group_urls": 1,
+      "clicks": 0.0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.cloud",
+        "metrics": {
+          "lcp": 1993,
+          "cls": 0.07,
+          "fcp": 2031,
+          "ttfb": 1060
+        }
+      },
+      "lab_score": 99,
+      "lab": {
+        "lcp": 1671.6569752134292,
+        "tbt": 33,
+        "cls": 0,
+        "fcp": 1671.6569752134292,
+        "si": 1741.6040515832324
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          750
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.cloud/archives/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.cloud/fr/page/2/",
+      "host": "blog.groupdocs.cloud",
+      "section": "",
+      "template": "paginated",
+      "group_urls": 1,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.cloud",
+        "metrics": {
+          "lcp": 1993,
+          "cls": 0.07,
+          "fcp": 2031,
+          "ttfb": 1060
+        }
+      },
+      "lab_score": 82,
+      "lab": {
+        "lcp": 4734.71602504399,
+        "tbt": 91.5,
+        "cls": 0,
+        "fcp": 1540.4043625879813,
+        "si": 2073.5801132259576
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          750
+        ],
+        [
+          "Reduce unused JavaScript",
+          600
+        ],
+        [
+          "Use efficient cache lifetimes",
+          150
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.cloud/fr/page/2/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.cloud/page/2/",
+      "host": "blog.groupdocs.cloud",
+      "section": "",
+      "template": "paginated",
+      "group_urls": 1,
+      "clicks": 0.0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.cloud",
+        "metrics": {
+          "lcp": 1993,
+          "cls": 0.07,
+          "fcp": 2031,
+          "ttfb": 1060
+        }
+      },
+      "lab_score": 78,
+      "lab": {
+        "lcp": 5785.187607187443,
+        "tbt": 34.5,
+        "cls": 0,
+        "fcp": 1534.1348793748853,
+        "si": 2253.468622378119
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          750
+        ],
+        [
+          "Reduce unused JavaScript",
+          600
+        ],
+        [
+          "Use efficient cache lifetimes",
+          300
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.cloud/page/2/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.cloud/ru/conversion/convert-word-to-pdf-online-for-free/",
+      "host": "blog.groupdocs.cloud",
+      "section": "",
+      "template": "post",
+      "group_urls": 11096,
+      "clicks": 94.0,
+      "source": "search",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.cloud",
+        "metrics": {
+          "lcp": 1993,
+          "cls": 0.07,
+          "fcp": 2031,
+          "ttfb": 1060
+        }
+      },
+      "lab_score": 80,
+      "lab": {
+        "lcp": 4883.847060469841,
+        "tbt": 62.5,
+        "cls": 0.08767780273191011,
+        "fcp": 1529.6484009396845,
+        "si": 1739.9954323882084
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          750
+        ],
+        [
+          "Reduce unused JavaScript",
+          750
+        ],
+        [
+          "Use efficient cache lifetimes",
+          600
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.cloud/ru/conversion/convert-word-to-pdf-online-for-free/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.cloud/vi/merger/online-bank-statement-password-remover/",
+      "host": "blog.groupdocs.cloud",
+      "section": "",
+      "template": "post",
+      "group_urls": 11096,
+      "clicks": 26.0,
+      "source": "search",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.cloud",
+        "metrics": {
+          "lcp": 1993,
+          "cls": 0.07,
+          "fcp": 2031,
+          "ttfb": 1060
+        }
+      },
+      "lab_score": 98,
+      "lab": {
+        "lcp": 1525.0107279183635,
+        "tbt": 142,
+        "cls": 0.05041498167982411,
+        "fcp": 1525.0107279183635,
+        "si": 2176.132582369542
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          750
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.cloud/vi/merger/online-bank-statement-password-remover/",
+      "lab_error": null,
+      "lighthouse": "13.6.0",
+      "error": null,
+      "issues": []
+    }
+  ]
+}

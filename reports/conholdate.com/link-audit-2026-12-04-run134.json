@@ -1,0 +1,812 @@
+{
+  "tenant": "conholdate.com",
+  "auditor": "link-audit",
+  "run_id": 134,
+  "params": {
+    "hosts": [
+      "blog.conholdate.com"
+    ],
+    "max_live": 5000,
+    "blame": true
+  },
+  "requests": 0,
+  "duration_s": 19.2,
+  "stopped_early": false,
+  "summary": {
+    "blog.conholdate.com": {
+      "repo": {
+        "commit": "a6ab28cc",
+        "date": "2026-12-02",
+        "stale": false
+      },
+      "posts": 10152,
+      "links": 20527,
+      "live_checked": 0,
+      "not_checked": 0,
+      "by_check": {
+        "link_differs_from_original": 34
+      },
+      "by_translation_commit": 0,
+      "partial": 0,
+      "unsupported": [],
+      "posts_without_url": 0
+    }
+  },
+  "findings": [
+    {
+      "id": "intl-0001",
+      "tenant": "conholdate.com",
+      "subdomain": "blog.conholdate.com",
+      "template": "post",
+      "dimension": "intl",
+      "check": "link_differs_from_original",
+      "type": "incorrect",
+      "title": "Translations link another page than the English post",
+      "evidence": {
+        "urls": [
+          "https://blog.conholdate.com/ar/total/convert-webp-to-jpg/",
+          "https://blog.conholdate.com/ar/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "https://blog.conholdate.com/de/total/convert-webp-to-jpg/",
+          "https://blog.conholdate.com/de/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "https://blog.conholdate.com/es/total/convert-webp-to-jpg/",
+          "https://blog.conholdate.com/es/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "https://blog.conholdate.com/fr/total/convert-webp-to-jpg/",
+          "https://blog.conholdate.com/fr/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "https://blog.conholdate.com/id/total/convert-webp-to-jpg/",
+          "https://blog.conholdate.com/id/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "https://blog.conholdate.com/it/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "https://blog.conholdate.com/ja/total/convert-webp-to-jpg/",
+          "https://blog.conholdate.com/ja/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "https://blog.conholdate.com/ko/total/convert-webp-to-jpg/",
+          "https://blog.conholdate.com/ko/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "https://blog.conholdate.com/nl/total/convert-webp-to-jpg/",
+          "https://blog.conholdate.com/nl/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "https://blog.conholdate.com/pt/total/convert-webp-to-jpg/",
+          "https://blog.conholdate.com/pt/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "https://blog.conholdate.com/ru/total/convert-webp-to-jpg/",
+          "https://blog.conholdate.com/ru/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "https://blog.conholdate.com/zh/total/convert-webp-to-jpg/",
+          "https://blog.conholdate.com/zh/total/extract-text-and-images-from-pdf-documents-using-java/"
+        ],
+        "observed": "34 links on 23 pages (34 distinct targets); by language: ar 3, de 3, es 3, fr 3, id 3, ja 3, ko 3, nl 3, ...; 0 written by translation commits",
+        "expected": "Each reference link of a translation points at the same page as in the English post, in the translation's language when that exists",
+        "locations": [
+          {
+            "role": "link",
+            "url": "https://blog.conholdate.com/ar/total/render-zip-archives-using-csharp/",
+            "page": "https://blog.conholdate.com/ar/total/convert-webp-to-jpg/",
+            "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.ar.md",
+            "line": 108,
+            "fix": "https://blog.conholdate.com/ar/total/jpg-text-scanner/",
+            "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+            "copies": 10,
+            "copy_langs": [
+              "de",
+              "es",
+              "fr",
+              "id",
+              "ja",
+              "ko",
+              "nl",
+              "pt",
+              "ru",
+              "zh"
+            ],
+            "origin": "translations",
+            "history": {
+              "english_line": "2023-06-22",
+              "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+              "translated": "2023-06-22",
+              "english_newer": false
+            }
+          },
+          {
+            "role": "link",
+            "url": "https://blog.conholdate.com/ar/total/digitally-sign-pdf-with-qr-code-in-csharp/",
+            "page": "https://blog.conholdate.com/ar/total/convert-webp-to-jpg/",
+            "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.ar.md",
+            "line": 111,
+            "fix": "https://blog.conholdate.com/ar/total/webp-to-png-free-online/",
+            "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+            "copies": 10,
+            "copy_langs": [
+              "de",
+              "es",
+              "fr",
+              "id",
+              "ja",
+              "ko",
+              "nl",
+              "pt",
+              "ru",
+              "zh"
+            ],
+            "origin": "translations",
+            "history": {
+              "english_line": "2023-06-22",
+              "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+              "translated": "2023-06-22",
+              "english_newer": false
+            }
+          },
+          {
+            "role": "link",
+            "url": "https://blog.conholdate.com/ar/total/jpg-text-scanner/",
+            "page": "https://blog.conholdate.com/ar/total/extract-text-and-images-from-pdf-documents-using-java/",
+            "file": "content/Conholdate.Total/total/2022-04-12-extract-text-and-images-from-pdf-documents-using-java/index.ar.md",
+            "line": 268,
+            "fix": "https://blog.conholdate.com/ar/total/extract-text-from-word-documents-using-java/",
+            "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+            "copies": 11,
+            "copy_langs": [
+              "de",
+              "es",
+              "fr",
+              "id",
+              "it",
+              "ja",
+              "ko",
+              "nl",
+              "pt",
+              "ru",
+              "zh"
+            ],
+            "origin": "translations",
+            "history": {
+              "english_line": "2023-12-13",
+              "english_commit": "f81481aa 2023-12-13: Fixed Broken Links",
+              "translated": "2022-07-20",
+              "english_newer": true
+            }
+          }
+        ]
+      },
+      "affected_pages": 23,
+      "impact": {
+        "clicks_28d": 0,
+        "impressions_28d": 0,
+        "score": 0
+      },
+      "effort": "S",
+      "fix_tier": 1,
+      "fix_channel": "git-pr",
+      "status": "open",
+      "detected_at": "2026-12-04"
+    }
+  ],
+  "hosts": {
+    "blog.conholdate.com": {
+      "repo": {
+        "path": "/Users/Apple/Work/Aspose/GitHub/blog.conholdate.com-PROD/conholdate-blog",
+        "commit": "a6ab28cc",
+        "date": "2026-12-02",
+        "subject": "Retranslate articles for: \"Convert DXF to SVG in Java\" - (9 files)",
+        "age_days": 2.1,
+        "stale": false
+      },
+      "discovery_run": 13,
+      "sitemap_paths": 10170,
+      "posts": 10152,
+      "posts_without_url": [],
+      "links": 20527,
+      "live_checked": 0,
+      "not_checked": 0,
+      "issues": [
+        {
+          "check": "link_differs_from_original",
+          "lang": "ar",
+          "page": "https://blog.conholdate.com/ar/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "file": "content/Conholdate.Total/total/2022-04-12-extract-text-and-images-from-pdf-documents-using-java/index.ar.md",
+          "line": 268,
+          "link": "https://blog.conholdate.com/ar/total/jpg-text-scanner/",
+          "fix": "https://blog.conholdate.com/ar/total/extract-text-from-word-documents-using-java/",
+          "note": "[27] in the English post links /total/extract-text-from-word-documents-using-java/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-12-13",
+            "english_commit": "f81481aa 2023-12-13: Fixed Broken Links",
+            "translated": "2022-07-20",
+            "english_newer": true
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "de",
+          "page": "https://blog.conholdate.com/de/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "file": "content/Conholdate.Total/total/2022-04-12-extract-text-and-images-from-pdf-documents-using-java/index.de.md",
+          "line": 268,
+          "link": "https://blog.conholdate.com/de/total/jpg-text-scanner/",
+          "fix": "https://blog.conholdate.com/de/total/extract-text-from-word-documents-using-java/",
+          "note": "[27] in the English post links /total/extract-text-from-word-documents-using-java/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-12-13",
+            "english_commit": "f81481aa 2023-12-13: Fixed Broken Links",
+            "translated": "2022-07-06",
+            "english_newer": true
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "es",
+          "page": "https://blog.conholdate.com/es/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "file": "content/Conholdate.Total/total/2022-04-12-extract-text-and-images-from-pdf-documents-using-java/index.es.md",
+          "line": 268,
+          "link": "https://blog.conholdate.com/es/total/jpg-text-scanner/",
+          "fix": "https://blog.conholdate.com/es/total/extract-text-from-word-documents-using-java/",
+          "note": "[27] in the English post links /total/extract-text-from-word-documents-using-java/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-12-13",
+            "english_commit": "f81481aa 2023-12-13: Fixed Broken Links",
+            "translated": "2022-07-07",
+            "english_newer": true
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "fr",
+          "page": "https://blog.conholdate.com/fr/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "file": "content/Conholdate.Total/total/2022-04-12-extract-text-and-images-from-pdf-documents-using-java/index.fr.md",
+          "line": 267,
+          "link": "https://blog.conholdate.com/fr/total/jpg-text-scanner/",
+          "fix": "https://blog.conholdate.com/fr/total/extract-text-from-word-documents-using-java/",
+          "note": "[27] in the English post links /total/extract-text-from-word-documents-using-java/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-12-13",
+            "english_commit": "f81481aa 2023-12-13: Fixed Broken Links",
+            "translated": "2022-04-13",
+            "english_newer": true
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "id",
+          "page": "https://blog.conholdate.com/id/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "file": "content/Conholdate.Total/total/2022-04-12-extract-text-and-images-from-pdf-documents-using-java/index.id.md",
+          "line": 122,
+          "link": "https://blog.conholdate.com/id/total/jpg-text-scanner/",
+          "fix": "https://blog.conholdate.com/id/total/extract-text-from-word-documents-using-java/",
+          "note": "[27] in the English post links /total/extract-text-from-word-documents-using-java/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-12-13",
+            "english_commit": "f81481aa 2023-12-13: Fixed Broken Links",
+            "translated": "2023-05-08",
+            "english_newer": true
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "it",
+          "page": "https://blog.conholdate.com/it/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "file": "content/Conholdate.Total/total/2022-04-12-extract-text-and-images-from-pdf-documents-using-java/index.it.md",
+          "line": 268,
+          "link": "https://blog.conholdate.com/it/total/jpg-text-scanner/",
+          "fix": "https://blog.conholdate.com/it/total/extract-text-from-word-documents-using-java/",
+          "note": "[27] in the English post links /total/extract-text-from-word-documents-using-java/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-12-13",
+            "english_commit": "f81481aa 2023-12-13: Fixed Broken Links",
+            "translated": "2022-07-06",
+            "english_newer": true
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "ja",
+          "page": "https://blog.conholdate.com/ja/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "file": "content/Conholdate.Total/total/2022-04-12-extract-text-and-images-from-pdf-documents-using-java/index.ja.md",
+          "line": 268,
+          "link": "https://blog.conholdate.com/ja/total/jpg-text-scanner/",
+          "fix": "https://blog.conholdate.com/ja/total/extract-text-from-word-documents-using-java/",
+          "note": "[27] in the English post links /total/extract-text-from-word-documents-using-java/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-12-13",
+            "english_commit": "f81481aa 2023-12-13: Fixed Broken Links",
+            "translated": "2022-07-06",
+            "english_newer": true
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "ko",
+          "page": "https://blog.conholdate.com/ko/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "file": "content/Conholdate.Total/total/2022-04-12-extract-text-and-images-from-pdf-documents-using-java/index.ko.md",
+          "line": 268,
+          "link": "https://blog.conholdate.com/ko/total/jpg-text-scanner/",
+          "fix": "https://blog.conholdate.com/ko/total/extract-text-from-word-documents-using-java/",
+          "note": "[27] in the English post links /total/extract-text-from-word-documents-using-java/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-12-13",
+            "english_commit": "f81481aa 2023-12-13: Fixed Broken Links",
+            "translated": "2022-07-07",
+            "english_newer": true
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "nl",
+          "page": "https://blog.conholdate.com/nl/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "file": "content/Conholdate.Total/total/2022-04-12-extract-text-and-images-from-pdf-documents-using-java/index.nl.md",
+          "line": 121,
+          "link": "https://blog.conholdate.com/nl/total/jpg-text-scanner/",
+          "fix": "https://blog.conholdate.com/nl/total/extract-text-from-word-documents-using-java/",
+          "note": "[27] in the English post links /total/extract-text-from-word-documents-using-java/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-12-13",
+            "english_commit": "f81481aa 2023-12-13: Fixed Broken Links",
+            "translated": "2023-05-08",
+            "english_newer": true
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "pt",
+          "page": "https://blog.conholdate.com/pt/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "file": "content/Conholdate.Total/total/2022-04-12-extract-text-and-images-from-pdf-documents-using-java/index.pt.md",
+          "line": 268,
+          "link": "https://blog.conholdate.com/pt/total/jpg-text-scanner/",
+          "fix": "https://blog.conholdate.com/pt/total/extract-text-from-word-documents-using-java/",
+          "note": "[27] in the English post links /total/extract-text-from-word-documents-using-java/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-12-13",
+            "english_commit": "f81481aa 2023-12-13: Fixed Broken Links",
+            "translated": "2022-07-07",
+            "english_newer": true
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "ru",
+          "page": "https://blog.conholdate.com/ru/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "file": "content/Conholdate.Total/total/2022-04-12-extract-text-and-images-from-pdf-documents-using-java/index.ru.md",
+          "line": 268,
+          "link": "https://blog.conholdate.com/ru/total/jpg-text-scanner/",
+          "fix": "https://blog.conholdate.com/ru/total/extract-text-from-word-documents-using-java/",
+          "note": "[27] in the English post links /total/extract-text-from-word-documents-using-java/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-12-13",
+            "english_commit": "f81481aa 2023-12-13: Fixed Broken Links",
+            "translated": "2022-07-05",
+            "english_newer": true
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "zh",
+          "page": "https://blog.conholdate.com/zh/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "file": "content/Conholdate.Total/total/2022-04-12-extract-text-and-images-from-pdf-documents-using-java/index.zh.md",
+          "line": 268,
+          "link": "https://blog.conholdate.com/zh/total/jpg-text-scanner/",
+          "fix": "https://blog.conholdate.com/zh/total/extract-text-from-word-documents-using-java/",
+          "note": "[27] in the English post links /total/extract-text-from-word-documents-using-java/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-12-13",
+            "english_commit": "f81481aa 2023-12-13: Fixed Broken Links",
+            "translated": "2022-04-13",
+            "english_newer": true
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "ar",
+          "page": "https://blog.conholdate.com/ar/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.ar.md",
+          "line": 108,
+          "link": "https://blog.conholdate.com/ar/total/render-zip-archives-using-csharp/",
+          "fix": "https://blog.conholdate.com/ar/total/jpg-text-scanner/",
+          "note": "[11] in the English post links /total/jpg-text-scanner/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "ar",
+          "page": "https://blog.conholdate.com/ar/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.ar.md",
+          "line": 111,
+          "link": "https://blog.conholdate.com/ar/total/digitally-sign-pdf-with-qr-code-in-csharp/",
+          "fix": "https://blog.conholdate.com/ar/total/webp-to-png-free-online/",
+          "note": "[14] in the English post links /total/webp-to-png-free-online/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "de",
+          "page": "https://blog.conholdate.com/de/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.de.md",
+          "line": 108,
+          "link": "https://blog.conholdate.com/de/total/render-zip-archives-using-csharp/",
+          "fix": "https://blog.conholdate.com/de/total/jpg-text-scanner/",
+          "note": "[11] in the English post links /total/jpg-text-scanner/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "de",
+          "page": "https://blog.conholdate.com/de/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.de.md",
+          "line": 111,
+          "link": "https://blog.conholdate.com/de/total/digitally-sign-pdf-with-qr-code-in-csharp/",
+          "fix": "https://blog.conholdate.com/de/total/webp-to-png-free-online/",
+          "note": "[14] in the English post links /total/webp-to-png-free-online/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "es",
+          "page": "https://blog.conholdate.com/es/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.es.md",
+          "line": 108,
+          "link": "https://blog.conholdate.com/es/total/render-zip-archives-using-csharp/",
+          "fix": "https://blog.conholdate.com/es/total/jpg-text-scanner/",
+          "note": "[11] in the English post links /total/jpg-text-scanner/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "es",
+          "page": "https://blog.conholdate.com/es/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.es.md",
+          "line": 111,
+          "link": "https://blog.conholdate.com/es/total/digitally-sign-pdf-with-qr-code-in-csharp/",
+          "fix": "https://blog.conholdate.com/es/total/webp-to-png-free-online/",
+          "note": "[14] in the English post links /total/webp-to-png-free-online/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "fr",
+          "page": "https://blog.conholdate.com/fr/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.fr.md",
+          "line": 108,
+          "link": "https://blog.conholdate.com/fr/total/render-zip-archives-using-csharp/",
+          "fix": "https://blog.conholdate.com/fr/total/jpg-text-scanner/",
+          "note": "[11] in the English post links /total/jpg-text-scanner/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "fr",
+          "page": "https://blog.conholdate.com/fr/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.fr.md",
+          "line": 111,
+          "link": "https://blog.conholdate.com/fr/total/digitally-sign-pdf-with-qr-code-in-csharp/",
+          "fix": "https://blog.conholdate.com/fr/total/webp-to-png-free-online/",
+          "note": "[14] in the English post links /total/webp-to-png-free-online/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "id",
+          "page": "https://blog.conholdate.com/id/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.id.md",
+          "line": 105,
+          "link": "https://blog.conholdate.com/id/total/render-zip-archives-using-csharp/",
+          "fix": "https://blog.conholdate.com/id/total/jpg-text-scanner/",
+          "note": "[11] in the English post links /total/jpg-text-scanner/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "id",
+          "page": "https://blog.conholdate.com/id/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.id.md",
+          "line": 108,
+          "link": "https://blog.conholdate.com/id/total/digitally-sign-pdf-with-qr-code-in-csharp/",
+          "fix": "https://blog.conholdate.com/id/total/webp-to-png-free-online/",
+          "note": "[14] in the English post links /total/webp-to-png-free-online/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "ja",
+          "page": "https://blog.conholdate.com/ja/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.ja.md",
+          "line": 108,
+          "link": "https://blog.conholdate.com/ja/total/render-zip-archives-using-csharp/",
+          "fix": "https://blog.conholdate.com/ja/total/jpg-text-scanner/",
+          "note": "[11] in the English post links /total/jpg-text-scanner/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "ja",
+          "page": "https://blog.conholdate.com/ja/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.ja.md",
+          "line": 111,
+          "link": "https://blog.conholdate.com/ja/total/digitally-sign-pdf-with-qr-code-in-csharp/",
+          "fix": "https://blog.conholdate.com/ja/total/webp-to-png-free-online/",
+          "note": "[14] in the English post links /total/webp-to-png-free-online/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "ko",
+          "page": "https://blog.conholdate.com/ko/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.ko.md",
+          "line": 108,
+          "link": "https://blog.conholdate.com/ko/total/render-zip-archives-using-csharp/",
+          "fix": "https://blog.conholdate.com/ko/total/jpg-text-scanner/",
+          "note": "[11] in the English post links /total/jpg-text-scanner/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "ko",
+          "page": "https://blog.conholdate.com/ko/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.ko.md",
+          "line": 111,
+          "link": "https://blog.conholdate.com/ko/total/digitally-sign-pdf-with-qr-code-in-csharp/",
+          "fix": "https://blog.conholdate.com/ko/total/webp-to-png-free-online/",
+          "note": "[14] in the English post links /total/webp-to-png-free-online/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "nl",
+          "page": "https://blog.conholdate.com/nl/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.nl.md",
+          "line": 105,
+          "link": "https://blog.conholdate.com/nl/total/render-zip-archives-using-csharp/",
+          "fix": "https://blog.conholdate.com/nl/total/jpg-text-scanner/",
+          "note": "[11] in the English post links /total/jpg-text-scanner/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "nl",
+          "page": "https://blog.conholdate.com/nl/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.nl.md",
+          "line": 108,
+          "link": "https://blog.conholdate.com/nl/total/digitally-sign-pdf-with-qr-code-in-csharp/",
+          "fix": "https://blog.conholdate.com/nl/total/webp-to-png-free-online/",
+          "note": "[14] in the English post links /total/webp-to-png-free-online/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "pt",
+          "page": "https://blog.conholdate.com/pt/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.pt.md",
+          "line": 108,
+          "link": "https://blog.conholdate.com/pt/total/render-zip-archives-using-csharp/",
+          "fix": "https://blog.conholdate.com/pt/total/jpg-text-scanner/",
+          "note": "[11] in the English post links /total/jpg-text-scanner/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "pt",
+          "page": "https://blog.conholdate.com/pt/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.pt.md",
+          "line": 111,
+          "link": "https://blog.conholdate.com/pt/total/digitally-sign-pdf-with-qr-code-in-csharp/",
+          "fix": "https://blog.conholdate.com/pt/total/webp-to-png-free-online/",
+          "note": "[14] in the English post links /total/webp-to-png-free-online/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "ru",
+          "page": "https://blog.conholdate.com/ru/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.ru.md",
+          "line": 108,
+          "link": "https://blog.conholdate.com/ru/total/render-zip-archives-using-csharp/",
+          "fix": "https://blog.conholdate.com/ru/total/jpg-text-scanner/",
+          "note": "[11] in the English post links /total/jpg-text-scanner/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "ru",
+          "page": "https://blog.conholdate.com/ru/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.ru.md",
+          "line": 111,
+          "link": "https://blog.conholdate.com/ru/total/digitally-sign-pdf-with-qr-code-in-csharp/",
+          "fix": "https://blog.conholdate.com/ru/total/webp-to-png-free-online/",
+          "note": "[14] in the English post links /total/webp-to-png-free-online/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "zh",
+          "page": "https://blog.conholdate.com/zh/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.zh.md",
+          "line": 108,
+          "link": "https://blog.conholdate.com/zh/total/render-zip-archives-using-csharp/",
+          "fix": "https://blog.conholdate.com/zh/total/jpg-text-scanner/",
+          "note": "[11] in the English post links /total/jpg-text-scanner/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        },
+        {
+          "check": "link_differs_from_original",
+          "lang": "zh",
+          "page": "https://blog.conholdate.com/zh/total/convert-webp-to-jpg/",
+          "file": "content/Conholdate.Total/total/2023-06-20-convert-webp-to-jpg/index.zh.md",
+          "line": 111,
+          "link": "https://blog.conholdate.com/zh/total/digitally-sign-pdf-with-qr-code-in-csharp/",
+          "fix": "https://blog.conholdate.com/zh/total/webp-to-png-free-online/",
+          "note": "[14] in the English post links /total/webp-to-png-free-online/",
+          "commit": "96c6e6d4 2024-05-23: Internal links prefixes updated",
+          "by_translation_commit": false,
+          "history": {
+            "english_line": "2023-06-22",
+            "english_commit": "53f9bb7a 2023-06-22: fixed mistakes",
+            "translated": "2023-06-22",
+            "english_newer": false
+          }
+        }
+      ],
+      "partial": [],
+      "unsupported": {}
+    }
+  }
+}

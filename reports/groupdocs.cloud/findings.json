@@ -1716,23 +1716,23 @@
     },
     "affected_pages": 131,
     "impact": {
-      "clicks_28d": 6,
-      "impressions_28d": 1274,
+      "clicks_28d": 4,
+      "impressions_28d": 1308,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 20,
-      "past_impressions": 2032,
-      "lost_clicks": 14,
-      "lost_impressions": 758,
+      "past_clicks": 19,
+      "past_impressions": 1956,
+      "lost_clicks": 15,
+      "lost_impressions": 648,
       "past_window": [
-        "2026-05-04",
-        "2026-05-31"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
       "score": 5,
       "window": [
-        "2026-11-02",
-        "2026-11-29"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -1743,7 +1743,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-06",
     "first_seen_run": "link-audit-run16",
-    "last_seen_run": "link-audit-run67",
+    "last_seen_run": "link-audit-run73",
     "resolved_run": null,
     "resolved_at": null,
     "check": "link_redirected",
@@ -2405,22 +2405,22 @@
     "affected_pages": 2,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 16,
+      "impressions_28d": 15,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 264,
+      "past_impressions": 252,
       "lost_clicks": 0,
-      "lost_impressions": 248,
+      "lost_impressions": 237,
       "past_window": [
-        "2026-05-04",
-        "2026-05-31"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "lost",
       "score": 1,
       "window": [
-        "2026-11-02",
-        "2026-11-29"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -2431,7 +2431,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run68",
+    "last_seen_run": "repo-audit-run74",
     "resolved_run": null,
     "resolved_at": null,
     "check": "slash_redirect_temporary",
@@ -4081,14 +4081,14 @@
       "lost_clicks": 0,
       "lost_impressions": 2,
       "past_window": [
-        "2026-05-04",
-        "2026-05-31"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "lost",
       "score": 0,
       "window": [
-        "2026-11-02",
-        "2026-11-29"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "M",
@@ -4099,7 +4099,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run68",
+    "last_seen_run": "repo-audit-run74",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_text_untranslated",
@@ -4505,7 +4505,6 @@
     "title": "Meta descriptions are too long or too short",
     "evidence": {
       "urls": [
-        "https://blog.groupdocs.cloud/total/security-updates-self-hosted-docker-images/",
         "https://blog.groupdocs.cloud/ar/archives/",
         "https://blog.groupdocs.cloud/archives/",
         "https://blog.groupdocs.cloud/conversion/convert-latex-to-html-in-python-using-rest-api/",
@@ -4514,16 +4513,12 @@
         "https://blog.groupdocs.cloud/fr/archives/",
         "https://blog.groupdocs.cloud/ko/search/",
         "https://blog.groupdocs.cloud/search/",
+        "https://blog.groupdocs.cloud/total/security-updates-self-hosted-docker-images/",
         "https://blog.groupdocs.cloud/watermark/add-image-watermark-to-word-using-csharp/"
       ],
-      "observed": "1 of 25 sampled pages (by template: post 1/22); 9 more among pages rechecked because they failed last run. e.g. https://blog.groupdocs.cloud/total/security-updates-self-hosted-docker-images/: width 203: 'Learn about recent security updates and vulnerability fixes for GroupDocs Cloud self-hoste'; https://blog.groupdocs.cloud/ar/archives/: width 5: 'أرشيف'; https://blog.groupdocs.cloud/archives/: width 8: 'archives'; https://blog.groupdocs.cloud/conversion/convert-latex-to-html-in-python-using-rest-api/: width 246: 'Learn how to convert LaTeX documents to HTML using Python and the LaTeX Converter REST API'; https://blog.groupdocs.cloud/conversion/convert-xml-to-excel-and-excel-to-xml-in-python/: width 223: 'Transforming extensive XML data into Excel can be accomplished online or by employing an o'",
+      "observed": "0 of 25 sampled pages (by template: -); 10 more among pages rechecked because they failed last run. e.g. https://blog.groupdocs.cloud/ar/archives/: width 5: 'أرشيف'; https://blog.groupdocs.cloud/archives/: width 8: 'archives'; https://blog.groupdocs.cloud/conversion/convert-latex-to-html-in-python-using-rest-api/: width 246: 'Learn how to convert LaTeX documents to HTML using Python and the LaTeX Converter REST API'; https://blog.groupdocs.cloud/conversion/convert-xml-to-excel-and-excel-to-xml-in-python/: width 223: 'Transforming extensive XML data into Excel can be accomplished online or by employing an o'; https://blog.groupdocs.cloud/fa/archives/: width 7: 'آرشیوها'",
       "expected": "50-170 characters (CJK count double)",
       "locations": [
-        {
-          "role": "page",
-          "url": "https://blog.groupdocs.cloud/total/security-updates-self-hosted-docker-images/",
-          "note": "width 203: 'Learn about recent security updates and vulnerability fixes for GroupDocs Cloud self-hoste'"
-        },
         {
           "role": "page",
           "url": "https://blog.groupdocs.cloud/ar/archives/",
@@ -4545,6 +4540,11 @@
           "note": "width 223: 'Transforming extensive XML data into Excel can be accomplished online or by employing an o'"
         },
         {
+          "role": "page",
+          "url": "https://blog.groupdocs.cloud/fa/archives/",
+          "note": "width 7: 'آرشیوها'"
+        },
+        {
           "role": "listed in",
           "url": "https://blog.groupdocs.cloud/en/sitemap.xml"
         },
@@ -4553,32 +4553,27 @@
           "url": "https://blog.groupdocs.cloud/sitemap.xml"
         }
       ],
-      "sample": {
-        "post": [
-          1,
-          22
-        ]
-      }
+      "sample": {}
     },
-    "affected_pages": 504,
+    "affected_pages": 10,
     "impact": {
-      "clicks_28d": 39,
-      "impressions_28d": 3903,
-      "source": "gsc-template",
-      "share": null,
-      "past_clicks": 102,
-      "past_impressions": 4752,
-      "lost_clicks": 63,
-      "lost_impressions": 849,
+      "clicks_28d": 1,
+      "impressions_28d": 82,
+      "source": "gsc-host",
+      "share": 0.001,
+      "past_clicks": 2,
+      "past_impressions": 99,
+      "lost_clicks": 1,
+      "lost_impressions": 17,
       "past_window": [
-        "2026-05-04",
-        "2026-05-31"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
-      "score": 8,
+      "score": 2,
       "window": [
-        "2026-11-02",
-        "2026-11-29"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -4589,7 +4584,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run2",
-    "last_seen_run": "crawl-audit-run63",
+    "last_seen_run": "crawl-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "description_length",
@@ -4609,16 +4604,16 @@
       "urls": [
         "https://blog.groupdocs.cloud/",
         "https://blog.groupdocs.cloud/pt/",
-        "https://blog.groupdocs.cloud/th/",
+        "https://blog.groupdocs.cloud/uk/",
         "https://blog.groupdocs.cloud/fa/",
         "https://blog.groupdocs.cloud/fr/page/2/",
         "https://blog.groupdocs.cloud/it/",
         "https://blog.groupdocs.cloud/page/2/",
+        "https://blog.groupdocs.cloud/th/",
         "https://blog.groupdocs.cloud/tr/",
-        "https://blog.groupdocs.cloud/vi/",
-        "https://blog.groupdocs.cloud/zh-hant/"
+        "https://blog.groupdocs.cloud/vi/"
       ],
-      "observed": "3 of 25 sampled pages (by template: home 3/3); 7 more among pages rechecked because they failed last run. e.g. https://blog.groupdocs.cloud/: no non-empty <h1>; https://blog.groupdocs.cloud/pt/: no non-empty <h1>; https://blog.groupdocs.cloud/th/: no non-empty <h1>; https://blog.groupdocs.cloud/fa/: no non-empty <h1>; https://blog.groupdocs.cloud/fr/page/2/: no non-empty <h1>",
+      "observed": "3 of 25 sampled pages (by template: home 3/3); 8 more among pages rechecked because they failed last run. e.g. https://blog.groupdocs.cloud/: no non-empty <h1>; https://blog.groupdocs.cloud/pt/: no non-empty <h1>; https://blog.groupdocs.cloud/uk/: no non-empty <h1>; https://blog.groupdocs.cloud/fa/: no non-empty <h1>; https://blog.groupdocs.cloud/fr/page/2/: no non-empty <h1>",
       "expected": "one H1 that states the page topic",
       "locations": [
         {
@@ -4633,7 +4628,7 @@
         },
         {
           "role": "page",
-          "url": "https://blog.groupdocs.cloud/th/",
+          "url": "https://blog.groupdocs.cloud/uk/",
           "note": "no non-empty <h1>"
         },
         {
@@ -4660,7 +4655,7 @@
         },
         {
           "role": "listed in",
-          "url": "https://blog.groupdocs.cloud/th/sitemap.xml"
+          "url": "https://blog.groupdocs.cloud/uk/sitemap.xml"
         },
         {
           "role": "listed in",
@@ -4677,22 +4672,22 @@
     "affected_pages": 19,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 26,
+      "impressions_28d": 30,
       "source": "gsc-template",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 168,
+      "past_impressions": 164,
       "lost_clicks": 0,
-      "lost_impressions": 142,
+      "lost_impressions": 134,
       "past_window": [
-        "2026-05-04",
-        "2026-05-31"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "lost",
       "score": 1,
       "window": [
-        "2026-11-02",
-        "2026-11-29"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -4703,7 +4698,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run2",
-    "last_seen_run": "crawl-audit-run63",
+    "last_seen_run": "crawl-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "h1_missing",
@@ -4723,16 +4718,16 @@
       "urls": [
         "https://blog.groupdocs.cloud/merger/password-protect-excel-files-using-rest-api-in-python/",
         "https://blog.groupdocs.cloud/viewer/seamlessly-integrate-groupdocs-viewer-java-library-dnn-website/",
-        "https://blog.groupdocs.cloud/comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/",
         "https://blog.groupdocs.cloud/annotation/enhance-ez-publish-site-comprehensive-document-annotation-capabilities/",
         "https://blog.groupdocs.cloud/annotation/groupdocs-annotation-for-java-add-on-for-concrete5-is-now-available-for-download/",
         "https://blog.groupdocs.cloud/ar/archives/",
         "https://blog.groupdocs.cloud/archives/",
+        "https://blog.groupdocs.cloud/comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/",
         "https://blog.groupdocs.cloud/fa/archives/",
         "https://blog.groupdocs.cloud/fr/archives/",
         "https://blog.groupdocs.cloud/ko/search/"
       ],
-      "observed": "3 of 25 sampled pages (by template: post 3/22); 11 more among pages rechecked because they failed last run. e.g. https://blog.groupdocs.cloud/merger/password-protect-excel-files-using-rest-api-in-python/: width 76: 'Python Password Protect an Excel File | XLS/XLSX Password Protector REST API'; https://blog.groupdocs.cloud/viewer/seamlessly-integrate-groupdocs-viewer-java-library-dnn-website/: width 80: 'Seamlessly Integrate the GroupDocs.Viewer for Java Library into Your DNN Website'; https://blog.groupdocs.cloud/comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/: width 80: 'Revealing First Public Release of Next Generation GroupDocs.Comparison Cloud API'; https://blog.groupdocs.cloud/annotation/enhance-ez-publish-site-comprehensive-document-annotation-capabilities/: width 72: 'Add HTML5-Based Document Annotation Functionality to Your eZPublish Site'; https://blog.groupdocs.cloud/annotation/groupdocs-annotation-for-java-add-on-for-concrete5-is-now-available-for-download/: width 71: 'Annotate Over 50 Common Document and Image Types on Your Concrete5 Site'",
+      "observed": "2 of 25 sampled pages (by template: post 2/22); 12 more among pages rechecked because they failed last run. e.g. https://blog.groupdocs.cloud/merger/password-protect-excel-files-using-rest-api-in-python/: width 76: 'Python Password Protect an Excel File | XLS/XLSX Password Protector REST API'; https://blog.groupdocs.cloud/viewer/seamlessly-integrate-groupdocs-viewer-java-library-dnn-website/: width 80: 'Seamlessly Integrate the GroupDocs.Viewer for Java Library into Your DNN Website'; https://blog.groupdocs.cloud/annotation/enhance-ez-publish-site-comprehensive-document-annotation-capabilities/: width 72: 'Add HTML5-Based Document Annotation Functionality to Your eZPublish Site'; https://blog.groupdocs.cloud/annotation/groupdocs-annotation-for-java-add-on-for-concrete5-is-now-available-for-download/: width 71: 'Annotate Over 50 Common Document and Image Types on Your Concrete5 Site'; https://blog.groupdocs.cloud/ar/archives/: width 5: 'أرشيف'",
       "expected": "10-70 characters (CJK count double)",
       "locations": [
         {
@@ -4747,11 +4742,6 @@
         },
         {
           "role": "page",
-          "url": "https://blog.groupdocs.cloud/comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/",
-          "note": "width 80: 'Revealing First Public Release of Next Generation GroupDocs.Comparison Cloud API'"
-        },
-        {
-          "role": "page",
           "url": "https://blog.groupdocs.cloud/annotation/enhance-ez-publish-site-comprehensive-document-annotation-capabilities/",
           "note": "width 72: 'Add HTML5-Based Document Annotation Functionality to Your eZPublish Site'"
         },
@@ -4759,6 +4749,11 @@
           "role": "page",
           "url": "https://blog.groupdocs.cloud/annotation/groupdocs-annotation-for-java-add-on-for-concrete5-is-now-available-for-download/",
           "note": "width 71: 'Annotate Over 50 Common Document and Image Types on Your Concrete5 Site'"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.groupdocs.cloud/ar/archives/",
+          "note": "width 5: 'أرشيف'"
         },
         {
           "role": "listed in",
@@ -4771,30 +4766,30 @@
       ],
       "sample": {
         "post": [
-          3,
+          2,
           22
         ]
       }
     },
-    "affected_pages": 1513,
+    "affected_pages": 1009,
     "impact": {
-      "clicks_28d": 116,
-      "impressions_28d": 11709,
+      "clicks_28d": 68,
+      "impressions_28d": 7997,
       "source": "gsc-template",
       "share": null,
-      "past_clicks": 305,
-      "past_impressions": 14256,
-      "lost_clicks": 189,
-      "lost_impressions": 2547,
+      "past_clicks": 198,
+      "past_impressions": 9456,
+      "lost_clicks": 130,
+      "lost_impressions": 1459,
       "past_window": [
-        "2026-05-04",
-        "2026-05-31"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
       "score": 9,
       "window": [
-        "2026-11-02",
-        "2026-11-29"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -4805,7 +4800,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run2",
-    "last_seen_run": "crawl-audit-run63",
+    "last_seen_run": "crawl-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "title_length",
@@ -4885,7 +4880,7 @@
         "https://blog.groupdocs.cloud/comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/",
         "https://blog.groupdocs.cloud/viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/"
       ],
-      "observed": "1 of 25 sampled pages (by template: post 1/22); 1 more among pages rechecked because they failed last run. e.g. https://blog.groupdocs.cloud/comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/: 2 H1s: Revealing First Public Release of Next G | Features - GroupDocs.Comparison Cloud#; https://blog.groupdocs.cloud/viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/: 4 H1s: Next Generation GroupDocs.Viewer Cloud i | What is GroupDocs.Viewer Cloud# | GroupDocs.Viewer Cloud Features#",
+      "observed": "0 of 25 sampled pages (by template: -); 2 more among pages rechecked because they failed last run. e.g. https://blog.groupdocs.cloud/comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/: 2 H1s: Revealing First Public Release of Next G | Features - GroupDocs.Comparison Cloud#; https://blog.groupdocs.cloud/viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/: 4 H1s: Next Generation GroupDocs.Viewer Cloud i | What is GroupDocs.Viewer Cloud# | GroupDocs.Viewer Cloud Features#",
       "expected": "one H1 per page",
       "locations": [
         {
@@ -4907,32 +4902,27 @@
           "url": "https://blog.groupdocs.cloud/sitemap.xml"
         }
       ],
-      "sample": {
-        "post": [
-          1,
-          22
-        ]
-      }
+      "sample": {}
     },
-    "affected_pages": 504,
+    "affected_pages": 2,
     "impact": {
-      "clicks_28d": 39,
-      "impressions_28d": 3903,
-      "source": "gsc-template",
-      "share": null,
-      "past_clicks": 102,
-      "past_impressions": 4752,
-      "lost_clicks": 63,
-      "lost_impressions": 849,
+      "clicks_28d": 0,
+      "impressions_28d": 16,
+      "source": "gsc-host",
+      "share": 0.0,
+      "past_clicks": 0,
+      "past_impressions": 20,
+      "lost_clicks": 0,
+      "lost_impressions": 4,
       "past_window": [
-        "2026-05-04",
-        "2026-05-31"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
-      "score": 8,
+      "score": 0,
       "window": [
-        "2026-11-02",
-        "2026-11-29"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -4943,7 +4933,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "crawl-audit-run19",
-    "last_seen_run": "crawl-audit-run63",
+    "last_seen_run": "crawl-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "h1_multiple",
@@ -4965,7 +4955,7 @@
         "https://blog.groupdocs.cloud/comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/",
         "https://blog.groupdocs.cloud/annotation/first-public-release-next-generation-groupdocs.annotation-cloud/"
       ],
-      "observed": "3 of 98 checked pages: /viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/ title: 'annoucing' → 'announcing'; /viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/ title: 'groupdcs' → 'groupdocs'; /comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/ meta description: 'manipulatation' → 'manipulation'; /comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/ meta description: 'alongwith' → 'along with'; /annotation/first-public-release-next-generation-groupdocs.annotation-cloud/ title: 'Clou' → 'Cloud'",
+      "observed": "3 of 110 checked pages: /viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/ title: 'annoucing' → 'announcing'; /viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/ title: 'groupdcs' → 'groupdocs'; /comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/ meta description: 'manipulatation' → 'manipulation'; /comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/ meta description: 'alongwith' → 'along with'; /annotation/first-public-release-next-generation-groupdocs.annotation-cloud/ title: 'Clou' → 'Cloud'",
       "expected": "Correctly spelled titles, H1s and meta descriptions",
       "locations": [
         {
@@ -5006,14 +4996,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-04",
-        "2026-05-31"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-02",
-        "2026-11-29"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -5024,7 +5014,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "text-audit-run22",
-    "last_seen_run": "text-audit-run66",
+    "last_seen_run": "text-audit-run72",
     "resolved_run": null,
     "resolved_at": null,
     "check": "text_typo",
@@ -5429,14 +5419,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-04",
-        "2026-05-31"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-02",
-        "2026-11-29"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -5447,7 +5437,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run68",
+    "last_seen_run": "repo-audit-run74",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_title_length",
@@ -5852,14 +5842,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-04",
-        "2026-05-31"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-02",
-        "2026-11-29"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -5870,7 +5860,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run68",
+    "last_seen_run": "repo-audit-run74",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_description_length",
@@ -6275,14 +6265,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-04",
-        "2026-05-31"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-02",
-        "2026-11-29"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -6293,7 +6283,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run68",
+    "last_seen_run": "repo-audit-run74",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_body_h1",
@@ -6950,14 +6940,14 @@
       "lost_clicks": 0,
       "lost_impressions": 3,
       "past_window": [
-        "2026-05-04",
-        "2026-05-31"
+        "2026-05-06",
+        "2026-06-02"
       ],
       "scored_on": "lost",
       "score": 0,
       "window": [
-        "2026-11-02",
-        "2026-11-29"
+        "2026-11-04",
+        "2026-12-01"
       ]
     },
     "effort": "S",
@@ -6968,7 +6958,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run68",
+    "last_seen_run": "repo-audit-run74",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_front_matter_markup",
