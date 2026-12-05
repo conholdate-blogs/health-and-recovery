@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog fixes: before and after</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: evidence file, plain and exact, like a newspaper graphics desk showing proof.
+   IDEA: a case board; every case pins two real screenshots (before, after) with cause, fix commit and scale.
+   PICTURE: the screenshots themselves, large; the red outline on each shot marks the problem.
+   COLOUR and TYPE: white and black, concrete grey planes; red for before, green for after; Hanken Grotesk.
+   LAYOUT: finding and four figures on top, section links, then cases in three groups; stacks under 760px. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#141414,#ededea);--mut:light-dark(#5c5c58,#a9a9a3);
+--plane:light-dark(#efefec,#252523);--line:light-dark(#d8d8d4,#3a3a37);--bad:light-dark(#b42318,#f0705f);--good:light-dark(#147a3a,#4cc47a);--hi:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--plane);border-bottom:1px solid var(--line)}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;font-weight:700;margin:0 0 14px;text-wrap:balance;max-width:20ch}
+.lede{font-size:17px;max-width:68ch;margin:0 0 26px;color:var(--mut)}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line)}
+.fig{background:var(--bg);padding:16px 18px}
+.fig b{display:block;font-size:clamp(26px,3vw,34px);line-height:1.1;font-weight:700}
+.fig span{font-size:14px;color:var(--mut)}
+nav.scroll{display:flex;gap:8px;margin-top:22px;flex-wrap:wrap}
+nav a{text-decoration:none;border:1px solid var(--line);background:var(--bg);padding:9px 14px;border-radius:999px;font-weight:500;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,nav a:focus-visible{border-color:var(--ink);outline:none}
+h2{font-size:28px;line-height:1.1;margin:0 0 6px}
+.gintro{color:var(--mut);margin:0 0 26px;max-width:70ch}
+.case{border-top:2px solid var(--ink);padding:22px 0 34px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline;margin-bottom:6px;font-size:14px;color:var(--mut)}
+.meta .blog{font-weight:600;color:var(--ink)}
+.status{font-weight:600;padding:2px 9px;border-radius:4px;font-size:13px}
+.st-live{background:color-mix(in srgb,var(--good) 16%,transparent);color:var(--good)}
+.st-wait{background:color-mix(in srgb,var(--hi) 55%,transparent);color:var(--ink)}
+.st-open{background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad)}
+h3{font-size:22px;line-height:1.2;margin:0 0 14px}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.shots.one{grid-template-columns:minmax(0,1fr);max-width:820px}
+figure{margin:0}
+.lab{font-size:13px;font-weight:700;letter-spacing:.02em;padding:5px 10px;color:#fff;display:inline-block;border-radius:4px 4px 0 0}
+.lab.b{background:var(--bad)}.lab.a{background:var(--good)}.lab.n{background:var(--ink);color:var(--bg)}
+.shot{display:block;width:100%;padding:0;border:1px solid var(--line);background:#fff;cursor:zoom-in;border-radius:0 4px 4px 4px;overflow:hidden}
+.shot img{display:block;width:100%;height:auto}
+.shot:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+dl{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:6px 16px;margin:16px 0 0;font-size:15.5px;max-width:980px}
+dt{color:var(--mut)}dd{margin:0}
+code{font-size:.92em;background:var(--plane);padding:1px 5px;border-radius:3px;overflow-wrap:anywhere}
+footer.band{background:var(--plane);border-top:1px solid var(--line);font-size:15px;color:var(--mut)}
+footer p{max-width:75ch;margin:0 0 10px}
+dialog{border:0;padding:0;max-width:96vw;max-height:94vh;background:transparent}
+dialog::backdrop{background:rgba(0,0,0,.82)}
+dialog img{display:block;max-width:96vw;max-height:88vh;width:auto;height:auto;background:#fff}
+dialog p{color:#fff;margin:8px 4px 0;font-size:14px}
+dialog button{position:fixed;top:12px;right:14px;min-width:44px;min-height:44px;border-radius:999px;border:0;background:#fff;color:#141414;font:600 15px "Hanken Grotesk",sans-serif;cursor:pointer;padding:0 14px}
+@media(max-width:760px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.shots{grid-template-columns:minmax(0,1fr)}dl{grid-template-columns:minmax(0,1fr)}dt{margin-top:6px}}
+@media(prefers-reduced-motion:no-preference){.shot img{transition:transform .25s}.shot:hover img{transform:scale(1.015)}}
+html{scroll-padding-top:16px}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>What the Health and Recovery Agent fixed on our blogs</h1>
+  <p class="lede">Real screenshots, mostly from translations. Each "before" was rebuilt from the blog's Git history at the commit before the fix, with the blog's own Hugo version and theme. Each "after" is the live page today. The red outline marks the problem. Figures as of 5 December 2026.</p>
+  <div class="figs">
+    <div class="fig"><b>92–100</b><span>health of the 3 blogs with a finished round (was 54–81)</span></div>
+    <div class="fig"><b>28,000+</b><span>broken items fixed during the rounds</span></div>
+    <div class="fig"><b>157</b><span>fix commits in 5 blog repos</span></div>
+    <div class="fig"><b>131</b><span>fixes verified on the live site</span></div>
+  </div>
+  <nav class="scroll" aria-label="Sections">
+    <a href="#translations">Translations (9)</a><a href="#english">English posts (3)</a><a href="#open">Not fixed yet (4)</a><a href="post.html">Announcement draft →</a>
+  </nav>
+</div></header>
+
+<main>
+  <section class="band" id="translations"><div class="wrap">
+    <h2>Fixed in translations</h2>
+    <p class="gintro">Most of our pages are translations made by the translation agent, so most of the visible damage was there. Translations were fixed in place, without waiting for a retranslation. Where the cause was in the translation agent, it was also fixed there.</p>
+    <div id="g-translations"></div>
+  </div></section>
+  <section class="band" id="english" style="background:var(--plane)"><div class="wrap">
+    <h2>Fixed in English posts</h2>
+    <p class="gintro">English posts are fixed before they are translated, so the error is not copied into 18 to 22 languages.</p>
+    <div id="g-english"></div>
+  </div></section>
+  <section class="band" id="open"><div class="wrap">
+    <h2>Found, not fixed yet</h2>
+    <p class="gintro">Live today. Each one is a check in every scan, so it is counted until it is gone.</p>
+    <div id="g-open"></div>
+  </div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <p><strong>How the shots were made.</strong> <code>scripts/ops/render_rev.py</code> builds one post with all its translations at a chosen revision (Hugo 0.101, the blog's own theme). <code>scripts/ops/shot.py</code> opens the page in Chrome, outlines the text and crops around it. The shot list is in <code>docs/announcement/shots-spec.json</code>, and side-by-side images for slides are in <code>docs/announcement/pairs/</code> (health-and-recovery repo).</p>
+  <p>Per-blog reports: <a href="https://conholdate-blogs.github.io/health-and-recovery/">conholdate-blogs.github.io/health-and-recovery</a></p>
+</div></footer>
+
+<dialog id="zoom" aria-label="Screenshot"><button type="button" id="zc">Close</button><img id="zi" alt=""><p id="zt"></p></dialog>
+
+<script>
+{
+const C = [
+ {g:"translations",id:"ch-garbled",blog:"blog.conholdate.com",lang:"Korean",st:"live",title:"The title was the translation model's answer, with steps and Java code",
+  url:"https://blog.conholdate.com/ko/total/convert-html-to-bmp-in-java/",cause:"The translation model sometimes answers the text it was given instead of translating it. Its answer went into the title, the description and Open Graph.",
+  fix:"Real translations of 7 titles and descriptions.",commit:"1f806a91 · 18 Nov",scale:"7 on blog.conholdate.com. The check now runs on every blog."},
+ {g:"translations",id:"ch-cover",blog:"blog.conholdate.com",lang:"Japanese",st:"live",title:"Cover image lost",
+  url:"https://blog.conholdate.com/ja/total/merge-excel-files-in-csharp/",cause:"The translator flattened the cover block of the front matter and translated its keys (caption → キャプション), so Hugo found no cover.",
+  fix:"Cover block restored from the English post, with translated alt and caption kept.",commit:"3832d94d · 19 Nov",scale:"238 translations here, 220 on blog.groupdocs.cloud, 62 on blog.conholdate.cloud."},
+ {g:"translations",id:"gd-cover",blog:"blog.groupdocs.cloud",lang:"Arabic",st:"live",title:"Cover image lost (the same bug on another blog)",
+  url:"https://blog.groupdocs.cloud/ar/comparison/compare-word-documents-using-csharp/",cause:"The same flattened cover block.",
+  fix:"Fixed with the same script, written down in the playbook after the first blog.",commit:"e581ca80 · 26 Nov",scale:"220 translations."},
+ {g:"translations",id:"gd-conflict",blog:"blog.groupdocs.cloud",lang:"German",st:"live",title:"Git conflict markers on the live page",
+  url:"https://blog.groupdocs.cloud/de/conversion/csv-to-jpg-conversion-in-python-quick-guide-for-developers/",cause:"A translation run committed unresolved git conflicts (<<<<<<< Updated upstream … >>>>>>> Stashed changes). The text after the first marker turned into one code block.",
+  fix:"Markers removed, keeping the side that matches the English post. The translation agent was fixed so it cannot commit conflicts again (6a9002c).",commit:"18b29302 · 27 Nov",scale:"4 translations (de, id, tr, uk)."},
+ {g:"translations",id:"gd-escape",blog:"blog.groupdocs.cloud",lang:"Japanese",st:"live",title:"Titles wrapped in backslash quotes",
+  url:"https://blog.groupdocs.cloud/ja/conversion/convert-word-to-html-using-csharp/",cause:"Front-matter values were escaped twice (\\\"…\\\"), so the backslashes showed in the title, the author line and search results.",
+  fix:"Escapes removed from the values.",commit:"8c78679f · 26 Nov",scale:"488 files here, 306 on blog.conholdate.com."},
+ {g:"translations",id:"ch-untrans",blog:"blog.conholdate.com",lang:"German",st:"live",title:"Title left in English",
+  url:"https://blog.conholdate.com/de/total/convert-cdr-to-psd-in-java/",cause:"The translator kept short English titles as they were.",
+  fix:"Titles, search titles and descriptions translated. Product names and formats stay English, following the translation agent's own rules.",commit:"c49b7358 · 18 Nov",scale:"151 values in 125 translations."},
+ {g:"translations",id:"cc-lang",blog:"blog.conholdate.cloud",lang:"Language menu, all pages",st:"live",title:"Language names that were not language names",
+  url:"https://blog.conholdate.cloud/ja/total/manipulate-pdf-documents/",cause:"Menu names had been machine-translated: 日本 means \"Japan\", 한국인 \"a Korean person\", and 中國傳統的 is garbled. Indonesian, Dutch and Thai were in English.",
+  fix:"Every language shown in its own name (日本語, 한국어, 繁體中文, Bahasa Indonesia, Nederlands, ไทย). The same fix was made on three more blogs.",commit:"6217d42 · 11 Nov",scale:"23 languages × every page."},
+ {g:"translations",id:"gd-template",blog:"blog.groupdocs.cloud",lang:"Arabic",st:"live",title:"\"Home\" in English on every translated page",
+  url:"https://blog.groupdocs.cloud/ar/comparison/compare-word-documents-using-csharp/",cause:"The theme's header label had no translations.",
+  fix:"The label in each language (الرئيسية, ホーム, Accueil, 首頁 …), together with native language names and right-to-left Arabic and Persian.",commit:"bd47f594 · 26 Nov",scale:"18 languages here. Also fixed on blog.conholdate.com and blog.aspose.cloud."},
+ {g:"translations",id:"ac-cr",blog:"blog.aspose.cloud",lang:"Japanese",st:"wait",title:"A whole article shown as one paragraph",
+  url:"https://blog.aspose.cloud/ja/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",cause:"The files used old Mac line endings (a bare CR, no LF), so Hugo saw one line: no headings, lists or tables.",
+  fix:"Line endings converted. The \"before\" is the live page today; the \"after\" is a local build of the pushed commit. A new check, post_line_endings_cr, catches this on every blog.",commit:"689588f1a0 · pushed 5 Dec",scale:"47 translations. This one gets back 5 headings, 7 subheadings, 1 table and 27 list items."},
+ {g:"english",id:"gd-fence",blog:"blog.groupdocs.cloud",lang:"English and its translations",st:"live",title:"Explanations shown inside code blocks",
+  url:"https://blog.groupdocs.cloud/conversion/csv-to-jpg-conversion-in-python-quick-guide-for-developers/",cause:"The post generator writes a stray ``` after each code sample, which opens a new code block that swallows the text after it.",
+  fix:"Stray fences removed. A note on the cause was drafted for the generator's owner.",commit:"dee72c63 · 26 Nov",scale:"64 lines in 32 files (3 posts)."},
+ {g:"english",id:"ch-shortcode",blog:"blog.conholdate.com",lang:"English",st:"live",title:"Shortcodes shown as text: no cover, no code examples",
+  url:"https://blog.conholdate.com/total/view-stl-files-online/",cause:"Hugo shortcodes written as {{ figure … }} without the angle brackets, so they printed as plain text.",
+  fix:"Shortcodes restored.",commit:"5707bb85 · 17 Nov",scale:"11 shortcodes in 4 posts."},
+ {g:"english",id:"ch-cut",blog:"blog.conholdate.com",lang:"English",st:"live",title:"Post cut off by the SEO optimizer",
+  url:"https://blog.conholdate.com/total/create-encrypted-zip-files-using-csharp/",cause:"An optimizer run cut the post in the middle of a word (\"legacy PK\") and dropped every section after it.",
+  fix:"Restored from the version before the cut, before the post went to translation. The optimizer's owner was told.",commit:"adc1337b · 19 Nov",scale:"3 posts here, 2 on blog.aspose.cloud."},
+ {g:"open",id:"nf-heading",blog:"blog.aspose.cloud",lang:"German",st:"open",title:"Headings left in English by the translation agent",
+  url:"https://blog.aspose.cloud/de/cells/combine-excel-files-in-csharp/",cause:"The agent's check of whether a chunk was translated sometimes passes an English heading. This affects about 2–3% of headings (51 of 529 files checked, 28 Nov–1 Dec).",
+  fix:"A detailed report went to the translation agent's developer on 1 Dec, with the two code paths and examples.",commit:"open",scale:"51 files in 18 languages, on three blogs."},
+ {g:"open",id:"nf-garbled-ko",blog:"blog.conholdate.com",lang:"Korean",st:"open",title:"Another model answer as a title, waiting for retranslation",
+  url:"https://blog.conholdate.com/ko/total/convert-cdr-to-psd-in-csharp/",cause:"The same bug as the first case, in a post that is waiting in the translation queue.",
+  fix:"Retranslation is queued. Once it lands, the scan confirms the fix.",commit:"open (queued)",scale:"1 left on this blog."},
+ {g:"open",id:"nf-english-zh",blog:"blog.conholdate.com",lang:"Chinese",st:"open",title:"English title on a Chinese page",
+  url:"https://blog.conholdate.com/zh/total/how-to-convert-excel-to-xml-in-csharp/",cause:"An older translation (Feb 2025) that kept the English title.",
+  fix:"Candidate for the next blog.conholdate.com batch, fixed in place like the 151 above.",commit:"open",scale:"38 values on blog.conholdate.com, 40 on blog.aspose.cloud (scan of 4 Dec)."},
+ {g:"open",id:"nf-gdcom-vi",blog:"blog.groupdocs.com",lang:"Vietnamese",st:"open",title:"The title says \"This is the title field for a technical blog post\"",
+  url:"https://blog.groupdocs.com/vi/annotation/python-integration/",cause:"A translation run (Dec 2025) let the model describe the field instead of translating it.",
+  fix:"blog.groupdocs.com is monitored only: its issues are tracked and reported, but its team owns the fixes.",commit:"monitor only",scale:"137 garbled translations on this blog."}
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ST = {live:["st-live","✓ fixed, verified live"],wait:["st-wait","fixed, waits for deploy"],open:["st-open","open"]};
+const shot = (src, lab, cls, alt) => `<figure><span class="lab ${cls}">${lab}</span><button class="shot" type="button" data-src="${src}" data-alt="${esc(alt)}"><img loading="lazy" src="${src}" alt="${esc(alt)}"></button></figure>`;
+const card = c => {
+  const [sc, sl] = ST[c.st];
+  const pics = c.g === "open"
+    ? `<div class="shots one">${shot(`screenshots/${c.id}.png`, "LIVE TODAY", "n", c.title)}</div>`
+    : `<div class="shots">${shot(`screenshots/${c.id}-before.png`, "BEFORE", "b", "Before: " + c.title)}${shot(`screenshots/${c.id}-after.png`, "AFTER", "a", "After: " + c.title)}</div>`;
+  return `<article class="case" id="${c.id}"><div class="meta"><span class="blog">${esc(c.blog)}</span><span>${esc(c.lang)}</span><span class="status ${sc}">${sl}</span></div>
+  <h3>${esc(c.title)}</h3>${pics}
+  <dl><dt>Why</dt><dd>${esc(c.cause)}</dd><dt>Fix</dt><dd>${esc(c.fix)}</dd><dt>Scale</dt><dd>${esc(c.scale)}</dd>
+  <dt>Commit</dt><dd>${esc(c.commit)}</dd><dt>Page</dt><dd><a href="${esc(c.url)}">${esc(c.url.replace("https://",""))}</a></dd></dl></article>`;
+};
+for (const g of ["translations","english","open"]) document.getElementById("g-" + g).innerHTML = C.filter(c => c.g === g).map(card).join("");
+const dlg = document.getElementById("zoom"), zi = document.getElementById("zi"), zt = document.getElementById("zt");
+document.addEventListener("click", e => {
+  const b = e.target.closest(".shot");
+  if (b) { zi.src = b.dataset.src; zi.alt = b.dataset.alt; zt.textContent = b.dataset.alt; dlg.showModal(); return; }
+  if (e.target === dlg) dlg.close();
+});
+document.getElementById("zc").addEventListener("click", () => dlg.close());
+}
+</script>
+</body>
+</html>

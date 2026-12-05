@@ -1,0 +1,256 @@
+[
+ {
+  "id": "gd-conflict-before",
+  "serve": "/private/tmp/claude-503/s/687805705389/scratchpad/b/gd-conflict",
+  "port": 8801,
+  "url": "http://127.0.0.1:8801/de/conversion/csv-to-jpg-conversion-in-python-quick-guide-for-developers/",
+  "find": [
+   "Updated upstream",
+   "Stashed changes"
+  ],
+  "height": 560,
+  "above": 200
+ },
+ {
+  "id": "gd-conflict-after",
+  "url": "https://blog.groupdocs.cloud/de/conversion/csv-to-jpg-conversion-in-python-quick-guide-for-developers/",
+  "find": "ist in der",
+  "scope": "p",
+  "strict": true,
+  "above": 330,
+  "height": 560
+ },
+ {
+  "id": "gd-fence-before",
+  "serve": "/private/tmp/claude-503/s/687805705389/scratchpad/b/gd-fence",
+  "port": 8802,
+  "url": "http://127.0.0.1:8802/conversion/csv-to-jpg-conversion-in-python-quick-guide-for-developers/",
+  "find": "You also need the standard",
+  "scope": "pre,p",
+  "height": 480,
+  "above": 220
+ },
+ {
+  "id": "gd-fence-after",
+  "url": "https://blog.groupdocs.cloud/conversion/csv-to-jpg-conversion-in-python-quick-guide-for-developers/",
+  "find": "You also need the standard",
+  "scope": "pre,p",
+  "height": 480,
+  "above": 220
+ },
+ {
+  "id": "gd-escape-before",
+  "serve": "/private/tmp/claude-503/s/687805705389/scratchpad/b/gd-escape",
+  "port": 8803,
+  "url": "http://127.0.0.1:8803/ja/conversion/convert-word-to-html-using-csharp/",
+  "find": "Word",
+  "scope": "h1",
+  "strict": true,
+  "height": 420,
+  "above": 200
+ },
+ {
+  "id": "gd-escape-after",
+  "url": "https://blog.groupdocs.cloud/ja/conversion/convert-word-to-html-using-csharp/",
+  "find": "Word",
+  "scope": "h1",
+  "strict": true,
+  "height": 420,
+  "above": 200
+ },
+ {
+  "id": "gd-cover-before",
+  "serve": "/private/tmp/claude-503/s/687805705389/scratchpad/b/gd-cover",
+  "port": 8804,
+  "url": "http://127.0.0.1:8804/ar/comparison/compare-word-documents-using-csharp/",
+  "height": 760
+ },
+ {
+  "id": "gd-cover-after",
+  "url": "https://blog.groupdocs.cloud/ar/comparison/compare-word-documents-using-csharp/",
+  "height": 760
+ },
+ {
+  "id": "gd-template-before",
+  "serve": "/private/tmp/claude-503/s/687805705389/scratchpad/b/gd-template",
+  "port": 8805,
+  "url": "http://127.0.0.1:8805/ar/comparison/compare-word-documents-using-csharp/",
+  "find": "Home",
+  "scope": "a,li,span",
+  "strict": true,
+  "height": 420
+ },
+ {
+  "id": "gd-template-after",
+  "url": "https://blog.groupdocs.cloud/ar/comparison/compare-word-documents-using-csharp/",
+  "find": "الرئيسية",
+  "scope": "a,li,span",
+  "strict": true,
+  "height": 420
+ },
+ {
+  "id": "ch-garbled-before",
+  "serve": "/private/tmp/claude-503/s/687805705389/scratchpad/b/ch-garbled",
+  "port": 8806,
+  "url": "http://127.0.0.1:8806/ko/total/convert-html-to-bmp-in-java/",
+  "find": "BMP",
+  "scope": "h1",
+  "strict": true,
+  "height": 700
+ },
+ {
+  "id": "ch-garbled-after",
+  "url": "https://blog.conholdate.com/ko/total/convert-html-to-bmp-in-java/",
+  "find": "BMP",
+  "scope": "h1",
+  "strict": true,
+  "height": 700
+ },
+ {
+  "id": "ch-cover-before",
+  "serve": "/private/tmp/claude-503/s/687805705389/scratchpad/b/ch-cover",
+  "port": 8807,
+  "url": "http://127.0.0.1:8807/ja/total/merge-excel-files-in-csharp/",
+  "height": 760
+ },
+ {
+  "id": "ch-cover-after",
+  "url": "https://blog.conholdate.com/ja/total/merge-excel-files-in-csharp/",
+  "height": 760
+ },
+ {
+  "id": "ch-untrans-before",
+  "serve": "/private/tmp/claude-503/s/687805705389/scratchpad/b/ch-untrans",
+  "port": 8808,
+  "url": "http://127.0.0.1:8808/de/total/convert-cdr-to-psd-in-java/",
+  "find": "CDR",
+  "scope": "h1",
+  "strict": true,
+  "height": 460
+ },
+ {
+  "id": "ch-untrans-after",
+  "url": "https://blog.conholdate.com/de/total/convert-cdr-to-psd-in-java/",
+  "find": "CDR",
+  "scope": "h1",
+  "strict": true,
+  "height": 460
+ },
+ {
+  "id": "ch-shortcode-before",
+  "serve": "/private/tmp/claude-503/s/687805705389/scratchpad/b/ch-shortcode",
+  "port": 8809,
+  "url": "http://127.0.0.1:8809/total/view-stl-files-online/",
+  "find": "{{ figure",
+  "height": 800,
+  "above": 420
+ },
+ {
+  "id": "ch-shortcode-after",
+  "url": "https://blog.conholdate.com/total/view-stl-files-online/",
+  "height": 800
+ },
+ {
+  "id": "ch-cut-before",
+  "serve": "/private/tmp/claude-503/s/687805705389/scratchpad/b/ch-cut",
+  "port": 8810,
+  "url": "http://127.0.0.1:8810/total/create-encrypted-zip-files-using-csharp/",
+  "find": "legacy PK",
+  "scope": "p,li",
+  "strict": true,
+  "height": 560,
+  "above": 300
+ },
+ {
+  "id": "ch-cut-after",
+  "url": "https://blog.conholdate.com/total/create-encrypted-zip-files-using-csharp/",
+  "find": "legacy PK",
+  "scope": "p,li",
+  "strict": true,
+  "height": 560,
+  "above": 300
+ },
+ {
+  "id": "cc-lang-before",
+  "serve": "/private/tmp/claude-503/s/687805705389/scratchpad/b/cc-lang",
+  "port": 8811,
+  "url": "http://127.0.0.1:8811/ja/total/manipulate-pdf-documents/",
+  "js": "const m=document.getElementById('langModal'); m.style.cssText='display:block;position:relative;opacity:1;z-index:1'; m.classList.add('show'); const c=document.querySelector('header')||document.body.firstElementChild; c.after(m); window.scrollTo(0,0);",
+  "find": [
+   "日本",
+   "한국인",
+   "中國傳統的"
+  ],
+  "scope": "a",
+  "strict": true,
+  "height": 620,
+  "above": 320
+ },
+ {
+  "id": "cc-lang-after",
+  "url": "https://blog.conholdate.cloud/ja/total/manipulate-pdf-documents/",
+  "js": "const m=document.getElementById('langModal'); m.style.cssText='display:block;position:relative;opacity:1;z-index:1'; m.classList.add('show'); const c=document.querySelector('header')||document.body.firstElementChild; c.after(m); window.scrollTo(0,0);",
+  "find": [
+   "日本語",
+   "한국어",
+   "繁體中文"
+  ],
+  "scope": "a",
+  "strict": true,
+  "height": 620,
+  "above": 320
+ },
+ {
+  "id": "ac-cr-before",
+  "url": "https://blog.aspose.cloud/ja/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
+  "find": "今日のデータ駆動",
+  "scope": "p",
+  "strict": true,
+  "height": 700,
+  "above": 60
+ },
+ {
+  "id": "ac-cr-after",
+  "serve": "/private/tmp/claude-503/s/687805705389/scratchpad/b/ac-cr-after",
+  "port": 8812,
+  "url": "http://127.0.0.1:8812/ja/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
+  "find": "今日のデータ駆動",
+  "scope": "p",
+  "strict": true,
+  "height": 700,
+  "above": 60
+ },
+ {
+  "id": "nf-heading",
+  "url": "https://blog.aspose.cloud/de/cells/combine-excel-files-in-csharp/",
+  "find": "Combine Excel Files in C# .NET",
+  "scope": "h2",
+  "strict": true,
+  "height": 480,
+  "above": 200
+ },
+ {
+  "id": "nf-garbled-ko",
+  "url": "https://blog.conholdate.com/ko/total/convert-cdr-to-psd-in-csharp/",
+  "find": "CDR",
+  "scope": "h1",
+  "strict": true,
+  "height": 700
+ },
+ {
+  "id": "nf-english-zh",
+  "url": "https://blog.conholdate.com/zh/total/how-to-convert-excel-to-xml-in-csharp/",
+  "find": "Excel",
+  "scope": "h1",
+  "strict": true,
+  "height": 460
+ },
+ {
+  "id": "nf-gdcom-vi",
+  "url": "https://blog.groupdocs.com/vi/annotation/python-integration/",
+  "find": "Đây là",
+  "scope": "h1",
+  "strict": true,
+  "height": 560
+ }
+]

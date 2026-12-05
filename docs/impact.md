@@ -11,6 +11,9 @@ have improved our blogs"). Every figure has a date and a source; fixes have comm
   They are a **baseline**, not a result: most fixes went live 24–28 Nov 2026, and search engines need weeks to
   re-crawl. Compare the monthly figures (section 4) from January 2027 on; never credit a change in the same month.
 - Keep this file current: add a row in the same session as each verified fix round (rule in CLAUDE.md).
+- **Announcement (5 Dec 2026):** before/after screenshots + post draft in [announcement/](announcement/README.md),
+  gallery (private) https://claude.ai/artifact/Y7ofrVKR5VyN69jdKKzeDe. Totals then: 157 agent commits in 5 blog repos,
+  136 agent-fixes rows (131 verified live), 138 checks, 28,060 items fixed during the rounds.
 
 ## 1. Per blog, before → after (scans)
 

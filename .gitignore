@@ -31,3 +31,7 @@ data/
 # Claude Code: personal allowlists for this Mac (Mac paths, one-off approvals); public repo, so never committed
 .claude/settings.local.json
 .claude/settings.json
+
+# Announcement screenshots show post bylines (no person names in git); regenerate from docs/announcement/README.md
+docs/announcement/screenshots/
+docs/announcement/pairs/

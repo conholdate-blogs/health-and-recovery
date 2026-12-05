@@ -29,6 +29,12 @@ rows. Every batch through 4e/4f is pushed; log: [docs/blogs/blog.aspose.cloud.md
 | 4e url: trailing slash (2d268939a5, b799d68342; 661 files) | pushed 5 Dec; built site byte-identical, no deploy needed for it |
 | 4f 47 one-paragraph translations, CR → LF (689588f1a0) | pushed 5 Dec; **waits for Shoaib Khan's deploy after the running translation batch** |
 
+**5 Dec, later (Shoaib Khan):** announcement material in [docs/announcement/](docs/announcement/README.md): 12 before/after
+cases (before = post rebuilt at `<fix>^` with `scripts/ops/render_rev.py`, after = live; shots by `scripts/ops/shot.py`,
+Playwright + installed Chrome) + 4 open ones, gallery artifact https://claude.ai/artifact/Y7ofrVKR5VyN69jdKKzeDe, WordPress
+post draft `announcement-post.html` (Shoaib Khan sends sample posts to match the style). Screenshots gitignored (bylines).
+To review: blog.groupdocs.com `post_body_cut_off` flags a post ending in a normal list item (likely false positive).
+
 **Monday, first:**
 1. Verify 4f live: /ja/, /de/, /ar/ of the 3 July 2025 Cells posts (e.g.
    /ja/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/) show the English structure (5 H2, 7 H3, 1 table,

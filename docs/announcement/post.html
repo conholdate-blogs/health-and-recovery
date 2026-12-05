@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Announcement draft</title>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#141414,#ededea);--mut:light-dark(#5c5c58,#a9a9a3);--plane:light-dark(#efefec,#252523);--line:light-dark(#d8d8d4,#3a3a37)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.bar{position:sticky;top:0;background:var(--plane);border-bottom:1px solid var(--line);padding:10px max(5vw,16px);display:flex;gap:12px;align-items:center;flex-wrap:wrap;z-index:2}
+.bar a,.bar button{font:600 15px "Hanken Grotesk",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
+.bar span{color:var(--mut);font-size:14px}
+article{max-width:760px;margin:0 auto;padding:32px max(5vw,16px) 64px}
+h1{font-size:clamp(30px,4vw,42px);line-height:1.08;text-wrap:balance}h2{font-size:26px;line-height:1.15;margin-top:40px}
+img{width:100%;height:auto;border:1px solid var(--line);background:#fff}figure{margin:22px 0}figcaption{font-size:15px;color:var(--mut);margin-top:6px}
+table{border-collapse:collapse;width:100%;font-size:15px;display:block;overflow-x:auto}th,td{border-bottom:1px solid var(--line);padding:7px 10px;text-align:left;white-space:nowrap}td:nth-child(n+3),th:nth-child(n+3){text-align:right}
+code{background:var(--plane);padding:1px 5px;border-radius:3px;font-size:.9em;overflow-wrap:anywhere}
+</style></head><body>
+<div class="bar"><a href="index.html">← Screenshots</a><button type="button" id="cp">Copy post HTML</button><span id="msg">Draft for the internal WordPress blog. Upload the images from docs/announcement/pairs/ and replace the image paths.</span></div>
+<article><h1>Meet the Health and Recovery Agent: our blogs found, fixed and checked live</h1>
+
+<p><strong>Short version:</strong> since October, an AI agent has been checking our blogs page by page, finding
+what is broken, wrong or weak for Google and AI answer engines, and fixing it with the Blogs Team. Three blogs have
+finished a full round and a fourth is close. The three went from health scores of 54–81 to 92–100. More than
+28,000 broken items were fixed in 157 agent commits, and every fix was checked on the live site.</p>
+
+<h2>The problem</h2>
+
+<p>We run six product blogs (blog.aspose.com, blog.aspose.cloud, blog.groupdocs.com, blog.groupdocs.cloud,
+blog.conholdate.com, blog.conholdate.cloud) with well over 100,000 pages in up to 23 languages. Most pages are
+translations made by our translation agent, and new articles and SEO optimizations land every day.</p>
+
+<p>At that size, problems hide easily:</p>
+<ul>
+  <li>A page looks fine in English, but its Japanese version has no cover image, a title in English, or a
+  "title" that is really a paragraph of instructions and code.</li>
+  <li>One template change hides the SEO tags (canonical, hreflang, Open Graph) on tens of thousands of translated
+  pages, and nobody sees it, because the page still looks normal.</li>
+  <li>One missing comma in <code>Redirects.json</code> made every old URL on blog.aspose.com answer 404 (2 Nov).</li>
+  <li>Search traffic on several blogs was half of what it had been six months earlier.</li>
+</ul>
+<p>No one can read 230,000 pages by hand, and our existing tools only count errors. They don't explain why an error
+happens or fix it.</p>
+
+<h2>What the agent is</h2>
+
+<p>The Health and Recovery Agent is built with Claude Code (Anthropic) and runs in our own repositories. It works in
+a fixed loop:</p>
+<ol>
+  <li><strong>Scan:</strong> 138 checks on every blog, using the Git repository (every post and translation file),
+  the live site (crawl, redirects, speed), Google Search Console and GA4 (traffic, so it fixes what matters
+  first), and an LLM text check for wording problems.</li>
+  <li><strong>Report:</strong> each blog gets a health score from 0 to 100, a ranked issue list with evidence (page,
+  file, line, the commit that caused it) and an Issue log of what was found and fixed.</li>
+  <li><strong>Fix:</strong> one commit per fix type, tested with a full Hugo build before and after, so we know the
+  fix changes only what it should. Every push is approved by a person.</li>
+  <li><strong>Verify:</strong> after the deploy, the agent checks the live pages and rescans. A fix counts only when
+  it is visible on the live site.</li>
+</ol>
+<p>Two rules make it more than a scanner. First, every issue found by hand becomes a new automatic check, so the
+same issue is caught on every blog. Second, when the cause is in another tool, the fix goes to that tool. The
+agent found four bugs in our translation agent, and all four are now fixed at the source.</p>
+
+<h2>Results so far</h2>
+
+<table>
+  <thead>
+    <tr><th>Blog</th><th>Round</th><th>Health before</th><th>Health after</th><th>Items fixed (scans)</th><th>Fixes verified live</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>blog.conholdate.cloud</td><td>11–19 Nov</td><td>81</td><td><strong>100</strong></td><td>11</td><td>23</td></tr>
+    <tr><td>blog.conholdate.com</td><td>11–28 Nov</td><td>58</td><td><strong>92</strong></td><td>1,531</td><td>33</td></tr>
+    <tr><td>blog.groupdocs.cloud</td><td>19–28 Nov</td><td>54</td><td><strong>97</strong></td><td>2,932</td><td>42</td></tr>
+    <tr><td>blog.aspose.cloud</td><td>2–5 Dec (in progress)</td><td>8 *</td><td><strong>68</strong></td><td>23,539</td><td>31</td></tr>
+    <tr><td>blog.aspose.com</td><td>3 and 7 Nov (2 urgent fixes)</td><td>50</td><td><strong>69</strong></td><td>47</td><td>2</td></tr>
+    <tr><td>blog.groupdocs.com</td><td>monitored only</td><td>50</td><td>–</td><td>–</td><td>–</td></tr>
+  </tbody>
+</table>
+<p><small>* The score after new checks were added (49 before them). "Items" are single broken things: one link, one file,
+one page. The scans count every fix, including a few made by others.</small></p>
+
+<p><strong>Highlights</strong></p>
+<ul>
+  <li><strong>Outage fixed in one day:</strong> an invalid <code>Redirects.json</code> on blog.aspose.com made
+  40 of 40 sampled old URLs answer 404. After the fix, 40 of 40 answer 301.</li>
+  <li><strong>SEO tags back in the page head</strong> on about 148,000 pages on four blogs. A
+  language switcher had ended the <code>&lt;head&gt;</code> early, so Google ignored canonical and hreflang.</li>
+  <li><strong>About 153,000 duplicate RSS feed files removed</strong> (one per tag, per category, per language).
+  The blog.groupdocs.cloud build is 25% smaller, with no page lost.</li>
+  <li><strong>Translations repaired in place:</strong> 520 cover images restored, more than 2,500 internal links fixed
+  (wrong language, broken, damaged), about 800 front-matter values unescaped, LLM answers and English titles replaced by real
+  translations, and git conflict markers removed from live pages.</li>
+  <li><strong>Credentials removed from code samples:</strong> about 8,600 post files now use placeholders.</li>
+  <li><strong>Ready for AI answer engines:</strong> <code>llms.txt</code> is generated at every build, with the
+  most-read articles first. Tag, search and archive pages are kept out of the index.</li>
+</ul>
+
+<h2>What it found in translations</h2>
+
+<p>Most of our pages are translations, and most of the worst problems were in them. Some examples, before and after
+(the "before" pages were rebuilt from the Git history at the commit before the fix):</p>
+
+<figure><img src="pairs/ch-garbled-pair.png" alt="Korean page whose title was an LLM answer with steps and code, before and after">
+<figcaption>blog.conholdate.com, Korean: the title was the translation model's answer, with numbered steps and Java
+code. Now it is a real title. 7 such titles were fixed.</figcaption></figure>
+
+<figure><img src="pairs/ch-cover-pair.png" alt="Japanese page without and with its cover image">
+<figcaption>blog.conholdate.com, Japanese: the cover image was lost when the translator flattened the front matter.
+238 translations were fixed on this blog, plus 220 on blog.groupdocs.cloud and 62 on blog.conholdate.cloud.</figcaption></figure>
+
+<figure><img src="pairs/gd-conflict-pair.png" alt="Git conflict markers shown on a German page, before and after">
+<figcaption>blog.groupdocs.cloud, German: a translation run committed unresolved git conflicts, and they showed on
+the live page. The markers were removed, and the cause was fixed in the translation agent.</figcaption></figure>
+
+<figure><img src="pairs/gd-escape-pair.png" alt="Japanese title with backslash quotes, before and after">
+<figcaption>blog.groupdocs.cloud, Japanese: titles were wrapped in <code>\"…\"</code>. 488 files were fixed.</figcaption></figure>
+
+<figure><img src="pairs/ch-untrans-pair.png" alt="German page with an English title, before and after">
+<figcaption>blog.conholdate.com, German: the title had stayed in English. 151 titles and descriptions were translated.</figcaption></figure>
+
+<figure><img src="pairs/cc-lang-pair.png" alt="Language menu with wrong names, before and after">
+<figcaption>blog.conholdate.cloud: the language menu said 日本 ("Japan"), 한국인 ("a Korean person") and 中國傳統的
+(garbled) instead of the language names.</figcaption></figure>
+
+<figure><img src="pairs/ac-cr-pair.png" alt="Japanese article shown as one paragraph, before and after">
+<figcaption>blog.aspose.cloud, Japanese: old Mac line endings made 47 translations render as a single paragraph.
+The fix is pushed and waits for the next deploy.</figcaption></figure>
+
+<h2>Not everything is fixed yet</h2>
+<ul>
+  <li>blog.aspose.cloud is still in its round (score 68). The biggest open item is tag clean-up.</li>
+  <li>The translation agent still leaves about 2–3% of headings in English. The developer has a detailed report.</li>
+  <li>Some issues sit in translations waiting in the queue. Retranslation fixes them.</li>
+  <li>Search results are a baseline, not a result yet. Most fixes went live in late November, and search engines
+  need weeks to re-crawl. We will compare the December and January figures.</li>
+</ul>
+
+<h2>What's next</h2>
+<ol>
+  <li>Finish blog.aspose.cloud, then <strong>blog.aspose.com</strong>, the largest blog, starting with its 20,898
+  old dated links.</li>
+  <li><strong>Commit watch:</strong> check new articles, translations and optimizer commits the day they land, before
+  problems reach Google.</li>
+  <li><strong>Weekly automatic scans</strong> of the fixed blogs to catch regressions.</li>
+  <li><strong>More autonomy, step by step:</strong> fixes that have worked on two or more blogs will become pull
+  requests the agent opens itself, still merged by a person.</li>
+  <li><strong>Monthly search readings</strong> (clicks, keywords, top-10 positions, AI-assistant visits), so we can
+  show the effect on traffic.</li>
+</ol>
+
+<h2>See it yourself</h2>
+<p>Every blog has a live report with its score, open issues and a "Fixed by Health &amp; Recovery Agent" table:
+<a href="https://conholdate-blogs.github.io/health-and-recovery/">conholdate-blogs.github.io/health-and-recovery</a>.
+If you own a blog, a product section or a tool that writes to the blogs, and you want it checked, contact the
+Blogs Team.</p>
+
+<p>— Shoaib Khan, Blogs Team</p></article>
+<textarea id="raw" hidden>&lt;!-- Draft announcement for the internal WordPress blog (Big Brother theme). Paste into the Code editor.
+     Images: upload the files from docs/announcement/pairs/ and replace each src=&quot;pairs/…&quot; with the uploaded URL.
+     Figures as of 5 Dec 2026; sources in docs/impact.md and reports/&lt;tenant&gt;/agent-fixes.json. --&gt;
+
+&lt;h1&gt;Meet the Health and Recovery Agent: our blogs found, fixed and checked live&lt;/h1&gt;
+
+&lt;p&gt;&lt;strong&gt;Short version:&lt;/strong&gt; since October, an AI agent has been checking our blogs page by page, finding
+what is broken, wrong or weak for Google and AI answer engines, and fixing it with the Blogs Team. Three blogs have
+finished a full round and a fourth is close. The three went from health scores of 54–81 to 92–100. More than
+28,000 broken items were fixed in 157 agent commits, and every fix was checked on the live site.&lt;/p&gt;
+
+&lt;h2&gt;The problem&lt;/h2&gt;
+
+&lt;p&gt;We run six product blogs (blog.aspose.com, blog.aspose.cloud, blog.groupdocs.com, blog.groupdocs.cloud,
+blog.conholdate.com, blog.conholdate.cloud) with well over 100,000 pages in up to 23 languages. Most pages are
+translations made by our translation agent, and new articles and SEO optimizations land every day.&lt;/p&gt;
+
+&lt;p&gt;At that size, problems hide easily:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;A page looks fine in English, but its Japanese version has no cover image, a title in English, or a
+  &quot;title&quot; that is really a paragraph of instructions and code.&lt;/li&gt;
+  &lt;li&gt;One template change hides the SEO tags (canonical, hreflang, Open Graph) on tens of thousands of translated
+  pages, and nobody sees it, because the page still looks normal.&lt;/li&gt;
+  &lt;li&gt;One missing comma in &lt;code&gt;Redirects.json&lt;/code&gt; made every old URL on blog.aspose.com answer 404 (2 Nov).&lt;/li&gt;
+  &lt;li&gt;Search traffic on several blogs was half of what it had been six months earlier.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;No one can read 230,000 pages by hand, and our existing tools only count errors. They don&#x27;t explain why an error
+happens or fix it.&lt;/p&gt;
+
+&lt;h2&gt;What the agent is&lt;/h2&gt;
+
+&lt;p&gt;The Health and Recovery Agent is built with Claude Code (Anthropic) and runs in our own repositories. It works in
+a fixed loop:&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;&lt;strong&gt;Scan:&lt;/strong&gt; 138 checks on every blog, using the Git repository (every post and translation file),
+  the live site (crawl, redirects, speed), Google Search Console and GA4 (traffic, so it fixes what matters
+  first), and an LLM text check for wording problems.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Report:&lt;/strong&gt; each blog gets a health score from 0 to 100, a ranked issue list with evidence (page,
+  file, line, the commit that caused it) and an Issue log of what was found and fixed.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Fix:&lt;/strong&gt; one commit per fix type, tested with a full Hugo build before and after, so we know the
+  fix changes only what it should. Every push is approved by a person.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Verify:&lt;/strong&gt; after the deploy, the agent checks the live pages and rescans. A fix counts only when
+  it is visible on the live site.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Two rules make it more than a scanner. First, every issue found by hand becomes a new automatic check, so the
+same issue is caught on every blog. Second, when the cause is in another tool, the fix goes to that tool. The
+agent found four bugs in our translation agent, and all four are now fixed at the source.&lt;/p&gt;
+
+&lt;h2&gt;Results so far&lt;/h2&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;Blog&lt;/th&gt;&lt;th&gt;Round&lt;/th&gt;&lt;th&gt;Health before&lt;/th&gt;&lt;th&gt;Health after&lt;/th&gt;&lt;th&gt;Items fixed (scans)&lt;/th&gt;&lt;th&gt;Fixes verified live&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;blog.conholdate.cloud&lt;/td&gt;&lt;td&gt;11–19 Nov&lt;/td&gt;&lt;td&gt;81&lt;/td&gt;&lt;td&gt;&lt;strong&gt;100&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;11&lt;/td&gt;&lt;td&gt;23&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;blog.conholdate.com&lt;/td&gt;&lt;td&gt;11–28 Nov&lt;/td&gt;&lt;td&gt;58&lt;/td&gt;&lt;td&gt;&lt;strong&gt;92&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;1,531&lt;/td&gt;&lt;td&gt;33&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;blog.groupdocs.cloud&lt;/td&gt;&lt;td&gt;19–28 Nov&lt;/td&gt;&lt;td&gt;54&lt;/td&gt;&lt;td&gt;&lt;strong&gt;97&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;2,932&lt;/td&gt;&lt;td&gt;42&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;blog.aspose.cloud&lt;/td&gt;&lt;td&gt;2–5 Dec (in progress)&lt;/td&gt;&lt;td&gt;8 *&lt;/td&gt;&lt;td&gt;&lt;strong&gt;68&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;23,539&lt;/td&gt;&lt;td&gt;31&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;blog.aspose.com&lt;/td&gt;&lt;td&gt;3 and 7 Nov (2 urgent fixes)&lt;/td&gt;&lt;td&gt;50&lt;/td&gt;&lt;td&gt;&lt;strong&gt;69&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;47&lt;/td&gt;&lt;td&gt;2&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;blog.groupdocs.com&lt;/td&gt;&lt;td&gt;monitored only&lt;/td&gt;&lt;td&gt;50&lt;/td&gt;&lt;td&gt;–&lt;/td&gt;&lt;td&gt;–&lt;/td&gt;&lt;td&gt;–&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;&lt;small&gt;* The score after new checks were added (49 before them). &quot;Items&quot; are single broken things: one link, one file,
+one page. The scans count every fix, including a few made by others.&lt;/small&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Highlights&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Outage fixed in one day:&lt;/strong&gt; an invalid &lt;code&gt;Redirects.json&lt;/code&gt; on blog.aspose.com made
+  40 of 40 sampled old URLs answer 404. After the fix, 40 of 40 answer 301.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;SEO tags back in the page head&lt;/strong&gt; on about 148,000 pages on four blogs. A
+  language switcher had ended the &lt;code&gt;&amp;lt;head&amp;gt;&lt;/code&gt; early, so Google ignored canonical and hreflang.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;About 153,000 duplicate RSS feed files removed&lt;/strong&gt; (one per tag, per category, per language).
+  The blog.groupdocs.cloud build is 25% smaller, with no page lost.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Translations repaired in place:&lt;/strong&gt; 520 cover images restored, more than 2,500 internal links fixed
+  (wrong language, broken, damaged), about 800 front-matter values unescaped, LLM answers and English titles replaced by real
+  translations, and git conflict markers removed from live pages.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Credentials removed from code samples:&lt;/strong&gt; about 8,600 post files now use placeholders.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Ready for AI answer engines:&lt;/strong&gt; &lt;code&gt;llms.txt&lt;/code&gt; is generated at every build, with the
+  most-read articles first. Tag, search and archive pages are kept out of the index.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;What it found in translations&lt;/h2&gt;
+
+&lt;p&gt;Most of our pages are translations, and most of the worst problems were in them. Some examples, before and after
+(the &quot;before&quot; pages were rebuilt from the Git history at the commit before the fix):&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src=&quot;pairs/ch-garbled-pair.png&quot; alt=&quot;Korean page whose title was an LLM answer with steps and code, before and after&quot;&gt;
+&lt;figcaption&gt;blog.conholdate.com, Korean: the title was the translation model&#x27;s answer, with numbered steps and Java
+code. Now it is a real title. 7 such titles were fixed.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;figure&gt;&lt;img src=&quot;pairs/ch-cover-pair.png&quot; alt=&quot;Japanese page without and with its cover image&quot;&gt;
+&lt;figcaption&gt;blog.conholdate.com, Japanese: the cover image was lost when the translator flattened the front matter.
+238 translations were fixed on this blog, plus 220 on blog.groupdocs.cloud and 62 on blog.conholdate.cloud.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;figure&gt;&lt;img src=&quot;pairs/gd-conflict-pair.png&quot; alt=&quot;Git conflict markers shown on a German page, before and after&quot;&gt;
+&lt;figcaption&gt;blog.groupdocs.cloud, German: a translation run committed unresolved git conflicts, and they showed on
+the live page. The markers were removed, and the cause was fixed in the translation agent.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;figure&gt;&lt;img src=&quot;pairs/gd-escape-pair.png&quot; alt=&quot;Japanese title with backslash quotes, before and after&quot;&gt;
+&lt;figcaption&gt;blog.groupdocs.cloud, Japanese: titles were wrapped in &lt;code&gt;\&quot;…\&quot;&lt;/code&gt;. 488 files were fixed.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;figure&gt;&lt;img src=&quot;pairs/ch-untrans-pair.png&quot; alt=&quot;German page with an English title, before and after&quot;&gt;
+&lt;figcaption&gt;blog.conholdate.com, German: the title had stayed in English. 151 titles and descriptions were translated.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;figure&gt;&lt;img src=&quot;pairs/cc-lang-pair.png&quot; alt=&quot;Language menu with wrong names, before and after&quot;&gt;
+&lt;figcaption&gt;blog.conholdate.cloud: the language menu said 日本 (&quot;Japan&quot;), 한국인 (&quot;a Korean person&quot;) and 中國傳統的
+(garbled) instead of the language names.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;figure&gt;&lt;img src=&quot;pairs/ac-cr-pair.png&quot; alt=&quot;Japanese article shown as one paragraph, before and after&quot;&gt;
+&lt;figcaption&gt;blog.aspose.cloud, Japanese: old Mac line endings made 47 translations render as a single paragraph.
+The fix is pushed and waits for the next deploy.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h2&gt;Not everything is fixed yet&lt;/h2&gt;
+&lt;ul&gt;
+  &lt;li&gt;blog.aspose.cloud is still in its round (score 68). The biggest open item is tag clean-up.&lt;/li&gt;
+  &lt;li&gt;The translation agent still leaves about 2–3% of headings in English. The developer has a detailed report.&lt;/li&gt;
+  &lt;li&gt;Some issues sit in translations waiting in the queue. Retranslation fixes them.&lt;/li&gt;
+  &lt;li&gt;Search results are a baseline, not a result yet. Most fixes went live in late November, and search engines
+  need weeks to re-crawl. We will compare the December and January figures.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;What&#x27;s next&lt;/h2&gt;
+&lt;ol&gt;
+  &lt;li&gt;Finish blog.aspose.cloud, then &lt;strong&gt;blog.aspose.com&lt;/strong&gt;, the largest blog, starting with its 20,898
+  old dated links.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Commit watch:&lt;/strong&gt; check new articles, translations and optimizer commits the day they land, before
+  problems reach Google.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Weekly automatic scans&lt;/strong&gt; of the fixed blogs to catch regressions.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;More autonomy, step by step:&lt;/strong&gt; fixes that have worked on two or more blogs will become pull
+  requests the agent opens itself, still merged by a person.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Monthly search readings&lt;/strong&gt; (clicks, keywords, top-10 positions, AI-assistant visits), so we can
+  show the effect on traffic.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2&gt;See it yourself&lt;/h2&gt;
+&lt;p&gt;Every blog has a live report with its score, open issues and a &quot;Fixed by Health &amp;amp; Recovery Agent&quot; table:
+&lt;a href=&quot;https://conholdate-blogs.github.io/health-and-recovery/&quot;&gt;conholdate-blogs.github.io/health-and-recovery&lt;/a&gt;.
+If you own a blog, a product section or a tool that writes to the blogs, and you want it checked, contact the
+Blogs Team.&lt;/p&gt;
+
+&lt;p&gt;— Shoaib Khan, Blogs Team&lt;/p&gt;
+</textarea>
+<script>{const b=document.getElementById("cp"),m=document.getElementById("msg");b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(document.getElementById("raw").value);m.textContent="Copied. Paste it into the WordPress Code editor.";}catch(e){m.textContent="Copy was blocked here. Open docs/announcement/announcement-post.html instead.";}});}</script>
+</body></html>
