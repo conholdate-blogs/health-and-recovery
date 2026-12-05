@@ -798,6 +798,11 @@ _ROWS = [
      "copy wrongly.",
      "Remove the characters (– -> -, ® and ’ dropped); give a new English slug where the URL is in another language.",
      "The url holds only a-z, 0-9, '-', '.' and '/'; next repo check has no item."),
+    ("post_line_endings_cr", "Repo files", "Post shown as one paragraph (CR line endings)",
+     "The post file uses bare CR characters as line breaks (old Mac style). Hugo reads the whole file as one line.",
+     "Headings, tables, lists and paragraphs run together on the live page, although the text itself is complete.",
+     "Convert the file's line endings to LF; the text stays the same. No retranslation needed.",
+     "The page shows the English post's headings and tables; next repo check has no item."),
     ("slash_redirect_temporary", "Crawl & indexing", "No-slash URL forwards with 302",
      "A URL without its trailing slash answers a temporary redirect (302/307) to the slash form; S3 website hosting "
      "does this for folders.",

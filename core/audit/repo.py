@@ -207,6 +207,10 @@ CHECKS = {
     # may keep a URL in that language (Shoaib Khan)
     "post_url_not_english": ("crawl", "incorrect", "English posts with non-English characters in their URL",
                              "An English post's url holds only a-z, 0-9, '-', '.' and '/'", 1, "S"),
+    # found by Shoaib Khan, 5 Dec 2026: 47 translations with bare CR line endings render as one paragraph (no headings,
+    # tables or lists) although the text is complete
+    "post_line_endings_cr": ("onpage", "broken", "Posts that show as one paragraph (bare CR line endings)",
+                             "Post files use LF (or CRLF) line endings, never a bare CR", 1, "S"),
     "slash_redirect_temporary": ("crawl", "improvable", "URLs without the trailing slash forward with a 302",
                                  "A URL without its trailing slash answers a permanent redirect (301/308)", 3, "S"),
 }
@@ -707,7 +711,13 @@ class RepoAudit:
                 continue
             posts += 1
             rel = str(f.relative_to(repo))
-            text = f.read_text("utf-8", "replace").lstrip("\ufeff").replace("\r\n", "\n").replace("\r", "\n")
+            raw_bytes = f.read_bytes()
+            bare_cr = raw_bytes.count(b"\r") - raw_bytes.count(b"\r\n")
+            if bare_cr > 2 and bare_cr > raw_bytes.count(b"\n"):
+                issues.append({"check": "post_line_endings_cr", "file": rel, "line": 1, "link": None, "page": None,
+                               "fix": "convert line endings to LF (text unchanged)",
+                               "note": f"{bare_cr} bare CR line breaks, no LF", "commit": commit(rel)})
+            text = raw_bytes.decode("utf-8", "replace").lstrip("\ufeff").replace("\r\n", "\n").replace("\r", "\n")
             m = _FM.match(text)
             if not m:
                 first = text.split("\n", 1)[0][:40]

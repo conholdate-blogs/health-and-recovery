@@ -545,3 +545,16 @@ def test_dated_and_slashless_urls_and_links(tmp_path):
         ("post_url_not_english", "2019-09-11-whats",
          "drop the characters (– -> -, ® ’ removed); a new slug for a non-English one"),
     }
+
+
+def test_bare_cr_line_endings(tmp_path):
+    # blog.aspose.cloud, 5 Dec 2026 (Shoaib Khan): translations with bare CR line breaks render as one paragraph
+    repo = make_repo(tmp_path)
+    post = repo / "content/Blog/cells/2025-07-15-x"
+    post.mkdir(parents=True)
+    (post / "index.md").write_bytes(b"---\ntitle: T\nurl: /cells/x/\n---\n## Head\n\ntext\n")
+    (post / "index.ja.md").write_bytes(b"---\rtitle: T\rurl: /ja/cells/x/\r---\r## Head\r\rtext\r")
+    (post / "index.de.md").write_bytes(b"---\r\ntitle: T\r\nurl: /de/cells/x/\r\n---\r\n## Head\r\n")
+    audit = RepoAudit(make_tenant(repo), FakeFetcher(), AuditStore(":memory:"), sample=0, log=None)
+    got = [i["file"].split("/")[-1] for i in audit.check_posts(HOST)[0] if i["check"] == "post_line_endings_cr"]
+    assert got == ["index.ja.md"]

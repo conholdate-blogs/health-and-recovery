@@ -202,6 +202,8 @@ translations are already right (fbx-to-obj C#, create-edit-excel, xlsx-to-pdf Ja
 manipulate-charts 2020: `//categories/`): an English-only change would queue all their translations (~105 files).
 **Left:** 80 links in translations waiting for retranslation (mostly barcode-for-healthcare, Heroku Java app).
 
+**Batch 4f, one-paragraph translations (5 Dec, local 689588f1a0; found by Shoaib Khan: "format is totally changed"):** 47 translations of the 3 July 2025 Cells posts had bare CR line endings, so live pages showed no headings, tables or lists (ja: 0 H2/H3/tables vs English 5/7/1). Converted to LF, text unchanged; build shows the English structure in every language. No retranslation. Only case on the fixed blogs. New check `post_line_endings_cr`.
+
 **Batch 4e, url: trailing slash (5 Dec, local, waits for push approval):** 2d268939a5 (611 files: 28 English posts + current translations) and b799d68342 (3 July 2025 Cells posts + 47 translations with bare CR line endings, missed by the first pass). English and translations in the same commit, nothing queued; 21 queued translations of glb-to-fbx-in-java left (retranslation brings the slash). Built site byte-identical before and after (194,338 files): a source-only fix. New check `post_url_no_trailing_slash` then counts only those 21.
 
 **Batch 4d, junk redirects (4 Dec, 51cdd63404, deployed and verified live; agent-fixes row):** Left as is (Shoaib Khan, 4 Dec): /fi/, /nl/, /sv/, /yi/ answer 301 to home from a BunnyCDN edge rule, to be recreated later. Redirects.json 236 → 75. Removed
