@@ -17,6 +17,39 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 - **This file:** brief, current state and decisions; dated history below moves out over time.
 - **Current program (SK, 2026-11-11):** scan and fix blog.conholdate.com first (plan A1–A6 scan improvements, B1–B6 fixes, C verify; state in its log), then the other blogs the same way.
 
+## Session handoff (Fri 2026-12-04/05, end of week; next session Mon 7 Dec)
+
+**blog.aspose.cloud: health 8 (2 Dec) → 33 (3 Dec) → 68 (4 Dec rescan)**, open items 36,810 → 14,881, 32 agent-fixes
+rows. Every batch through 4e/4f is pushed; log: [docs/blogs/blog.aspose.cloud.md](docs/blogs/blog.aspose.cloud.md).
+
+| Batch (blog commits) | State |
+|---|---|
+| 4 links, 4b, 4c dated URLs (no redirects), 20 English URLs without – ® ’ | deployed, verified live, rows added |
+| 4d Redirects.json 236 → 75 (51cdd63404) | deployed, verified live, row added; BunnyCDN edge rule for /fi/ /nl/ /sv/ /yi/ left (Shoaib Khan: recreated later) |
+| 4e url: trailing slash (2d268939a5, b799d68342; 661 files) | pushed 5 Dec; built site byte-identical, no deploy needed for it |
+| 4f 47 one-paragraph translations, CR → LF (689588f1a0) | pushed 5 Dec; **waits for Shoaib Khan's deploy after the running translation batch** |
+
+**Monday, first:**
+1. Verify 4f live: /ja/, /de/, /ar/ of the 3 July 2025 Cells posts (e.g.
+   /ja/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/) show the English structure (5 H2, 7 H3, 1 table,
+   27 li); add agent-fixes rows for 4e (check `post_url_no_trailing_slash`) and 4f (`post_line_endings_cr`).
+2. If Shoaib Khan rescanned over the weekend, read the results; else rescan the fixed blogs (`run_cycle.py`, archive
+   live pages first, snapshot). Expect dips from the new checks on blog.conholdate.com (415 links + 3,884 url:
+   without slash) and blog.groupdocs.cloud (114 dated links, 19 links, 2,013 url:, 7 non-English URLs): real, not
+   regressions. Check the translation batch's new files with `scripts/ops/translation_commit_check.py`.
+3. Remind Shoaib Khan: after the next translation scan run `docs/handoffs/blog.aspose.cloud-issue-rows.sh`.
+
+**New checks this week (repo audit, exact, tested):** `link_date_url`, `link_no_trailing_slash`, `post_url_dated`,
+`post_url_no_trailing_slash`, `post_url_not_english` (posts written in Japanese/Chinese keep their URL), and
+`post_line_endings_cr` (bare CR line breaks → one paragraph live). Rules (Shoaib Khan, 4 Dec; memory
+`old-urls-no-redirects`): old dated/junk URLs get English URLs and **no** redirects; junk Redirects.json entries go.
+
+**Open on blog.aspose.cloud:** tag clean-up; duplicate titles/descriptions; held English fixes (patch in
+docs/handoffs/); llms.txt charset (live after its next content change); 21 queued translations of
+glb-to-fbx-in-java (url slash comes with retranslation); ~80 links in queued translations.
+**Next blogs (their own rounds):** same URL/redirect clean-up with the samples in the blog log (blog.aspose.com: fix
+its 20,898 dated links before removing redirects; check Bing backlinks first). gitlab remote still not pushed.
+
 ## Session handoff (Tue–Wed 2026-12-01/02): blog.aspose.cloud round started
 
 | Done | Commit | State |
