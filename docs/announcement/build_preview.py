@@ -1,3 +1,4 @@
+# ruff: noqa: E501  (inline CSS and HTML of the preview page)
 """Build post.html (preview of announcement-post.html with a Copy button) for the announcement artifact.
 
     .venv/bin/python docs/announcement/build_preview.py

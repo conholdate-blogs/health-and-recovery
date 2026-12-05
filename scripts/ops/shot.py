@@ -1,11 +1,12 @@
-"""Screenshots for the announcement gallery (2026-12-05): open a page, outline the element holding a text, crop around it.
+"""Screenshots for the announcement gallery (2026-12-05): open a page, outline the element holding a text, crop.
 
     <venv with playwright + pillow>/bin/python scripts/ops/shot.py <spec.json> --outdir <dir> [--only id,id]
 
 Needs `pip install playwright pillow` (not a project dependency); it drives the installed Google Chrome
 (channel "chrome"), no browser download. spec.json is a list of shots:
     {"id": "x-before", "url": "...", "find": "text on the page", "serve": "<dir built by render_rev.py>",
-     "port": 8801, "height": 520, "nth": 0, "scope": "h1,p,pre,li,...", "above": 140, "strict": true (only inside scope), "js": "run before marking"}
+     "port": 8801, "height": 520, "nth": 0, "scope": "h1,p,pre,li,...", "above": 140,
+     "strict": true (match only inside scope), "js": "script run before marking"}
 "serve" starts a local server for that dir on "port". "find" may be a list (all are outlined; the first one sets the
 crop). Without "find" the top of the page is taken. Crops are 1280 px wide (desktop view).
 """
@@ -72,7 +73,8 @@ def main() -> int:
                 page.evaluate(s["js"])
             finds = s.get("find") or []
             finds = [finds] if isinstance(finds, str) else finds
-            hits = page.evaluate(MARK, [finds, s.get("scope", "h1,h2,h3,p,pre,li,td,a,div"), s.get("nth", 0), s.get("strict", False)])
+            scope = s.get("scope", "h1,h2,h3,p,pre,li,td,a,div")
+            hits = page.evaluate(MARK, [finds, scope, s.get("nth", 0), s.get("strict", False)])
             if finds and not hits:
                 print(f"{s['id']}: text not found: {finds[0]!r}")
             height = s.get("height", 520)

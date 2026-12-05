@@ -1,18 +1,34 @@
-import sys, glob
+"""Side-by-side BEFORE | AFTER images for slides and the post: pair.py <screenshots dir> <out dir> (needs pillow)."""
+import sys
 from pathlib import Path
+
 from PIL import Image, ImageDraw, ImageFont
-d=Path(sys.argv[1]); out=Path(sys.argv[2]); out.mkdir(exist_ok=True)
-F=ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial Bold.ttf",26)
-for b in sorted(d.glob("*-before.png")):
-    key=b.name[:-11]; a=d/f"{key}-after.png"
-    if not a.exists(): continue
-    ims=[Image.open(b).convert("RGB"),Image.open(a).convert("RGB")]
-    h=max(i.height for i in ims); bar=46; gap=16
-    W=sum(i.width for i in ims)+gap
-    c=Image.new("RGB",(W,h+bar),"white"); dr=ImageDraw.Draw(c)
-    x=0
-    for i,(im,lab,col) in enumerate(zip(ims,["BEFORE","AFTER"],["#c0392b","#1e8e3e"])):
-        dr.rectangle([x,0,x+im.width,bar-6],fill=col); dr.text((x+16,8),lab,font=F,fill="white")
-        c.paste(im,(x,bar)); dr.rectangle([x,bar,x+im.width-1,bar+im.height-1],outline="#d0d0d0",width=2)
-        x+=im.width+gap
-    c.save(out/f"{key}-pair.png"); print(key, c.size)
+
+FONT = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial Bold.ttf", 26)
+BAR, GAP = 46, 16
+
+
+def main() -> None:
+    src, out = Path(sys.argv[1]), Path(sys.argv[2])
+    out.mkdir(exist_ok=True)
+    for before in sorted(src.glob("*-before.png")):
+        key = before.name[: -len("-before.png")]
+        after = src / f"{key}-after.png"
+        if not after.exists():
+            continue
+        ims = [Image.open(before).convert("RGB"), Image.open(after).convert("RGB")]
+        canvas = Image.new("RGB", (sum(i.width for i in ims) + GAP, max(i.height for i in ims) + BAR), "white")
+        draw = ImageDraw.Draw(canvas)
+        x = 0
+        for im, label, colour in zip(ims, ["BEFORE", "AFTER"], ["#c0392b", "#1e8e3e"], strict=True):
+            draw.rectangle([x, 0, x + im.width, BAR - 6], fill=colour)
+            draw.text((x + 16, 8), label, font=FONT, fill="white")
+            canvas.paste(im, (x, BAR))
+            draw.rectangle([x, BAR, x + im.width - 1, BAR + im.height - 1], outline="#d0d0d0", width=2)
+            x += im.width + GAP
+        canvas.save(out / f"{key}-pair.png")
+        print(key, canvas.size)
+
+
+if __name__ == "__main__":
+    main()
