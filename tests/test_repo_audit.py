@@ -512,3 +512,36 @@ def test_secret_literals_unnamed_pair_and_placeholder_tool():
     assert n == 4 and f"gist a {h}" in new and "\r\n" in new
     assert 'PdfApi("YOUR_CLIENT_SECRET", "YOUR_CLIENT_ID")' in new
     assert "client_id=YOUR_CLIENT_ID&client_secret=YOUR_CLIENT_SECRET" in new
+
+
+def test_dated_and_slashless_urls_and_links(tmp_path):
+    # blog.aspose.cloud, 4 Dec 2026 (Shoaib Khan): dated WordPress addresses as links and as a post's own url, links
+    # and urls without the trailing slash, English posts with – ® ’ in the url; Japanese posts keep their url
+    repo = make_repo(tmp_path)
+    posts = {
+        "2016-04-30-news": ("url: /2016/04/30/news-may-2016/", "English news."),
+        "2024-09-13-glb": ("url: /3d/glb-to-fbx-in-csharp",
+                           f"See [old](https://{HOST}/2021/06/09/glb-to-fbx-in-csharp/), "
+                           "[new](/3d/news-may-2016), [ok](/3d/x/), [file](/3d/a.zip), [page](/a/b.html) and "
+                           "`/3d/in-code`."),
+        "2019-09-11-whats": ("url: /imaging/what’s-new-in-imaging-19.7/", "What is new in this release."),
+        "2015-03-01-ja": ("url: /total/aspose.email-の紹介とその他のニュース-2015年-3月/",
+                          "アプリケーション内のメール管理をより強化するには？ Aspose.Email は強力な API 製品です。"),
+    }
+    for folder, (url, body) in posts.items():
+        post = repo / "content/Blog/3d" / folder
+        post.mkdir(parents=True)
+        (post / "index.md").write_text(f"---\ntitle: T {folder}\n{url}\n---\n{body}\n", encoding="utf-8")
+    audit = RepoAudit(make_tenant(repo), FakeFetcher(), AuditStore(":memory:"), sample=0, log=None)
+    got = {(i["check"], i["file"].split("/")[-2], i["fix"]) for i in audit.check_posts(HOST)[0]
+           if i["check"] in ("link_date_url", "link_no_trailing_slash", "post_url_dated", "post_url_no_trailing_slash",
+                             "post_url_not_english")}
+    assert got == {
+        ("post_url_dated", "2016-04-30-news",
+         "url: /<section>/<english-slug>/ (no redirect needed when nothing links it)"),
+        ("post_url_no_trailing_slash", "2024-09-13-glb", "url: /3d/glb-to-fbx-in-csharp/"),
+        ("link_date_url", "2024-09-13-glb", "/3d/glb-to-fbx-in-csharp/"),
+        ("link_no_trailing_slash", "2024-09-13-glb", "/3d/news-may-2016/"),
+        ("post_url_not_english", "2019-09-11-whats",
+         "drop the characters (– -> -, ® ’ removed); a new slug for a non-English one"),
+    }

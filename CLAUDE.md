@@ -39,8 +39,10 @@ redirects; 20 English URLs without – ® ’) pushed, deployed, verified live; 
 findings 37 → 33, open items 36,470 → 14,881, 31 agent-fixes rows; snapshot 2026-12-04-2. Other fixed blogs rescanned
 the same day, unchanged (conholdate.cloud 100, conholdate.com 79, groupdocs.cloud 97). Rule (Shoaib Khan): posts
 written in Japanese/Chinese keep their URLs; no redirects for old URLs (memory `old-urls-no-redirects`). Next: the
-other 236 Redirects.json keys, samples of slash/dated links on the other blogs, new checks `link_date_url`,
-`link_no_trailing_slash`, `post_url_dated` (agent-fixes rows already use the last two names).
+other 236 Redirects.json keys, samples of slash/dated links on the other blogs, new checks built 4 Dec (repo audit, exact): `link_date_url`,
+`link_no_trailing_slash`, `post_url_dated`, `post_url_no_trailing_slash`, `post_url_not_english` (Japanese/Chinese
+posts exempt); dry run: aspose.cloud 681 slash-less url:, conholdate.com 415 links + 3,884 url:, groupdocs.cloud
+114 dated links + 19 links + 2,013 url: + 7 non-English URLs. They count from each blog's next scan (a real dip).
 
 **blog.aspose.cloud batch 3** (177b3b614c..2637f70ed1: llms.txt charset, Home label, all API keys, one signature):
 pushed 4 Dec, **verified live 4 Dec** (keys gone on 85 sampled pages, Home label; llms.txt charset waits for its next content change). After the next scan: Shoaib Khan runs `docs/handoffs/blog.aspose.cloud-issue-rows.sh`. **Batch 4 links** (109e004a20..af5d667684, 1,616 links): local, waits for push approval; 5 English posts held (see blog log), repo-wide tag clean-up, duplicate

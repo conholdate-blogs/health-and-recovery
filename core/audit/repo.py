@@ -192,9 +192,64 @@ CHECKS = {
                          "llms.txt is served as text/plain; charset=utf-8 when it holds non-ASCII text", 1, "S"),
     "category_page_unused": ("crawl", "improvable", "Category pages no post uses",
                              "Every content/categories/<name>/_index.md belongs to a category that posts use", 1, "S"),
+    # found by Shoaib Khan on a .cloud blog, 4 Dec 2026: old WordPress addresses (/2021/06/09/<slug>/) live on as
+    # links and as posts' own url; they only work while a redirect exists, and Shoaib Khan removes such redirects
+    "link_date_url": ("crawl", "improvable", "Posts link to old dated URLs",
+                      "Internal links use the post's current URL, never /YYYY/MM/DD/<slug>/", 1, "S"),
+    "post_url_dated": ("crawl", "not_optimized", "Posts published under an old dated URL",
+                       "A post's url is /<section>/<english-slug>/, not /YYYY/MM/DD/…", 1, "S"),
+    # same day: Hugo publishes /x/ either way, but the written address (link or url:) answers 302 to /x/ first
+    "link_no_trailing_slash": ("crawl", "improvable", "Internal links without the trailing slash",
+                               "Internal links to pages end with / (the no-slash address answers a redirect)", 1, "S"),
+    "post_url_no_trailing_slash": ("crawl", "improvable", "Post urls written without the trailing slash",
+                                   "A post's url ends with /, as Hugo publishes it", 1, "S"),
+    # same day: an English post needs an English URL (no –, ®, ’ or Japanese); a post written in Japanese or Chinese
+    # may keep a URL in that language (Shoaib Khan)
+    "post_url_not_english": ("crawl", "incorrect", "English posts with non-English characters in their URL",
+                             "An English post's url holds only a-z, 0-9, '-', '.' and '/'", 1, "S"),
     "slash_redirect_temporary": ("crawl", "improvable", "URLs without the trailing slash forward with a 302",
                                  "A URL without its trailing slash answers a permanent redirect (301/308)", 3, "S"),
 }
+
+
+DATED_PATH = re.compile(r"^/(?:[a-z]{2,3}(?:-[a-z]+)?/)?(?:19|20)\d\d/[01]\d/(?:[0-3]\d/)?", re.I)
+_CJK = re.compile(r"[぀-ヿ㐀-䶿一-鿿가-힯]")
+_PAGE_EXT = re.compile(r"\.(html?|php|aspx?)$", re.I)
+
+
+def link_url_problems(text: str, start: int, host: str) -> list[tuple[str, str, int]]:
+    """(check, raw link, line) for internal links that are dated (link_date_url) or lack the trailing slash
+    (link_no_trailing_slash); links in code and to files are skipped (links.internal_links)."""
+    from core.audit.links import internal_links
+
+    out = []
+    for raw, _path, line in internal_links(text, start, host):
+        bare = (urlsplit(raw).path if raw.startswith(("http://", "https://")) else raw).split("#", 1)[0]
+        bare = bare.split("?", 1)[0]
+        if not bare or bare == "/":
+            continue
+        if DATED_PATH.match(unquote(bare)):
+            out.append(("link_date_url", raw, line))
+        elif not bare.endswith("/") and not _PAGE_EXT.search(bare):
+            out.append(("link_no_trailing_slash", raw, line))
+    return out
+
+
+def url_not_english(url: str, body: str) -> str | None:
+    """Why an English post's url is not plain English (None when fine). A post written mostly in Japanese, Chinese or
+    Korean keeps a URL in its own language (Shoaib Khan, 4 Dec 2026)."""
+    u = unquote(url)
+    odd = sorted({c for c in u if ord(c) > 127})
+    if not odd:
+        return None
+    from core.audit.links import mask_code
+
+    prose = re.sub(r"\]\([^)]*\)|https?://\S+|<[^>]+>|\{\{.*?\}\}", " ", mask_code(body), flags=re.S)
+    letters = re.findall(r"[A-Za-z]", prose)
+    cjk = _CJK.findall(prose)
+    if len(cjk) > 0.05 * (len(cjk) + len(letters)):  # newsletters in Japanese/Chinese: 15-50%; English posts: 0
+        return None
+    return "characters " + " ".join(odd[:6])
 
 
 def effective_path(url: str, lang: str) -> str:
@@ -673,6 +728,26 @@ class RepoAudit:
                 issues.append({"check": "post_url_relative", "file": rel, "line": 1, "link": str(url), "fix": f"/{url}",
                                "page": None, "note": "published under a doubled language", "commit": commit(rel)})
             page = f"https://{host}{url}" if url and str(url).startswith("/") else None
+            if url and str(url).startswith("/"):
+                u = str(url).strip()
+                if DATED_PATH.match(unquote(u)):
+                    issues.append({"check": "post_url_dated", "file": rel, "line": 1, "link": u, "page": page,
+                                   "fix": "url: /<section>/<english-slug>/ (no redirect needed when nothing links it)",
+                                   "note": "dated WordPress address", "commit": commit(rel)})
+                if not u.endswith("/") and not _PAGE_EXT.search(u):
+                    issues.append({"check": "post_url_no_trailing_slash", "file": rel, "line": 1, "link": u,
+                                   "page": page, "fix": f"url: {u}/", "note": "written without the trailing slash",
+                                   "commit": commit(rel)})
+                if not lang and (why := url_not_english(u, text[m.end():])):
+                    issues.append({"check": "post_url_not_english", "file": rel, "line": 1, "link": u, "page": page,
+                                   "fix": "drop the characters (– -> -, ® ’ removed); a new slug for a non-English one",
+                                   "note": why, "commit": commit(rel)})
+            for check, raw, n in link_url_problems(text, m.end(), host):
+                fix = None
+                if check == "link_no_trailing_slash":
+                    fix = raw.split("#", 1)[0].split("?", 1)[0] + "/"
+                issues.append({"check": check, "file": rel, "line": n, "link": raw, "page": page, "fix": fix,
+                               "note": None, "commit": commit(rel)})
             if url and (unsafe_part(str(url), url=True)):
                 issues.append({"check": "url_part_unsafe", "file": rel, "line": 1, "link": str(url), "page": page,
                                "fix": "remove the leading dot, # or backslash from the url",
@@ -792,6 +867,20 @@ class RepoAudit:
                     issues.append({"check": "translation_taxonomy_differs", "file": rel, "line": 1, "link": None,
                                    "page": page, "fix": "use the English post's tags and categories (keys in English)",
                                    "note": "; ".join(parts), "commit": commit(rel)})
+        by_slug: dict[str, list[dict[str, str]]] = {}  # last url part -> [language -> url] of posts with that slug
+        for by in urls.values():
+            if "" in by:
+                slug = by[""][0].strip("/").rsplit("/", 1)[-1].lower()
+                by_slug.setdefault(slug, []).append({lg: u for lg, (u, _r) in by.items()})
+        for it in issues:
+            if it["check"] == "link_date_url" and not it["fix"]:
+                p = unquote(urlsplit(it["link"]).path)
+                lg = re.match(r"^/([a-z]{2,3}(?:-[a-z]+)?)/(?:19|20)\d\d/", p, re.I)
+                hits = by_slug.get(p.strip("/").rsplit("/", 1)[-1].lower(), [])
+                if len(hits) == 1:
+                    found, code = hits[0], (lg.group(1) if lg else "")
+                    target = effective_path(found[code], code) if code in found else found[""]
+                    it["fix"] = target if target.endswith("/") else target + "/"
         issues += self.check_seo_titles_copied(host, texts, commit)
         issues += self.check_translated_urls(host, urls, commit)
         issues += self.check_duplicate_urls(host, urls, commit)

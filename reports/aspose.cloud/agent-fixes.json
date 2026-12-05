@@ -431,7 +431,7 @@
   "found_by": "Shoaib Khan",
   "verified": "2026-12-04",
   "found": "2026-12-04",
-  "check": "url_part_unsafe",
+  "check": "post_url_not_english",
   "commits": [
    "b91844e452"
   ],

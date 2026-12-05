@@ -768,6 +768,36 @@ _ROWS = [
      "An empty listing page in the site (and often the sitemap).",
      "Delete the file, or use the category.",
      "The category URL is gone from the build; next repo check has no item."),
+    ("link_date_url", "Links and translations", "Internal link to a dated URL",
+     "A post links an old WordPress address such as /2021/06/09/<slug>/ instead of the post's current URL.",
+     "The link works only while Redirects.json or an alias redirects it; once old redirects are removed it is a 404. "
+     "Until then every click and crawl passes a redirect.",
+     "Replace the link with the post's current URL (the item's fix column; same slug), in the English post and its "
+     "translations (scripts/ops/link_fix.py).",
+     "No dated link left in content/; next repo check has no item."),
+    ("post_url_dated", "Repo files", "Post under a dated URL",
+     "A post's own url is an old WordPress address (/2015/09/01/<slug>/), unlike every other post.",
+     "The address carries a date instead of the section and topic; it is the old pattern Shoaib Khan wants gone.",
+     "Set url: /<section>/<english-slug>/ in the post and its translations; add no redirect when the old address "
+     "gets no search clicks and nothing links it.",
+     "The post is live at the new URL; next repo check has no item."),
+    ("link_no_trailing_slash", "Links and translations", "Internal link without trailing slash",
+     "A post links /<section>/<slug> without the final /, while Hugo publishes /<section>/<slug>/.",
+     "Every click and crawl of the link passes a redirect (302 on S3) before the page loads.",
+     "Add the / to the link (the item's fix column).",
+     "No slash-less internal link left; next repo check has no item."),
+    ("post_url_no_trailing_slash", "Repo files", "Post url without trailing slash",
+     "A post's url is written without the final / (url: /3d/glb-to-fbx-in-csharp). Hugo still publishes /…/.",
+     "Small: the page works, but the written address is copied into links and answers a redirect.",
+     "Add the / at the end of url: (English post and translations in one commit).",
+     "Every url: ends with /; next repo check has no item."),
+    ("post_url_not_english", "Repo files", "English post with non-English URL characters",
+     "An English post's url holds characters such as –, ®, ’ or Japanese text. Posts written in Japanese or Chinese "
+     "may keep a URL in their language (Shoaib Khan, 4 Dec 2026).",
+     "The URL is percent-encoded in links and search results (/what%E2%80%99s-new-…), is hard to type and is easy to "
+     "copy wrongly.",
+     "Remove the characters (– -> -, ® and ’ dropped); give a new English slug where the URL is in another language.",
+     "The url holds only a-z, 0-9, '-', '.' and '/'; next repo check has no item."),
     ("slash_redirect_temporary", "Crawl & indexing", "No-slash URL forwards with 302",
      "A URL without its trailing slash answers a temporary redirect (302/307) to the slash form; S3 website hosting "
      "does this for folders.",
