@@ -24,7 +24,22 @@ translations made by our translation agent, and new articles and SEO optimizatio
   <li>One missing comma in <code>Redirects.json</code> made every old URL on blog.aspose.com answer 404 (2 Nov).</li>
   <li>Search traffic on several blogs was half of what it had been six months earlier.</li>
 </ul>
-<p>No one can read 230,000 pages by hand, and our existing tools only count errors. They don't explain why an error
+<p><strong>Years of different translation methods.</strong> Our translations were not made one way. From 2022 to
+2025, different authors added them with different tools and techniques. In 2025 a daily translation pipeline took
+over, and since 2026 our translation agent translates and retranslates. blog.groupdocs.com uses yet another automated
+tool. Each method left its own kind of damage, and much of it was still live:</p>
+<ul>
+  <li>front-matter keys translated (<code>キャプション</code>, <code>теги</code>, <code>catégories</code>), so cover
+  images, tags and categories silently disappeared;</li>
+  <li>values escaped twice (<code>\"…\"</code>), with backslashes showing in titles;</li>
+  <li>translated URLs instead of the shared English one (15 French posts on one blog);</li>
+  <li>old Mac line endings that turned whole articles into one paragraph;</li>
+  <li>short titles left in English, and model answers saved as titles;</li>
+  <li>links "localized" to translations that don't exist, which gave 404s.</li>
+</ul>
+<p>Because every method failed differently, there was no single bug to fix. Each pattern needed its own check.</p>
+
+<p>No one can read that many pages by hand, and our existing tools only count errors. They don't explain why an error
 happens or fix it.</p>
 
 <h2>What the agent is</h2>
