@@ -211,6 +211,10 @@ CHECKS = {
     # tables or lists) although the text is complete
     "post_line_endings_cr": ("onpage", "broken", "Posts that show as one paragraph (bare CR line endings)",
                              "Post files use LF (or CRLF) line endings, never a bare CR", 1, "S"),
+    # found by Shoaib Khan, 5 Dec 2026: a Hebrew translation wrote the email abbreviation with a plain " inside
+    # alt="…" and the deploy stopped ("got positional parameter"); older Hebrew files translated caption= itself
+    "post_shortcode_param_broken": ("onpage", "broken", "Shortcode parameters broken by a quote or a translated name",
+                                    "Shortcode parameter names stay English and values hold no plain \"", 1, "S"),
     "slash_redirect_temporary": ("crawl", "improvable", "URLs without the trailing slash forward with a 302",
                                  "A URL without its trailing slash answers a permanent redirect (301/308)", 3, "S"),
 }
@@ -312,6 +316,34 @@ def shortcodes_as_text(body: str, names: set[str]) -> list[tuple[int, str]]:
         m = pat.search(_INLINE_CODE.sub("", ln))
         if m:
             out.append((n, ln.strip()[:100]))
+    return out
+
+
+_SC_CALL = re.compile(r"\{\{[<%](.*?)[>%]\}\}")
+_SC_GLUED = re.compile(r'="[^"]*"([^\s/>%"])')
+_SC_NAME = re.compile(r'(?:^|\s|")([^\s="]+)="')
+
+
+def shortcode_params_broken(body: str) -> list[tuple[int, str, str]]:
+    """(line within the body, problem, shortcode) for each shortcode call whose parameters Hugo cannot read as meant,
+    outside code: a plain " inside a quoted value (the value ends early; Hugo stops the build with "got positional
+    parameter" or mixes the rest into other parameters), or a parameter name that is not ASCII (a translated
+    caption=, which the theme never reads)."""
+    out, fence = [], None
+    for n, ln in enumerate(body.split("\n"), 1):
+        f = _FENCE.match(ln)
+        if f:
+            fence = None if fence == f[1] else (fence or f[1])
+            continue
+        if fence or ln.startswith(("    ", "\t")):
+            continue
+        for m in _SC_CALL.finditer(_INLINE_CODE.sub("", ln)):
+            call = m.group(1)
+            names = [x for x in _SC_NAME.findall(call) if not x.isascii()]
+            if names:
+                out.append((n, f"parameter name {names[0]!r} is translated", m.group(0)[:100]))
+            elif _SC_GLUED.search(call):
+                out.append((n, 'plain " inside a quoted value', m.group(0)[:100]))
     return out
 
 
@@ -784,6 +816,11 @@ class RepoAudit:
             for n, line in shortcodes_as_text(text[m.end():], sc_names):
                 issues.append({"check": "post_shortcode_as_text", "file": rel, "line": fm_lines + n, "link": None,
                                "page": page, "fix": "write it {{< … >}}", "note": line, "commit": commit(rel)})
+            for n, why, call in shortcode_params_broken(text[m.end():]):
+                issues.append({"check": "post_shortcode_param_broken", "file": rel, "line": fm_lines + n,
+                               "link": None, "page": page, "note": f"{why}: {call}", "commit": commit(rel),
+                               "fix": "use the English parameter names of the English post" if "name" in why
+                               else 'write the quote as the language\'s own mark (״, “ ”, «») or &quot;'})
             body = text[m.end():]
             if not lang and (why := body_cut_off(body)):
                 issues.append({"check": "post_body_cut_off", "file": rel, "line": text.count("\n") + 1, "link": None,

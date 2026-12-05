@@ -36,9 +36,10 @@ post draft `announcement-post.html` (Shoaib Khan sends sample posts to match the
 To review: blog.groupdocs.com `post_body_cut_off` flags a post ending in a normal list item (likely false positive).
 
 **Monday, first:**
-1. Verify 4f live: /ja/, /de/, /ar/ of the 3 July 2025 Cells posts (e.g.
-   /ja/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/) show the English structure (5 H2, 7 H3, 1 table,
-   27 li); add agent-fixes rows for 4e (check `post_url_no_trailing_slash`) and 4f (`post_line_endings_cr`).
+1. ~~Verify 4f live~~ **done 5 Dec** (47 of 47 match English; rows for 4e, 4f added, 35 rows). Same evening the
+   deploy had stopped on a Hebrew retranslation (plain `"` in a figure `alt`, dd5ec6ab4c): fixed b9ab0b50f4, deployed,
+   verified; new check `post_shortcode_param_broken` (dry run: aspose.cloud 50 translated caption names,
+   conholdate.com 49). Fix batch for those 50 captions next; tell the translation agent's developer.
 2. If Shoaib Khan rescanned over the weekend, read the results; else rescan the fixed blogs (`run_cycle.py`, archive
    live pages first, snapshot). Expect dips from the new checks on blog.conholdate.com (415 links + 3,884 url:
    without slash) and blog.groupdocs.cloud (114 dated links, 19 links, 2,013 url:, 7 non-English URLs): real, not

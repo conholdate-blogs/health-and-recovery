@@ -451,5 +451,48 @@
   ],
   "issue": "161 junk Redirects.json entries removed (236 -> 75): glued URLs, self-redirects, unsupported languages, tag/archive keys, typos, scanner probes; /feed -> /index.xml",
   "result": "Live: /wp-login.php, /zhsearch/, /tag/.glb-to-.fbx/, /video/ 404; /ar/pdf/convert-excel-to-html-in-csharp/ 301 to /ar/cells/…; /feed/ 301 to /index.xml (200, RSS)"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "verified": "2026-12-05",
+  "fixed": "2026-12-05",
+  "found": "2026-12-04",
+  "found_by": "Health and Recovery Agent",
+  "check": "post_url_no_trailing_slash",
+  "commits": [
+   "2d268939a5",
+   "b799d68342"
+  ],
+  "issue": "url: without the trailing slash in 31 English posts and their translations (661 files) now ends with /",
+  "result": "Built site byte-identical before and after (Hugo adds the slash); 21 queued translations of glb-to-fbx-in-java come with retranslation"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "verified": "2026-12-05",
+  "fixed": "2026-12-05",
+  "found": "2026-12-05",
+  "found_by": "Shoaib Khan",
+  "check": "post_line_endings_cr",
+  "commits": [
+   "689588f1a0"
+  ],
+  "issue": "47 translations of 3 Cells posts (July 2025) had bare CR line endings and showed as one paragraph: converted to LF",
+  "result": "Live: 47 of 47 translations show the English structure (e.g. /ja/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: 5 H2, 7 H3, 1 table)"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "verified": "2026-12-05",
+  "fixed": "2026-12-05",
+  "found": "2026-12-05",
+  "found_by": "Shoaib Khan",
+  "check": "post_shortcode_param_broken",
+  "commits": [
+   "b9ab0b50f4"
+  ],
+  "issue": "Deploy stopped: a Hebrew retranslation (dd5ec6ab4c) wrote דוא\"ל with a plain quote inside a figure alt=\"…\"; quote replaced with gershayim ״",
+  "result": "Deploy went through; live /he/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/ shows the alt with ״"
  }
 ]

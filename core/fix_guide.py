@@ -626,6 +626,15 @@ _ROWS = [
      "Write it {{< name … >}} again (the version before the edit in git history is the safest source); fix the "
      "English file before it is translated.",
      "The live page shows the image or code; next repo check has no item."),
+    ("post_shortcode_param_broken", "Repo files", "Shortcode parameter broken",
+     "A shortcode's parameters cannot be read as written: a plain \" inside a quoted value (e.g. the Hebrew "
+     "abbreviation for email inside alt=\"…\") ends the value early, or a parameter name was translated "
+     "(caption= written in Hebrew), which the theme never reads.",
+     "A quote in a value can stop the whole site build, so no deploy goes out; a translated name drops the caption "
+     "or alt text.",
+     "Write the quote as the language's own mark (gershayim ״, “ ”, « ») or &quot;; restore the English parameter "
+     "names from the English post.",
+     "Hugo builds; next repo check has no item."),
     ("translation_text_garbled", "Links and translations","Translated title or description is not a translation",
      "A translation's title, seoTitle or description is an LLM answer (\"You can follow these steps …: 1. …\", code), "
      "runs into repeated or zero-width characters, or is many times longer than the English value.",

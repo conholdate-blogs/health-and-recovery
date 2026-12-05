@@ -444,6 +444,19 @@ def test_shortcode_shown_as_text(tmp_path):
     assert found == [("content/Blog/pdf/2025-01-01-s/index.md", 6)]
 
 
+def test_shortcode_params_broken():
+    # blog.aspose.cloud, 5 Dec 2026: a plain " inside alt="…" stopped the build; caption= translated to Hebrew
+    from core.audit.repo import shortcode_params_broken
+
+    body = ('{{< figure align=center src="a.jpg" alt="שליחת דוא"ל ב">}}\n'
+            '{{< figure src="b.png" alt=""כיתוב="Image 2">}}\n'
+            '{{< figure src="c.png" alt="ok" caption="fine">}}\n'
+            '{{< figure src="d.png" alt="דוא״ל">}}\n{{< gist org abc "x.cs" >}}\n'
+            '```\n{{< figure alt="x"y" >}}\n```\n')
+    found = shortcode_params_broken(body)
+    assert [(n, why.split(" ")[0]) for n, why, _ in found] == [(1, "plain"), (2, "parameter")]
+
+
 def test_fences_that_shift_code_blocks_and_split_link_remainders():
     # blog.groupdocs.cloud, 26 Nov 2026: generator's stray ``` before <!--[CODE_SNIPPET_END]-->, a closing fence glued
     # to its caption, and a translator's split URL ('... -API/)'); a letter's sign-off is a proper ending
