@@ -54,7 +54,7 @@ To review: blog.groupdocs.com `post_body_cut_off` flags a post ending in a norma
 docs/handoffs/); llms.txt charset (live after its next content change); 21 queued translations of
 glb-to-fbx-in-java (url slash comes with retranslation); ~80 links in queued translations.
 **Next blogs (their own rounds):** same URL/redirect clean-up with the samples in the blog log (blog.aspose.com: fix
-its 20,898 dated links before removing redirects; check Bing backlinks first). gitlab remote still not pushed.
+its 20,898 dated links before removing redirects; check Bing backlinks first). gitlab remote up to date again (5 Dec: new login in macOS Keychain; it answers only from the internal network).
 
 ## Session handoff (Tue–Wed 2026-12-01/02): blog.aspose.cloud round started
 
@@ -87,7 +87,7 @@ posts exempt); dry run: aspose.cloud 681 slash-less url:, conholdate.com 415 lin
 pushed 4 Dec, **verified live 4 Dec** (keys gone on 85 sampled pages, Home label; llms.txt charset waits for its next content change). After the next scan: Shoaib Khan runs `docs/handoffs/blog.aspose.cloud-issue-rows.sh`. **Batch 4 links** (109e004a20..af5d667684, 1,616 links): local, waits for push approval; 5 English posts held (see blog log), repo-wide tag clean-up, duplicate
 titles/descriptions. Held English fixes (pdf-to-html ruby, combine-word
 C#, crop-image description) wait for their translations; 4 edits in
-docs/handoffs/blog.aspose.cloud-held-english-fixes.patch; the combine-word C# fixes are in the blog log only. gitlab remote still not pushed (token expired).
+docs/handoffs/blog.aspose.cloud-held-english-fixes.patch; the combine-word C# fixes are in the blog log only. gitlab remote caught up 5 Dec (new login).
 
 ## Session handoff (Sat 2026-11-28; next session Mon 30 Nov)
 
