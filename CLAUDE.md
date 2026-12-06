@@ -40,7 +40,12 @@ To review: blog.groupdocs.com `post_body_cut_off` flags a post ending in a norma
    deploy had stopped on a Hebrew retranslation (plain `"` in a figure `alt`, dd5ec6ab4c): fixed b9ab0b50f4, deployed,
    verified; new check `post_shortcode_param_broken` (dry run: aspose.cloud 50 translated caption names,
    conholdate.com 49). Fix batch for those 50 captions next; tell the translation agent's developer.
-2. If Shoaib Khan rescanned over the weekend, read the results; else rescan the fixed blogs (`run_cycle.py`, archive
+2. **blog.aspose.cloud rescanned 5 Dec night: health 68 (unchanged; crawl 91 → 82 from the new checks), 35 issue types
+   (3 resolved: llms.txt charset, self-loop and junk redirects; 4 new: 50 translated caption names, 21 queued url:
+   without /, 3 slash-less links + 1 broken link `/cells/convert-excel-file-to-word-in-nodejs/` in the Cells team's 3
+   new migrate-…-sdk posts of 4 Dec, 1 tr summary with `\'` that PyYAML rejects and Hugo accepts), open items 14,784,
+   snapshot 2026-12-06-2 (live archived as 2026-12-06).** Other fixed blogs: no commits since 4 Dec, no rescan needed.
+   Old text of this step: if Shoaib Khan rescanned over the weekend, read the results; else rescan the fixed blogs (`run_cycle.py`, archive
    live pages first, snapshot). Expect dips from the new checks on blog.conholdate.com (415 links + 3,884 url:
    without slash) and blog.groupdocs.cloud (114 dated links, 19 links, 2,013 url:, 7 non-English URLs): real, not
    regressions. Check the translation batch's new files with `scripts/ops/translation_commit_check.py`.

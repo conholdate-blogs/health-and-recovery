@@ -208,5 +208,17 @@
     "date": "2026-12-04 (2)",
     "label": "After batches 3\u20134c: keys, links, dated URLs and redirects (4 Dec rescan)",
     "runs": "discovery run 8, crawl audit run 39, speed audit run 41, AI audit run 40, text check run 42, link check run 43, repo file check run 44"
+  },
+  {
+    "file": "2026-12-06.html",
+    "date": "2026-12-06",
+    "label": "Live version before the 5 Dec rescan (downloaded)",
+    "runs": "discovery run 8, crawl audit run 39, speed audit run 41, AI audit run 40, text check run 42, link check run 43, repo file check run 44"
+  },
+  {
+    "file": "2026-12-06-2.html",
+    "date": "2026-12-06 (2)",
+    "label": "After batches 4d\u20134f and the build fix: redirects 75, url slash, line breaks (5 Dec rescan)",
+    "runs": "discovery run 9, crawl audit run 45, speed audit run 47, AI audit run 46, text check run 48, link check run 49, repo file check run 50"
   }
 ]

@@ -23,7 +23,7 @@ have improved our blogs"). Every figure has a date and a source; fixes have comm
 | blog.conholdate.com | 11–19 Nov (+ feeds 28 Nov) | 58 (13 Nov) → **92** (19 Nov) | 31 → 14 | 11,697 → 11,478 ¹ | 1,531 | 33 |
 | blog.groupdocs.cloud | 19–28 Nov | 54 (19 Nov) → **97** (28 Nov) | 39 → 13 | 9,950 → 7,335 | 2,932 | 46 |
 | blog.aspose.com | 3 + 7 Nov (2 outage fixes) | 50 → 69 (11 Nov) | 24 → 23 | — | 47 | 2 |
-| blog.aspose.cloud | 2–4 Dec (batches 1–4c) | 8 (2 Dec, after new checks; 49 on 19 Nov) → 33 (3 Dec) → **68** (4 Dec) | 52 → 33 | 36,810 → 14,881 ² | 23,539 | 31 |
+| blog.aspose.cloud | 2–5 Dec (batches 1–4f) | 8 (2 Dec, after new checks; 49 on 19 Nov) → 33 (3 Dec) → **68** (4 Dec; 68 again 5 Dec with 4 new checks counted) | 52 → 35 | 36,810 → 14,784 ² | 23,713 | 35 |
 | blog.groupdocs.com | monitor only | 50 | 39 | 19,141 | — | — |
 
 ² 19,577 of these are post files holding API keys (placeholders later, Shoaib Khan, 2 Dec); this finding alone costs 40 points.
