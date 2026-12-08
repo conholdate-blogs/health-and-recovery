@@ -4,14 +4,6 @@ Everything found and not yet fixed or not yet in a report, per blog, so nothing 
 identified issues"). Counts from the 12 Nov dry runs of the repo checks (exact, every file) unless a date says
 otherwise. When a blog is scanned, its report and Issue log take over; tick the row here with the scan date.
 
-## All blogs: hosting move to Ceph and indexable QA hosts (8 Dec 2026; handle after the migration)
-
-Status table and plan: [plans/ceph-migration.md](plans/ceph-migration.md). All six production blogs still serve from
-AWS S3. blog-qa.conholdate.com and blog-qa.groupdocs.cloud are indexable copies (`index, follow`, own canonical and
-sitemap), blog-qa.aspose.cloud says `index, follow` (canonical → production); fix = `X-Robots-Tag: noindex, nofollow`
-per QA host + build rule + production guard, **after the migration** (Shoaib Khan). Ceph QA answers 403 for missing
-pages (must be 404 before production moves). blog.groupdocs.com last, only on explicit confirmation.
-
 ## All blogs: old date-based URLs (SK, 13 Nov 2026: "these are bugs, replace all date-based URLs"; plan, start Monday)
 
 Old WordPress URLs look like `/2021/12/16/slug/` (sometimes with a language prefix). Counted 13 Nov (repo, every file):
