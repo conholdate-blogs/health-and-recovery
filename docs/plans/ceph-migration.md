@@ -43,6 +43,21 @@ The "files" compared: home, sitemap.xml, robots.txt, llms.txt, index.xml, /fr/.
 7. GitHub disables scheduled workflows after 60 days without commits in a repo: check `gh workflow list -a -R <repo>`
    when a bucket goes stale.
 
+**AWS deploys (Shoaib Khan, 8 Dec):** keep them running until a blog's traffic is switched to Ceph; pause that blog's
+scheduled AWS production workflow right after its switch (pausing earlier freezes the live site). Workflows to pause
+then (all `gh workflow disable <id> -R <repo>`; reversible with `enable`):
+
+| Blog | Repo | Workflow (id) |
+|---|---|---|
+| blog.aspose.com | Aspose/aspose-blog-workflows | AWS Production - Pipeline (236161454); it calls AWS Prod-1/2/3 |
+| blog.aspose.cloud | aspose-cloud/aspose-cloud-blog | Deploy Production - AWS (222102609) |
+| blog.groupdocs.cloud | groupdocs-cloud/groupdocs-cloud-blog | Deploy Production - AWS (222118384) |
+| blog.conholdate.com | conholdate/conholdate-blog-workflows | Deploy Production - AWS (222041345) |
+| blog.conholdate.cloud | conholdate-cloud/blog.conholdate.cloud | Production - AWS (221995261) |
+
+Manual-only AWS workflows (blog.aspose.com: Production - X, Production - Temp, Staging - X, AWS Staging-1/2/3;
+blog.conholdate.cloud: Staging - AWS) run only by hand.
+
 Suggested order: blog.conholdate.cloud → blog.groupdocs.cloud, blog.aspose.cloud → blog.aspose.com →
 blog.conholdate.com → blog.groupdocs.com (only on confirmation).
 
