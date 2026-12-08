@@ -25,7 +25,7 @@ goes last, and only when Shoaib Khan explicitly confirms.** QA noindex: "we will
 | blog.groupdocs.cloud | AWS S3 | active, 7 Dec ok | 6 of 6 match | Ceph | 7 Dec | 403 | 403 | **no**: `index, follow`, own canonical + sitemap |
 | blog.aspose.cloud | AWS S3 | active, 7 Dec ok | Ceph newer (7 Dec) than AWS home (5 Dec) | Ceph | 7 Dec | 403 | 403 | partly: `index, follow`, canonical → production |
 | blog.aspose.com | AWS S3 | active, 7 Dec ok | 5 of 6; sitemap.xml differs (`--size-only` skips same-size files) | Ceph | 6 Nov (staging schedule commented out) | 403 | 403 | yes (meta) |
-| blog.conholdate.com | AWS S3 | **re-enabled 8 Dec** (was `disabled_inactivity` after 9 Nov) | stale since Nov | Ceph | 9 Nov (staging Ceph still `disabled_inactivity`) | 403 | 403 | **no**: `index, follow`, own canonical + sitemap |
+| blog.conholdate.com | AWS S3 | **re-enabled 8 Dec** (was `disabled_inactivity` after 9 Nov) | stale since Nov | Ceph | 9 Nov (staging Ceph was `disabled_inactivity`, **re-enabled 8 Dec**) | 403 | 403 | **no**: `index, follow`, own canonical + sitemap |
 | blog.groupdocs.com (last, waits for confirmation) | AWS S3 | manual only, last 12 Aug (cancelled); `cp`, no delete | Jan 2026 | AWS S3 | AWS-QA 23 Nov | 404 | 404 | yes (meta) |
 
 The "files" compared: home, sitemap.xml, robots.txt, llms.txt, index.xml, /fr/.
@@ -37,8 +37,8 @@ The "files" compared: home, sitemap.xml, robots.txt, llms.txt, index.xml, /fr/.
    away with AWS).
 3. **nginx-redirector rules per host** (QA first): only blog-qa.conholdate.cloud has them (301 `/feed/`, slash fix).
 4. blog.aspose.com: one full Ceph sync without `--size-only`.
-5. blog.conholdate.com: check the 9 Dec scheduled Ceph run brought the bucket up to date; decide on re-enabling its
-   staging Ceph workflow.
+5. blog.conholdate.com: check the 9 Dec scheduled Ceph runs (staging 06:00 PKT, production 08:00 PKT; both
+   re-enabled 8 Dec) brought both buckets up to date.
 6. blog.aspose.cloud: find why the AWS copy is behind Ceph (7 Dec deploy).
 7. GitHub disables scheduled workflows after 60 days without commits in a repo: check `gh workflow list -a -R <repo>`
    when a bucket goes stale.

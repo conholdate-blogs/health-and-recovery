@@ -23,7 +23,7 @@ Goal (Shoaib Khan): move everything from AWS S3 to Ceph gradually; **blog.groupd
 confirmation**. Today all six production blogs = Bunny → Dynabic nginx (k8s prod-02) → AWS S3; Ceph buckets exist and
 are filled by parallel deploys; QA hosts already on Ceph (except blog-qa.groupdocs.com). blog.conholdate.com's prod
 Ceph workflow had been disabled by GitHub for inactivity (60 days without commits) and was **re-enabled 8 Dec** (first
-run 9 Dec 08:00 PKT: check the bucket); its staging Ceph workflow is still disabled. **QA noindex, nofollow:**
+run 9 Dec 08:00 PKT: check the bucket); its staging Ceph workflow likewise (re-enabled 8 Dec, first run 9 Dec 06:00 PKT). **QA noindex, nofollow:**
 blog-qa.conholdate.com, blog-qa.groupdocs.cloud, blog-qa.aspose.cloud are indexable; handle **after the migration**.
 Status table, blockers (403 for missing pages on Ceph, Bunny purge, redirector per host) and the QA plan:
 [docs/plans/ceph-migration.md](docs/plans/ceph-migration.md).
