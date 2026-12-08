@@ -17,7 +17,56 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 - **This file:** brief, current state and decisions; dated history below moves out over time.
 - **Current program (SK, 2026-11-11):** scan and fix blog.conholdate.com first (plan A1–A6 scan improvements, B1–B6 fixes, C verify; state in its log), then the other blogs the same way.
 
-## Session handoff (Fri 2026-12-04/05, end of week; next session Mon 7 Dec)
+## Session handoff (Sat 2026-12-05/06, end of week; read this first in the next tab)
+
+**blog.aspose.cloud: health 8 (2 Dec) → 33 (3 Dec) → 68 (4 Dec) → 68 (5 Dec rescan, 6 new checks counted)**; open
+items 36,810 → 14,784; items fixed 23,713; 35 agent-fixes rows; snapshot 2026-12-06-2 (live archived first as
+2026-12-06). **All blog commits through b9ab0b50f4 are pushed, deployed and verified live.** Nothing waits locally in any
+repo (our repo at the handoff commit on origin + shoaibkhan; gitlab only answers from the internal network).
+Log: [docs/blogs/blog.aspose.cloud.md](docs/blogs/blog.aspose.cloud.md) ("Batch 4f", "Deploy stopped, 5 Dec", "Scan 5").
+
+| Done 5–6 Dec | Commit | State |
+|---|---|---|
+| 4e `url:` trailing slash, 661 files | blog 2d268939a5, b799d68342 | pushed; built site byte-identical; row added |
+| 4f 47 one-paragraph translations (bare CR → LF), 3 Cells posts of July 2025 | blog 689588f1a0 | deployed, **verified live: 47 of 47 match the English structure**; row added |
+| **Deploy stopped** (Hugo: "got positional parameter 'ל'"): translation agent's Hebrew retranslation dd5ec6ab4c wrote דוא"ל with a plain `"` inside a figure `alt="…"` | blog b9ab0b50f4 (`"` → gershayim ״) | full build clean, deployed, verified live; row added |
+| New check `post_shortcode_param_broken` (plain `"` in a shortcode value, or a translated parameter name such as `כיתוב=` / `キャプション=` / `keterangan=` for caption=) + fix guide + test (229 pass) | ours 9087337 | dry run: aspose.cloud 50, conholdate.com 49 (33 translated names + 16 glued), conholdate.cloud 0, groupdocs.cloud 0 |
+| Rescan blog.aspose.cloud | ours 03357f1 | 35 issue types (3 resolved, 4 new), see below |
+| Handoff note for the translation agent's developer | this commit | [docs/handoffs/translation-agent-shortcode-params.md](docs/handoffs/translation-agent-shortcode-params.md) |
+
+**Rescan 5 Dec, new items (all real):**
+
+| Finding | Items | Where | Proposed fix |
+|---|---|---|---|
+| `post_shortcode_param_broken` | 50 | older translations (he, ja, …): captions + alt lost, build fine | restore `alt`/`caption` from the English post (one commit); skip queued translations |
+| `post_url_no_trailing_slash` | 21 | queued translations of 3d/2024-10-09-glb-to-fbx-in-java | comes with retranslation (leave) |
+| `link_no_trailing_slash` | 3 | Cells team's new posts of 4 Dec: cells/2026-12-04-migrate-from-old-to-new-model-in-{java,net,nodejs}-sdk (link to the 4.0 upgrade post) | add `/` |
+| `link_broken` | 1 | same nodejs post line 496: `/cells/convert-excel-file-to-word-in-nodejs/` (no Node.js Excel-to-Word post exists) | Shoaib Khan decides: link the Java post or drop the line |
+| `post_front_matter_broken` | 1 | cells/2025-07-15-spreadsheet-cleaning-api-excel-spaces-line-breaks-fix/index.tr.md summary has `\'` (July 2025; visible to our parser only since 4f made the file LF). Hugo accepts it, live fine; PyYAML rejects | `\'` → `'` (built site unchanged) |
+| `text_leftover` | 1 | /ar/cells/spreadsheet-text-formatting-api/excel-words-case-fix/ description: stray "minimal" | check, fix in the ar file |
+| `text_typo` | 3 (was 1) | sampled pages (heroku-ruby-on-rails, jpg-to-tiff-in-java, an imaging release post) | review |
+
+Resolved by the rescan: `llms_txt_charset`, `redirect_self_loop`, `redirect_key_malformed`.
+
+**Next session, in order:**
+1. `git pull --ff-only` in our repo and the blog repo; check `git config --local user.email` in both.
+2. Small blog.aspose.cloud batch (each blog push asks Shoaib Khan; one commit per fix type): the 3 slash links, the
+   broken Node.js link (his choice), the tr `\'`, the ar "minimal", the 50 captions (fix tool: take `alt`/`caption`
+   values from the English file's shortcode at the same position; check the queue tab first).
+3. Remind Shoaib Khan: run `docs/handoffs/blog.aspose.cloud-issue-rows.sh` after the next translation scan; send the
+   translation-agent note (shortcode params) with the earlier headings note.
+4. Then the rest of the open list below, or the next blog when Shoaib Khan says (blog.conholdate.com or
+   blog.groupdocs.cloud have the new-check dips waiting: conholdate.com 415 links + 3,884 url: without slash + 49
+   shortcode params; groupdocs.cloud 114 dated links, 19 links, 2,013 url:, 7 non-English URLs). Other fixed blogs had
+   no commits since their 4 Dec scans (checked 5 Dec).
+
+**Open on blog.aspose.cloud (unchanged):** tag clean-up; duplicate titles/descriptions (onpage-0001 1,240,
+onpage-0004 2,479); held English fixes (docs/handoffs/blog.aspose.cloud-held-english-fixes.patch); post_url_duplicate
+308; url_part_unsafe 1,787; url_junk_served 219; ~80 links in queued translations.
+**Announcement:** [docs/announcement/](docs/announcement/README.md) (gallery artifact, WordPress draft; Shoaib Khan sends
+sample posts). To review: blog.groupdocs.com `post_body_cut_off` flags a post ending in a normal list item.
+
+## Session handoff (Fri 2026-12-04/05, end of week; next session Mon 7 Dec; superseded by the handoff above)
 
 **blog.aspose.cloud: health 8 (2 Dec) → 33 (3 Dec) → 68 (4 Dec rescan)**, open items 36,810 → 14,881, 32 agent-fixes
 rows. Every batch through 4e/4f is pushed; log: [docs/blogs/blog.aspose.cloud.md](docs/blogs/blog.aspose.cloud.md).

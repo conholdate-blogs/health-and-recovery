@@ -239,6 +239,25 @@ missed (9 email links with spaces in the URL, 1 cut-off French link); 95bdc07f23
 did not redirect were not counted. New checks needed: `link_date_url`, `link_no_trailing_slash` (both exact, from
 the repo).
 
+## Scan 5: rescan after batches 4d–4f and the build fix (5 Dec 2026, 23:20–23:42 PKT; snapshot 2026-12-06-2)
+
+Health **68 → 68** (crawl 91 → 82 from the 6 new checks, on-page 90 → 91, languages 85, AI 100); issue types 33 → 35;
+open items 14,881 → 14,784; items fixed 23,713. Runs: discovery 9, crawl 45, AI 46, speed 47, text 48, links 49, repo
+50. Live page archived first (2026-12-06).
+
+| Change | Items |
+|---|---|
+| Resolved: `llms_txt_charset`, `redirect_self_loop` (4), `redirect_key_malformed` (70) | — |
+| New `post_shortcode_param_broken` | 50 translated caption names (older translations) |
+| New `post_url_no_trailing_slash` | 21 (queued glb-to-fbx-in-java translations) |
+| New `link_no_trailing_slash` | 3, Cells team's migrate-…-sdk posts of 4 Dec (java, net, nodejs) → the 4.0 upgrade post |
+| `link_broken` | 1: nodejs post line 496 `/cells/convert-excel-file-to-word-in-nodejs/` (no such post; Java/C# versions exist) |
+| `post_front_matter_broken` | 1: index.tr.md of excel-spaces-line-breaks-fix, `\'` in a double-quoted summary (Hugo accepts, PyYAML not); was hidden while the file had bare CR endings |
+| `text_leftover` (new) / `text_typo` 1 → 3 | ar excel-words-case-fix description "minimal"; 3 sampled typos |
+| Fewer | link_missing_translation 59 → 39, translation_stale 84 → 64, link_redirected 21 → 1, title/description duplicates 3,718/1,859 → 2,479/1,240 (sample) |
+
+Proposed next batch: CLAUDE.md handoff "Session handoff (Sat 2026-12-05/06)".
+
 ## Plan (same order as blog.conholdate.com; SK's rules apply)
 
 1. ~~Full scan with all checks~~ done (Scan 1). ~~Queue report~~ done.
