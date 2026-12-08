@@ -17,6 +17,17 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 - **This file:** brief, current state and decisions; dated history below moves out over time.
 - **Current program (SK, 2026-11-11):** scan and fix blog.conholdate.com first (plan A1–A6 scan improvements, B1–B6 fixes, C verify; state in its log), then the other blogs the same way.
 
+## Ceph migration (Tue 2026-12-08, analysis only)
+
+Goal (Shoaib Khan): move everything from AWS S3 to Ceph gradually; **blog.groupdocs.com last, only on his explicit
+confirmation**. Today all six production blogs = Bunny → Dynabic nginx (k8s prod-02) → AWS S3; Ceph buckets exist and
+are filled by parallel deploys; QA hosts already on Ceph (except blog-qa.groupdocs.com). blog.conholdate.com's prod
+Ceph workflow had been disabled by GitHub for inactivity (60 days without commits) and was **re-enabled 8 Dec** (first
+run 9 Dec 08:00 PKT: check the bucket); its staging Ceph workflow is still disabled. **QA noindex, nofollow:**
+blog-qa.conholdate.com, blog-qa.groupdocs.cloud, blog-qa.aspose.cloud are indexable; handle **after the migration**.
+Status table, blockers (403 for missing pages on Ceph, Bunny purge, redirector per host) and the QA plan:
+[docs/plans/ceph-migration.md](docs/plans/ceph-migration.md).
+
 ## Session handoff (Sat 2026-12-05/06, end of week; read this first in the next tab)
 
 **blog.aspose.cloud: health 8 (2 Dec) → 33 (3 Dec) → 68 (4 Dec) → 68 (5 Dec rescan, 6 new checks counted)**; open
