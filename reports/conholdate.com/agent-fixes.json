@@ -446,5 +446,21 @@
   ],
   "issue": "An RSS feed for every tag and category in 18 languages (43,783) and a section feed copying the home feed (18), all linked from their pages",
   "result": "Live: tag pages 200 with no RSS <link>, their /index.xml 404 (en and fr); /tags/, /categories/ and section feeds 404; home /index.xml 200 in every language checked"
+ },
+ {
+  "host": "blog.conholdate.com",
+  "repo": "conholdate/conholdate-blog-workflows",
+  "verified": "2026-12-10",
+  "fixed": "2026-12-10",
+  "found": "2026-12-10",
+  "commits": [
+   "ec9a116",
+   "b75e916",
+   "c22d0be",
+   "f83e557",
+   "6682aa7"
+  ],
+  "issue": "Ceph deploy after the switch from AWS: every file served with Content-Encoding: aws-chunked (uncompressed, empty for strict clients), no Bunny purge in production (the commented step named another blog's QA host), llms.txt/robots.txt without charset",
+  "result": "Live: br compression back, no aws-chunked, .txt with charset=utf-8, fresh copies after purge; 60 of 60 random live pages and 40 of 40 QA pages readable"
  }
 ]

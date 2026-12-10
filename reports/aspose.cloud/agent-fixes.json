@@ -494,5 +494,34 @@
   ],
   "issue": "Deploy stopped: a Hebrew retranslation (dd5ec6ab4c) wrote דוא\"ל with a plain quote inside a figure alt=\"…\"; quote replaced with gershayim ״",
   "result": "Deploy went through; live /he/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/ shows the alt with ״"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "verified": "2026-12-10",
+  "fixed": "2026-12-10",
+  "found": "2026-12-05",
+  "check": "link_no_trailing_slash",
+  "commits": [
+   "335b285376"
+  ],
+  "issue": "Link to the Cells 4.0 upgrade post without trailing slash in the Cells team's 3 migrate-…-sdk posts of 4 Dec and their translations (66 files)",
+  "result": "Live: 18 of 18 checked pages (en, de, ja, ar, fr, zh × java, net, nodejs) link with the slash"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "verified": "2026-12-10",
+  "fixed": "2026-12-10",
+  "found": "2026-12-10",
+  "commits": [
+   "0e9b197729",
+   "8baf7a3232",
+   "99f3ec8c41",
+   "72ae252dbe",
+   "7976efde63"
+  ],
+  "issue": "Ceph deploy after the switch from AWS: every file served with Content-Encoding: aws-chunked (uncompressed, empty for strict clients), no Bunny purge (live pages days old), llms.txt/robots.txt without charset",
+  "result": "Live: br compression back, no aws-chunked, .txt with charset=utf-8, home and robots.txt from the 10 Dec deploy; QA 40 of 40 random pages readable"
  }
 ]
