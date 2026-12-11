@@ -17,6 +17,11 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 - **This file:** brief, current state and decisions; dated history below moves out over time.
 - **Current program (SK, 2026-11-11):** scan and fix blog.conholdate.com first (plan A1–A6 scan improvements, B1–B6 fixes, C verify; state in its log), then the other blogs the same way.
 
+**Hosting page (11 Dec 2026, Shoaib Khan):** `/hosting/` on our site shows where each blog and its QA host is served from
+(Ceph/AWS) and whether it serves correctly; Ceph/AWS labels beside the blogs on every page. Data `reports/hosting.json`,
+refresh with `.venv/bin/python scripts/ops/hosting_check.py` (~10 min) after each migration step, then commit + push.
+State 11 Dec: five blogs on Ceph (groupdocs.cloud repointed 10–11 Dec), blog.groupdocs.com + its QA on AWS.
+
 ## Session handoff (Sat 2026-12-05/06, end of week; read this first in the next tab)
 
 **blog.aspose.cloud: health 8 (2 Dec) → 33 (3 Dec) → 68 (4 Dec) → 68 (5 Dec rescan, 6 new checks counted)**; open

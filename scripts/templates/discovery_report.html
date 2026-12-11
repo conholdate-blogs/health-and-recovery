@@ -454,7 +454,7 @@ footer a { color: var(--accent) }
   </header>
 
   <nav class="toc" aria-label="Contents">
-    <a href="#summary">Summary</a><a href="#families" id="toc-fam">Families</a><a href="#host-health" id="toc-host">Subdomains</a><a href="#priorities">Priorities</a><a href="#systemic" id="toc-sys">Shared problems</a><a href="#findings">Issues and fixes</a><a href="#changes">Changes</a><a href="#reference">Reference</a><a href="issues/" id="toc-issues" class="shared" hidden title="Every issue found on this blog: status, fix commits, verified live">Issue log</a><a href="#" id="toc-sheet" class="shared" hidden title="What we check on English and translated post pages">Check sheet</a><a href="#fix-guide" id="toc-guide" class="shared" title="What each check means and how to fix it">Fix guide</a><a href="#" id="toc-rules" class="shared" hidden title="The SEO, URL and translation rules the blogs follow">Rules</a><a href="#method" class="shared" title="How health and priority scores are calculated">Method</a>
+    <a href="#summary">Summary</a><a href="#families" id="toc-fam">Families</a><a href="#host-health" id="toc-host">Subdomains</a><a href="#priorities">Priorities</a><a href="#systemic" id="toc-sys">Shared problems</a><a href="#findings">Issues and fixes</a><a href="#changes">Changes</a><a href="#reference">Reference</a><a href="issues/" id="toc-issues" class="shared" hidden title="Every issue found on this blog: status, fix commits, verified live">Issue log</a><a href="#" id="toc-sheet" class="shared" hidden title="What we check on English and translated post pages">Check sheet</a><a href="#fix-guide" id="toc-guide" class="shared" title="What each check means and how to fix it">Fix guide</a><a href="#" id="toc-rules" class="shared" hidden title="The SEO, URL and translation rules the blogs follow">Rules</a><a href="#method" class="shared" title="How health and priority scores are calculated">Method</a><a href="#" id="toc-hosting" class="shared" hidden title="Where each blog is served from (Ceph or AWS) and whether it serves correctly">Hosting</a>
   </nav>
 
   <section aria-labelledby="s-sum" id="summary">
@@ -626,6 +626,8 @@ __METHOD__
   const fmt = n => (n == null ? "–" : Number(n).toLocaleString("en-US"));
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const hostH = h => esc(h).replace(/\./g, ".<wbr>");  // a host name wraps only after its dots, never inside a word
+  // Ceph / AWS label beside a blog (Shoaib Khan, 11 Dec 2026): window.HOSTING is set by build_site from reports/hosting.json
+  const htag = h => { const x = (window.HOSTING || {})[h]; return x ? ` <a class="htag ${x.toLowerCase()}" href="../hosting/" title="Served from ${esc(x)}">${esc(x)}</a>` : ""; };
   const $ = id => document.getElementById(id);
 
   const sc = f => (f.impact && f.impact.score) || 0;
@@ -692,7 +694,7 @@ __METHOD__
   const scoreBadge = f => `<span class="score ${sc(f) >= 60 ? "hi" : sc(f) >= 35 ? "mid" : ""}" title="Priority score">${sc(f)}</span>`;
 
   // header
-  $("h1").textContent = (R._page_host || R.tenant) + " site health";
+  $("h1").innerHTML = esc((R._page_host || R.tenant) + " site health") + (R._page_host ? htag(R._page_host) : "");
   if ((R._tenants || []).length || (R._site_hosts || []).length) {  // published: All domains › domain › subdomain
     $("crumbs").hidden = false;
     $("crumbs").innerHTML = `<a href="../?view=domains">All domains</a><span>›</span>` + (R._page_host
@@ -1264,6 +1266,7 @@ __METHOD__
     $("toc-rules").href = GURL.replace("fix-guide/", "rules/");  // shared rules page (SK, 2026-11-12)
     $("toc-rules").hidden = false;
     $("toc-sheet").href = GURL.replace("fix-guide/", "check-sheet/"); $("toc-sheet").hidden = false;  // SK, 19 Nov
+    if (window.HOSTING && !R._snapshot) { $("toc-hosting").href = GURL.replace("fix-guide/", "hosting/"); $("toc-hosting").hidden = false; }
     if (R._page_host && !R._snapshot) $("toc-issues").hidden = false;  // /<subdomain>/issues/
   } else {
     const AREAS = (R._guide && R._guide.areas) || [];
@@ -1893,7 +1896,7 @@ __METHOD__
           ? `<a class="sopen btn" href="../${esc(H.host)}/" aria-label="Full report of ${esc(H.host)}">Full report →</a>`
           : `<button type="button" class="sopen" data-host="${esc(H.host)}">See its ${mine.length} findings →</button>`;
         return `<article class="srow g-${H.grade}${published && SITE_HOSTS.includes(H.host) ? " linked" : ""}">
-          <div class="sname"><code>${hostH(H.host)}</code>${R._collection ? `<small class="dim">${esc(H.domain)}</small>` : ""}<span class="sscore"><b>${H.health}</b><span>score ${info("Score", H)}</span></span>${sbar(H.health, H.grade, "big")}${before ? `<small class="dim">${signed(H.health - before.health)} ${since(before.date)}</small>` : ""}</div>
+          <div class="sname"><code>${hostH(H.host)}</code>${htag(H.host)}${R._collection ? `<small class="dim">${esc(H.domain)}</small>` : ""}<span class="sscore"><b>${H.health}</b><span>score ${info("Score", H)}</span></span>${sbar(H.health, H.grade, "big")}${before ? `<small class="dim">${signed(H.health - before.health)} ${since(before.date)}</small>` : ""}</div>
           ${traffic}
           ${L ? cell(issuesLabel, `<b>${fmt(L.open)} <small>open of ${fmt(L.total)}</small></b>${kbar(L.total - L.open, L.total)}<small><span class="${L.verified + L.pushed ? "up" : ""}">${fmt(L.verified + L.pushed)} fixed</span> · <b class="pct${L.total - L.open ? " ok" : ""}">${share(L.total - L.open, L.total)}</b> closed${published && SITE_HOSTS.includes(H.host) ? `<br><a class="pilllink" href="../${esc(H.host)}/issues/">Issue log →</a>` : ""}</small>`)
             : cell(typesLabel, `<b>${mine.length}</b><small>${b ? `<em class="down">${b} broken</em> · ` : ""}${inc} incorrect<br>${changesSub(ch, before)}</small>`)}

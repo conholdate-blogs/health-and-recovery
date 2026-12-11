@@ -69,7 +69,8 @@ PAGES = [("issues", "Issue log", "Every issue found on a blog: status, fix commi
          ("check-sheet", "Check sheet", "What we check on English and translated post pages"),
          ("fix-guide", "Fix guide", "What each check means and how to fix it"),
          ("rules", "Rules", "The SEO, URL and translation rules the blogs follow"),
-         ("method", "Method", "How health and priority scores are calculated")]
+         ("method", "Method", "How health and priority scores are calculated"),
+         ("hosting", "Hosting", "Where each blog is served from (Ceph or AWS) and whether it serves correctly")]
 PNAV_CSS = """
 .pnav { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding-bottom: 10px;
   border-bottom: 1px solid var(--line, #dde2e9) }
@@ -401,12 +402,12 @@ def issue_log_page(
     heads = "".join(f'<th class="sort" data-t="{t}" tabindex="0">{c}</th>' if t else f"<th>{c}</th>" for c, t in cols)
     return (
         head
-        + f"<title>Issue log: {esc(host)}</title>\n<style>{css}{EXTRA_CSS}{LOG_CSS}</style>\n<main>\n"
+        + f"<title>Issue log: {esc(host)}</title>\n<style>{css}{EXTRA_CSS}{LOG_CSS}{HTAG_CSS}</style>\n<main>\n"
         + section_switch(host, section_hosts or [], "issues/")
         + f'  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">All domains</a> › '
         f'<a href="../../{esc(tenant)}/">{esc(tenant)}</a> › <a href="../">{esc(host)}</a> › <b>Issue log</b></nav>\n'
         + pages_nav("../../", "issues", back=(host, "../"), issues="./")
-        + f"  <h1>{logo}Issue log</h1>\n"
+        + f"  <h1>{logo}Issue log {host_tag(host, '../../hosting/')}</h1>\n"
         f"  <p>Every issue the audits identified on {esc(host)}, open and closed: status with the date and commits, "
         f"who fixed it, and notes and decisions. Issues found by hand and fixed are listed too. Click a status row "
         f"to filter, a column header to sort.</p>\n"
@@ -551,7 +552,7 @@ def matrix_page(members: list[tuple[str, str]], items: dict[str, dict], css: str
     # grouped by severity, worst first (SK, 2026-11-13); inside a group, open on the most blogs first
     keys = sorted(cells, key=lambda k: (order.get(meta[k]["severity"], 9), -sum(state(k, h) == "open" for h in hosts),
                                         meta[k]["issue"]))
-    head_row = "".join(f"<th>{esc(h).replace('.', '.<wbr>')}</th>" for h in hosts)
+    head_row = "".join(f"<th>{esc(h).replace('.', '.<wbr>')} {host_tag(h, '../../hosting/')}</th>" for h in hosts)
     body, group = [], None
     for k in keys:
         m = meta[k]
@@ -571,7 +572,7 @@ def matrix_page(members: list[tuple[str, str]], items: dict[str, dict], css: str
                     + (f'<small>fixed on {", ".join(esc(h.replace("blog.", "")) for h in fixed_on)}</small>' if fixed_on else "") + "</td></tr>")
     return (
         head
-        + f"<title>Issues across blogs</title>\n<style>{css}{EXTRA_CSS}{MATRIX_CSS}</style>\n<main>\n"
+        + f"<title>Issues across blogs</title>\n<style>{css}{EXTRA_CSS}{MATRIX_CSS}{HTAG_CSS}</style>\n<main>\n"
         + '  <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">All domains</a> › <a href="../">Blogs</a> › <b>Issues across blogs</b></nav>\n'
         + pages_nav("../../", "issues", back=("Blogs", "../"))
         + f"  <h1>{logo}Issues across blogs</h1>\n"
@@ -725,4 +726,134 @@ def check_sheet_page(css: str, head: str, logo: str) -> str:
         '  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">All domains</a> › <b>Check sheet</b></nav>\n'
         + pages_nav("../", "check-sheet") +
         f"  <h1>{logo}Check sheet</h1>\n" + "".join(html_parts) + "</main>\n</html>\n"
+    )
+
+
+# --- Hosting: where each blog is served from (Shoaib Khan, 11 Dec 2026) -------------------------------------------
+HOSTING_FILE = REPO_ROOT / "reports" / "hosting.json"  # written by scripts/ops/hosting_check.py
+HOSTING_ORDER = ["conholdate.cloud", "groupdocs.cloud", "aspose.cloud", "aspose.com", "conholdate.com", "groupdocs.com"]
+HTAG_CSS = """
+.htag { display: inline-block; font: 600 11px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; padding: 0 7px;
+  border: 1px solid; border-radius: 999px; vertical-align: middle; text-decoration: none; letter-spacing: .03em;
+  white-space: nowrap; justify-self: start; align-self: center; width: max-content; margin-left: 4px }
+a.htag:hover { text-decoration: underline } .sname .htag, .card .htag { margin-left: 0 }
+.htag.ceph { color: #05603a; background: #ecfdf3; border-color: #75e0a7 }
+.htag.aws { color: #93370d; background: #fffaeb; border-color: #fec84b }
+@media (prefers-color-scheme: dark) { .htag.ceph { color: #75e0a7; background: #053321; border-color: #087443 } }
+@media (prefers-color-scheme: dark) { .htag.aws { color: #fec84b; background: #4e1d09; border-color: #b54708 } }
+"""
+HOSTING_CSS = """
+.hosting { table-layout: fixed; width: 100% } .hosting td, .hosting th { text-align: left; vertical-align: top }
+.hosting th[scope=row] { width: 170px } .hosting thead th { text-transform: none; letter-spacing: 0 }
+.hosting th.blog code { font-size: 13px; overflow-wrap: anywhere }
+.hosting td.ok { color: #067647 } .hosting td.warn { color: #a15c07 }
+.hosting td.bad { color: #b42318; font-weight: 600 }
+@media (prefers-color-scheme: dark) { .hosting td.ok { color: #47cd89 } }
+@media (prefers-color-scheme: dark) { .hosting td.warn { color: #fdb022 } }
+@media (prefers-color-scheme: dark) { .hosting td.bad { color: #f97066 } }
+.hosting td small { display: block; color: var(--muted); font-weight: 400 }
+"""
+
+
+def load_hosting() -> dict:
+    return _load(HOSTING_FILE, {})
+
+
+def hosting_map() -> dict[str, str]:
+    """Production host -> 'Ceph' / 'AWS', from the latest hosting check."""
+    return {h["host"]: h["served"] for h in load_hosting().get("hosts", [])
+            if h.get("env") == "production" and h.get("served") in ("Ceph", "AWS")}
+
+
+def host_tag(host: str, href: str | None = None, served: str | None = None) -> str:
+    """A small coloured Ceph/AWS label; a link to the Hosting page when href is given (never inside another link)."""
+    served = served or hosting_map().get(host)
+    if not served:
+        return ""
+    tag = "a" if href else "span"
+    link = f' href="{esc(href)}"' if href else ""
+    return f'<{tag} class="htag {served.lower()}"{link} title="Served from {esc(served)}">{esc(served)}</{tag}>'
+
+
+def _hrow(h: dict) -> list[tuple[str, str]]:
+    """(css class, html) per check row of one host."""
+    out = [("", host_tag(h["host"], served=h["served"]) or esc(h["served"]))]
+    p = h["pages"]
+    other = ", ".join(f"{n} × {s}" for s, n in p["status"].items() if s != "200")
+    out.append(("ok" if p["ok"] == p["checked"] else "bad",
+                f'{p["ok"]:,} of {p["checked"]:,}' + (f"<small>{esc(other)}</small>" if other else "")
+                + (f'<small>sample of {p["total"]:,}</small>' if p["total"] > p["checked"] else "")))
+    r = h["redirects"]
+    share = r["ok"] / r["checked"] if r["checked"] else 1
+    other = ", ".join(f"{n} × {s}" for s, n in r["status"].items() if s != "301")
+    out.append(("ok" if share == 1 else "warn" if share >= 0.98 else "bad",
+                f'{r["ok"]:,} of {r["checked"]:,}' + (f"<small>{esc(other)}</small>" if other else "")))
+    m = h["missing"]
+    out.append(("ok" if m == 404 else "bad", f"{m}"))
+    ns = h.get("no_slash") or {}
+    s = ns.get("status")
+    out.append(("ok" if s in (301, 308) else "warn" if s in (302, 307) else "bad",
+                {301: "301", 308: "308", 302: "302 (temporary)", 307: "307 (temporary)",
+                 200: "200 (two URLs)"}.get(s, str(s or "–"))))
+    c = h["aws_chunked"]
+    out.append(("ok", "none") if not (c["pages"] or c["files"]) else
+               ("bad", f'{c["pages"]:,} of {p["checked"]:,} pages, {c["files"]} of 5 key files'))
+    t = h.get("txt_charset")
+    out.append(("", "–") if t is None else ("ok", "✓ utf-8") if t else ("bad", "missing"))
+    want = h["env"] == "qa"
+    out.append(("ok" if h["noindex"] == want else "bad",
+                ("noindex" if h["noindex"] else "index") + ("" if h["noindex"] == want else
+                                                            " <small>should be noindex</small>" if want else
+                                                            " <small>should be index</small>")))
+    return out
+
+
+HOSTING_ROWS = ["Served from", "Pages answer 200", "Redirects (301 to the right target)", "Missing page",
+                "URL without trailing slash", "aws-chunked encoding", "Charset on .txt", "Robots meta (home page)"]
+HOSTING_HELP = [
+    "Origin of five key files (home, robots.txt, sitemap.xml, index.xml, llms.txt), asked past the CDN cache: "
+    "x-rgw-object-type = Ceph, x-amz-id-2 = AWS S3",
+    "Sitemap pages, up to 3,000 a host (QA: the same paths on the QA host)",
+    "Up to 400 random Redirects.json keys: 301 to the target in the file",
+    "A page that does not exist must answer 404",
+    "301 to the URL with the slash is right; 200 means every page has two URLs",
+    "Ceph upload without the checksum setting: pages served as aws-chunked, the CDN cannot compress them",
+    "robots.txt and llms.txt with charset=utf-8",
+    "Production pages index; QA pages noindex"]
+
+
+def hosting_page(css: str, head: str, logo: str) -> str:
+    """The page at /hosting/: one table for production and one for QA, a column per blog."""
+    data = load_hosting()
+    hosts = {h["host"]: h for h in data.get("hosts", [])}
+    checked = data.get("checked", "")
+    when = f"{day(checked)}, {checked[11:16]} UTC" if checked else "never"
+    parts = []
+    for env, label in (("production", "Production"), ("qa", "QA (staging)")):
+        cols = [hosts.get(("blog." if env == "production" else "blog-qa.") + d) for d in HOSTING_ORDER]
+        cols = [c for c in cols if c]
+        if not cols:
+            continue
+        cells = [_hrow(c) for c in cols]
+        head_row = "".join(f'<th class="blog"><code>{esc(c["host"]).replace(".", ".<wbr>")}</code></th>' for c in cols)
+        body = "".join(
+            f'<tr><th scope="row" title="{esc(HOSTING_HELP[i])}">{esc(name)}</th>'
+            + "".join(f'<td class="{k}">{v}</td>' for k, v in (c[i] for c in cells)) + "</tr>"
+            for i, name in enumerate(HOSTING_ROWS))
+        parts.append(f"  <h2>{label}</h2>\n  <div class=\"tablewrap\"><table class=\"hosting\">\n"
+                     f"    <thead><tr><th></th>{head_row}</tr></thead>\n    <tbody>{body}</tbody>\n  </table></div>\n")
+    since = [f'<li><code>{esc(h["host"])}</code> {host_tag(h["host"], served=h["served"])} since '
+             f'{day(h["served_since"])}</li>' for h in data.get("hosts", [])
+             if h.get("served_since") and h["served_since"] != h.get("checked")]
+    return (
+        head + "<title>Hosting</title>\n" + f"<style>{css}{EXTRA_CSS}{HTAG_CSS}{HOSTING_CSS}</style>\n<main>\n"
+        '  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">All domains</a> › <b>Hosting</b></nav>\n'
+        + pages_nav("../", "hosting") +
+        f"  <h1>{logo}Hosting</h1>\n"
+        "  <p>Where each blog and its QA copy is served from (the blogs are moving from AWS S3 to Ceph) and whether "
+        f"it serves correctly. Last checked: <b>{esc(when)}</b>. Hover a row name for what it checks.</p>\n"
+        + "".join(parts)
+        + (f"  <h2>Changes</h2>\n  <ul>{''.join(since)}</ul>\n" if since else "")
+        + "  <p class=\"note\">Refresh: <code>.venv/bin/python scripts/ops/hosting_check.py</code> (about 10 minutes, "
+        "read-only requests), then commit <code>reports/hosting.json</code>.</p>\n</main>\n</html>\n"
     )

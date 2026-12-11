@@ -14,6 +14,7 @@ a blocked page's noindex is never read). Written 12 Nov 2026 so nothing is lost.
 | Domain | `/<tenant>/` | `build_report.py` | findings, runs, traffic summary; snapshots in `/<tenant>/archive/` |
 | **Subdomain** | `/<host>/` | `build_report.py --host` + `scripts/templates/discovery_report.html` | as domain, filtered; `_issue_log` from `site_pages.issue_rows` |
 | **Check sheet** | `/check-sheet/` | `scripts/site_pages.check_sheet_page` | `docs/check-sheet.md` (rendered as is; check names link to the Fix guide, rule ids to Rules) |
+| **Hosting** | `/hosting/` | `scripts/site_pages.hosting_page` | `reports/hosting.json` from `scripts/ops/hosting_check.py` (Ceph/AWS, pages, redirects, 404, slash, aws-chunked, charset, noindex per blog and QA host); also the Ceph/AWS label on home cards, report headings, Blogs rows, Issue log and Issues across blogs (11 Dec 2026, Shoaib Khan) |
 | **Issue log** | `/<host>/issues/` | `scripts/site_pages.issue_log_page` | `findings.json`, `agent-fixes.json`, `issue-notes.json` |
 | **Rules** | `/rules/` | `scripts/site_pages.rules_page` | `docs/rules.yaml` |
 | Fix guide | `/fix-guide/` | `build_site.guide_page` | `core/fix_guide.py`; rows link their rules |

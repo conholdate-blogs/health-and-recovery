@@ -82,6 +82,8 @@ a { color: var(--accent) }
 .card { display: grid; gap: 6px; align-content: start; padding: 12px 14px; border: 1px solid var(--line);
   border-top: 4px solid var(--gc, var(--line)); border-radius: 8px; background: var(--surface); text-decoration: none; color: var(--fg) }
 .card:hover { border-color: var(--gc); border-top-color: var(--gc) } .card code { font-size: 14px; overflow-wrap: break-word }
+.card .htag { justify-self: start; margin-left: 0 }
+""" + site_pages.HTAG_CSS + """
 .card .score { display: flex; align-items: baseline; gap: 6px } .card .score b { font-size: 32px; line-height: 1.1; color: var(--gc); font-variant-numeric: tabular-nums }
 .card small, .card .dim { color: var(--muted); font-size: 13px } .card .line { font-size: 14px }
 .card .scan { color: var(--muted); font-size: 12px; margin-top: 2px } .card .scan.old { color: var(--notopt); font-weight: 600 }
@@ -389,7 +391,8 @@ def sub_tile(host: str, scores: dict[str, tuple[int, str]], alerts: dict[str, li
     if st.get("full_scan"):  # amber after two weeks, as the report pages' data age
         old = (date.today() - date.fromisoformat(st["full_scan"])).days > 14
         body += f'<span class="scan{" old" if old else ""}">Full scan: {day(st["full_scan"])}</span>'
-    return (f'<a class="card g-{grade}{" alerted" if lines else ""}" href="{html.escape(host)}/"><code>{host_html(host)}</code>'
+    tag = site_pages.host_tag(host)  # Ceph / AWS label (Shoaib Khan, 11 Dec 2026); a span: the card is a link
+    return (f'<a class="card g-{grade}{" alerted" if lines else ""}" href="{html.escape(host)}/"><code>{host_html(host)}</code>{tag}'
             f'<span class="score"><b>{health}</b><small>out of 100</small></span>{body}{lines}</a>')
 
 
@@ -593,6 +596,8 @@ def build(out: Path, tenants: list[str]) -> None:
             (out / h / "issues").mkdir(parents=True, exist_ok=True)
             (out / h / "issues" / "index.html").write_text(
                 site_pages.issue_log_page(t, h, css, HEAD, brand.logo(36), section_hosts), encoding="utf-8")
+    (out / "hosting").mkdir(exist_ok=True)  # Ceph / AWS per blog and QA host (Shoaib Khan, 11 Dec 2026)
+    (out / "hosting" / "index.html").write_text(site_pages.hosting_page(css, HEAD, brand.logo(36)), encoding="utf-8")
     (out / "method").mkdir(exist_ok=True)
     (out / "method" / "index.html").write_text(method_page(), encoding="utf-8")
     legacy = LEGACY_TENANT if LEGACY_TENANT in tenants else ""  # its old links lead nowhere while it is not published
@@ -601,6 +606,15 @@ def build(out: Path, tenants: list[str]) -> None:
     items = domain_block(tenants, scores, alerts, stats)
     (out / "index.html").write_text(LANDING.replace("__LEGACY__", legacy).replace("__ITEMS__", items)
                                     .replace("__SUBDOMAINS__", "\n".join(blocks)), encoding="utf-8")
+    hosting_js = (f"<script>window.HOSTING={json.dumps(site_pages.hosting_map())}</script>"
+                  f"<style>{site_pages.HTAG_CSS}</style>\n")
+    for p in out.rglob("index.html"):  # report pages (the template) read the labels from window.HOSTING
+        rel = p.relative_to(out).parts
+        if len(rel) > 2 and rel[-3] == "archive":
+            continue
+        page = p.read_text(encoding="utf-8")
+        if "const hostH = " in page and "window.HOSTING=" not in page:
+            p.write_text(page.replace("<title>", hosting_js + "<title>", 1), encoding="utf-8")
     themed = 0  # light/dark switch, dark by default, on every page but the frozen snapshots (SK, 2026-12-02)
     for p in out.rglob("*.html"):
         rel = p.relative_to(out).parts
