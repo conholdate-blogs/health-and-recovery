@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T10:17:59Z",
+ "checked": "2026-12-11T10:48:00Z",
  "hosts": [
   {
    "host": "blog.aspose.cloud",
@@ -73,7 +73,7 @@
    },
    "txt_charset": true,
    "noindex": false,
-   "checked": "2026-12-11T10:10:33Z",
+   "checked": "2026-12-11T10:48:00Z",
    "served_since": "2026-12-11T05:50:01Z"
   },
   {
@@ -128,11 +128,10 @@
     "bad": []
    },
    "redirects": {
-    "keys": 75,
-    "checked": 75,
+    "keys": 67,
+    "checked": 67,
     "ok": 0,
     "status": {
-     "200": 8,
      "403": 67
     },
     "bad": [
@@ -190,7 +189,7 @@
    },
    "txt_charset": true,
    "noindex": false,
-   "checked": "2026-12-11T05:50:01Z",
+   "checked": "2026-12-11T10:48:00Z",
    "served_since": "2026-12-11T05:50:01Z"
   },
   {
@@ -314,7 +313,7 @@
    },
    "txt_charset": true,
    "noindex": false,
-   "checked": "2026-12-11T10:17:59Z",
+   "checked": "2026-12-11T10:48:00Z",
    "served_since": "2026-12-11T05:50:01Z"
   },
   {
@@ -473,7 +472,7 @@
    },
    "txt_charset": true,
    "noindex": true,
-   "checked": "2026-12-11T05:50:01Z",
+   "checked": "2026-12-11T10:48:00Z",
    "served_since": "2026-12-11T05:50:01Z"
   },
   {
@@ -548,7 +547,7 @@
    },
    "txt_charset": true,
    "noindex": false,
-   "checked": "2026-12-11T05:50:01Z",
+   "checked": "2026-12-11T10:48:00Z",
    "served_since": "2026-12-11T05:50:01Z"
   },
   {
@@ -623,7 +622,7 @@
    },
    "txt_charset": true,
    "noindex": true,
-   "checked": "2026-12-11T05:50:01Z",
+   "checked": "2026-12-11T10:48:00Z",
    "served_since": "2026-12-11T05:50:01Z"
   },
   {
@@ -698,7 +697,7 @@
    },
    "txt_charset": true,
    "noindex": false,
-   "checked": "2026-12-11T05:50:01Z",
+   "checked": "2026-12-11T10:48:00Z",
    "served_since": "2026-12-11T05:50:01Z"
   },
   {
@@ -744,7 +743,7 @@
     }
    },
    "pages": {
-    "total": 10170,
+    "total": 9605,
     "checked": 3000,
     "ok": 3000,
     "status": {
@@ -757,55 +756,55 @@
     "checked": 400,
     "ok": 0,
     "status": {
-     "200": 1,
-     "403": 399
+     "200": 2,
+     "403": 398
     },
     "bad": [
      [
-      "/ja/2022/08/16/convert-excel-to-svg-in-nodejs/",
+      "/2022/02/07/add-footnotes-and-endnotes-in-pdf-using-java/",
       403
      ],
      [
-      "/ar/2021/04/29/generate-reports-from-excel-data-in-csharp/",
+      "/de/2021/10/01/compare-two-or-more-word-documents-using-csharp/",
       403
      ],
      [
-      "/ko/2022/06/07/convert-pdf-to-svg-or-pdf-to-tiff-in-java/",
+      "/es/2022/02/07/add-footnotes-and-endnotes-in-pdf-using-java/",
       403
      ],
      [
-      "/ru/2020/12/16/merge-jpg-images-in-csharp/",
+      "/es/2021/12/01/ms-word-automation-create-edit-or-convert-word-documents-using-java/",
       403
      ],
      [
-      "/ru/2022/03/11/add-hyperlinks-and-bookmarks-dynamically-using-csharp/",
+      "/fr/2022/06/16/convert-excel-to-html-using-nodejs/",
       403
      ],
      [
-      "/de/2020/12/16/merge-jpg-images-in-csharp/",
+      "/ru/2021/10/06/insert-or-delete-rows-and-columns-in-excel-using-csharp/",
       403
      ],
      [
-      "/pt/2022/05/12/insert-rows-and-columns-in-excel-files-using-nodejs/",
+      "/zh/2022/07/20/how-to-convert-image-to-text-in-csharp/",
       403
      ],
      [
-      "/2021/04/17/convert-jpg-to-png-or-pdf-in-csharp/",
+      "/de/2022/07/20/how-to-convert-image-to-text-in-csharp/",
       403
      ],
      [
-      "/de/2022/07/14/how-to-convert-csv-to-json-in-java/",
+      "/ru/2020/06/29/build-your-own-google-docs-like-app-part-two/",
       403
      ],
      [
-      "/ar/2021/04/01/image-to-pdf-conversion-using-csharp-net-apis/",
+      "/ru/2022/07/27/how-to-convert-visio-to-pdf-in-java/",
       403
      ]
     ]
    },
    "missing": 403,
    "no_slash": {
-    "path": "/de/total/generate-reports-from-excel-data-in-java",
+    "path": "/pl/total/convert-jpg-to-tiff-in-java",
     "status": 200,
     "location": ""
    },
@@ -815,7 +814,7 @@
    },
    "txt_charset": true,
    "noindex": false,
-   "checked": "2026-12-11T05:50:01Z",
+   "checked": "2026-12-11T10:48:00Z",
    "served_since": "2026-12-11T05:50:01Z"
   },
   {
@@ -890,7 +889,7 @@
    },
    "txt_charset": true,
    "noindex": false,
-   "checked": "2026-12-11T05:50:01Z",
+   "checked": "2026-12-11T10:48:00Z",
    "served_since": "2026-12-11T05:50:01Z"
   },
   {
@@ -1007,7 +1006,7 @@
    },
    "txt_charset": true,
    "noindex": false,
-   "checked": "2026-12-11T05:50:01Z",
+   "checked": "2026-12-11T10:48:00Z",
    "served_since": "2026-12-11T05:50:01Z"
   },
   {
@@ -1021,7 +1020,7 @@
      "served": "AWS",
      "type": "text/html",
      "encoding": "",
-     "modified": "Thu, 10 Dec 2026 12:51:14 GMT"
+     "modified": "Fri, 11 Dec 2026 10:34:00 GMT"
     },
     "/robots.txt": {
      "status": 200,
@@ -1035,14 +1034,14 @@
      "served": "AWS",
      "type": "application/rss+xml",
      "encoding": "",
-     "modified": "Thu, 10 Dec 2026 12:51:26 GMT"
+     "modified": "Fri, 11 Dec 2026 10:34:17 GMT"
     },
     "/index.xml": {
      "status": 200,
      "served": "AWS",
      "type": "application/rss+xml",
      "encoding": "",
-     "modified": "Thu, 10 Dec 2026 12:51:14 GMT"
+     "modified": "Fri, 11 Dec 2026 10:34:00 GMT"
     },
     "/llms.txt": {
      "status": 200,
@@ -1053,7 +1052,7 @@
     }
    },
    "pages": {
-    "total": 14117,
+    "total": 14196,
     "checked": 3000,
     "ok": 3000,
     "status": {
@@ -1072,9 +1071,9 @@
    },
    "missing": 404,
    "no_slash": {
-    "path": "/pl/parser/parse-documents-to-markdown-chunks-net",
+    "path": "/cs/annotation/strikethrough-text-in-documents-using-csharp",
     "status": 302,
-    "location": "/pl/parser/parse-documents-to-markdown-chunks-net/"
+    "location": "/cs/annotation/strikethrough-text-in-documents-using-csharp/"
    },
    "aws_chunked": {
     "pages": 0,
@@ -1082,7 +1081,7 @@
    },
    "txt_charset": false,
    "noindex": false,
-   "checked": "2026-12-11T05:50:01Z",
+   "checked": "2026-12-11T10:48:00Z",
    "served_since": "2026-12-11T05:50:01Z"
   },
   {
@@ -1130,22 +1129,14 @@
    "pages": {
     "total": 14261,
     "checked": 3000,
-    "ok": 2997,
+    "ok": 2999,
     "status": {
-     "200": 2997,
-     "502": 3
+     "200": 2999,
+     "502": 1
     },
     "bad": [
      [
-      "/ko/metadata/metadata-scrubber/",
-      502
-     ],
-     [
-      "/signature/search-text-or-image-signatures-in-documents-using-groupdocs-signature-for-net/",
-      502
-     ],
-     [
-      "/assembly/generate-reports-from-xml-data-in-java/",
+      "/es/comparison/compare-word-documents-in-java/",
       502
      ]
     ]
@@ -1157,8 +1148,7 @@
     "status": {
      "200": 140,
      "302": 9,
-     "404": 250,
-     "502": 1
+     "404": 251
     },
     "bad": [
      [
@@ -1215,7 +1205,7 @@
    },
    "txt_charset": false,
    "noindex": true,
-   "checked": "2026-12-11T05:50:01Z",
+   "checked": "2026-12-11T10:48:00Z",
    "served_since": "2026-12-11T05:50:01Z"
   }
  ]
