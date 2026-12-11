@@ -462,5 +462,17 @@
   ],
   "issue": "Ceph deploy after the switch from AWS: every file served with Content-Encoding: aws-chunked (uncompressed, empty for strict clients), no Bunny purge in production (the commented step named another blog's QA host), llms.txt/robots.txt without charset",
   "result": "Live: br compression back, no aws-chunked, .txt with charset=utf-8, fresh copies after purge; 60 of 60 random live pages and 40 of 40 QA pages readable"
+ },
+ {
+  "host": "blog.conholdate.com",
+  "repo": "conholdate/conholdate-blog",
+  "found": "2026-12-11",
+  "fixed": "2026-12-11",
+  "verified": "2026-12-11",
+  "commits": [
+   "6223400f"
+  ],
+  "issue": "QA host blog-qa.conholdate.com answered index, follow: a full copy of the blog open to search engines (head.html override of 13 Nov never read the staging params (config-staging.yml already set noIndex: true))",
+  "result": "QA run 48791939883: 64 of 64 sampled QA pages (posts, tags, page 2, search, archives) noindex, nofollow; production stays index, follow (blog.conholdate.com production build byte-identical, 126,184 files)"
  }
 ]

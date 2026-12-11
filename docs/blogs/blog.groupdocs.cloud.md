@@ -443,3 +443,10 @@ Strategy given to SK for the generator's developer: slow generation, refresh wha
    front matter, titles, covers, cut posts). Check sheet: `docs/check-sheet.md` (also `/check-sheet/` on the site).
 5. Each blog push needs SK's approval; build-diff template changes with Hugo 0.101; verify live after SK's deploy;
    agent-fixes rows; rescan and snapshot.
+
+## QA host noindex (11 Dec 2026)
+
+blog-qa.groupdocs.cloud answered `index, follow` (found by the Hosting check; Shoaib Khan: fix urgently). Fixed in the blog repo
+(QA build reads params `env: staging`, `noIndex: true` from config-staging.yml; head.html writes `noindex, nofollow`
+for them), pushed by Shoaib Khan, QA workflow run by the agent; **verified 11 Dec: 64 of 64 sampled QA pages noindex,
+nofollow**, production unchanged. Infra asked for an `X-Robots-Tag: noindex, nofollow` header on every QA host as well.

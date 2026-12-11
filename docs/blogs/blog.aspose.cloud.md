@@ -286,3 +286,10 @@ New repo check `redirect_hides_post` (broken; a Redirects.json source that is a 
 finds these 8 on the file before 78f1583ef9; dry run 11 Dec on the fixed blogs: aspose.cloud 0, conholdate.cloud 0,
 conholdate.com 0, groupdocs.cloud 0. blog.aspose.com and blog.groupdocs.com not run (waiting blogs); the hosting check
 saw 1 sampled blog.aspose.com sitemap page answer 301, so expect it there at its round.
+
+## QA host noindex (11 Dec 2026)
+
+blog-qa.aspose.cloud answered `index, follow` (found by the Hosting check; Shoaib Khan: fix urgently). Fixed in the blog repo
+(QA build reads params `env: staging`, `noIndex: true` from config-staging.yml; head.html writes `noindex, nofollow`
+for them), pushed by Shoaib Khan, QA workflow run by the agent; **verified 11 Dec: 64 of 64 sampled QA pages noindex,
+nofollow**, production unchanged. Infra asked for an `X-Robots-Tag: noindex, nofollow` header on every QA host as well.

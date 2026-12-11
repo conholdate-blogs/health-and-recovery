@@ -513,3 +513,10 @@ Playbook fix catalogue rows; check each here before B3/B4. Facts seen from the b
 - A first search for gists with `\s` in `git grep -E` found none: git grep's regex has no `\s`. Use a plain string (`-F '{{< gist'`).
 - Test template changes with the deploy's Hugo version (0.101.0 here), not the local 0.120.
 - The double-slash rule in our repo check was wrong (such keys redirect): found by testing the "dead" entries live before proposing to remove them.
+
+## QA host noindex (11 Dec 2026)
+
+blog-qa.conholdate.com answered `index, follow` (found by the Hosting check; Shoaib Khan: fix urgently). Fixed in the blog repo
+(QA build reads params `env: staging`, `noIndex: true` from config-staging.yml; head.html writes `noindex, nofollow`
+for them), pushed by Shoaib Khan, QA workflow run by the agent; **verified 11 Dec: 64 of 64 sampled QA pages noindex,
+nofollow**, production unchanged. Infra asked for an `X-Robots-Tag: noindex, nofollow` header on every QA host as well.
