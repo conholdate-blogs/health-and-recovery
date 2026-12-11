@@ -5,7 +5,10 @@
   "issue": "Redirects.json invalid since c099f6e (2 Nov): 39 of 40 sampled old URLs returned 404 instead of redirecting",
   "check": "redirect_file_invalid",
   "repo": "Aspose/aspose-blog",
-  "commits": ["a0f21c61f2df40595b65acbd5550994b18ad078b", "11ea88fe469278f3c432cf8c6f04e1115630cd2d"],
+  "commits": [
+   "a0f21c61f2df40595b65acbd5550994b18ad078b",
+   "11ea88fe469278f3c432cf8c6f04e1115630cd2d"
+  ],
   "fixed": "2026-11-03",
   "verified": "2026-11-03",
   "result": "40 of 40 sampled redirects work again (301 to their targets) within minutes; no deploy needed"
@@ -16,9 +19,31 @@
   "issue": "<head> ends early since 241f3d2239 (3 Nov): on translated pages title, canonical, all hreflang, robots and JSON-LD landed in <body>, where Google ignores canonical and hreflang",
   "check": "head_closed_early",
   "repo": "Aspose/aspose-blog",
-  "commits": ["b76c2369eb54a0b5bce1483dfb75e45e58a176f1"],
+  "commits": [
+   "b76c2369eb54a0b5bce1483dfb75e45e58a176f1"
+  ],
   "fixed": "2026-11-07",
   "verified": "2026-11-10",
   "result": "Live on 10 Nov: on a translated post title, description, robots, viewport, canonical, 22 hreflang, Open Graph and JSON-LD are all in <head> (none in <body>); Open Graph and JSON-LD now in <head> too, unlike before 3 Nov"
+ },
+ {
+  "host": "blog.aspose.com",
+  "repo": "Aspose/aspose-blog-workflows",
+  "found": "2026-12-10",
+  "fixed": "2026-12-10",
+  "verified": "2026-12-11",
+  "commits": [
+   "dcb99ff",
+   "c04c96c",
+   "399e374",
+   "dd00dd9",
+   "9c0a434",
+   "97625d5",
+   "2950bac",
+   "fe8fe69",
+   "ba5c0c5"
+  ],
+  "issue": "Ceph deploy after the switch from AWS: files stored with Content-Encoding: aws-chunked (uncompressed, empty for strict clients), no Bunny purge in production, changed posts of equal size skipped (--size-only), sitemap.xml and .txt files not refreshed, robots.txt without charset, no concurrency guard, cron at 06:00 instead of 03:00 UTC",
+  "result": "Full upload run 48720632568 (11 Dec, 267 min): br compression back, no aws-chunked, robots.txt text/plain; charset=utf-8, home/sitemap/tag pages from 11 Dec, purge OK; 60 of 60 random pages readable. Daily cost of uploading posts in full: about +6 min"
  }
 ]
