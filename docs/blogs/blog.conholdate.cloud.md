@@ -10,7 +10,7 @@ the reusable fixes from here are the playbook's **fix catalogue**.
 |---|---|
 | Source repo | `conholdate-cloud/blog.conholdate.cloud`, branch **main**; clone `/Users/Apple/Work/Aspose/GitHub/blog.conholdate.cloud-PROD/blog.conholdate.cloud` |
 | Workflows | In the blog repo: `.github/workflows/production-aws.yml`, `production-ceph.yml` (+ staging). Build: `hugo --config "config.yml,config-production.yml" --minify` |
-| Production deploy | cron `0 3 * * 1-5` = 08:00 PKT Mon–Fri (the comment's 10–11 AM is wrong), skipped without new commits; SK runs "Deploy Production - AWS" by hand for same-day fixes |
+| Production deploy | cron `0 3 * * 1-5` = 08:00 PKT Mon–Fri (the comment's 10–11 AM is wrong), skipped without new commits; manual run for same-day fixes; **Since 10–11 Dec 2026: served from Ceph; deploy = "Deploy Production - Ceph" (same cron; Bunny purge `/*` in the workflow); the AWS workflow is disabled and its schedule commented out.** |
 | Hugo | **0.101.0** extended (`/Users/Apple/Downloads/Softwares/Hugo/hugo_extended_0.101.0_darwin-amd64/hugo`) |
 | Redirects.json | **Applies live** (~2 min after a push, no deploy). CloudFront caches redirect answers (query string not in the cache key). 3 entries now: `/tag/`, `/category/`, `/feed/` |
 | Redirect behaviour | Keys match exactly; the host forwards no-slash → slash with a **302** only for real folders (should be 301; CDN setting, not changed) |

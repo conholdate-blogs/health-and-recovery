@@ -22,7 +22,45 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 refresh with `.venv/bin/python scripts/ops/hosting_check.py` (~10 min) after each migration step, then commit + push.
 State 11 Dec: five blogs on Ceph (groupdocs.cloud repointed 10–11 Dec), blog.groupdocs.com + its QA on AWS.
 
-## Session handoff (Sat 2026-12-05/06, end of week; read this first in the next tab)
+## Session handoff (Fri 2026-12-11, end of week; next session Mon 14 Dec; read this first)
+
+**Week 7–11 Dec = AWS → Ceph switch of five blogs** (blog.aspose.com, blog.aspose.cloud, blog.groupdocs.cloud,
+blog.conholdate.com, blog.conholdate.cloud + their QA hosts). All served from Ceph and deploying only to Ceph,
+verified live; nothing waits locally in any repo (checked 11 Dec evening, all repo-local emails set). **Full notes,
+per-host status, open items: `docs/ceph-migration/README.md` section "WEEKEND HANDOFF, Fri 11 Dec"** (local only,
+not committed: Shoaib Khan, 8 Dec). Live view: `/hosting/` page (`scripts/ops/hosting_check.py`, see Notes structure).
+
+| Done 10–11 Dec | Where | State |
+|---|---|---|
+| Ceph workflow fixes (aws-chunked checksum env, .txt charset, Bunny purge `/*`, concurrency, checkout v4) | aspose-cloud-blog 0e9b197729..7976efde63; conholdate-blog-workflows ec9a116..6682aa7; aspose-blog-workflows dcb99ff..ba5c0c5 (also posts without `--size-only`, sitemap + .txt refresh, `full_upload` input, cron 03:00 UTC, QA tags incl. categories/search); groupdocs.cloud + conholdate.cloud done 9 Dec | pushed, run, verified live; agent-fixes rows 138864f, 3e73344 |
+| AWS workflows disabled + schedule commented | aspose-blog-workflows 78c0814 (10 workflows), aspose-cloud-blog c2b67ed830, conholdate-blog-workflows 4ffc253, blog.conholdate.cloud e22d5e9, groupdocs-cloud-blog bfb02b7d (11 Dec, after SUP-14050 closed) | pushed; `gh workflow enable <id>` undoes |
+| blog.aspose.com full upload (rewrites every aws-chunked object) | Ceph Production run 48720632568, 4 h 27 min (QA 48547975752: 5 h 44 min) | verified: br, charset, 60/60 pages |
+| blog.aspose.cloud: Cells 4.0 link slash (66 files) | blog 335b285376 | deployed, verified 18/18 |
+| blog.aspose.cloud: 8 redirects hiding translations | blog 78f1583ef9; new check `redirect_hides_post` 2a38982 | verified live (6e99aad) |
+| QA noindex on blog-qa.aspose.cloud, blog-qa.groupdocs.cloud, blog-qa.conholdate.com | config-staging.yml per repo | verified 64/64 each (a5337ef) |
+| Hosting page `/hosting/`, Ceph/AWS labels on home cards | 3d66373, 7109c51, 94df379, 56530b3 | live |
+
+**blog.aspose.com deploy times:** daily ≈ 2 h 40 – 3 h 10 (posts now always uploaded in full: +5 min; home pages
+and tags keep `--size-only`). `full_upload` is a manual checkbox, default off; tick it only after a theme/template
+change touching every page or an upload-setting change. Scheduled runs start 9–13 h late.
+
+**Monday, in order:**
+1. `git pull --ff-only` in our repo and the blog repos; check `git config --local user.email` in each.
+2. blog.aspose.com: first scheduled Ceph run after the fixes: job times (expect ≈ 3 h) and live check (br, charset,
+   fresh pages; two old aws-chunked pages seen before the full upload: recheck); refresh `/hosting/`.
+3. Ask Shoaib Khan: infra message `docs/ceph-migration/infra-message-2026-12-11.md` sent? (QA X-Robots-Tag header,
+   QA redirects 403, QA missing page 403 → 404, production no-slash 200 → 301); AWS buckets/CloudFront/Lambda removal
+   asked? (then delete AWS secrets from the repos).
+4. blog.aspose.cloud small batch still open (from the 5 Dec handoff below): broken Node.js link
+   `/cells/convert-excel-file-to-word-in-nodejs/` (Shoaib Khan's choice: link the Java post or drop the line), tr `\'`
+   summary, ar "minimal", the 50 translated caption names; one commit per fix type, push asks.
+5. Then the open list of the 5 Dec handoff below (tag clean-up, duplicates, next blog when Shoaib Khan says).
+
+**Later (not blockers):** blog.aspose.com llms.txt (404, port F20) and its 3-step split review (tags job could run
+beside home pages: ≈ 1 h less a day; check sync/--delete overlap first); its syncs never delete removed posts.
+**On hold:** blog.groupdocs.com + its QA (AWS; GroupDocs Team; only on Shoaib Khan's explicit go).
+
+## Session handoff (Sat 2026-12-05/06, end of week; superseded by the 11 Dec handoff above)
 
 **blog.aspose.cloud: health 8 (2 Dec) → 33 (3 Dec) → 68 (4 Dec) → 68 (5 Dec rescan, 6 new checks counted)**; open
 items 36,810 → 14,784; items fixed 23,713; 35 agent-fixes rows; snapshot 2026-12-06-2 (live archived first as
