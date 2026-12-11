@@ -82,7 +82,8 @@ a { color: var(--accent) }
 .card { display: grid; gap: 6px; align-content: start; padding: 12px 14px; border: 1px solid var(--line);
   border-top: 4px solid var(--gc, var(--line)); border-radius: 8px; background: var(--surface); text-decoration: none; color: var(--fg) }
 .card:hover { border-color: var(--gc); border-top-color: var(--gc) } .card code { font-size: 14px; overflow-wrap: break-word }
-.card .htag { justify-self: start; margin-left: 0 }
+.card .head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px }
+.card .head .htag { flex: none }
 """ + site_pages.HTAG_CSS + """
 .card .score { display: flex; align-items: baseline; gap: 6px } .card .score b { font-size: 32px; line-height: 1.1; color: var(--gc); font-variant-numeric: tabular-nums }
 .card small, .card .dim { color: var(--muted); font-size: 13px } .card .line { font-size: 14px }
@@ -392,7 +393,7 @@ def sub_tile(host: str, scores: dict[str, tuple[int, str]], alerts: dict[str, li
         old = (date.today() - date.fromisoformat(st["full_scan"])).days > 14
         body += f'<span class="scan{" old" if old else ""}">Full scan: {day(st["full_scan"])}</span>'
     tag = site_pages.host_tag(host)  # Ceph / AWS label (Shoaib Khan, 11 Dec 2026); a span: the card is a link
-    return (f'<a class="card g-{grade}{" alerted" if lines else ""}" href="{html.escape(host)}/"><code>{host_html(host)}</code>{tag}'
+    return (f'<a class="card g-{grade}{" alerted" if lines else ""}" href="{html.escape(host)}/"><span class="head"><code>{host_html(host)}</code>{tag}</span>'
             f'<span class="score"><b>{health}</b><small>out of 100</small></span>{body}{lines}</a>')
 
 
