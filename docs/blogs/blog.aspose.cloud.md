@@ -272,3 +272,12 @@ Proposed next batch: CLAUDE.md handoff "Session handoff (Sat 2026-12-05/06)".
    covers, cut posts). Check sheet: `docs/check-sheet.md`.
 5. Each blog push needs SK's approval; build-diff template changes with Hugo 0.101; verify live after SK's deploy;
    agent-fixes rows; rescan and snapshot.
+
+## Redirects hiding translations (11 Dec 2026)
+
+Found by the Hosting check (2 of 3,000 sitemap pages answered 301): 8 Redirects.json keys sent a translated URL to the
+English post although the translation exists and is in the sitemap (6 languages of words/convert-odt-to-word-using-python,
+es of words/html-to-docx-conversion-using-csharp and slides/add-animation-to-powerpoint-using-dotnet-rest-api; keys
+added Dec 2024 and Jan 2026). Shoaib Khan: remove. Blog commit 78f1583ef9 (Redirects.json 75 → 67 keys), local, waits
+for push. After the push: the 8 URLs answer 200 (the redirect rules are read live by nginx, or at the next deploy),
+then an agent-fixes row.
