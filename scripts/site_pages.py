@@ -731,7 +731,7 @@ def check_sheet_page(css: str, head: str, logo: str) -> str:
 
 # --- Hosting: where each blog is served from (Shoaib Khan, 11 Dec 2026) -------------------------------------------
 HOSTING_FILE = REPO_ROOT / "reports" / "hosting.json"  # written by scripts/ops/hosting_check.py
-HOSTING_ORDER = ["conholdate.cloud", "groupdocs.cloud", "aspose.cloud", "aspose.com", "conholdate.com", "groupdocs.com"]
+HOSTING_ORDER = ["aspose.com", "aspose.cloud", "groupdocs.com", "groupdocs.cloud", "conholdate.com", "conholdate.cloud"]
 HTAG_CSS = """
 .htag { display: inline-block; font: 600 11px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; padding: 0 7px;
   border: 1px solid; border-radius: 999px; vertical-align: middle; text-decoration: none; letter-spacing: .03em;
