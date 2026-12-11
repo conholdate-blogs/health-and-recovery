@@ -278,6 +278,7 @@ Proposed next batch: CLAUDE.md handoff "Session handoff (Sat 2026-12-05/06)".
 Found by the Hosting check (2 of 3,000 sitemap pages answered 301): 8 Redirects.json keys sent a translated URL to the
 English post although the translation exists and is in the sitemap (6 languages of words/convert-odt-to-word-using-python,
 es of words/html-to-docx-conversion-using-csharp and slides/add-animation-to-powerpoint-using-dotnet-rest-api; keys
-added Dec 2024 and Jan 2026). Shoaib Khan: remove. Blog commit 78f1583ef9 (Redirects.json 75 → 67 keys), local, waits
-for push. After the push: the 8 URLs answer 200 (the redirect rules are read live by nginx, or at the next deploy),
-then an agent-fixes row.
+added Dec 2024 and Jan 2026). Shoaib Khan: remove. Blog commit 78f1583ef9 (Redirects.json 75 → 67 keys), pushed by Shoaib
+Khan 11 Dec; **verified live 10:05 UTC: 48 of 48 requests answer 200, no deploy needed.** For ~3 minutes after the push
+the answers were mixed (200/301 per request, past the CDN, all from x-cluster prod-02): Ceph's redirect servers pick up
+a Redirects.json change live, but not all at once. Agent-fixes row added.

@@ -523,5 +523,18 @@
   ],
   "issue": "Ceph deploy after the switch from AWS: every file served with Content-Encoding: aws-chunked (uncompressed, empty for strict clients), no Bunny purge (live pages days old), llms.txt/robots.txt without charset",
   "result": "Live: br compression back, no aws-chunked, .txt with charset=utf-8, home and robots.txt from the 10 Dec deploy; QA 40 of 40 random pages readable"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "verified": "2026-12-11",
+  "fixed": "2026-12-11",
+  "found": "2026-12-11",
+  "check": "redirect_hides_translation",
+  "commits": [
+   "78f1583ef9"
+  ],
+  "issue": "8 Redirects.json keys sent existing translations to the English post (fr, pt, es, ja, de, ko of words/convert-odt-to-word-using-python; es of words/html-to-docx-conversion-using-csharp and slides/add-animation-to-powerpoint-using-dotnet-rest-api): pages in the sitemap but unreachable",
+  "result": "Live: the 8 translated pages answer 200 (48 of 48 requests past the CDN, 10:05 UTC, 11 Dec); the Ceph redirector read the new file without a deploy (mixed answers for ~3 minutes)"
  }
 ]

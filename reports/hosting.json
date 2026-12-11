@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T05:50:01Z",
+ "checked": "2026-12-11T10:10:33Z",
  "hosts": [
   {
    "host": "blog.aspose.cloud",
@@ -46,28 +46,18 @@
    "pages": {
     "total": 13766,
     "checked": 3000,
-    "ok": 2998,
+    "ok": 3000,
     "status": {
-     "200": 2998,
-     "301": 2
+     "200": 3000
     },
-    "bad": [
-     [
-      "/es/words/html-to-docx-conversion-using-csharp/",
-      301
-     ],
-     [
-      "/pt/words/convert-odt-to-word-using-python/",
-      301
-     ]
-    ]
+    "bad": []
    },
    "redirects": {
-    "keys": 75,
-    "checked": 75,
-    "ok": 75,
+    "keys": 67,
+    "checked": 67,
+    "ok": 67,
     "status": {
-     "301": 75
+     "301": 67
     },
     "bad": []
    },
@@ -83,7 +73,7 @@
    },
    "txt_charset": true,
    "noindex": false,
-   "checked": "2026-12-11T05:50:01Z",
+   "checked": "2026-12-11T10:10:33Z",
    "served_since": "2026-12-11T05:50:01Z"
   },
   {
