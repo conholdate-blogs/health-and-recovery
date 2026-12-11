@@ -282,3 +282,7 @@ added Dec 2024 and Jan 2026). Shoaib Khan: remove. Blog commit 78f1583ef9 (Redir
 Khan 11 Dec; **verified live 10:05 UTC: 48 of 48 requests answer 200, no deploy needed.** For ~3 minutes after the push
 the answers were mixed (200/301 per request, past the CDN, all from x-cluster prod-02): Ceph's redirect servers pick up
 a Redirects.json change live, but not all at once. Agent-fixes row added.
+New repo check `redirect_hides_post` (broken; a Redirects.json source that is a published post URL in any language):
+finds these 8 on the file before 78f1583ef9; dry run 11 Dec on the fixed blogs: aspose.cloud 0, conholdate.cloud 0,
+conholdate.com 0, groupdocs.cloud 0. blog.aspose.com and blog.groupdocs.com not run (waiting blogs); the hosting check
+saw 1 sampled blog.aspose.com sitemap page answer 301, so expect it there at its round.

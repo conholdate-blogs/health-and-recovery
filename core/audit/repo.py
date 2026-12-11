@@ -79,6 +79,11 @@ CHECKS = {
                            "A redirect's target differs from its source", 1, "S"),
     "redirect_target_bad": ("crawl", "improvable", "Redirect targets that are empty or not https",
                             "Every target is a full https URL", 1, "S"),
+    # found by the hosting check on a .cloud blog, 11 Dec 2026: 8 keys sent existing translations (in the sitemap)
+    # to the English post, so those pages could not be opened
+    "redirect_hides_post": ("crawl", "broken", "Redirects that hide a published post",
+                            "No Redirects.json source is the URL of a post the blog publishes (the redirect wins, the "
+                            "post cannot be opened)", 1, "S"),
     "post_front_matter_broken": ("crawl", "broken", "Post files whose front matter does not parse",
                                  "Every post file starts with a valid front matter block", 1, "S"),
     "post_url_relative": ("crawl", "incorrect", "Post urls without a leading slash",
@@ -931,6 +936,7 @@ class RepoAudit:
         issues += self.check_seo_titles_copied(host, texts, commit)
         issues += self.check_translated_urls(host, urls, commit)
         issues += self.check_duplicate_urls(host, urls, commit)
+        issues += self.check_redirect_hides_post(host, urls)
         issues += self.check_stale(host, stale_candidates, commits, commit)
         issues += self.check_untranslated(host, texts, commit)
         issues += self.check_sections(host, section_langs, langs, default, commit)
@@ -1185,6 +1191,34 @@ class RepoAudit:
                                "fix": "keep one post (delete or give the other its own url)",
                                "page": f"https://{host}{p}/", "note": "same URL as " + ", ".join(others),
                                "commit": commit(rel) if commit else self.last_commit(host, rel)})
+        return issues
+
+    def check_redirect_hides_post(self, host: str, urls: dict[str, dict[str, tuple[str, str]]]) -> list[dict]:
+        """A Redirects.json source that is a published post URL: the redirect is answered before the page, so the post
+        (often a translation added after the redirect, when the language page was still missing) cannot be opened.
+        Self-redirects are reported as redirect_self_loop."""
+        f = self.repos[host] / REDIRECTS
+        if not f.is_file():
+            return []
+        posts: dict[str, tuple[str, str]] = {}
+        for by in urls.values():
+            for lang, (url, rel) in by.items():
+                posts[effective_path(url, lang)] = (lang or "en", rel)
+        blame = None
+        issues = []
+        for line, src, target in parse_pairs(f.read_text("utf-8", "replace").lstrip("\ufeff")):
+            if not src.startswith("/"):
+                continue
+            path = "/" + unquote(urlsplit(src).path).strip("/")
+            if path not in posts or (urlsplit(target).netloc == host
+                                     and "/" + unquote(urlsplit(target).path).strip("/") == path):
+                continue
+            blame = blame if blame is not None else self.line_commits(host)
+            lang, rel = posts[path]
+            issues.append({"check": "redirect_hides_post", "file": REDIRECTS, "line": line, "link": src,
+                           "page": f"https://{host}{path}/", "fix": "remove the entry",
+                           "note": f"{lang} post {rel.rsplit('/', 2)[-2]} is published here; redirects to {target}",
+                           "commit": blame.get(line)})
         return issues
 
     def check_translated_urls(self, host: str, urls: dict[str, dict[str, tuple[str, str]]], commit=None) -> list[dict]:

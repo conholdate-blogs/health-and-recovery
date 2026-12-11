@@ -571,3 +571,21 @@ def test_bare_cr_line_endings(tmp_path):
     audit = RepoAudit(make_tenant(repo), FakeFetcher(), AuditStore(":memory:"), sample=0, log=None)
     got = [i["file"].split("/")[-1] for i in audit.check_posts(HOST)[0] if i["check"] == "post_line_endings_cr"]
     assert got == ["index.ja.md"]
+
+
+def test_redirect_hides_a_published_post(tmp_path):
+    # blog.aspose.cloud, 11 Dec 2026: Redirects.json sent existing translations to the English post
+    repo = make_repo(tmp_path)
+    post = repo / "content/Blog/pdf/2026-01-05-h"
+    post.mkdir(parents=True)
+    (post / "index.md").write_text("---\ntitle: h\nurl: /pdf/h/\n---\n", encoding="utf-8")
+    (post / "index.es.md").write_text("---\ntitle: h\nurl: /es/pdf/h/\n---\n", encoding="utf-8")
+    (post / "index.ko.md").write_text("---\ntitle: h\nurl: /ko/pdf/h/\n---\n", encoding="utf-8")
+    (repo / "Redirects.json").write_text(
+        '{\n  "/es/pdf/h/": "https://%s/pdf/h/",\n  "/ko/pdf/h": "https://%s/pdf/h/",\n'
+        '  "/fr/pdf/h/": "https://%s/pdf/h/",\n  "/pdf/h/": "https://%s/pdf/h/"\n}\n' % ((HOST,) * 4),
+        encoding="utf-8")
+    audit = RepoAudit(make_tenant(repo), FakeFetcher(), AuditStore(":memory:"), sample=0, log=None)
+    got = [(i["line"], i["link"], i["note"]) for i in audit.check_posts(HOST)[0] if i["check"] == "redirect_hides_post"]
+    assert got == [(2, "/es/pdf/h/", f"es post 2026-01-05-h is published here; redirects to https://{HOST}/pdf/h/"),
+                   (3, "/ko/pdf/h", f"ko post 2026-01-05-h is published here; redirects to https://{HOST}/pdf/h/")]

@@ -534,6 +534,12 @@ _ROWS = [
      "Browsers and crawlers can loop until they give up, on a page that may otherwise work.",
      "Remove the entry, or point it at the right page.",
      "The URL answers without looping; next repo check has no finding."),
+    ("redirect_hides_post", "Repo files", "Redirect hides a published post",
+     "A Redirects.json source is the URL of a post the blog publishes, often a translation added after the redirect "
+     "was written for its then missing page. The redirect is answered first, so the post cannot be opened.",
+     "The page is in the sitemap but every visit and crawl is sent elsewhere: the post is lost to search and readers.",
+     "Remove the entry (on Ceph the redirect servers pick up the change within minutes, no deploy needed).",
+     "The post URL answers 200; next repo check has no item."),
     ("redirect_target_bad", "Repo files", "Bad redirect target",
      "A target that is empty or not a full https URL.",
      "Readers get an extra http redirect hop, or a broken one when the target is empty.",

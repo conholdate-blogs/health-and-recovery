@@ -77,7 +77,7 @@ GROUPS = {
     **dict.fromkeys(("translation_partial", "language_unsupported", "translated_url_mismatch", "translation_stale",
                      "section_index_untranslated", "translation_taxonomy_differs"), "translations"),
     **dict.fromkeys(("redirect_file_invalid", "redirect_not_working", "redirect_key_malformed", "redirect_self_loop",
-                     "redirect_target_bad"), "redirect file"),
+                     "redirect_target_bad", "redirect_hides_post"), "redirect file"),
     **dict.fromkeys(("post_front_matter_broken", "post_url_relative", "post_url_duplicate", "url_part_unsafe",
                      "post_url_dated", "post_url_no_trailing_slash", "post_url_not_english",
                      "post_line_endings_cr"), "post files"),

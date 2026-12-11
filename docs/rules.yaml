@@ -41,7 +41,8 @@ rules:
     why: An invalid file stopped every redirect of blog.aspose.com on 2 Nov 2026.
     set_by: Shoaib Khan
     date: 2026-11-03
-    checks: [redirect_file_invalid, redirect_not_working, redirect_self_loop, redirect_target_bad]
+    checks: [redirect_file_invalid, redirect_not_working, redirect_self_loop, redirect_target_bad,
+             redirect_hides_post]
     status: active
   - id: TR-1
     rule: Never translate product and brand names (e.g. Conholdate.Total for .NET), code, URLs, file and image paths, variable names, API endpoints, file formats and abbreviations.
