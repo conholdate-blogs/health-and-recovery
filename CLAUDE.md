@@ -68,6 +68,12 @@ workflow-dispatch API for the 10 runs; GitHub crons kept as fallback). Current c
 4. blog.aspose.cloud small batch still open (from the 5 Dec handoff below): broken Node.js link
    `/cells/convert-excel-file-to-word-in-nodejs/` (Shoaib Khan's choice: link the Java post or drop the line), tr `\'`
    summary, ar "minimal", the 50 translated caption names; one commit per fix type, push asks.
+   **Node.js link, options shown 9 Dec (no answer yet):** it sits in "Related Articles" of
+   cells/2026-12-04-migrate-from-old-to-new-model-in-nodejs-sdk (English line 496, translations line 503: 22 files;
+   no Node.js Excel-to-Word post exists). A = Java post `/cells/convert-excel-file-to-word-in-java/` (Dec 2025, 22
+   languages; retitle the link "… in Java" in all 22), B = .NET post
+   `/cells/export-excel-data-to-word-documents-using-asposecells-cloud-sdk-for-dotnet/` (Nov 2026), C = drop the line
+   (**recommended**: the list's other titles say "in Node.js").
 5. Then the open list of the 5 Dec handoff below (tag clean-up, duplicates, next blog when Shoaib Khan says).
 6. **Announcement of the agent** (state and full pending list: [docs/announcement/README.md](docs/announcement/README.md)):
    gallery https://claude.ai/artifact/Y7ofrVKR5VyN69jdKKzeDe (16 cases: 12 before/after, 4 open; private) and WordPress

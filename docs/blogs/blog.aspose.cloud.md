@@ -273,6 +273,16 @@ Proposed next batch: CLAUDE.md handoff "Session handoff (Sat 2026-12-05/06)".
 5. Each blog push needs SK's approval; build-diff template changes with Hugo 0.101; verify live after SK's deploy;
    agent-fixes rows; rescan and snapshot.
 
+## Batch 5: links of the Cells migrate posts (9 Dec 2026)
+
+- **Slash fix:** the Cells 4.0 upgrade link without its trailing `/` in the 3 migrate-…-sdk posts of 4 Dec. By 9 Dec
+  the translation agent had copied it into all 63 translations, so 66 files (one line each; target exists in all 22
+  languages). Blog commit 335b285376 (local 110ae0794e, rebased on push), deployed, **verified live 18 of 18 pages**
+  (10 Dec; rechecked 12 Dec en/de/ja); agent-fixes row 138864f.
+- **Broken link, open:** "Convert Excel to Word in Node.js" → `/cells/convert-excel-file-to-word-in-nodejs/` in the
+  nodejs post's Related Articles (22 files); no such post. Options and recommendation (drop the line) in the CLAUDE.md
+  handoff, Monday item 4; waits for Shoaib Khan.
+
 ## Redirects hiding translations (11 Dec 2026)
 
 Found by the Hosting check (2 of 3,000 sitemap pages answered 301): 8 Redirects.json keys sent a translated URL to the
