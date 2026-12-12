@@ -44,10 +44,24 @@ not committed: Shoaib Khan, 8 Dec). Live view: `/hosting/` page (`scripts/ops/ho
 and tags keep `--size-only`). `full_upload` is a manual checkbox, default off; tick it only after a theme/template
 change touching every page or an upload-setting change. Scheduled runs start 9–13 h late.
 
+**Sat 12 Dec addendum: deploy schedule, proposed, not approved (nothing changed in any repo).** Shoaib Khan asked for
+QA + production Ceph deploys finishing by 07:00 PKT, counting the translation runs. Measured: GitHub cron starts 2–15 h
+late (translation scan 1–9 h); translation batches take aspose.com 5–5.5 h, aspose.cloud 2–6 h, conholdate.com
+3–5.5 h, the other two ~1 min. Proposal (PKT): translation scan 17:00 → done ~22:30; blog.aspose.com production 01:00
+→ ~04:30; QA of the four smaller blogs 03:00–03:30; their production 05:00–05:30 → ~06:15; second translation scan
+moved 05:00 → 07:00 PKT (his repo, his call). Holds only with an external trigger (infra cron calling GitHub's
+workflow-dispatch API for the 10 runs; GitHub crons kept as fallback). Current crons, full table and pending steps:
+`docs/ceph-migration/README.md` "SAT 12 DEC ADDENDUM" (local).
+
 **Monday, in order:**
+0. Deploy schedule: get Shoaib Khan's go on the proposal above; then cron changes in the 5 workflow repos (one commit
+   each, he pushes; translation agent if agreed) and point 5 (external trigger) in the infra message, then send it.
 1. `git pull --ff-only` in our repo and the blog repos; check `git config --local user.email` in each.
 2. blog.aspose.com: first scheduled Ceph run after the fixes: job times (expect ≈ 3 h) and live check (br, charset,
-   fresh pages; two old aws-chunked pages seen before the full upload: recheck); refresh `/hosting/`.
+   fresh pages; two old aws-chunked pages seen before the full upload: recheck); refresh `/hosting/`. Also: production
+   home pages of aspose.cloud, groupdocs.cloud, conholdate.com still `index, follow` after their scheduled deploys
+   (QA noindex must not leak). blog.aspose.com: 14 sitemap 404s (translations at the wrong address) and 1 hidden
+   translation seen 11 Dec, for its own round.
 3. Ask Shoaib Khan: infra message `docs/ceph-migration/infra-message-2026-12-11.md` sent? (QA X-Robots-Tag header,
    QA redirects 403, QA missing page 403 → 404, production no-slash 200 → 301); AWS buckets/CloudFront/Lambda removal
    asked? (then delete AWS secrets from the repos).
