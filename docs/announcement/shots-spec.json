@@ -211,9 +211,7 @@
  },
  {
   "id": "ac-cr-after",
-  "serve": "/private/tmp/claude-503/s/687805705389/scratchpad/b/ac-cr-after",
-  "port": 8812,
-  "url": "http://127.0.0.1:8812/ja/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
+  "url": "https://blog.aspose.cloud/ja/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
   "find": "今日のデータ駆動",
   "scope": "p",
   "strict": true,

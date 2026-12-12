@@ -69,6 +69,14 @@ workflow-dispatch API for the 10 runs; GitHub crons kept as fallback). Current c
    `/cells/convert-excel-file-to-word-in-nodejs/` (Shoaib Khan's choice: link the Java post or drop the line), tr `\'`
    summary, ar "minimal", the 50 translated caption names; one commit per fix type, push asks.
 5. Then the open list of the 5 Dec handoff below (tag clean-up, duplicates, next blog when Shoaib Khan says).
+6. **Announcement of the agent** (state and full pending list: [docs/announcement/README.md](docs/announcement/README.md)):
+   gallery https://claude.ai/artifact/Y7ofrVKR5VyN69jdKKzeDe (16 cases: 12 before/after, 4 open; private) and WordPress
+   draft `docs/announcement/announcement-post.html` (problem incl. the different translation methods over the years,
+   how the agent works, results, 7 translation screenshots, next plan). Done to 12 Dec: all shots, draft, figures
+   checked, aspose.cloud case verified live. **Pending:** Shoaib Khan's sample posts → restyle; refresh figures (as of
+   5 Dec) right before posting; maybe add the Ceph week as a highlight; upload `pairs/*.png` to WordPress. Found while
+   shooting, in `docs/identified-issues.md`: conholdate.com "Table of Contents" English on translated posts (new),
+   conholdate.cloud "Home" label still English, `post_body_cut_off` likely false positive on blog.groupdocs.com.
 
 **Later (not blockers):** blog.aspose.com llms.txt (404, port F20) and its 3-step split review (tags job could run
 beside home pages: ≈ 1 h less a day; check sync/--delete overlap first); its syncs never delete removed posts.
@@ -120,8 +128,7 @@ Resolved by the rescan: `llms_txt_charset`, `redirect_self_loop`, `redirect_key_
 **Open on blog.aspose.cloud (unchanged):** tag clean-up; duplicate titles/descriptions (onpage-0001 1,240,
 onpage-0004 2,479); held English fixes (docs/handoffs/blog.aspose.cloud-held-english-fixes.patch); post_url_duplicate
 308; url_part_unsafe 1,787; url_junk_served 219; ~80 links in queued translations.
-**Announcement:** [docs/announcement/](docs/announcement/README.md) (gallery artifact, WordPress draft; Shoaib Khan sends
-sample posts). To review: blog.groupdocs.com `post_body_cut_off` flags a post ending in a normal list item.
+**Announcement:** see item 6 of the 11 Dec handoff above.
 
 ## Session handoff (Fri 2026-12-04/05, end of week; next session Mon 7 Dec; superseded by the handoff above)
 

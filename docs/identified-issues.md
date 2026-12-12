@@ -43,7 +43,7 @@ Plan:
 | Translation agent writes over-long titles/descriptions | tool | agent commit 423a608 (length limits), pushed to GitHub |
 | Tags: 27 tags, all with one post | 27 | SK: retag later (tag pages noindex meanwhile) |
 | English H2s in translated post bodies (e.g. "Convert HTML to DOCX" on /ar/) | seen by hand | not a check yet (body text); for the translation agent |
-| Header label "Home" in English on every language | site-wide | small config change (`params.label.text` per language) |
+| Header label "Home" in English on every language | site-wide | small config change (`params.label.text` per language); **still open 12 Dec** (config.yml has one `text: "Home"`; e.g. /ja/; fixed on the other three blogs) |
 | llms.txt without charset=utf-8 (garbled in browsers) | header | F22: ✓ verified live 12 Nov (32f3330 + f83b80c) |
 | llms.txt maintained by hand (goes stale as posts and translations land daily) | file | F20: ✓ verified live 12 Nov (generated at build); next: the other blogs |
 | Translations without cover image / `\"…\"` values (`post_cover_lost`, `post_front_matter_escaped`) | 62 + 7 files | F23 fix 69e4ab9: ✓ verified live 19 Nov |
@@ -69,6 +69,7 @@ Plan:
 | **Two URLs claimed by two posts each** (`/total/add-barcode-to-pdf-in-java/`, `/total/convert-html-to-image-java/`; 18 languages; one post of each pair never published) — found by hand 16 Nov | 2 URLs; the blog developer checks which post stays (SK, 16 Nov); check `post_url_duplicate` built 16 Nov |
 | Body `# Title` H1 (2 posts × 18) + Arabic `# التثبيت #:`; tag typo "Image Extration API"; "Home" label and wrong menu names | S1–S3 ✓ verified live 16 Nov (f34e3da0); check `post_body_h1` built |
 | Categories / Tags menu link to English `/categories/`, `/tags/` from every language | site-wide; small, not planned |
+| Post-page label "Table of Contents" in English on translated posts (e.g. /ko/total/convert-html-to-bmp-in-java/; the theme has no `toc` string for these languages; seen 5 Dec in the announcement screenshots, still live 12 Dec) | site-wide; small theme i18n change; not a check yet |
 | **Left for retranslation, per post:** `reports/conholdate.com/after-retranslation.csv` (122 posts, 982 items; checked by `translation_queue_report.py` after each translation run, rule TR-11) | waiting |
 | **State 19 Nov (scan after deploy, health 87):** links wrong language 731 → 119 (rest in queued translations), broken 81 → 17 → 0 (638cf070 ✓ verified live 19 Nov, health 92), damaged 54 → 0; untranslated 198 → 71 (queued); garbled 11 → 4 (queued) | see log 19 Nov |
 | Translations without cover image / `\"…\"` values | 424 / ~490: 238 + 306 files fixed in 3832d94d (✓ verified live 19 Nov); 186 / 187 queued left to retranslation |
@@ -164,3 +165,4 @@ types): log [docs/blogs/blog.groupdocs.com.md](blogs/blog.groupdocs.com.md). **T
 | English-H2-in-body check (translated bodies) | idea, not built |
 | `/page/N/` classed as `post`, inflating sampled findings (19 Nov) | fixed in all six tenants (`paginated` template); counts correct from each blog's next crawl (groupdocs.com re-run 19 Nov: 2 pages) |
 | Crawl sample English bias | addressed for small hosts (full crawl); big hosts use the rotating sample from the next scan |
+| `post_body_cut_off` likely false positive: blog.groupdocs.com /annotation/how-to-annotate-pdf-in-csharp/ ends with a normal "Where to go next" list item (seen 5 Dec) | to review: allow a final list item that is a link line |

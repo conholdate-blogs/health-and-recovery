@@ -1,19 +1,75 @@
-# Announcement material (5 Dec 2026)
+# Announcement material (5–12 Dec 2026)
 
-For announcing the Health and Recovery Agent on the internal WordPress blog (Shoaib Khan, 5 Dec 2026).
+For announcing the Health and Recovery Agent on the internal WordPress blog (Big Brother theme). Asked by Shoaib Khan,
+5 Dec 2026: screenshots of issues found and fixed / not fixed, especially in translations, and a post announcing the
+agent (problem, why and how it is used, major stats, next plan).
+
+## Files
 
 | File | What |
 |---|---|
-| `announcement-post.html` | Post draft (WordPress Code editor); figures as of 5 Dec, sources in `docs/impact.md` |
-| `index.html`, `post.html` | Gallery and post preview, published privately: https://claude.ai/artifact/Y7ofrVKR5VyN69jdKKzeDe |
-| `screenshots/`, `pairs/` | Before/after shots and side-by-side images (**not in git**: they show post bylines; regenerate below) |
-| `shots-spec.json` | Shot list (page, text to outline, crop) |
-| `builds.sh` | The "before" builds (`scripts/ops/render_rev.py`, one post at `<fix commit>^`) |
+| `announcement-post.html` | Post draft for the WordPress Code editor; figures as of 5 Dec (sources: `docs/impact.md`, `reports/<tenant>/agent-fixes.json`) |
+| `index.html`, `post.html` | Gallery and post preview (with a "Copy post HTML" button), published privately: https://claude.ai/artifact/Y7ofrVKR5VyN69jdKKzeDe (slug fbfe85bd-23fd-4afd-aaac-53d4175cc459, version 1797059010-e1fd, read: owner) |
+| `screenshots/`, `pairs/` | 28 shots and 12 side-by-side BEFORE/AFTER images (**gitignored**: they show post bylines; regenerate below) |
+| `shots-spec.json` | Shot list: page, text to outline, crop |
+| `builds.sh` | The "before" builds (one post at `<fix commit>^`); writes to a scratch folder, edit `B=` |
+| `pair.py` | Side-by-side images; `build_preview.py` writes `post.html` from the draft |
 
-Regenerate: run `builds.sh` (writes to a scratch folder; edit `B=`), then
-`<venv with playwright + pillow>/bin/python scripts/ops/shot.py docs/announcement/shots-spec.json --outdir docs/announcement/screenshots`,
-crop to the text column (x 250–1030, except `cc-lang`, `gd-template`), `pair.py screenshots pairs`, and
-`.venv/bin/python docs/announcement/build_preview.py`. Playwright drives the installed Chrome (`channel="chrome"`).
+Tools: `scripts/ops/render_rev.py` (one post + its translations at any revision, with the blog's Hugo 0.101 and theme)
+and `scripts/ops/shot.py` (Playwright driving the installed Chrome, `channel="chrome"`; outlines the problem text, crops).
 
-Left out: blog.groupdocs.com `/annotation/how-to-annotate-pdf-in-csharp/`, flagged by `post_body_cut_off`, ends with
-a normal list item (likely a false positive of the check; to review).
+## Regenerate
+
+1. `bash docs/announcement/builds.sh` (after setting `B=`).
+2. A venv with `pip install playwright pillow` (Shoaib Khan allows installing it; no browser download needed), then
+   `<venv>/bin/python scripts/ops/shot.py docs/announcement/shots-spec.json --outdir docs/announcement/screenshots`.
+3. Crop to the text column: x 250–1030 for every shot except `cc-lang-*` and `gd-template-*` (header cases).
+4. `<venv>/bin/python docs/announcement/pair.py docs/announcement/screenshots docs/announcement/pairs`, then
+   `.venv/bin/python docs/announcement/build_preview.py`, then republish the artifact (publish_files with the slug).
+
+## Cases
+
+| Group | id | Blog, language | Issue | Fix commit |
+|---|---|---|---|---|
+| Translations | ch-garbled | conholdate.com, ko | Title = the model's answer with steps and Java code | 1f806a91 |
+| | ch-cover | conholdate.com, ja | Cover image lost (flattened cover block, translated keys) | 3832d94d |
+| | gd-cover | groupdocs.cloud, ar | Same cover bug | e581ca80 |
+| | gd-conflict | groupdocs.cloud, de | Git conflict markers on the live page | 18b29302 |
+| | gd-escape | groupdocs.cloud, ja | `\"…\"` around titles | 8c78679f |
+| | ch-untrans | conholdate.com, de | Title left in English | c49b7358 |
+| | cc-lang | conholdate.cloud, all | Language menu names (日本, 한국인, 中國傳統的) | 6217d42 |
+| | gd-template | groupdocs.cloud, ar | "Home" in English | bd47f594 |
+| | ac-cr | aspose.cloud, ja | Whole article one paragraph (bare CR) | 689588f1a0 (verified live 5 Dec; after shot retaken live 12 Dec) |
+| English posts | gd-fence | groupdocs.cloud, en | Text inside code blocks (generator's stray fence) | dee72c63 |
+| | ch-shortcode | conholdate.com, en | `{{ figure }}` printed as text | 5707bb85 |
+| | ch-cut | conholdate.com, en | Post cut off by the optimizer | adc1337b |
+| Not fixed (live) | nf-heading | aspose.cloud, de | Heading left in English (translation agent, handoff 1 Dec) | — |
+| | nf-garbled-ko | conholdate.com, ko | Model answer as title (queued for retranslation) | — |
+| | nf-english-zh | conholdate.com, zh | English title | — |
+| | nf-gdcom-vi | groupdocs.com, vi | Title "This is the title field for a technical blog post" (monitor only) | — |
+
+## Done
+
+- 5 Dec: shots, gallery, post draft; figures checked against the sources (several corrected before publishing).
+- 5 Dec: problem section extended with the history of translation methods (Shoaib Khan: authors used different tools
+  and techniques over the years). Evidence from the repos' commit styles: by hand by different authors 2022–2025
+  ("added translations", "published translations"), "Daily Blogs Translation" pipeline 2025–2026, translation agent
+  2026 ("Translate/Retranslate articles for"), blog.groupdocs.com's own automated tool ("chore: translate blog posts").
+  Blame cannot attribute issues to a method (most files were last moved by "Restructured category" etc.), so the post
+  links methods to their signature issues instead of giving counts per method.
+- 12 Dec: ac-cr marked verified live, after shot retaken from the live page; artifact republished.
+- Pushed: origin, shoaibkhan, gitlab (gitlab needs the internal network; login in macOS Keychain since 5 Dec).
+
+## Pending
+
+1. **Style:** Shoaib Khan sends sample announcement posts; restyle the draft to match (length, tone, headings).
+2. **Refresh figures right before posting:** they are as of 5 Dec (health, items, commits, verified fixes); re-run the
+   totals (agent-fixes rows, `git log --grep 'Fixed by Health and Recovery Agent'` per blog repo) and `docs/impact.md`.
+3. **Consider adding** the week of 7–11 Dec (five blogs moved AWS → Ceph with deploy fixes, QA hosts noindex,
+   `/hosting/` page) as a highlight, if Shoaib Khan wants it in the post.
+4. **Images in WordPress:** upload `pairs/*.png` and replace each `src="pairs/…"` in the draft.
+5. **Sharing:** the gallery is private (owner); it shows post bylines (public pages). Shoaib Khan shares it from claude.ai.
+6. Optional: pictures for fixes that are not visible on a page (SEO tags in `<body>`, the Redirects.json outage).
+7. Found while making the shots (in `docs/identified-issues.md`): conholdate.cloud "Home" label in English (already
+   listed), conholdate.com "Table of Contents" in English on translated posts (new), and a likely false positive of
+   `post_body_cut_off` on blog.groupdocs.com (to review).
