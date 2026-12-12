@@ -83,6 +83,14 @@ workflow-dispatch API for the 10 runs; GitHub crons kept as fallback). Current c
    5 Dec) right before posting; maybe add the Ceph week as a highlight; upload `pairs/*.png` to WordPress. Found while
    shooting, in `docs/identified-issues.md`: conholdate.com "Table of Contents" English on translated posts (new),
    conholdate.cloud "Home" label still English, `post_body_cut_off` likely false positive on blog.groupdocs.com.
+7. **Investigate: why some retranslated posts have a `url:` without the trailing slash** (Shoaib Khan, 12 Dec). Example
+   blog.aspose.com: `url: /uk/email/render-emails-to-html-using-python`, same for `/ar/…`
+   (email/2025-04-10-render-emails-in-html-using-python, retranslated 10 Dec, a925f113c6).
+   **First look, 12 Dec:** the English `index.md` has no slash either, nor do the 21 translations, so here it is
+   inherited: `update_url_with_language` in the translation agent (`tools/translation_agent/translator.py:370`,
+   called at 461) only puts `/<lang>` before the English `url:` and never adds a slash. To do: count the
+   affected posts per blog (English vs translation only: any translation without a slash whose English post has one is
+   another cause); then decide: fix the English `url:` first, and have the agent add the slash.
 
 **Later (not blockers):** blog.aspose.com llms.txt (404, port F20) and its 3-step split review (tags job could run
 beside home pages: ≈ 1 h less a day; check sync/--delete overlap first); its syncs never delete removed posts.
