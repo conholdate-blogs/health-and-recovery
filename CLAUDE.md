@@ -90,7 +90,13 @@ workflow-dispatch API for the 10 runs; GitHub crons kept as fallback). Current c
    inherited: `update_url_with_language` in the translation agent (`tools/translation_agent/translator.py:370`,
    called at 461) only puts `/<lang>` before the English `url:` and never adds a slash. To do: count the
    affected posts per blog (English vs translation only: any translation without a slash whose English post has one is
-   another cause); then decide: fix the English `url:` first, and have the agent add the slash.
+   another cause).
+   **Decided (Shoaib Khan, 12 Dec), for the week of 14 Dec:** (a) fix the translation agent:
+   `update_url_with_language` always ends the URL with `/`, with tests (slash missing, slash present, language prefix
+   already there); push asks; (b) add the slash to the English `url:` first, then its translations, in each blog's
+   round, never in translations only. Before (b): check that a slash-only English commit does not queue the post for
+   retranslation (it restarts the 72 h wait), and that the built site stays identical (it did on blog.aspose.cloud,
+   661 files, batch 4e).
 
 **Later (not blockers):** blog.aspose.com llms.txt (404, port F20) and its 3-step split review (tags job could run
 beside home pages: ≈ 1 h less a day; check sync/--delete overlap first); its syncs never delete removed posts.
