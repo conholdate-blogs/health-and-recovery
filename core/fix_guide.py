@@ -818,12 +818,12 @@ _ROWS = [
      "Headings, tables, lists and paragraphs run together on the live page, although the text itself is complete.",
      "Convert the file's line endings to LF; the text stays the same. No retranslation needed.",
      "The page shows the English post's headings and tables; next repo check has no item."),
-    ("slash_redirect_temporary", "Crawl & indexing", "No-slash URL forwards with 302",
-     "A URL without its trailing slash answers a temporary redirect (302/307) to the slash form; S3 website hosting "
-     "does this for folders.",
-     "Small: links without the slash pass through a redirect marked temporary; Google usually settles on the target, "
-     "but a permanent redirect states it.",
-     "Answer 301 at the CDN (e.g. a CloudFront function that adds the slash).",
+    ("slash_redirect_temporary", "Crawl & indexing", "No-slash URL without a 301",
+     "A URL without its trailing slash does not answer a permanent redirect to the slash form: it answers a temporary "
+     "one (302/307, S3 website hosting) or serves the page itself with 200 (Ceph storage).",
+     "Small: the same page answers at two URLs or behind a redirect marked temporary; the canonical usually settles it "
+     "for Google, but a permanent redirect states it and saves crawl visits.",
+     "Answer 301 to the slash form at the server or CDN (nginx, a BunnyCDN edge rule or a CloudFront function).",
      "curl -I on a URL without the slash shows 301; next repo check has no item."),
     ("section_lists_home_posts", "Site structure", "Section page repeats the home list",
      "The blog has one main section, so its section page (e.g. /conholdate.total/) lists exactly the posts the home "

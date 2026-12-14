@@ -296,6 +296,22 @@ def test_site_checks_found_by_hand_on_a_small_blog(tmp_path):
     assert {f["check"] for f in report["findings"]} >= set(by)
 
 
+def test_slash_check_by_answer():
+    """302 and a plain 200 both miss the permanent redirect; 301, 308 and 404 are no issue (14 Dec 2026, Ceph)."""
+    def notes(status, codes):
+        class Host:
+            def get(self, url, headers=None):
+                return FetchResult(url, status, final_url=url + "/" if codes else url,
+                                   redirects=[url] * len(codes), redirect_statuses=codes)
+        audit = RepoAudit.__new__(RepoAudit)
+        audit.fetcher = Host()
+        return [(i["link"], i["note"]) for i in audit.check_slash(HOST, {"p": {"": ("/b/", "index.md")}})]
+
+    assert notes(200, []) == [("/b", "200 without a redirect"), ("/tags", "200 without a redirect")]
+    assert [n for _, n in notes(200, [302])] == [f"302 to https://{HOST}/b/", f"302 to https://{HOST}/tags/"]
+    assert notes(200, [301]) == notes(200, [308]) == notes(404, []) == []
+
+
 def test_menu_ids_the_menu_script_cannot_use(tmp_path):
     repo = tmp_path / "repo"
     git(tmp_path, "init", "-q", str(repo))

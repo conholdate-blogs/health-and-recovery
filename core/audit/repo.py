@@ -220,7 +220,7 @@ CHECKS = {
     # alt="…" and the deploy stopped ("got positional parameter"); older Hebrew files translated caption= itself
     "post_shortcode_param_broken": ("onpage", "broken", "Shortcode parameters broken by a quote or a translated name",
                                     "Shortcode parameter names stay English and values hold no plain \"", 1, "S"),
-    "slash_redirect_temporary": ("crawl", "improvable", "URLs without the trailing slash forward with a 302",
+    "slash_redirect_temporary": ("crawl", "improvable", "URLs without the trailing slash don't forward with a 301",
                                  "A URL without its trailing slash answers a permanent redirect (301/308)", 3, "S"),
 }
 
@@ -1159,8 +1159,9 @@ class RepoAudit:
                       for d, page, _ in newest if page.rstrip("/") + "/" not in listed]
 
     def check_slash(self, host: str, urls: dict) -> list[dict]:
-        """A few URLs without their trailing slash (a post, the tags list, a language home): does the host forward
-        them with a permanent redirect? S3 website hosting answers 302 for folders."""
+        """A few URLs without their trailing slash (a post, the tags list): does the host forward them with a permanent
+        redirect? S3 website hosting answers 302 for folders; Ceph behind BunnyCDN serves the page itself with 200
+        (14 Dec 2026: the check then closed the issue on four blogs although nothing forwards)."""
         en = sorted(u for by in urls.values() if "" in by and (u := by[""][0]).startswith("/") and u != "/")
         paths = ([en[0]] if en else []) + ["/tags/"]
         out = []
@@ -1168,10 +1169,13 @@ class RepoAudit:
             bare = "/" + p.strip("/")
             res = self.fetcher.get(f"https://{host}{quote(bare, safe='/%-._~')}")
             codes = res.redirect_statuses
-            if codes and codes[0] in (302, 307) and res.status == 200:
+            temporary = bool(codes) and codes[0] in (302, 307) and res.status == 200
+            no_redirect = not codes and res.status == 200
+            if temporary or no_redirect:
                 out.append({"check": "slash_redirect_temporary", "file": "(host)", "line": 0, "link": bare,
                             "page": f"https://{host}{bare}", "fix": "301 to the URL with /",
-                            "note": f"{codes[0]} to {res.final_url}", "commit": None})
+                            "note": f"{codes[0]} to {res.final_url}" if temporary else "200 without a redirect",
+                            "commit": None})
         return out
 
     def check_duplicate_urls(self, host: str, urls: dict[str, dict[str, tuple[str, str]]], commit=None) -> list[dict]:

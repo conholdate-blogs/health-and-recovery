@@ -24,7 +24,7 @@ rules:
     status: active
   - id: URL-2
     rule: A URL without its trailing slash answers a permanent redirect (301) to the slash form.
-    why: A temporary redirect (302) does not state which URL is the real one.
+    why: A temporary redirect (302), or the page itself at both URLs (200), does not state which URL is the real one.
     set_by: Health and Recovery Agent
     date: 2026-11-12
     checks: [slash_redirect_temporary]
