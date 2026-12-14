@@ -1,9 +1,9 @@
 {
  "tenant": "conholdate.com",
- "date": "2026-12-04",
+ "date": "2026-12-14",
  "search_window": [
-  "2026-11-04",
-  "2026-12-01"
+  "2026-11-14",
+  "2026-12-11"
  ],
  "hosts": {
   "blog.conholdate.com": {
@@ -63,17 +63,17 @@
    "tag_listing_pages": 43870,
    "pages_beyond_cap": 252,
    "cap": 50,
-   "discovery_run": 13,
+   "discovery_run": 14,
    "sitemap_urls": 10170,
    "sitemap_tag_urls": 0,
    "search": {
-    "clicks": 2765,
-    "tag_clicks": 53,
-    "tag_impressions": 4467,
-    "tag_pages_with_clicks": 41,
+    "clicks": 2829,
+    "tag_clicks": 60,
+    "tag_impressions": 4638,
+    "tag_pages_with_clicks": 47,
     "paged_clicks": 0,
-    "paged_impressions": 5,
-    "paged_pages_seen": 4,
+    "paged_impressions": 6,
+    "paged_pages_seen": 5,
     "deep_paged_clicks": 0
    },
    "tag_robots": {
@@ -119,7 +119,7 @@
      "non_english": {
       "urls": 25,
       "clicks": 0,
-      "impressions": 965,
+      "impressions": 865,
       "live": {
        "200": 22,
        "301": 3
@@ -131,19 +131,19 @@
       "page": "https://blog.conholdate.com/ru/tag/%D0%BE%D0%B1%D1%80%D0%B5%D0%B7%D0%BA%D0%B0-png-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/",
       "kind": "non_english",
       "clicks": 0,
-      "impressions": 499
+      "impressions": 463
      },
      {
       "page": "https://blog.conholdate.com/ru/tag/%D0%BE%D0%B1%D1%80%D0%B5%D0%B7%D0%BA%D0%B0-jpg-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/",
       "kind": "non_english",
       "clicks": 0,
-      "impressions": 107
+      "impressions": 93
      },
      {
       "page": "https://blog.conholdate.com/ru/tag/%D0%BE%D0%B1%D1%80%D0%B5%D0%B7%D0%BA%D0%B0-%D1%84%D0%BE%D1%82%D0%BE-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/",
       "kind": "non_english",
       "clicks": 0,
-      "impressions": 32
+      "impressions": 29
      },
      {
       "page": "https://blog.conholdate.com/vi/tag/c%C3%A1ch-so-s%C3%A1nh-hai-h%C3%ACnh-%E1%BA%A3nh-tr%E1%BB%B1c-tuy%E1%BA%BFn/",
@@ -164,19 +164,13 @@
       "impressions": 12
      },
      {
-      "page": "https://blog.conholdate.com/ru/tag/%D1%81%D1%80%D0%B0%D0%B2%D0%BD%D0%B8%D1%82%D0%B5-%D0%B4%D0%B2%D0%B5-%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%BA%D0%B8-%D0%BD%D0%B0-%D0%BD%D0%B0%D0%BB%D0%B8%D1%87%D0%B8%D0%B5-%D1%80%D0%B0%D0%B7%D0%BB%D0%B8%D1%87%D0%B8%D0%B9-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD/",
+      "page": "https://blog.conholdate.com/pt/tag/compare-duas-imagens-e-encontre-as-diferen%C3%A7as/",
       "kind": "non_english",
       "clicks": 0,
-      "impressions": 9
+      "impressions": 5
      },
      {
       "page": "https://blog.conholdate.com/zh/tag/%E5%9C%A8%E7%BA%BF%E8%A3%81%E5%89%AA-png/",
-      "kind": "non_english",
-      "clicks": 0,
-      "impressions": 6
-     },
-     {
-      "page": "https://blog.conholdate.com/pt/tag/compare-duas-imagens-e-encontre-as-diferen%C3%A7as/",
       "kind": "non_english",
       "clicks": 0,
       "impressions": 5
@@ -236,6 +230,12 @@
       "impressions": 1
      },
      {
+      "page": "https://blog.conholdate.com/fa/tag/%D8%AF%D9%88-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1-%D8%B1%D8%A7-%D8%A8%D9%87%D8%B5%D9%88%D8%B1%D8%AA-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%81%D8%A7%D9%88%D8%AA%D9%87%D8%A7-%D9%85%D9%82%D8%A7%DB%8C%D8%B3%D9%87-%DA%A9%D9%86%DB%8C%D8%AF/",
+      "kind": "non_english",
+      "clicks": 0,
+      "impressions": 1
+     },
+     {
       "page": "https://blog.conholdate.com/ja/tag/2-%E3%81%A4%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E6%AF%94%E8%BC%83%E3%81%97%E3%81%A6%E9%81%95%E3%81%84%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B%E7%94%BB%E5%83%8F%E3%82%92%E6%AF%94%E8%BC%83%E3%81%99%E3%82%8B%E7%84%A1%E6%96%99%E3%81%AE%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3-%E3%83%84%E3%83%BC%E3%83%AB2-%E3%81%A4%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%A7%E6%AF%94%E8%BC%83%E3%81%97%E3%81%A6%E9%81%95%E3%81%84%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B/",
       "kind": "non_english",
       "clicks": 0,
@@ -261,8 +261,8 @@
      }
     ],
     "window": [
-     "2025-08-08",
-     "2026-12-01"
+     "2025-08-18",
+     "2026-12-11"
     ]
    }
   }
