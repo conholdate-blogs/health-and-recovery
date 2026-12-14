@@ -1,9 +1,9 @@
 {
  "tenant": "groupdocs.cloud",
- "date": "2026-12-04",
+ "date": "2026-12-14",
  "search_window": [
-  "2026-11-04",
-  "2026-12-01"
+  "2026-11-14",
+  "2026-12-11"
  ],
  "hosts": {
   "blog.groupdocs.cloud": {
@@ -63,17 +63,17 @@
    "tag_listing_pages": 43016,
    "pages_beyond_cap": 171,
    "cap": 50,
-   "discovery_run": 18,
+   "discovery_run": 19,
    "sitemap_urls": 11115,
    "sitemap_tag_urls": 0,
    "search": {
-    "clicks": 771,
-    "tag_clicks": 26,
-    "tag_impressions": 2658,
-    "tag_pages_with_clicks": 18,
+    "clicks": 833,
+    "tag_clicks": 28,
+    "tag_impressions": 2904,
+    "tag_pages_with_clicks": 19,
     "paged_clicks": 0,
-    "paged_impressions": 56,
-    "paged_pages_seen": 4,
+    "paged_impressions": 58,
+    "paged_pages_seen": 5,
     "deep_paged_clicks": 0
    },
    "tag_robots": {
@@ -137,7 +137,8 @@
     "window": [
      "2025-08-08",
      "2026-12-01"
-    ]
+    ],
+    "error": "The read operation timed out"
    }
   }
  }

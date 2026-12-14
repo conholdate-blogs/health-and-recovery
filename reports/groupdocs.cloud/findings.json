@@ -1716,23 +1716,23 @@
     },
     "affected_pages": 131,
     "impact": {
-      "clicks_28d": 4,
-      "impressions_28d": 1308,
+      "clicks_28d": 3,
+      "impressions_28d": 1594,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 19,
-      "past_impressions": 1956,
-      "lost_clicks": 15,
-      "lost_impressions": 648,
+      "past_clicks": 21,
+      "past_impressions": 1650,
+      "lost_clicks": 18,
+      "lost_impressions": 56,
       "past_window": [
-        "2026-05-06",
-        "2026-06-02"
+        "2026-05-16",
+        "2026-06-12"
       ],
       "scored_on": "at stake",
       "score": 5,
       "window": [
-        "2026-11-04",
-        "2026-12-01"
+        "2026-11-14",
+        "2026-12-11"
       ]
     },
     "effort": "S",
@@ -1743,7 +1743,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-06",
     "first_seen_run": "link-audit-run16",
-    "last_seen_run": "link-audit-run73",
+    "last_seen_run": "link-audit-run79",
     "resolved_run": null,
     "resolved_at": null,
     "check": "link_redirected",
@@ -2426,14 +2426,14 @@
     "effort": "S",
     "fix_tier": 3,
     "fix_channel": "git-pr",
-    "status": "open",
+    "status": "resolved",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
     "last_seen_run": "repo-audit-run74",
-    "resolved_run": null,
-    "resolved_at": null,
+    "resolved_run": "repo-audit-run80",
+    "resolved_at": "2026-12-14T11:05:49+00:00",
     "check": "slash_redirect_temporary",
     "notes": []
   },
@@ -2547,6 +2547,1209 @@
     "resolved_run": "structure-audit-2026-11-26",
     "resolved_at": "2026-11-26T09:46:49+00:00",
     "check": "section_lists_home_posts",
+    "notes": []
+  },
+  {
+    "id": "crawl-261214-1",
+    "key": "crawl/link_date_url/blog.groupdocs.cloud/post",
+    "source": "repo-audit",
+    "tenant": "groupdocs.cloud",
+    "subdomain": "blog.groupdocs.cloud",
+    "template": "post",
+    "dimension": "crawl",
+    "type": "improvable",
+    "title": "Posts link to old dated URLs",
+    "evidence": {
+      "urls": [
+        "https://blog.groupdocs.cloud/ar/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+        "https://blog.groupdocs.cloud/de/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+        "https://blog.groupdocs.cloud/es/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+        "https://blog.groupdocs.cloud/fa/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+        "https://blog.groupdocs.cloud/fr/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+        "https://blog.groupdocs.cloud/id/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+        "https://blog.groupdocs.cloud/it/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+        "https://blog.groupdocs.cloud/ja/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+        "https://blog.groupdocs.cloud/ko/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+        "https://blog.groupdocs.cloud/annotation/extract-or-remove-annotations-from-word-files-using-python/"
+      ],
+      "observed": "114 entries or files; None: 114",
+      "expected": "Internal links use the post's current URL, never /YYYY/MM/DD/<slug>/",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.ar.md",
+          "line": 172,
+          "note": null,
+          "fix": "/ar/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.de.md",
+          "line": 172,
+          "note": null,
+          "fix": "/de/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.es.md",
+          "line": 172,
+          "note": null,
+          "fix": "/es/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.fa.md",
+          "line": 172,
+          "note": null,
+          "fix": "/fa/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fr/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.fr.md",
+          "line": 172,
+          "note": null,
+          "fix": "/fr/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/id/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.id.md",
+          "line": 172,
+          "note": null,
+          "fix": "/id/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/it/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.it.md",
+          "line": 172,
+          "note": null,
+          "fix": "/it/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ja/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.ja.md",
+          "line": 172,
+          "note": null,
+          "fix": "/ja/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ko/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.ko.md",
+          "line": 172,
+          "note": null,
+          "fix": "/ko/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.md",
+          "line": 116,
+          "note": null,
+          "fix": "/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pl/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.pl.md",
+          "line": 172,
+          "note": null,
+          "fix": "/pl/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pt/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.pt.md",
+          "line": 172,
+          "note": null,
+          "fix": "/pt/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ru/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.ru.md",
+          "line": 172,
+          "note": null,
+          "fix": "/ru/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/th/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.th.md",
+          "line": 172,
+          "note": null,
+          "fix": "/th/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/tr/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.tr.md",
+          "line": 172,
+          "note": null,
+          "fix": "/tr/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/uk/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.uk.md",
+          "line": 172,
+          "note": null,
+          "fix": "/uk/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/vi/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.vi.md",
+          "line": 172,
+          "note": null,
+          "fix": "/vi/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh-hant/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.zh-hant.md",
+          "line": 172,
+          "note": null,
+          "fix": "/zh-hant/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh/annotation/extract-or-remove-annotations-from-word-files-using-python/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-03-26-extract-or-remove-annotations-from-word-files-using-python/index.zh.md",
+          "line": 172,
+          "note": null,
+          "fix": "/zh/viewer/render-project-data-from-mpp-to-pdf-in-python/",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.ar.md",
+          "line": 201,
+          "note": null,
+          "fix": "/ar/parser/extract-data-from-pdf-using-rest-api-in-node-js/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.ar.md",
+          "line": 202,
+          "note": null,
+          "fix": "/ar/parser/parse-word-documents-using-rest-api-in-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.ar.md",
+          "line": 203,
+          "note": null,
+          "fix": "/ar/parser/extract-specific-data-from-pdf-using-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.ar.md",
+          "line": 204,
+          "note": null,
+          "fix": "/ar/parser/extract-images-from-pdf-documents-using-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.ar.md",
+          "line": 205,
+          "note": null,
+          "fix": "/ar/parser/extract-text-from-pdf-using-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.de.md",
+          "line": 201,
+          "note": null,
+          "fix": "/de/parser/extract-data-from-pdf-using-rest-api-in-node-js/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.de.md",
+          "line": 202,
+          "note": null,
+          "fix": "/de/parser/parse-word-documents-using-rest-api-in-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.de.md",
+          "line": 203,
+          "note": null,
+          "fix": "/de/parser/extract-specific-data-from-pdf-using-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.de.md",
+          "line": 204,
+          "note": null,
+          "fix": "/de/parser/extract-images-from-pdf-documents-using-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.de.md",
+          "line": 205,
+          "note": null,
+          "fix": "/de/parser/extract-text-from-pdf-using-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.es.md",
+          "line": 201,
+          "note": null,
+          "fix": "/es/parser/extract-data-from-pdf-using-rest-api-in-node-js/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.es.md",
+          "line": 202,
+          "note": null,
+          "fix": "/es/parser/parse-word-documents-using-rest-api-in-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.es.md",
+          "line": 203,
+          "note": null,
+          "fix": "/es/parser/extract-specific-data-from-pdf-using-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.es.md",
+          "line": 204,
+          "note": null,
+          "fix": "/es/parser/extract-images-from-pdf-documents-using-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.es.md",
+          "line": 205,
+          "note": null,
+          "fix": "/es/parser/extract-text-from-pdf-using-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.fa.md",
+          "line": 201,
+          "note": null,
+          "fix": "/fa/parser/extract-data-from-pdf-using-rest-api-in-node-js/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.fa.md",
+          "line": 202,
+          "note": null,
+          "fix": "/fa/parser/parse-word-documents-using-rest-api-in-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.fa.md",
+          "line": 203,
+          "note": null,
+          "fix": "/fa/parser/extract-specific-data-from-pdf-using-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.fa.md",
+          "line": 204,
+          "note": null,
+          "fix": "/fa/parser/extract-images-from-pdf-documents-using-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.fa.md",
+          "line": 205,
+          "note": null,
+          "fix": "/fa/parser/extract-text-from-pdf-using-python/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fr/parser/java-dom-parser-extract-text-from-xml-documents-using-java/",
+          "file": "content/GroupDocs.Cloud/parser/2023-06-17-java-dom-parser-extract-text-from-xml-documents-using-java/index.fr.md",
+          "line": 201,
+          "note": null,
+          "fix": "/fr/parser/extract-data-from-pdf-using-rest-api-in-node-js/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        }
+      ]
+    },
+    "affected_pages": 114,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 6,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 40,
+      "lost_clicks": 0,
+      "lost_impressions": 34,
+      "past_window": [
+        "2026-05-16",
+        "2026-06-12"
+      ],
+      "scored_on": "lost",
+      "score": 0,
+      "window": [
+        "2026-11-14",
+        "2026-12-11"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-14",
+    "first_seen_run": "repo-audit-run80",
+    "last_seen_run": "repo-audit-run80",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "link_date_url",
+    "notes": []
+  },
+  {
+    "id": "crawl-261214-2",
+    "key": "crawl/post_url_no_trailing_slash/blog.groupdocs.cloud/post",
+    "source": "repo-audit",
+    "tenant": "groupdocs.cloud",
+    "subdomain": "blog.groupdocs.cloud",
+    "template": "post",
+    "dimension": "crawl",
+    "type": "improvable",
+    "title": "Post urls written without the trailing slash",
+    "evidence": {
+      "urls": [
+        "https://blog.groupdocs.cloud/ar/comparison/compare-pdf-files-in-csharp",
+        "https://blog.groupdocs.cloud/de/comparison/compare-pdf-files-in-csharp",
+        "https://blog.groupdocs.cloud/es/comparison/compare-pdf-files-in-csharp",
+        "https://blog.groupdocs.cloud/fa/comparison/compare-pdf-files-in-csharp",
+        "https://blog.groupdocs.cloud/fr/comparison/compare-pdf-files-in-csharp",
+        "https://blog.groupdocs.cloud/id/comparison/compare-pdf-files-in-csharp",
+        "https://blog.groupdocs.cloud/it/comparison/compare-pdf-files-in-csharp",
+        "https://blog.groupdocs.cloud/ja/comparison/compare-pdf-files-in-csharp",
+        "https://blog.groupdocs.cloud/ko/comparison/compare-pdf-files-in-csharp",
+        "https://blog.groupdocs.cloud/comparison/compare-pdf-files-in-csharp"
+      ],
+      "observed": "2,013 entries or files; written without the trailing slash: 2,013",
+      "expected": "A post's url ends with /, as Hugo publishes it",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.ar.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /ar/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.de.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /de/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.es.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /es/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.fa.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /fa/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fr/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.fr.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /fr/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/id/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.id.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /id/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/it/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.it.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /it/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ja/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.ja.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /ja/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ko/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.ko.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /ko/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pl/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.pl.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /pl/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pt/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.pt.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /pt/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ru/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.ru.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /ru/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/th/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.th.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /th/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/tr/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.tr.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /tr/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/uk/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.uk.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /uk/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/vi/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.vi.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /vi/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh-hant/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.zh-hant.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /zh-hant/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh/comparison/compare-pdf-files-in-csharp",
+          "file": "content/GroupDocs.Cloud/comparison/2024-07-25-compare-pdf-files-in-csharp/index.zh.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /zh/comparison/compare-pdf-files-in-csharp/",
+          "commit": "9ce550a7 2024-07-29 Improved version with translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.ar.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /ar/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.de.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /de/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.es.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /es/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.fa.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /fa/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fr/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.fr.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /fr/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/id/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.id.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /id/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/it/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.it.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /it/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ja/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.ja.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /ja/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ko/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.ko.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /ko/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pl/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.pl.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /pl/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pt/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.pt.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /pt/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ru/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.ru.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /ru/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/th/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.th.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /th/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/tr/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.tr.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /tr/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/uk/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.uk.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /uk/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/vi/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.vi.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /vi/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh-hant/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.zh-hant.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /zh-hant/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh/conversion/convert-svg-to-png-using-svg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-12-convert-svg-to-png-using-svg-to-png-converter/index.zh.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /zh/conversion/convert-svg-to-png-using-svg-to-png-converter/",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/conversion/convert-jpg-to-png-using-jpg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-17-convert-jpg-to-png-using-jpg-to-png-converter/index.ar.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /ar/conversion/convert-jpg-to-png-using-jpg-to-png-converter/",
+          "commit": "05f3feca 2025-05-13 Language prefix added to all blog categories"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/conversion/convert-jpg-to-png-using-jpg-to-png-converter",
+          "file": "content/GroupDocs.Cloud/conversion/2023-10-17-convert-jpg-to-png-using-jpg-to-png-converter/index.de.md",
+          "line": 1,
+          "note": "written without the trailing slash",
+          "fix": "url: /de/conversion/convert-jpg-to-png-using-jpg-to-png-converter/",
+          "commit": "05f3feca 2025-05-13 Language prefix added to all blog categories"
+        }
+      ]
+    },
+    "affected_pages": 2013,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 47,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 97,
+      "lost_clicks": 0,
+      "lost_impressions": 50,
+      "past_window": [
+        "2026-05-16",
+        "2026-06-12"
+      ],
+      "scored_on": "at stake",
+      "score": 1,
+      "window": [
+        "2026-11-14",
+        "2026-12-11"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-14",
+    "first_seen_run": "repo-audit-run80",
+    "last_seen_run": "repo-audit-run80",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "post_url_no_trailing_slash",
+    "notes": []
+  },
+  {
+    "id": "crawl-261214-3",
+    "key": "crawl/link_no_trailing_slash/blog.groupdocs.cloud/post",
+    "source": "repo-audit",
+    "tenant": "groupdocs.cloud",
+    "subdomain": "blog.groupdocs.cloud",
+    "template": "post",
+    "dimension": "crawl",
+    "type": "improvable",
+    "title": "Internal links without the trailing slash",
+    "evidence": {
+      "urls": [
+        "https://blog.groupdocs.cloud/ar/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+        "https://blog.groupdocs.cloud/de/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+        "https://blog.groupdocs.cloud/es/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+        "https://blog.groupdocs.cloud/fa/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+        "https://blog.groupdocs.cloud/fr/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+        "https://blog.groupdocs.cloud/id/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+        "https://blog.groupdocs.cloud/it/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+        "https://blog.groupdocs.cloud/ja/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+        "https://blog.groupdocs.cloud/ko/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+        "https://blog.groupdocs.cloud/merger/merge-jpg-files-in-nodejs-free-jpg-merger"
+      ],
+      "observed": "19 entries or files; None: 19",
+      "expected": "Internal links to pages end with / (the no-slash address answers a redirect)",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.ar.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/ar/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.de.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/de/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.es.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/es/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.fa.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/fa/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fr/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.fr.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/fr/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/id/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.id.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/id/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/it/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.it.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/it/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ja/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.ja.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/ja/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ko/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.ko.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/ko/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.md",
+          "line": 111,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pl/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.pl.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/pl/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pt/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.pt.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/pt/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ru/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.ru.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/ru/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/th/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.th.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/th/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/tr/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.tr.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/tr/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/uk/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.uk.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/uk/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/vi/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.vi.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/vi/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh-hant/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.zh-hant.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/zh-hant/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh/merger/merge-jpg-files-in-nodejs-free-jpg-merger",
+          "file": "content/GroupDocs.Cloud/merger/2023-10-19-merge-jpg-files-in-node-js-free-jpg-merger/index.zh.md",
+          "line": 139,
+          "note": null,
+          "fix": "https://blog.groupdocs.cloud/zh/conversion/convert-jpg-to-pdf-using-image-to-pdf-converter/",
+          "commit": "6a61dd48 2025-05-13 Language prefix added for Merger blog posts"
+        }
+      ]
+    },
+    "affected_pages": 19,
+    "impact": {
+      "clicks_28d": 3,
+      "impressions_28d": 133,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 22,
+      "past_impressions": 315,
+      "lost_clicks": 19,
+      "lost_impressions": 182,
+      "past_window": [
+        "2026-05-16",
+        "2026-06-12"
+      ],
+      "scored_on": "lost",
+      "score": 4,
+      "window": [
+        "2026-11-14",
+        "2026-12-11"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-14",
+    "first_seen_run": "repo-audit-run80",
+    "last_seen_run": "repo-audit-run80",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "link_no_trailing_slash",
+    "notes": []
+  },
+  {
+    "id": "crawl-261214-4",
+    "key": "crawl/post_url_not_english/blog.groupdocs.cloud/post",
+    "source": "repo-audit",
+    "tenant": "groupdocs.cloud",
+    "subdomain": "blog.groupdocs.cloud",
+    "template": "post",
+    "dimension": "crawl",
+    "type": "incorrect",
+    "title": "English posts with non-English characters in their URL",
+    "evidence": {
+      "urls": [
+        "https://blog.groupdocs.cloud/total/groupdocs-newsletter-march-2017–-apis-updates-code-examples/",
+        "https://blog.groupdocs.cloud/total/groupdocs-developer-apis-–-free-email-newsletter-april-2017/",
+        "https://blog.groupdocs.cloud/total/groupdocs-newsletter-may-2017–-apis-updates-code-examples/",
+        "https://blog.groupdocs.cloud/total/groupdocs-newsletter-june-2017–-document-manipulation-api-updates-code-examples/",
+        "https://blog.groupdocs.cloud/total/groupdocs-newsletter-july-2017–-document-manipulation-api-updates-code-examples/",
+        "https://blog.groupdocs.cloud/total/groupdocs-newsletter-september-2017–-document-manipulation-apis-updates-and-code-examples/",
+        "https://blog.groupdocs.cloud/total/groupdocs.cloud-january-2019-–-25-off-groupdocs.total-cloud-apis-12-months/"
+      ],
+      "observed": "7 entries or files; characters –: 7",
+      "expected": "An English post's url holds only a-z, 0-9, '-', '.' and '/'",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/total/groupdocs-newsletter-march-2017–-apis-updates-code-examples/",
+          "file": "content/GroupDocs.Cloud/total/2017-03-01-groupdocs-newsletter-march-2017%e2%80%93-apis-updates-code-examples/index.md",
+          "line": 1,
+          "note": "characters –",
+          "fix": "drop the characters (– -> -, ® ’ removed); a new slug for a non-English one",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/total/groupdocs-developer-apis-–-free-email-newsletter-april-2017/",
+          "file": "content/GroupDocs.Cloud/total/2017-04-01-groupdocs-developer-apis-%e2%80%93-free-email-newsletter-april-2017/index.md",
+          "line": 1,
+          "note": "characters –",
+          "fix": "drop the characters (– -> -, ® ’ removed); a new slug for a non-English one",
+          "commit": "6eb6ea7e 2026-11-27 Copied search titles removed: 49 posts had another post's seoTitle (931 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/total/groupdocs-newsletter-may-2017–-apis-updates-code-examples/",
+          "file": "content/GroupDocs.Cloud/total/2017-05-01-groupdocs-newsletter-may-2017%e2%80%93-apis-updates-code-examples/index.md",
+          "line": 1,
+          "note": "characters –",
+          "fix": "drop the characters (– -> -, ® ’ removed); a new slug for a non-English one",
+          "commit": "6eb6ea7e 2026-11-27 Copied search titles removed: 49 posts had another post's seoTitle (931 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/total/groupdocs-newsletter-june-2017–-document-manipulation-api-updates-code-examples/",
+          "file": "content/GroupDocs.Cloud/total/2017-06-01-groupdocs-newsletter-june-2017%e2%80%93-document-manipulation-api-updates-code-examples/index.md",
+          "line": 1,
+          "note": "characters –",
+          "fix": "drop the characters (– -> -, ® ’ removed); a new slug for a non-English one",
+          "commit": "6eb6ea7e 2026-11-27 Copied search titles removed: 49 posts had another post's seoTitle (931 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/total/groupdocs-newsletter-july-2017–-document-manipulation-api-updates-code-examples/",
+          "file": "content/GroupDocs.Cloud/total/2017-07-01-groupdocs-newsletter-july-2017%e2%80%93-document-manipulation-api-updates-code-examples/index.md",
+          "line": 1,
+          "note": "characters –",
+          "fix": "drop the characters (– -> -, ® ’ removed); a new slug for a non-English one",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/total/groupdocs-newsletter-september-2017–-document-manipulation-apis-updates-and-code-examples/",
+          "file": "content/GroupDocs.Cloud/total/2017-09-01-groupdocs-newsletter-september-2017%e2%80%93-document-manipulation-apis-updates-and-code-examples/index.md",
+          "line": 1,
+          "note": "characters –",
+          "fix": "drop the characters (– -> -, ® ’ removed); a new slug for a non-English one",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/total/groupdocs.cloud-january-2019-–-25-off-groupdocs.total-cloud-apis-12-months/",
+          "file": "content/GroupDocs.Cloud/total/2019-01-07-groupdocs.cloud-january-2019-%e2%80%93-25-off-groupdocs.total-cloud-apis-12-months/index.md",
+          "line": 1,
+          "note": "characters –",
+          "fix": "drop the characters (– -> -, ® ’ removed); a new slug for a non-English one",
+          "commit": "6eb6ea7e 2026-11-27 Copied search titles removed: 49 posts had another post's seoTitle (931 files)"
+        }
+      ]
+    },
+    "affected_pages": 7,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 0,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 0,
+      "lost_clicks": 0,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-16",
+        "2026-06-12"
+      ],
+      "scored_on": "at stake",
+      "score": 0,
+      "window": [
+        "2026-11-14",
+        "2026-12-11"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-14",
+    "first_seen_run": "repo-audit-run80",
+    "last_seen_run": "repo-audit-run80",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "post_url_not_english",
     "notes": []
   },
   {
@@ -4077,18 +5280,18 @@
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 2,
+      "past_impressions": 3,
       "lost_clicks": 0,
-      "lost_impressions": 2,
+      "lost_impressions": 3,
       "past_window": [
-        "2026-05-06",
-        "2026-06-02"
+        "2026-05-16",
+        "2026-06-12"
       ],
       "scored_on": "lost",
       "score": 0,
       "window": [
-        "2026-11-04",
-        "2026-12-01"
+        "2026-11-14",
+        "2026-12-11"
       ]
     },
     "effort": "M",
@@ -4099,7 +5302,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run74",
+    "last_seen_run": "repo-audit-run80",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_text_untranslated",
@@ -4558,22 +5761,22 @@
     "affected_pages": 10,
     "impact": {
       "clicks_28d": 1,
-      "impressions_28d": 82,
+      "impressions_28d": 94,
       "source": "gsc-host",
       "share": 0.001,
       "past_clicks": 2,
-      "past_impressions": 99,
+      "past_impressions": 93,
       "lost_clicks": 1,
-      "lost_impressions": 17,
+      "lost_impressions": 0,
       "past_window": [
-        "2026-05-06",
-        "2026-06-02"
+        "2026-05-16",
+        "2026-06-12"
       ],
       "scored_on": "at stake",
       "score": 2,
       "window": [
-        "2026-11-04",
-        "2026-12-01"
+        "2026-11-14",
+        "2026-12-11"
       ]
     },
     "effort": "S",
@@ -4584,7 +5787,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run2",
-    "last_seen_run": "crawl-audit-run69",
+    "last_seen_run": "crawl-audit-run75",
     "resolved_run": null,
     "resolved_at": null,
     "check": "description_length",
@@ -4604,16 +5807,16 @@
       "urls": [
         "https://blog.groupdocs.cloud/",
         "https://blog.groupdocs.cloud/pt/",
-        "https://blog.groupdocs.cloud/uk/",
+        "https://blog.groupdocs.cloud/ar/",
         "https://blog.groupdocs.cloud/fa/",
         "https://blog.groupdocs.cloud/fr/page/2/",
         "https://blog.groupdocs.cloud/it/",
         "https://blog.groupdocs.cloud/page/2/",
         "https://blog.groupdocs.cloud/th/",
         "https://blog.groupdocs.cloud/tr/",
-        "https://blog.groupdocs.cloud/vi/"
+        "https://blog.groupdocs.cloud/uk/"
       ],
-      "observed": "3 of 25 sampled pages (by template: home 3/3); 8 more among pages rechecked because they failed last run. e.g. https://blog.groupdocs.cloud/: no non-empty <h1>; https://blog.groupdocs.cloud/pt/: no non-empty <h1>; https://blog.groupdocs.cloud/uk/: no non-empty <h1>; https://blog.groupdocs.cloud/fa/: no non-empty <h1>; https://blog.groupdocs.cloud/fr/page/2/: no non-empty <h1>",
+      "observed": "3 of 25 sampled pages (by template: home 3/3); 9 more among pages rechecked because they failed last run. e.g. https://blog.groupdocs.cloud/: no non-empty <h1>; https://blog.groupdocs.cloud/pt/: no non-empty <h1>; https://blog.groupdocs.cloud/ar/: no non-empty <h1>; https://blog.groupdocs.cloud/fa/: no non-empty <h1>; https://blog.groupdocs.cloud/fr/page/2/: no non-empty <h1>",
       "expected": "one H1 that states the page topic",
       "locations": [
         {
@@ -4628,7 +5831,7 @@
         },
         {
           "role": "page",
-          "url": "https://blog.groupdocs.cloud/uk/",
+          "url": "https://blog.groupdocs.cloud/ar/",
           "note": "no non-empty <h1>"
         },
         {
@@ -4655,7 +5858,7 @@
         },
         {
           "role": "listed in",
-          "url": "https://blog.groupdocs.cloud/uk/sitemap.xml"
+          "url": "https://blog.groupdocs.cloud/ar/sitemap.xml"
         },
         {
           "role": "listed in",
@@ -4672,22 +5875,22 @@
     "affected_pages": 19,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 30,
+      "impressions_28d": 42,
       "source": "gsc-template",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 164,
+      "past_impressions": 159,
       "lost_clicks": 0,
-      "lost_impressions": 134,
+      "lost_impressions": 117,
       "past_window": [
-        "2026-05-06",
-        "2026-06-02"
+        "2026-05-16",
+        "2026-06-12"
       ],
       "scored_on": "lost",
       "score": 1,
       "window": [
-        "2026-11-04",
-        "2026-12-01"
+        "2026-11-14",
+        "2026-12-11"
       ]
     },
     "effort": "S",
@@ -4698,7 +5901,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run2",
-    "last_seen_run": "crawl-audit-run69",
+    "last_seen_run": "crawl-audit-run75",
     "resolved_run": null,
     "resolved_at": null,
     "check": "h1_missing",
@@ -4773,23 +5976,23 @@
     },
     "affected_pages": 1009,
     "impact": {
-      "clicks_28d": 68,
-      "impressions_28d": 7997,
+      "clicks_28d": 73,
+      "impressions_28d": 9183,
       "source": "gsc-template",
       "share": null,
-      "past_clicks": 198,
-      "past_impressions": 9456,
-      "lost_clicks": 130,
-      "lost_impressions": 1459,
+      "past_clicks": 161,
+      "past_impressions": 8938,
+      "lost_clicks": 88,
+      "lost_impressions": 0,
       "past_window": [
-        "2026-05-06",
-        "2026-06-02"
+        "2026-05-16",
+        "2026-06-12"
       ],
       "scored_on": "at stake",
       "score": 9,
       "window": [
-        "2026-11-04",
-        "2026-12-01"
+        "2026-11-14",
+        "2026-12-11"
       ]
     },
     "effort": "S",
@@ -4800,7 +6003,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run2",
-    "last_seen_run": "crawl-audit-run69",
+    "last_seen_run": "crawl-audit-run75",
     "resolved_run": null,
     "resolved_at": null,
     "check": "title_length",
@@ -4907,22 +6110,22 @@
     "affected_pages": 2,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 16,
+      "impressions_28d": 19,
       "source": "gsc-host",
       "share": 0.0,
       "past_clicks": 0,
-      "past_impressions": 20,
+      "past_impressions": 19,
       "lost_clicks": 0,
-      "lost_impressions": 4,
+      "lost_impressions": 0,
       "past_window": [
-        "2026-05-06",
-        "2026-06-02"
+        "2026-05-16",
+        "2026-06-12"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-04",
-        "2026-12-01"
+        "2026-11-14",
+        "2026-12-11"
       ]
     },
     "effort": "S",
@@ -4933,7 +6136,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "crawl-audit-run19",
-    "last_seen_run": "crawl-audit-run69",
+    "last_seen_run": "crawl-audit-run75",
     "resolved_run": null,
     "resolved_at": null,
     "check": "h1_multiple",
@@ -4955,7 +6158,7 @@
         "https://blog.groupdocs.cloud/comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/",
         "https://blog.groupdocs.cloud/annotation/first-public-release-next-generation-groupdocs.annotation-cloud/"
       ],
-      "observed": "3 of 110 checked pages: /viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/ title: 'annoucing' → 'announcing'; /viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/ title: 'groupdcs' → 'groupdocs'; /comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/ meta description: 'manipulatation' → 'manipulation'; /comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/ meta description: 'alongwith' → 'along with'; /annotation/first-public-release-next-generation-groupdocs.annotation-cloud/ title: 'Clou' → 'Cloud'",
+      "observed": "3 of 112 checked pages: /viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/ title: 'annoucing' → 'announcing'; /viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/ title: 'groupdcs' → 'groupdocs'; /comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/ meta description: 'manipulatation' → 'manipulation'; /comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/ meta description: 'alongwith' → 'along with'; /annotation/first-public-release-next-generation-groupdocs.annotation-cloud/ title: 'Clou' → 'Cloud'",
       "expected": "Correctly spelled titles, H1s and meta descriptions",
       "locations": [
         {
@@ -4996,14 +6199,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-06",
-        "2026-06-02"
+        "2026-05-16",
+        "2026-06-12"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-04",
-        "2026-12-01"
+        "2026-11-14",
+        "2026-12-11"
       ]
     },
     "effort": "S",
@@ -5014,7 +6217,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "text-audit-run22",
-    "last_seen_run": "text-audit-run72",
+    "last_seen_run": "text-audit-run78",
     "resolved_run": null,
     "resolved_at": null,
     "check": "text_typo",
@@ -5419,14 +6622,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-06",
-        "2026-06-02"
+        "2026-05-16",
+        "2026-06-12"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-04",
-        "2026-12-01"
+        "2026-11-14",
+        "2026-12-11"
       ]
     },
     "effort": "S",
@@ -5437,7 +6640,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run74",
+    "last_seen_run": "repo-audit-run80",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_title_length",
@@ -5842,14 +7045,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-06",
-        "2026-06-02"
+        "2026-05-16",
+        "2026-06-12"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-04",
-        "2026-12-01"
+        "2026-11-14",
+        "2026-12-11"
       ]
     },
     "effort": "S",
@@ -5860,7 +7063,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run74",
+    "last_seen_run": "repo-audit-run80",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_description_length",
@@ -6265,14 +7468,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-06",
-        "2026-06-02"
+        "2026-05-16",
+        "2026-06-12"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-04",
-        "2026-12-01"
+        "2026-11-14",
+        "2026-12-11"
       ]
     },
     "effort": "S",
@@ -6283,7 +7486,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run74",
+    "last_seen_run": "repo-audit-run80",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_body_h1",
@@ -6940,14 +8143,14 @@
       "lost_clicks": 0,
       "lost_impressions": 3,
       "past_window": [
-        "2026-05-06",
-        "2026-06-02"
+        "2026-05-16",
+        "2026-06-12"
       ],
       "scored_on": "lost",
       "score": 0,
       "window": [
-        "2026-11-04",
-        "2026-12-01"
+        "2026-11-14",
+        "2026-12-11"
       ]
     },
     "effort": "S",
@@ -6958,7 +8161,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run74",
+    "last_seen_run": "repo-audit-run80",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_front_matter_markup",
