@@ -184,3 +184,10 @@ says to change both files in the same commit. No `Redirects.json` change: old `/
 `/feed/` URLs had 0 clicks, 0 impressions in Search Console (Jul 2025 – Nov 2026), and exact keys cannot express the
 pattern rules. Verify after the push: `/feed/` on QA → 301 `/index.xml` (no deploy needed if the redirector reads the
 file from the repo; else after the QA deploy).
+
+## Scan 14 Dec 2026 (first after the Ceph move)
+
+- Health 100 → **100**, 1 issue type, 2 open items (both the no-slash answer). Snapshot 2026-12-14.
+- **No-slash URLs** (`slash_redirect_temporary`): since the Ceph move they answer 200 without a redirect (AWS: 302).
+  The check first closed the issue by mistake; it now counts a plain 200 too (3834d48) and the issue is open again.
+  Canonical checked on one page: correct. Fix = server 301 (infra message, point 4).

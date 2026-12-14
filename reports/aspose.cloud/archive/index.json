@@ -220,5 +220,17 @@
     "date": "2026-12-06 (2)",
     "label": "After batches 4d\u20134f and the build fix: redirects 75, url slash, line breaks (5 Dec rescan)",
     "runs": "discovery run 9, crawl audit run 45, speed audit run 47, AI audit run 46, text check run 48, link check run 49, repo file check run 50"
+  },
+  {
+    "file": "2026-12-14.html",
+    "date": "2026-12-14",
+    "label": "Live version before the 14 Dec scan (downloaded)",
+    "runs": "discovery run 9, crawl audit run 45, speed audit run 47, AI audit run 46, text check run 48, link check run 49, repo file check run 50"
+  },
+  {
+    "file": "2026-12-14-2.html",
+    "date": "2026-12-14 (2)",
+    "label": "Full scan 14 Dec, first after the Ceph move",
+    "runs": "discovery run 10, crawl audit run 51, speed audit run 53, AI audit run 52, text check run 54, link check run 55, repo file check run 57"
   }
 ]

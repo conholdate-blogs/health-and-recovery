@@ -450,3 +450,12 @@ blog-qa.groupdocs.cloud answered `index, follow` (found by the Hosting check; Sh
 (QA build reads params `env: staging`, `noIndex: true` from config-staging.yml; head.html writes `noindex, nofollow`
 for them), pushed by Shoaib Khan, QA workflow run by the agent; **verified 11 Dec: 64 of 64 sampled QA pages noindex,
 nofollow**, production unchanged. Infra asked for an `X-Robots-Tag: noindex, nofollow` header on every QA host as well.
+
+## Scan 14 Dec 2026 (first after the Ceph move)
+
+- Health 97 → **97**; issue types 12 → 16; open items 7,251 → 9,404; 0 fixed. Snapshot 2026-12-14-2.
+- Counted for the first time (old problems, not new damage): `post_url_no_trailing_slash` 2,013, `link_date_url` 114,
+  `link_no_trailing_slash` 19, `post_url_not_english` 7.
+- **No-slash URLs** (`slash_redirect_temporary`): since the Ceph move they answer 200 without a redirect (AWS: 302).
+  The check first closed the issue by mistake; it now counts a plain 200 too (3834d48) and the issue is open again.
+  Canonical checked on one page: correct. Fix = server 301 (infra message, point 4).

@@ -245,5 +245,11 @@
     "date": "2026-12-04 (2)",
     "label": "Rescan 4 Dec",
     "runs": "discovery run 15, crawl audit run 98, speed audit run 100, AI audit run 99, text check run 101, link check run 102, repo file check run 103"
+  },
+  {
+    "file": "2026-12-14.html",
+    "date": "2026-12-14",
+    "label": "Full scan 14 Dec, first after the Ceph move",
+    "runs": "discovery run 16, crawl audit run 104, speed audit run 106, AI audit run 105, text check run 107, link check run 108, repo file check run 110"
   }
 ]

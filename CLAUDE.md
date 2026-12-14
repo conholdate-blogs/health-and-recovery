@@ -22,7 +22,25 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 refresh with `.venv/bin/python scripts/ops/hosting_check.py` (~10 min) after each migration step, then commit + push.
 State 11 Dec: five blogs on Ceph (groupdocs.cloud repointed 10–11 Dec), blog.groupdocs.com + its QA on AWS.
 
-## Session handoff (Fri 2026-12-11, end of week; next session Mon 14 Dec; read this first)
+## Session notes (Mon 2026-12-14; read this first, then the 11 Dec handoff below)
+
+- **Full scans of the four fixed blogs, run in parallel (~10 min in all; own data folders, no shared output):** health
+  unchanged: conholdate.cloud 100, groupdocs.cloud 97, conholdate.com 79, aspose.cloud 68. Open items rose on
+  conholdate.com and groupdocs.cloud only from the 4–5 Dec checks counting there for the first time. Numbers per blog:
+  their logs, "Scan 14 Dec 2026". Live pages archived first; snapshots 2026-12-14 / -2.
+- **Slash check extended (3834d48):** on Ceph a URL without `/` answers 200 without a redirect; the check had closed the
+  issue on four blogs by mistake. Same check name, issue open again.
+- **blog.aspose.cloud 23d572a5ab pushed:** Node.js Excel-to-Word line dropped (22 files; Shoaib Khan's choice). To do
+  after the next deploy: live check, agent-fixes row.
+- **blog.aspose.com Ceph production run 48853783110 (Fri 11 Dec) failed** in job2 "Build Skeleton Site" (runner lost, no
+  log; cause unconfirmed, CPU/memory possible): posts deployed, home pages, sitemaps, tags and the Bunny purge not. Failed
+  jobs re-run 14 Dec 11:20 UTC (Shoaib Khan). Then: live check; if the same step fails again, look at memory.
+- **Infra message not sent yet** (Shoaib Khan, 14 Dec); its main points re-tested 14 Dec, text updated.
+- Production home pages of all five Ceph blogs: 200, `index, follow` (QA noindex did not leak).
+- **Trap:** in a chained archive + snapshot command, stop when the download fails (use `curl -f`; Python's urllib has no
+  CA certificates here). The live page must be archived before the snapshot is taken.
+
+## Session handoff (Fri 2026-12-11, end of week; read after the 14 Dec notes above)
 
 **Week 7–11 Dec = AWS → Ceph switch of five blogs** (blog.aspose.com, blog.aspose.cloud, blog.groupdocs.cloud,
 blog.conholdate.com, blog.conholdate.cloud + their QA hosts). All served from Ceph and deploying only to Ceph,

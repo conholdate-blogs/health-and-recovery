@@ -303,3 +303,16 @@ blog-qa.aspose.cloud answered `index, follow` (found by the Hosting check; Shoai
 (QA build reads params `env: staging`, `noIndex: true` from config-staging.yml; head.html writes `noindex, nofollow`
 for them), pushed by Shoaib Khan, QA workflow run by the agent; **verified 11 Dec: 64 of 64 sampled QA pages noindex,
 nofollow**, production unchanged. Infra asked for an `X-Robots-Tag: noindex, nofollow` header on every QA host as well.
+
+## Scan 14 Dec 2026 (first after the Ceph move)
+
+- Health 68 → **68**; issue types 35 → 29; open items 14,784 → 14,373; 459 items fixed. Snapshot 2026-12-14-2.
+- Closed: `link_missing_translation` 39, `translation_stale` 64, `post_url_no_trailing_slash` 21, `link_no_trailing_slash` 3,
+  `link_redirected` 1, `post_front_matter_broken` 1.
+- `link_broken` 1 → 22: the Node.js Excel-to-Word link copied into 21 translations (8bc3044f, f447d213). Shoaib Khan,
+  14 Dec: drop the line; **23d572a5ab pushed** (22 files, English and translations together). Waits for the next Ceph
+  production deploy; then live check + agent-fixes row.
+- Sampled title/description duplicates moved only with the sample (title 4 → 5 of 22 sampled posts), not new damage.
+- **No-slash URLs** (`slash_redirect_temporary`): since the Ceph move they answer 200 without a redirect (AWS: 302).
+  The check first closed the issue by mistake; it now counts a plain 200 too (3834d48) and the issue is open again.
+  Canonical checked on one page: correct. Fix = server 301 (infra message, point 4).
