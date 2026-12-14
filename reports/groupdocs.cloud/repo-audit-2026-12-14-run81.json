@@ -1,7 +1,7 @@
 {
   "tenant": "groupdocs.cloud",
   "auditor": "repo-audit",
-  "run_id": 80,
+  "run_id": 81,
   "params": {
     "hosts": [
       "blog.groupdocs.cloud"
@@ -9,7 +9,7 @@
     "sample": 40
   },
   "requests": 44,
-  "duration_s": 68.4,
+  "duration_s": 71.1,
   "stopped_early": false,
   "summary": {
     "blog.groupdocs.cloud": {
@@ -32,7 +32,8 @@
         "post_front_matter_markup": 21,
         "link_no_trailing_slash": 19,
         "post_url_not_english": 7,
-        "post_text_untranslated": 84
+        "post_text_untranslated": 84,
+        "slash_redirect_temporary": 2
       }
     }
   },
@@ -2963,6 +2964,49 @@
         "score": 0
       },
       "effort": "M",
+      "fix_tier": 3,
+      "fix_channel": "git-pr",
+      "status": "open",
+      "detected_at": "2026-12-14"
+    },
+    {
+      "id": "crawl-0005",
+      "tenant": "groupdocs.cloud",
+      "subdomain": "blog.groupdocs.cloud",
+      "template": "host",
+      "dimension": "crawl",
+      "check": "slash_redirect_temporary",
+      "type": "improvable",
+      "title": "URLs without the trailing slash don't forward with a 301",
+      "evidence": {
+        "urls": [
+          "https://blog.groupdocs.cloud/annotation/a-rest-api-solution-to-redact-pdf-text",
+          "https://blog.groupdocs.cloud/tags"
+        ],
+        "observed": "Live test (CDN, not a repo file): https://blog.groupdocs.cloud/annotation/a-rest-api-solution-to-redact-pdf-text answers 200 without a redirect; https://blog.groupdocs.cloud/tags answers 200 without a redirect",
+        "expected": "A URL without its trailing slash answers a permanent redirect (301/308)",
+        "locations": [
+          {
+            "role": "live test",
+            "url": "https://blog.groupdocs.cloud/annotation/a-rest-api-solution-to-redact-pdf-text",
+            "note": "answers 200 without a redirect; try: curl -I https://blog.groupdocs.cloud/annotation/a-rest-api-solution-to-redact-pdf-text",
+            "fix": "301 to the URL with /"
+          },
+          {
+            "role": "live test",
+            "url": "https://blog.groupdocs.cloud/tags",
+            "note": "answers 200 without a redirect; try: curl -I https://blog.groupdocs.cloud/tags",
+            "fix": "301 to the URL with /"
+          }
+        ]
+      },
+      "affected_pages": 2,
+      "impact": {
+        "clicks_28d": 0,
+        "impressions_28d": 0,
+        "score": 0
+      },
+      "effort": "S",
       "fix_tier": 3,
       "fix_channel": "git-pr",
       "status": "open",
@@ -94925,6 +94969,26 @@
           "fix": "translate seoTitle, title, description",
           "note": "seoTitle in English: 'Render Excel Data to PDF using REST API in Node.js'; title in English: 'Render Excel Data to PDF using REST API in Node.js'; description in English: 'Programmatically render Microsoft Excel spreadsheet data to '",
           "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "check": "slash_redirect_temporary",
+          "file": "(host)",
+          "line": 0,
+          "link": "/annotation/a-rest-api-solution-to-redact-pdf-text",
+          "page": "https://blog.groupdocs.cloud/annotation/a-rest-api-solution-to-redact-pdf-text",
+          "fix": "301 to the URL with /",
+          "note": "200 without a redirect",
+          "commit": null
+        },
+        {
+          "check": "slash_redirect_temporary",
+          "file": "(host)",
+          "line": 0,
+          "link": "/tags",
+          "page": "https://blog.groupdocs.cloud/tags",
+          "fix": "301 to the URL with /",
+          "note": "200 without a redirect",
+          "commit": null
         }
       ]
     }

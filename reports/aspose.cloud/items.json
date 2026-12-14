@@ -421675,10 +421675,10 @@
    "first_seen": "2026-12-04",
    "fixed": null,
    "host": "blog.aspose.cloud",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-14",
    "link": "/3d/3d-to-pdf-conversion-in-csharp-a-complete-tutorial",
    "page": "https://blog.aspose.cloud/3d/3d-to-pdf-conversion-in-csharp-a-complete-tutorial",
-   "removed": "2026-12-14",
+   "removed": null,
    "source": "repo-audit"
   },
   "slash_redirect_temporary|blog.aspose.cloud|(host)|/tags|1": {
@@ -421687,10 +421687,10 @@
    "first_seen": "2026-11-19",
    "fixed": null,
    "host": "blog.aspose.cloud",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-14",
    "link": "/tags",
    "page": "https://blog.aspose.cloud/tags",
-   "removed": "2026-12-14",
+   "removed": null,
    "source": "repo-audit"
   },
   "translated_url_mismatch|blog.aspose.cloud|content/Aspose.Cloud/cells/2024-05-29-merge-excel-in-csharp/index.fr.md|/fa/cells/merge-excel-files-in-csharp/|1": {
@@ -462914,6 +462914,7 @@
   "discovery-run9",
   "link-audit-run55",
   "repo-audit-run56",
-  "discovery-run10"
+  "discovery-run10",
+  "repo-audit-run57"
  ]
 }

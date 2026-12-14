@@ -164095,10 +164095,10 @@
    "first_seen": "2026-11-13",
    "fixed": null,
    "host": "blog.conholdate.com",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-14",
    "link": "/tags",
    "page": "https://blog.conholdate.com/tags",
-   "removed": "2026-12-14",
+   "removed": null,
    "source": "repo-audit"
   },
   "slash_redirect_temporary|blog.conholdate.com|(host)|/total/add-barcode-qr-pdf-csharp|1": {
@@ -164107,10 +164107,10 @@
    "first_seen": "2026-11-13",
    "fixed": null,
    "host": "blog.conholdate.com",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-14",
    "link": "/total/add-barcode-qr-pdf-csharp",
    "page": "https://blog.conholdate.com/total/add-barcode-qr-pdf-csharp",
-   "removed": "2026-12-14",
+   "removed": null,
    "source": "repo-audit"
   },
   "translated_url_mismatch|blog.conholdate.com|content/Conholdate.Total/total/2020-06-22-build-your-own-google-docs-like-app/index.fr.md|/fr/total/cr\u00e9ez-votre-propre-application-google-docs-like/|1": {
@@ -252842,6 +252842,7 @@
   "discovery-run13",
   "link-audit-run140",
   "repo-audit-run141",
-  "discovery-run14"
+  "discovery-run14",
+  "repo-audit-run142"
  ]
 }

@@ -1,7 +1,7 @@
 {
   "tenant": "conholdate.com",
   "auditor": "repo-audit",
-  "run_id": 141,
+  "run_id": 142,
   "params": {
     "hosts": [
       "blog.conholdate.com"
@@ -9,7 +9,7 @@
     "sample": 40
   },
   "requests": 44,
-  "duration_s": 72.3,
+  "duration_s": 70.2,
   "stopped_early": false,
   "summary": {
     "blog.conholdate.com": {
@@ -34,7 +34,8 @@
         "link_no_trailing_slash": 415,
         "translation_taxonomy_differs": 837,
         "translation_stale": 2399,
-        "post_text_untranslated": 17
+        "post_text_untranslated": 17,
+        "slash_redirect_temporary": 2
       }
     }
   },
@@ -4063,6 +4064,49 @@
         "score": 0
       },
       "effort": "M",
+      "fix_tier": 3,
+      "fix_channel": "git-pr",
+      "status": "open",
+      "detected_at": "2026-12-14"
+    },
+    {
+      "id": "crawl-0004",
+      "tenant": "conholdate.com",
+      "subdomain": "blog.conholdate.com",
+      "template": "host",
+      "dimension": "crawl",
+      "check": "slash_redirect_temporary",
+      "type": "improvable",
+      "title": "URLs without the trailing slash don't forward with a 301",
+      "evidence": {
+        "urls": [
+          "https://blog.conholdate.com/total/add-barcode-qr-pdf-csharp",
+          "https://blog.conholdate.com/tags"
+        ],
+        "observed": "Live test (CDN, not a repo file): https://blog.conholdate.com/total/add-barcode-qr-pdf-csharp answers 200 without a redirect; https://blog.conholdate.com/tags answers 200 without a redirect",
+        "expected": "A URL without its trailing slash answers a permanent redirect (301/308)",
+        "locations": [
+          {
+            "role": "live test",
+            "url": "https://blog.conholdate.com/total/add-barcode-qr-pdf-csharp",
+            "note": "answers 200 without a redirect; try: curl -I https://blog.conholdate.com/total/add-barcode-qr-pdf-csharp",
+            "fix": "301 to the URL with /"
+          },
+          {
+            "role": "live test",
+            "url": "https://blog.conholdate.com/tags",
+            "note": "answers 200 without a redirect; try: curl -I https://blog.conholdate.com/tags",
+            "fix": "301 to the URL with /"
+          }
+        ]
+      },
+      "affected_pages": 2,
+      "impact": {
+        "clicks_28d": 0,
+        "impressions_28d": 0,
+        "score": 0
+      },
+      "effort": "S",
       "fix_tier": 3,
       "fix_channel": "git-pr",
       "status": "open",
@@ -172855,6 +172899,26 @@
           "fix": "translate title",
           "note": "title in English: 'Convert PDF to XML in Java'",
           "commit": "a3cf13cf 2025-02-24 Translations"
+        },
+        {
+          "check": "slash_redirect_temporary",
+          "file": "(host)",
+          "line": 0,
+          "link": "/total/add-barcode-qr-pdf-csharp",
+          "page": "https://blog.conholdate.com/total/add-barcode-qr-pdf-csharp",
+          "fix": "301 to the URL with /",
+          "note": "200 without a redirect",
+          "commit": null
+        },
+        {
+          "check": "slash_redirect_temporary",
+          "file": "(host)",
+          "line": 0,
+          "link": "/tags",
+          "page": "https://blog.conholdate.com/tags",
+          "fix": "301 to the URL with /",
+          "note": "200 without a redirect",
+          "commit": null
         }
       ]
     }

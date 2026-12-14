@@ -113,21 +113,21 @@
     "term": false
    },
    "known_junk": {
-    "urls": 399,
-    "checked": 399,
+    "urls": 401,
+    "checked": 400,
     "by_kind": {
      "non_english": {
-      "urls": 179,
-      "clicks": 38,
-      "impressions": 3666,
+      "urls": 181,
+      "clicks": 39,
+      "impressions": 3699,
       "live": {
-       "404": 179
+       "404": 180
       }
      },
      "escaped": {
       "urls": 220,
-      "clicks": 75,
-      "impressions": 2542,
+      "clicks": 77,
+      "impressions": 2674,
       "live": {
        "404": 220
       }
@@ -135,10 +135,9 @@
     },
     "served": [],
     "window": [
-     "2025-08-08",
-     "2026-12-01"
-    ],
-    "error": "The read operation timed out"
+     "2025-08-18",
+     "2026-12-11"
+    ]
    }
   }
  }

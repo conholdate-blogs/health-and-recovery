@@ -148940,10 +148940,10 @@
    "first_seen": "2026-11-19",
    "fixed": null,
    "host": "blog.groupdocs.cloud",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-14",
    "link": "/annotation/a-rest-api-solution-to-redact-pdf-text",
    "page": "https://blog.groupdocs.cloud/annotation/a-rest-api-solution-to-redact-pdf-text",
-   "removed": "2026-12-14",
+   "removed": null,
    "source": "repo-audit"
   },
   "slash_redirect_temporary|blog.groupdocs.cloud|(host)|/tags|1": {
@@ -148952,10 +148952,10 @@
    "first_seen": "2026-11-19",
    "fixed": null,
    "host": "blog.groupdocs.cloud",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-14",
    "link": "/tags",
    "page": "https://blog.groupdocs.cloud/tags",
-   "removed": "2026-12-14",
+   "removed": null,
    "source": "repo-audit"
   },
   "translated_url_mismatch|blog.groupdocs.cloud|content/GroupDocs.Cloud/conversion/2025-10-07-convert-jpg-to-pdf-csharp/index.fr.md|/fr/conversion/convert-jpg-to-pdf-in-csharp|1": {
@@ -151621,6 +151621,7 @@
   "discovery-run18",
   "link-audit-run79",
   "repo-audit-run80",
-  "discovery-run19"
+  "discovery-run19",
+  "repo-audit-run81"
  ]
 }
