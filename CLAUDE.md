@@ -37,6 +37,12 @@ State 11 Dec: five blogs on Ceph (groupdocs.cloud repointed 10–11 Dec), blog.g
   jobs re-run 14 Dec 11:20 UTC (Shoaib Khan). Then: live check; if the same step fails again, look at memory.
 - **Infra message not sent yet** (Shoaib Khan, 14 Dec); its main points re-tested 14 Dec, text updated.
 - Production home pages of all five Ceph blogs: 200, `index, follow` (QA noindex did not leak).
+- **Weekly scan on GitLab (Shoaib Khan asked 14 Dec; step 1 of 2 built):** `.gitlab-ci.yml` has only `runner-check`
+  (manual "Run pipeline" or a schedule, never a push): shows the runner, whether its files survive between runs (run it
+  twice) and which addresses it reaches (`scripts/ops/runner_check.py`). `BLOG_REPOS_DIR` moves every `local_path` to
+  `<dir>/<same folder name>` for a scan machine. The scan job comes after the result. Proposed, not confirmed: the four
+  fixed blogs, Mondays 09:00 PKT, results on a `scan/<date>` branch, reviewed before publishing; `data/` moves to the
+  runner, and then only GitLab scans (two places = finding histories drift apart).
 - **Trap:** in a chained archive + snapshot command, stop when the download fails (use `curl -f`; Python's urllib has no
   CA certificates here). The live page must be archived before the snapshot is taken.
 

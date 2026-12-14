@@ -1,0 +1,25 @@
+# Weekly scan on GitLab, step 1: find out what the runner offers before the scan itself is added.
+# Runs only from "Run pipeline" or a schedule, never on a push. Reads nothing secret and changes nothing.
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "web"
+    - if: $CI_PIPELINE_SOURCE == "schedule"
+
+runner-check:
+  image: python:3.12   # ignored by a shell runner
+  timeout: 10 minutes
+  variables:
+    GIT_DEPTH: "1"
+  cache:
+    key: runner-check
+    paths: [.runner-check/]
+  script:
+    - echo "runner $CI_RUNNER_DESCRIPTION, tags $CI_RUNNER_TAGS, version $CI_RUNNER_VERSION"
+    - uname -a; id -un; pwd; nproc || true; df -h . "$HOME" || true
+    - git --version || true; python3 --version || true
+    # a date from an earlier run means that place keeps its files between runs
+    - echo "home, earlier run:"; cat "$HOME/.site-health-runner-check" || echo "none"
+    - echo "cache, earlier run:"; cat .runner-check/last || echo "none"
+    - date -u > "$HOME/.site-health-runner-check" || true
+    - mkdir -p .runner-check; date -u > .runner-check/last
+    - python3 scripts/ops/runner_check.py

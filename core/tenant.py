@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import fnmatch
+import os
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -65,6 +66,13 @@ def load_tenant(name: str, tenants_dir: Path = TENANTS_DIR) -> Tenant:
     ga4 = data.get("ga4_property_id")
     if ga4 is not None and not str(ga4).isdigit():
         raise ValueError(f"{path.name}: ga4_property_id must be numeric (not a G- measurement ID): {ga4}")
+
+    # local_path names the blog clone on the Mac; a scan machine keeps its clones, same folder names, in BLOG_REPOS_DIR
+    repos_dir = os.environ.get("BLOG_REPOS_DIR")
+    if repos_dir:
+        for h in data["hosts"]:
+            if h.get("local_path"):
+                h["local_path"] = str(Path(repos_dir) / Path(h["local_path"]).name)
 
     return Tenant(
         property=data["property"],

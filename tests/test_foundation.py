@@ -101,3 +101,15 @@ def test_check_ga4_groups_by_host():
     assert r["hosts"]["products.aspose.app"] == {"sessions": 100.0, "organic_sessions": 80.0}
     assert "products-qa.aspose.app" in r["excluded_hosts_seen"]
     assert "www.aspose.app" in r["tenant_hosts_not_seen"]
+
+
+def test_blog_repos_dir_moves_the_clone_paths(tmp_path, monkeypatch):
+    (tmp_path / "example.com.yaml").write_text(
+        "property: example.com\nhosts:\n  - {host: blog.example.com, local_path: /mac/PROD/example-blog}\n"
+        "  - {host: www.example.com}\n", encoding="utf-8")
+    monkeypatch.delenv("BLOG_REPOS_DIR", raising=False)
+    assert load_tenant("example.com", tmp_path).hosts[0]["local_path"] == "/mac/PROD/example-blog"
+    monkeypatch.setenv("BLOG_REPOS_DIR", "/scan/repos")
+    t = load_tenant("example.com", tmp_path)
+    assert t.hosts[0]["local_path"] == t.raw["hosts"][0]["local_path"] == "/scan/repos/example-blog"
+    assert "local_path" not in t.hosts[1]
