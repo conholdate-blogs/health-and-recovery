@@ -60,6 +60,26 @@ and `scripts/ops/shot.py` (Playwright driving the installed Chrome, `channel="ch
 - 12 Dec: ac-cr marked verified live, after shot retaken from the live page; artifact republished.
 - Pushed: origin, shoaibkhan, gitlab (gitlab needs the internal network; login in macOS Keychain since 5 Dec).
 
+## System pictures (15 Dec 2026, dark mode: Shoaib Khan)
+
+In `system/` (committed: no bylines), data of 14 Dec. Waiting for Shoaib Khan's review; not in the post draft yet.
+
+| File | Use |
+|---|---|
+| `sys-1-home-cards.png` | Proposed: after "Short version" (line "Read-only audits: nothing is changed" left out) |
+| `sys-7-issues-fixed-by-type.png` | Proposed: "Results so far" (our own chart, not a page of the site) |
+| `sys-3-gdc-progress-graphs.png` | Proposed: blog.groupdocs.cloud, 54 to 97 (the November drop = new checks) |
+| `sys-6-issue-log-fixed-rows.png` | Proposed: beside the Verify step (rows found by hand left out) |
+| `sys-4-gdc-fixes-by-check.png`, `sys-5-issue-log-summary.png` | Spare |
+| `sys-2-gdc-overview.png` | Spare; shows search clicks -54% vs six months ago |
+
+Regenerate: `build_site.py --out <site>`, `system_chart.py <chart.html>`, `<venv>/bin/python system_shots.py <site>
+docs/announcement/system <chart.html>`; crops are fixed positions, so look at each picture.
+
+**Counting trap:** the ledger counts every occurrence of an API key (19,837), not files (about 8,600). The draft's "more
+than 28,000 broken items" includes those occurrences: reword when the figures are refreshed. blog.conholdate.com is 79
+since the 14 Dec scan, so "92-100" in the draft is out of date too.
+
 ## Pending
 
 1. **Style:** Shoaib Khan sends sample announcement posts; restyle the draft to match (length, tone, headings).
