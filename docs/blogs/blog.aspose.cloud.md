@@ -343,17 +343,21 @@ two posts on one URL.
 - **Carried forward by date:** all 891 imported posts have a seoTitle and a description, none empty. Sorted by date, the
   shared titles form 164 runs (755 in random order); where a title fits a post of its group (31 groups of 3+), that post
   is first or in the first quarter in 29. The import script itself was not found, so the reused-variable bug is inferred.
-- **For the fix:** removing the copied seoTitle (and description) on old posts restores what the WordPress site showed.
+- **For the fix:** write a fitting seoTitle and description per post (7c below).
 - Review page: `scripts/ops/seo_title_copied.py --proposals reports/aspose.cloud/seo-title-proposals.json` (local only,
   names authors). Run it before a fix is applied: it reads the current files.
 
 | Step | Posts | State 15 Dec |
 |---|---|---|
 | 7a translated, wrong seoTitle | 27 | English titles drafted, wait for Shoaib Khan; then 21 translations each |
-| 7b English only, with impressions | 59 | open: new seoTitle and description |
-| 7c English only, no impressions | 459 | blog commit efa070c286, local, waits for push: seoTitle removed, 429 copied descriptions replaced, 30 kept |
+| 7b English only, with impressions | 59 | blog commit bef1d3d77c, local, waits for push: 59 seoTitles, 57 descriptions (2 fitted) |
+| 7c English only, no impressions | 459 | blog commit 9313b8d677, local, waits for push: 459 seoTitles written, 429 copied descriptions replaced, 30 kept |
 | 7d unclear | 45 | open: read one by one |
 
-7c: removing the description alone was tried in a build and dropped (the theme then prints ~500 characters of opening
-text, often with broken Markdown). New descriptions are sentences from each post (413) or written by hand (16). Build check,
-Hugo 0.101: 458 of 459 pages right, no duplicate descriptions; 1 is a draft.
+7c (Shoaib Khan, 15 Dec: write a fitting title, do not just remove the wrong one; proper SEO in mind): titles and
+descriptions written from each post's title, headings and feature list. Rules: search phrase first (task, format, language), product and
+version last; title 40 to 65 wide, description 110 to 160; none repeated; every number, month and product name must occur in
+the post. An internal-LLM draft of 15 posts was dropped (it changed meanings). Build check, Hugo 0.101: 458 of 459 pages
+right, no duplicate descriptions; 1 is a draft.
+Expect impressions to fall on some posts after the fix: the copied titles also drew unrelated searches (the GIF to DICOM
+post: 1,762 impressions for "c# pdf to png", Sep 2025 to Dec 2026). Judge by clicks and fitting queries.
