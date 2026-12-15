@@ -34,7 +34,9 @@ State 11 Dec: five blogs on Ceph (groupdocs.cloud repointed 10–11 Dec), blog.g
   after the next deploy: live check, agent-fixes row.
 - **blog.aspose.com Ceph production run 48853783110 (Fri 11 Dec) failed** in job2 "Build Skeleton Site" (runner lost, no
   log; cause unconfirmed, CPU/memory possible): posts deployed, home pages, sitemaps, tags and the Bunny purge not. Failed
-  jobs re-run 14 Dec 11:20 UTC (Shoaib Khan). Then: live check; if the same step fails again, look at memory.
+  jobs re-run 14 Dec 11:20 UTC (Shoaib Khan): **succeeded** (job2 2 h 25 min, job3 tags 1 h 11 min, purge OK); the
+  scheduled run 49361889583 (14 Dec 18:34–21:58 UTC) succeeded too. Live check 15 Dec: home pages (en/de/ja/ar),
+  sitemaps, robots.txt, newest posts (8–9 Dec, en + de), tag and category pages 200, `br`, `index, follow`.
 - **Infra message not sent yet** (Shoaib Khan, 14 Dec); its main points re-tested 14 Dec, text updated.
 - Production home pages of all five Ceph blogs: 200, `index, follow` (QA noindex did not leak).
 - **Weekly scan on GitLab (Shoaib Khan asked 14 Dec; step 1 of 2 built):** `.gitlab-ci.yml` has only `runner-check`
