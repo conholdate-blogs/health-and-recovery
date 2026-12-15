@@ -30,14 +30,17 @@ State 11 Dec: five blogs on Ceph (groupdocs.cloud repointed 10–11 Dec), blog.g
   their logs, "Scan 14 Dec 2026". Live pages archived first; snapshots 2026-12-14 / -2.
 - **Slash check extended (3834d48):** on Ceph a URL without `/` answers 200 without a redirect; the check had closed the
   issue on four blogs by mistake. Same check name, issue open again.
-- **blog.aspose.cloud 23d572a5ab pushed:** Node.js Excel-to-Word line dropped (22 files; Shoaib Khan's choice). To do
-  after the next deploy: live check, agent-fixes row.
+- **blog.aspose.cloud 23d572a5ab:** Node.js Excel-to-Word line dropped (22 files; Shoaib Khan's choice). Deployed,
+  **verified live 15 Dec** (en, de, ja, ar: link gone, Related Articles intact); agent-fixes row 2ce10d3.
 - **blog.aspose.com Ceph production run 48853783110 (Fri 11 Dec) failed** in job2 "Build Skeleton Site" (runner lost, no
   log; cause unconfirmed, CPU/memory possible): posts deployed, home pages, sitemaps, tags and the Bunny purge not. Failed
   jobs re-run 14 Dec 11:20 UTC (Shoaib Khan): **succeeded** (job2 2 h 25 min, job3 tags 1 h 11 min, purge OK); the
   scheduled run 49361889583 (14 Dec 18:34–21:58 UTC) succeeded too. Live check 15 Dec: home pages (en/de/ja/ar),
   sitemaps, robots.txt, newest posts (8–9 Dec, en + de), tag and category pages 200, `br`, `index, follow`.
-- **Infra message not sent yet** (Shoaib Khan, 14 Dec); its main points re-tested 14 Dec, text updated.
+- **Infra message not sent yet** (Shoaib Khan, 14 Dec); its main points re-tested 14 Dec, text updated. **Point 5
+  added 15 Dec** (Shoaib Khan): infra's scheduler starts the 10 nightly runs by workflow_dispatch at the proposed
+  times (table of repos, branches, workflow files in the message). The schedule itself is approved by asking for it.
+  Open: once their job runs, the GitHub crons (fallback) would start a second run hours later; move or drop them then.
 - Production home pages of all five Ceph blogs: 200, `index, follow` (QA noindex did not leak).
 - **Weekly scan on GitLab (Shoaib Khan asked 14 Dec; step 1 of 2 built):** `.gitlab-ci.yml` has only `runner-check`
   (manual "Run pipeline" or a schedule, never a push): shows the runner, whether its files survive between runs (run it
