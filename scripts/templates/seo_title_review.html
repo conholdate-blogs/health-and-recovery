@@ -49,6 +49,7 @@ a{color:var(--acc)}
 <div class="bar">
   <input type="search" id="q" placeholder="Search titles, descriptions, URLs" aria-label="Search">
   <select id="sec" aria-label="Product"></select>
+  <select id="auth" aria-label="Author"></select>
   <select id="sort" aria-label="Sort">
     <option value="imp">Most impressions first</option>
     <option value="seo">Group by copied title</option>
@@ -70,10 +71,12 @@ let flags; try { flags = new Set(JSON.parse(localStorage.getItem(KEY) || "[]"));
 let step = STEPS[0].id, shown = 60;
 $("steps").innerHTML = STEPS.map(s => `<button type="button" data-s="${s.id}"><b>${ROWS.filter(r => r.step === s.id).length}</b><span>${esc(s.name)}</span><small>${esc(s.short)}</small></button>`).join("");
 $("sec").innerHTML = '<option value="">All products</option>' + [...new Set(ROWS.map(r => r.section))].sort().map(s => `<option>${esc(s)}</option>`).join("");
+const perAuthor = {}; for (const r of ROWS) perAuthor[r.author] = (perAuthor[r.author] || 0) + 1;
+$("auth").innerHTML = '<option value="">All authors</option>' + Object.keys(perAuthor).sort().map(a => `<option value="${esc(a)}">${esc(a)} (${perAuthor[a]})</option>`).join("");
 function picked() {
-  const q = $("q").value.trim().toLowerCase(), sec = $("sec").value, by = $("sort").value;
-  const out = ROWS.filter(r => r.step === step && (!sec || r.section === sec) && (!$("onlyflag").checked || flags.has(r.url)) &&
-    (!q || (r.title + " " + r.seo + " " + r.desc + " " + r.url).toLowerCase().includes(q)));
+  const q = $("q").value.trim().toLowerCase(), sec = $("sec").value, auth = $("auth").value, by = $("sort").value;
+  const out = ROWS.filter(r => r.step === step && (!sec || r.section === sec) && (!auth || r.author === auth) && (!$("onlyflag").checked || flags.has(r.url)) &&
+    (!q || (r.title + " " + r.seo + " " + r.desc + " " + r.url + " " + r.author).toLowerCase().includes(q)));
   return out.sort((a, b) => by === "seo" ? a.seo.toLowerCase().localeCompare(b.seo.toLowerCase()) || b.imp - a.imp
     : by === "year" ? b.date.localeCompare(a.date) : b.imp - a.imp || b.date.localeCompare(a.date));
 }
@@ -86,13 +89,14 @@ function draw() {
 <dl><dt>Own title</dt><dd class="own">${esc(r.title)}</dd>
 <dt>Google title now</dt><dd><span class="${bad ? "wrong" : ""}">${esc(r.seo)}</span> <span class="meta">on ${r.seo_n} posts</span></dd>
 <dt>Description</dt><dd>${r.desc ? esc(r.desc) : "<i>none</i>"} ${r.desc_n > 1 ? `<span class="meta">on ${r.desc_n} posts</span>` : ""}</dd>
+<dt>Author</dt><dd>${esc(r.author)}</dd>
 <dt>Page</dt><dd class="meta"><a href="https://${HOST}${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)}</a></dd></dl>
 <div class="side"><span><strong>${r.imp.toLocaleString("en")}</strong> impressions</span><span>${r.clicks} clicks</span><span>${r.tr ? r.tr + " translations" : "English only"}</span><span>${esc(r.section)}, ${r.date}</span>
 <label><input type="checkbox" data-u="${esc(r.url)}"${flags.has(r.url) ? " checked" : ""}> Flag</label></div></article>`).join("") || "<p>No posts match.</p>";
   $("more").hidden = list.length <= shown;
 }
 $("steps").onclick = e => { const b = e.target.closest("button"); if (b) { step = b.dataset.s; shown = 60; draw(); } };
-for (const id of ["q", "sec", "sort", "onlyflag"]) $(id).oninput = () => { shown = 60; draw(); };
+for (const id of ["q", "sec", "auth", "sort", "onlyflag"]) $(id).oninput = () => { shown = 60; draw(); };
 $("more").onclick = () => { shown += 100; draw(); };
 $("list").onchange = e => {
   const u = e.target.dataset.u; if (!u) return;

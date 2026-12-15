@@ -3,7 +3,8 @@ Google gets, its description, and its search traffic (all languages, Search Cons
 
   .venv/bin/python scripts/ops/seo_title_copied.py --tenant aspose.cloud [--months 3] [--offline]
 
-Writes reports/<tenant>/seo-title-copied-<date>.html (template scripts/templates/seo_title_review.html). GSC rows are
+Writes reports/<tenant>/seo-title-copied-<date>.html (template scripts/templates/seo_title_review.html); it names the
+posts' authors, so it is gitignored (no person names in this public repo). GSC rows are
 cached in data/<tenant>/gsc-pages-<start>_<end>.json (--offline reuses the newest).
 """
 from __future__ import annotations
@@ -146,7 +147,7 @@ def main() -> int:
             rows.append({"step": step, "section": f.parent.name, "date": f.name[:10], "url": url,
                          "title": str(en.get("title", "")), "seo": str(en["seoTitle"]), "seo_n": len(folders),
                          "desc": desc, "desc_n": descs[norm(desc)] if desc else 0, "tr": translations,
-                         "clicks": clicks, "imp": impressions})
+                         "clicks": clicks, "imp": impressions, "author": str(en.get("author") or "not set")})
 
     page = (ROOT / "scripts/templates/seo_title_review.html").read_text(encoding="utf-8")
     sub = (f"{len(rows)} posts share {len({norm(r['seo']) for r in rows})} search titles (seoTitle). Posts are sorted "
