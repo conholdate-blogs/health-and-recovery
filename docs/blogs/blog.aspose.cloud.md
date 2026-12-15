@@ -334,7 +334,8 @@ Tool: `scripts/ops/hugo_check.py --keep DIR` keeps the built pages for inspectio
 ## Copied seoTitles: cause (15 Dec 2026)
 
 Not the post authors: the WordPress to Hugo import of 1 Sep 2022. 545 of the 547 wrong seoTitles came in with it (543
-lines untouched since, 2 reworded in a Dec 2024 commit); the other 2 are one Cells article published twice (Oct, Nov 2026).
+lines untouched since, 2 reworded in a Dec 2024 commit); the other 2 (Cells "Find It, Fix It, Validate Every Link", 8 Oct and 24 Nov 2026) have a fitting seoTitle: their problem is
+two posts on one URL.
 
 - **Old site was right:** 16 of 16 wrong-titled posts found in the Internet Archive (WordPress 5.x, 2019 to Aug 2022)
   showed their own title; 34 more sampled posts had no copy. The 8 without a description there carry another post's now;
@@ -343,4 +344,16 @@ lines untouched since, 2 reworded in a Dec 2024 commit); the other 2 are one Cel
   shared titles form 164 runs (755 in random order); where a title fits a post of its group (31 groups of 3+), that post
   is first or in the first quarter in 29. The import script itself was not found, so the reused-variable bug is inferred.
 - **For the fix:** removing the copied seoTitle (and description) on old posts restores what the WordPress site showed.
-- Review page: `scripts/ops/seo_title_copied.py` (local only, names authors). Plan 7a to 7d waits for Shoaib Khan.
+- Review page: `scripts/ops/seo_title_copied.py --proposals reports/aspose.cloud/seo-title-proposals.json` (local only,
+  names authors). Run it before a fix is applied: it reads the current files.
+
+| Step | Posts | State 15 Dec |
+|---|---|---|
+| 7a translated, wrong seoTitle | 27 | English titles drafted, wait for Shoaib Khan; then 21 translations each |
+| 7b English only, with impressions | 59 | open: new seoTitle and description |
+| 7c English only, no impressions | 459 | blog commit efa070c286, local, waits for push: seoTitle removed, 429 copied descriptions replaced, 30 kept |
+| 7d unclear | 45 | open: read one by one |
+
+7c: removing the description alone was tried in a build and dropped (the theme then prints ~500 characters of opening
+text, often with broken Markdown). New descriptions are sentences from each post (413) or written by hand (16). Build check,
+Hugo 0.101: 458 of 459 pages right, no duplicate descriptions; 1 is a draft.

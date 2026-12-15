@@ -10,6 +10,7 @@ cached in data/<tenant>/gsc-pages-<start>_<end>.json (--offline reuses the newes
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import re
 import sys
@@ -34,12 +35,16 @@ STEPS = [
     {"id": "7b", "name": "7b: English, seen in Google", "short": "wrong title, has impressions",
      "fix": "Proposed: write a new search title and description."},
     {"id": "7c", "name": "7c: English, not seen", "short": "wrong title, no impressions",
-     "fix": "Proposed: remove the copied search title and description; Google gets the post's own title and text."},
+     "fix": "Remove the copied search title, so Google gets the post's own title; new description from its text."},
     {"id": "7d", "name": "7d: unclear", "short": "title fits partly",
      "fix": "Proposed: read one by one and decide."},
     {"id": "fits", "name": "Fits", "short": "title matches the post",
      "fix": "Proposed: keep the title. A few are two posts on the same topic, and a few matches may be by chance."},
 ]
+NOTES = {  # why the titles are wrong, shown at the top of the page
+    "blog.aspose.cloud": "not the post authors. Almost all wrong titles came in with the import from WordPress to Hugo "
+                         "on 1 Sep 2022; the archived old pages we found showed each post's own title.",
+}
 # words too common on these blogs to tell two topics apart
 STOP = set("a an and or to in of the for from with using use via on your by how is into as api apis rest cloud aspose "
            "groupdocs conholdate sdk saaspose file files online free convert create work net c#".split())
@@ -107,6 +112,7 @@ def main() -> int:
     ap.add_argument("--tenant", required=True)
     ap.add_argument("--months", type=int, default=3)
     ap.add_argument("--offline", action="store_true")
+    ap.add_argument("--proposals", type=Path, help="JSON {url: {title, desc, step}}: new texts shown beside the old")
     args = ap.parse_args()
     tenant = load_tenant(args.tenant)
     host = next(h for h in tenant.hosts if h.get("local_path"))
@@ -131,6 +137,7 @@ def main() -> int:
         traffic[path.rstrip("/") + "/"][1] += i
 
     descs = Counter(norm(by[""].get("description")) for by in posts.values() if "" in by)
+    proposals = json.loads(args.proposals.read_text(encoding="utf-8")) if args.proposals else {}
     rows = []
     for folders in groups.values():
         if len(folders) < 2:
@@ -144,7 +151,9 @@ def main() -> int:
             step = ("fits" if fit > .99 else "7d" if fit >= .5 else "7a" if translations
                     else "7b" if impressions else "7c")
             desc = str(en.get("description") or "")
-            rows.append({"step": step, "section": f.parent.name, "date": f.name[:10], "url": url,
+            new = proposals.get(url, {})
+            rows.append({"step": new.get("step", step), "new": new.get("title", ""), "new_desc": new.get("desc", ""),
+                         "section": f.parent.name, "date": f.name[:10], "url": url,
                          "title": str(en.get("title", "")), "seo": str(en["seoTitle"]), "seo_n": len(folders),
                          "desc": desc, "desc_n": descs[norm(desc)] if desc else 0, "tr": translations,
                          "clicks": clicks, "imp": impressions, "author": str(en.get("author") or "not set")})
@@ -153,7 +162,8 @@ def main() -> int:
     sub = (f"{len(rows)} posts share {len({norm(r['seo']) for r in rows})} search titles (seoTitle). Posts are sorted "
            f"into steps by how many words the search title shares with the post's own title. Traffic: Google Search, "
            f"last {args.months} months, all languages. Made {date.today():%d %b %Y}.")
-    for mark, value in (("__HOST__", name), ("__SUB__", sub), ("__STEPS__", json.dumps(STEPS)),
+    note = f"<p><strong>Cause:</strong> {html.escape(NOTES[name])}</p>" if name in NOTES else ""
+    for mark, value in (("__HOST__", name), ("__NOTE__", note), ("__SUB__", sub), ("__STEPS__", json.dumps(STEPS)),
                         ("__ROWS__", json.dumps(rows, ensure_ascii=False).replace("</", "<\\/"))):
         page = page.replace(mark, value)
     out = tenant_paths(tenant.property).reports / f"seo-title-copied-{date.today()}.html"

@@ -27,11 +27,12 @@ h1{font-size:22px;margin:0 0 4px}
 #fix{margin:4px 0 10px}
 .row{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:8px;display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:4px 18px}
 .row.flagged{background:var(--flag)}
-dl{margin:0;display:grid;grid-template-columns:112px minmax(0,1fr);gap:5px 12px}
+dl{margin:0;display:grid;grid-template-columns:124px minmax(0,1fr);gap:5px 12px}
 dt{color:var(--mut);font-size:13px;padding-top:1px}
 dd{margin:0;overflow-wrap:anywhere}
 .own{font-weight:600}
 .wrong{color:var(--bad);background:var(--badbg);border-radius:4px;padding:1px 6px;margin-left:-6px;display:inline-block}
+.new{color:var(--ok);font-weight:600}
 .meta{color:var(--mut);font-size:13px}
 .side{font-size:13px;color:var(--mut);display:flex;flex-direction:column;gap:3px}
 .side strong{color:var(--ink);font-size:16px;font-variant-numeric:tabular-nums}
@@ -45,6 +46,7 @@ a{color:var(--acc)}
 <main>
 <h1>Copied search titles on __HOST__</h1>
 <p class="sub">__SUB__</p>
+__NOTE__
 <div class="steps" id="steps"></div>
 <div class="bar">
   <input type="search" id="q" placeholder="Search titles, descriptions, URLs" aria-label="Search">
@@ -86,10 +88,10 @@ function draw() {
   $("fix").textContent = s.fix;
   $("count").textContent = list.length + " posts, " + flags.size + " flagged in all steps";
   $("list").innerHTML = list.slice(0, shown).map(r => `<article class="row${flags.has(r.url) ? " flagged" : ""}">
-<dl><dt>Own title</dt><dd class="own">${esc(r.title)}</dd>
-<dt>Google title now</dt><dd><span class="${bad ? "wrong" : ""}">${esc(r.seo)}</span> <span class="meta">on ${r.seo_n} posts</span></dd>
-<dt>Description</dt><dd>${r.desc ? esc(r.desc) : "<i>none</i>"} ${r.desc_n > 1 ? `<span class="meta">on ${r.desc_n} posts</span>` : ""}</dd>
-<dt>Author</dt><dd>${esc(r.author)}</dd>
+<dl><dt>Title</dt><dd class="own">${esc(r.title)}</dd>
+<dt>SEO/Google Title</dt><dd><span class="${bad ? "wrong" : ""}">${esc(r.seo)}</span> <span class="meta">on ${r.seo_n} posts</span></dd>
+${r.new ? `<dt>Proposed</dt><dd class="new">${esc(r.new)}</dd>` : ""}<dt>Description</dt><dd>${r.desc ? esc(r.desc) : "<i>none</i>"} ${r.desc_n > 1 ? `<span class="meta">on ${r.desc_n} posts</span>` : ""}</dd>
+${r.new_desc ? `<dt>New description</dt><dd class="new">${esc(r.new_desc)}</dd>` : ""}<dt>Author</dt><dd>${esc(r.author)}</dd>
 <dt>Page</dt><dd class="meta"><a href="https://${HOST}${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)}</a></dd></dl>
 <div class="side"><span><strong>${r.imp.toLocaleString("en")}</strong> impressions</span><span>${r.clicks} clicks</span><span>${r.tr ? r.tr + " translations" : "English only"}</span><span>${esc(r.section)}, ${r.date}</span>
 <label><input type="checkbox" data-u="${esc(r.url)}"${flags.has(r.url) ? " checked" : ""}> Flag</label></div></article>`).join("") || "<p>No posts match.</p>";
