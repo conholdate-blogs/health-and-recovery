@@ -363,7 +363,7 @@ Aspose.Words), corrected in all 22 languages, the Zapier post also got a real de
 Trap: a description can span several lines in the front matter; a one-line replace leaves the rest behind and breaks
 the file. Parse every changed file before committing. Half-translated titles: next section.
 
-**Half-translated and mistranslated titles, typos (15 Dec; 4 commits, local, wait for push).** The queue report's 35
+**Half-translated and mistranslated titles, typos (15 Dec; first 4 commits pushed, last 3 local, wait for push).** The queue report's 35
 candidates (item F11) were far too few. 1,245 files; front matter only, except "DPF" in the text of 2 posts (44 files).
 
 | Blog commit | What | Values, files |
@@ -372,12 +372,20 @@ candidates (item F11) were far too few. 1,245 files; front matter only, except "
 | 83960486a0 | "Word" had been translated as an ordinary word ("Da parola a JPG"; Word to MD as "to the doctor of medicine"), Markdown as a price reduction, TIFF as an Arabic brawl; jğeg is JPEG (0 clicks in 16 months; the tag stays) | 362 in 268 |
 | e16f1bd79f | Typos DPF, JPT, JGP, PDT, JSOn, HTMl, PageNumbder, Viso, "eplace text", "to to"; "CSV to JSON Tutorial in Node.JS: a Quick" completed in 22 languages (title, seoTitle, caption) | 301 lines in 219 |
 | a17b8ea65d | PDF bookmarks post: seoTitle was about splitting Word files | 22 |
+| bfa816c9b8 | English pieces in descriptions translated ("HTML to XPS Converter"); the same sentences in 49 summaries | 254 files |
+| 0681af1d4e | PDF to JPG Node.js post: stray first line `description: "de.js"` removed (the page used the second) | 22 files |
+| 090d1bb6ab | Titles, seoTitles and descriptions with words of another script (Chinese, Arabic, Russian, Korean) in ka, th, fa | 15 in 11 |
 
 Checks: every changed front matter parses; Hugo 0.101 build: title, H1 and description right on all 1,222 published files
 but 2 Georgian ones, which share their URL with another post (`post_url_duplicate`, known); 23 files are drafts.
 The translations were not read by a native speaker.
-`english_left_in_translations.py` now also finds half-translated and mistranslated texts. Left: 255 **descriptions** with an
-English piece ("HTML to XPS Converter"; ka 64, ko 36, hu 33), not fixed; 12 titles with "Mail Merge" are fine.
+`english_left_in_translations.py` now also finds half-translated and mistranslated texts; on 15 Dec it finds none in
+12,701 translations ("Mail Merge" and product names are allowed).
+**Found, not fixed:** (a) 11 **summaries** with words of another script (10 ka, 1 he; not in the meta description);
+(b) FAQ of pdf/2025-10-14-get-text-from-pdf-in-csharp: the English original lists `q:` without `- ` (one list item, so
+only one question survives), and in 17 translations of it and of pdf/2025-10-16-convert-pdf-to-word-csharp the `q:`/`a:`
+lines sit outside the list; (c) harmless doubled keys: `faqs:` in cells/2026-10-04-turn-spreadsheet-conversion-into-a-one-liner,
+`categories:` in words/2025-05-14-convert-word-to-jpg-in-nodejs. No check for doubled front-matter keys yet.
 The English fixes make 22 posts outdated for the translation queue and restart its 72 h wait.
 
 7c (Shoaib Khan, 15 Dec: write a fitting title, do not just remove the wrong one; proper SEO in mind): titles and

@@ -21,7 +21,7 @@ SCRIPTS = {
 }
 # "X to Y" between two names; Danish "to" (two) never stands between capitalised format names.
 PARTLY = re.compile(r"\b[A-Z][\w/#+.]* to [A-Z]|\b(?:Convert|Converting|Converter|Extract|How to|Merge|Split) [A-Z]")
-KEPT = re.compile(r"Convert API|Aspose\.\S+ Convert|GLB To FBX")
+KEPT = re.compile(r"Convert API|Aspose\.\S+ Convert|Mail Merge|Sammenlign to")
 PORTUGUESE = re.compile(r"\bConverter\b")
 MISTRANSLATED = re.compile(
     r"доктор\w* медиц|уценк|уцінк|rebajas|[Rr]emarcação|تخفيض السعر|قوات الدفاع الشعبي|شجار|医師へ|"
