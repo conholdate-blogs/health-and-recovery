@@ -363,7 +363,7 @@ Aspose.Words), corrected in all 22 languages, the Zapier post also got a real de
 Trap: a description can span several lines in the front matter; a one-line replace leaves the rest behind and breaks
 the file. Parse every changed file before committing. Half-translated titles: next section.
 
-**Half-translated and mistranslated titles, typos (15 Dec; first 4 commits pushed, last 3 local, wait for push).** The queue report's 35
+**Half-translated and mistranslated titles, typos (15 Dec; 7 commits, pushed, wait for deploy).** The queue report's 35
 candidates (item F11) were far too few. 1,245 files; front matter only, except "DPF" in the text of 2 posts (44 files).
 
 | Blog commit | What | Values, files |
@@ -381,11 +381,21 @@ but 2 Georgian ones, which share their URL with another post (`post_url_duplicat
 The translations were not read by a native speaker.
 `english_left_in_translations.py` now also finds half-translated and mistranslated texts; on 15 Dec it finds none in
 12,701 translations ("Mail Merge" and product names are allowed).
-**Found, not fixed:** (a) 11 **summaries** with words of another script (10 ka, 1 he; not in the meta description);
-(b) FAQ of pdf/2025-10-14-get-text-from-pdf-in-csharp: the English original lists `q:` without `- ` (one list item, so
-only one question survives), and in 17 translations of it and of pdf/2025-10-16-convert-pdf-to-word-csharp the `q:`/`a:`
-lines sit outside the list; (c) harmless doubled keys: `faqs:` in cells/2026-10-04-turn-spreadsheet-conversion-into-a-one-liner,
-`categories:` in words/2025-05-14-convert-word-to-jpg-in-nodejs. No check for doubled front-matter keys yet.
+**FAQ data and summaries (15 Dec; 2 commits, local, wait for push):**
+
+| Blog commit | What | Files |
+|---|---|---|
+| 17464ea171 | `faqs:` and `steps:` repaired: literal `\"`, translated key names, lines outside the list; 2 English posts (pdf/2025-10-14, pdf/2025-10-16) kept 1 of 3 questions; 2 lost questions restored in 13 translations of the second; 29 English or mixed texts translated | 252 |
+| 46bc8b4ab3 | 11 summaries with words of another script, 1 Hebrew one with English words | 12 |
+
+Checks: no FAQ text lost against the old files, post texts untouched, Hugo 0.101 build right for all 260 files.
+**The theme does not read `faqs:` or `steps:`** and pages carry no FAQPage data, so 17464ea171 changes nothing live.
+129 English posts have `faqs:`; 122 show an FAQ in the text.
+**Found, not fixed (same damage, live effect):** cover image lost in 483 translations (401 no
+`cover.image`, 82 with `\"`; part of `post_cover_lost`; checked live: de, fr /pdf/extract-pdf-text-using-csharp/ show
+no cover, English does); cover alt/caption with `\"` 92; author with `\"` 22; categories lost or translated 165; tags with
+`\"` 118, tags lost 45. Harmless doubled keys: `faqs:` in cells/2026-10-04-turn-spreadsheet-conversion-into-a-one-liner,
+`categories:` in words/2025-05-14-convert-word-to-jpg-in-nodejs. No check yet for damaged FAQ data or doubled keys.
 The English fixes make 22 posts outdated for the translation queue and restart its 72 h wait.
 
 7c (Shoaib Khan, 15 Dec: write a fitting title, do not just remove the wrong one; proper SEO in mind): titles and
