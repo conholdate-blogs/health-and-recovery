@@ -1,20 +1,18 @@
-"""Copied seoTitles on a blog (check post_seo_title_copied): who keeps each shared seoTitle, what the copies are, and
-their search traffic (all languages, Search Console, 3 months), so each copy can be removed or given its own title.
+"""Posts sharing one seoTitle (check post_seo_title_copied) as a review page: each post's own title beside the title
+Google gets, its description, and its search traffic (all languages, Search Console, 3 months), sorted into fix steps.
 
   .venv/bin/python scripts/ops/seo_title_copied.py --tenant aspose.cloud [--months 3] [--offline]
 
-Writes reports/<tenant>/seo-title-copied-<date>.csv (one row per copying post) and prints a summary. GSC rows are
+Writes reports/<tenant>/seo-title-copied-<date>.html (template scripts/templates/seo_title_review.html). GSC rows are
 cached in data/<tenant>/gsc-pages-<start>_<end>.json (--offline reuses the newest).
 """
 from __future__ import annotations
 
 import argparse
-import csv
-import difflib
 import json
 import re
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -27,6 +25,34 @@ from core.paths import tenant_paths  # noqa: E402
 from core.tenant import load_tenant  # noqa: E402
 
 FM = re.compile(r"\A﻿?---\s*\r?\n(.*?)\r?\n---", re.S)
+
+
+STEPS = [
+    {"id": "7a", "name": "7a: translated", "short": "wrong title, has translations",
+     "fix": "Proposed: write a new search title in English and every translation; replace wrong descriptions."},
+    {"id": "7b", "name": "7b: English, seen in Google", "short": "wrong title, has impressions",
+     "fix": "Proposed: write a new search title and description."},
+    {"id": "7c", "name": "7c: English, not seen", "short": "wrong title, no impressions",
+     "fix": "Proposed: remove the copied search title and description; Google gets the post's own title and text."},
+    {"id": "7d", "name": "7d: unclear", "short": "title fits partly",
+     "fix": "Proposed: read one by one and decide."},
+    {"id": "fits", "name": "Fits", "short": "title matches the post",
+     "fix": "Proposed: keep the title. A few are two posts on the same topic, and a few matches may be by chance."},
+]
+# words too common on these blogs to tell two topics apart
+STOP = set("a an and or to in of the for from with using use via on your by how is into as api apis rest cloud aspose "
+           "groupdocs conholdate sdk saaspose file files online free convert create work net c#".split())
+
+
+def norm(value) -> str:
+    return str(value or "").strip().lower()
+
+
+def overlap(a, b) -> float:
+    """Share of the shorter title's telling words that are also in the other title."""
+    x, y = ({re.sub(r"s$", "", w) for w in re.findall(r"[a-z0-9#+]+", norm(v)) if w not in STOP and len(w) > 1}
+            for v in (a, b))
+    return len(x & y) / max(1, min(len(x), len(y)))
 
 
 def front_matter(path: Path) -> dict:
@@ -103,52 +129,35 @@ def main() -> int:
         traffic[path.rstrip("/") + "/"][0] += c
         traffic[path.rstrip("/") + "/"][1] += i
 
-    def ratio(fm):
-        return difflib.SequenceMatcher(None, str(fm.get("title", "")).lower(),
-                                       str(fm.get("seoTitle", "")).lower()).ratio()
-
+    descs = Counter(norm(by[""].get("description")) for by in posts.values() if "" in by)
     rows = []
     for folders in groups.values():
         if len(folders) < 2:
             continue
-        folders.sort(key=lambda f: -ratio(posts[f][""]))
-        keeper = folders[0]
-        for f in folders[1:]:
+        for f in folders:
             en = posts[f][""]
             url = "/" + str(en.get("url", "")).strip("/") + "/"
-            langs = [lg for lg in posts[f] if lg]
-            tr_seo = sum(1 for lg in langs if posts[f][lg].get("seoTitle"))
-            c, i = traffic.get(url, [0, 0])
-            rows.append({
-                "post": str(f.relative_to(repo / "content")),
-                "year": f.name[:4],
-                "url": url,
-                "title": en.get("title", ""),
-                "seoTitle": en.get("seoTitle", ""),
-                "keeper": keeper.name,
-                "group_size": len(folders),
-                "translations": len(langs),
-                "translations_with_seoTitle": tr_seo,
-                "clicks": c,
-                "impressions": i,
-                "title_vs_seo": round(ratio(en), 2),
-            })
-    rows.sort(key=lambda r: (-r["impressions"], r["post"]))
-    out = tenant_paths(tenant.property).reports / f"seo-title-copied-{date.today()}.csv"
-    with out.open("w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=list(rows[0]))
-        w.writeheader()
-        w.writerows(rows)
+            translations = len(posts[f]) - 1
+            clicks, impressions = traffic.get(url, [0, 0])
+            fit = overlap(en["seoTitle"], en.get("title", ""))
+            step = ("fits" if fit > .99 else "7d" if fit >= .5 else "7a" if translations
+                    else "7b" if impressions else "7c")
+            desc = str(en.get("description") or "")
+            rows.append({"step": step, "section": f.parent.name, "date": f.name[:10], "url": url,
+                         "title": str(en.get("title", "")), "seo": str(en["seoTitle"]), "seo_n": len(folders),
+                         "desc": desc, "desc_n": descs[norm(desc)] if desc else 0, "tr": translations,
+                         "clicks": clicks, "imp": impressions})
 
-    groups_n = sum(1 for v in groups.values() if len(v) > 1)
-    print(f"{name}: {len(rows)} posts copy a seoTitle ({groups_n} shared titles); window {args.months} months")
-    by_year = defaultdict(int)
-    for r in rows:
-        by_year[r["year"]] += 1
-    print("by year:", dict(sorted(by_year.items())))
-    for lo, hi, label in [(1000, 10**12, ">= 1000"), (100, 999, "100-999"), (1, 99, "1-99"), (0, 0, "0")]:
-        print(f"  impressions {label}: {sum(1 for r in rows if lo <= r['impressions'] <= hi)}")
-    print("clicks total:", sum(r["clicks"] for r in rows), " impressions total:", sum(r["impressions"] for r in rows))
+    page = (ROOT / "scripts/templates/seo_title_review.html").read_text(encoding="utf-8")
+    sub = (f"{len(rows)} posts share {len({norm(r['seo']) for r in rows})} search titles (seoTitle). Posts are sorted "
+           f"into steps by how many words the search title shares with the post's own title. Traffic: Google Search, "
+           f"last {args.months} months, all languages. Made {date.today():%d %b %Y}.")
+    for mark, value in (("__HOST__", name), ("__SUB__", sub), ("__STEPS__", json.dumps(STEPS)),
+                        ("__ROWS__", json.dumps(rows, ensure_ascii=False).replace("</", "<\\/"))):
+        page = page.replace(mark, value)
+    out = tenant_paths(tenant.property).reports / f"seo-title-copied-{date.today()}.html"
+    out.write_text(page, encoding="utf-8")
+    print(f"{name}: {len(rows)} posts;", dict(sorted(Counter(r["step"] for r in rows).items())))
     print("->", out)
     return 0
 

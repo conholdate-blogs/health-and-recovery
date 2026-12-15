@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Copied search titles: __HOST__</title>
+<style>
+:root{color-scheme:light dark;--bg:#f7f8fa;--card:#fff;--ink:#1b2330;--mut:#5b6676;--line:#dde2ea;--acc:#1f5fbf;--bad:#b42318;--badbg:#fdeeec;--ok:#17683f;--flag:#fff6d6}
+@media (prefers-color-scheme:dark){:root{--bg:#12161d;--card:#1a2029;--ink:#e6eaf0;--mut:#9aa6b6;--line:#2d3644;--acc:#7fb0ff;--bad:#ff9a8f;--badbg:#3a1f1d;--ok:#7fd3a5;--flag:#3a3318}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1400px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--mut);margin:0 0 16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-bottom:12px}
+.steps button{font:inherit;text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px 12px;cursor:pointer}
+.steps button[aria-pressed=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.steps b{display:block;font-size:20px;font-variant-numeric:tabular-nums}
+.steps span{display:block}
+.steps small{color:var(--mut)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2}
+.bar input[type=search],.bar select,.bar button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:7px 10px}
+.bar input[type=search]{flex:1 1 240px}
+.bar button{cursor:pointer}
+#count{color:var(--mut)}
+#fix{margin:4px 0 10px}
+.row{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:8px;display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:4px 18px}
+.row.flagged{background:var(--flag)}
+dl{margin:0;display:grid;grid-template-columns:112px minmax(0,1fr);gap:5px 12px}
+dt{color:var(--mut);font-size:13px;padding-top:1px}
+dd{margin:0;overflow-wrap:anywhere}
+.own{font-weight:600}
+.wrong{color:var(--bad);background:var(--badbg);border-radius:4px;padding:1px 6px;margin-left:-6px;display:inline-block}
+.meta{color:var(--mut);font-size:13px}
+.side{font-size:13px;color:var(--mut);display:flex;flex-direction:column;gap:3px}
+.side strong{color:var(--ink);font-size:16px;font-variant-numeric:tabular-nums}
+.side label{margin-top:4px;color:var(--ink);cursor:pointer}
+a{color:var(--acc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (max-width:700px){.row{grid-template-columns:minmax(0,1fr)}dl{grid-template-columns:minmax(0,1fr);gap:1px}dd{margin-bottom:6px}.side{flex-direction:row;flex-wrap:wrap;gap:4px 14px;align-items:baseline}.bar{position:static}}
+</style>
+</head>
+<body>
+<main>
+<h1>Copied search titles on __HOST__</h1>
+<p class="sub">__SUB__</p>
+<div class="steps" id="steps"></div>
+<div class="bar">
+  <input type="search" id="q" placeholder="Search titles, descriptions, URLs" aria-label="Search">
+  <select id="sec" aria-label="Product"></select>
+  <select id="sort" aria-label="Sort">
+    <option value="imp">Most impressions first</option>
+    <option value="seo">Group by copied title</option>
+    <option value="year">Newest first</option>
+  </select>
+  <label><input type="checkbox" id="onlyflag"> Flagged only</label>
+  <button id="copy" type="button">Copy flagged list</button>
+  <span id="count" role="status"></span>
+</div>
+<p id="fix"></p>
+<div id="list"></div>
+<button id="more" type="button" hidden>Show more</button>
+</main>
+<script>
+const ROWS = __ROWS__, STEPS = __STEPS__, HOST = "__HOST__", KEY = "seo-title-flags-" + HOST;
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let flags; try { flags = new Set(JSON.parse(localStorage.getItem(KEY) || "[]")); } catch { flags = new Set(); }
+let step = STEPS[0].id, shown = 60;
+$("steps").innerHTML = STEPS.map(s => `<button type="button" data-s="${s.id}"><b>${ROWS.filter(r => r.step === s.id).length}</b><span>${esc(s.name)}</span><small>${esc(s.short)}</small></button>`).join("");
+$("sec").innerHTML = '<option value="">All products</option>' + [...new Set(ROWS.map(r => r.section))].sort().map(s => `<option>${esc(s)}</option>`).join("");
+function picked() {
+  const q = $("q").value.trim().toLowerCase(), sec = $("sec").value, by = $("sort").value;
+  const out = ROWS.filter(r => r.step === step && (!sec || r.section === sec) && (!$("onlyflag").checked || flags.has(r.url)) &&
+    (!q || (r.title + " " + r.seo + " " + r.desc + " " + r.url).toLowerCase().includes(q)));
+  return out.sort((a, b) => by === "seo" ? a.seo.toLowerCase().localeCompare(b.seo.toLowerCase()) || b.imp - a.imp
+    : by === "year" ? b.date.localeCompare(a.date) : b.imp - a.imp || b.date.localeCompare(a.date));
+}
+function draw() {
+  const list = picked(), s = STEPS.find(x => x.id === step), bad = step !== "fits";
+  for (const b of $("steps").children) b.setAttribute("aria-pressed", b.dataset.s === step);
+  $("fix").textContent = s.fix;
+  $("count").textContent = list.length + " posts, " + flags.size + " flagged in all steps";
+  $("list").innerHTML = list.slice(0, shown).map(r => `<article class="row${flags.has(r.url) ? " flagged" : ""}">
+<dl><dt>Own title</dt><dd class="own">${esc(r.title)}</dd>
+<dt>Google title now</dt><dd><span class="${bad ? "wrong" : ""}">${esc(r.seo)}</span> <span class="meta">on ${r.seo_n} posts</span></dd>
+<dt>Description</dt><dd>${r.desc ? esc(r.desc) : "<i>none</i>"} ${r.desc_n > 1 ? `<span class="meta">on ${r.desc_n} posts</span>` : ""}</dd>
+<dt>Page</dt><dd class="meta"><a href="https://${HOST}${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url)}</a></dd></dl>
+<div class="side"><span><strong>${r.imp.toLocaleString("en")}</strong> impressions</span><span>${r.clicks} clicks</span><span>${r.tr ? r.tr + " translations" : "English only"}</span><span>${esc(r.section)}, ${r.date}</span>
+<label><input type="checkbox" data-u="${esc(r.url)}"${flags.has(r.url) ? " checked" : ""}> Flag</label></div></article>`).join("") || "<p>No posts match.</p>";
+  $("more").hidden = list.length <= shown;
+}
+$("steps").onclick = e => { const b = e.target.closest("button"); if (b) { step = b.dataset.s; shown = 60; draw(); } };
+for (const id of ["q", "sec", "sort", "onlyflag"]) $(id).oninput = () => { shown = 60; draw(); };
+$("more").onclick = () => { shown += 100; draw(); };
+$("list").onchange = e => {
+  const u = e.target.dataset.u; if (!u) return;
+  e.target.checked ? flags.add(u) : flags.delete(u);
+  e.target.closest(".row").classList.toggle("flagged", e.target.checked);
+  $("count").textContent = picked().length + " posts, " + flags.size + " flagged in all steps";
+  try { localStorage.setItem(KEY, JSON.stringify([...flags])); } catch {}
+};
+$("copy").onclick = async () => {
+  const text = ROWS.filter(r => flags.has(r.url)).map(r => `${r.step} | ${r.url} | ${r.title}`).join("\n");
+  if (!text) { $("copy").textContent = "Nothing flagged"; }
+  else { try { await navigator.clipboard.writeText(text); $("copy").textContent = "Copied"; } catch { prompt("Copy:", text); } }
+  setTimeout(() => $("copy").textContent = "Copy flagged list", 1500);
+};
+draw();
+</script>
+</body>
+</html>
