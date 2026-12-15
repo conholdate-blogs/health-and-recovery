@@ -548,5 +548,19 @@
   ],
   "issue": "QA host blog-qa.aspose.cloud answered index, follow: a full copy of the blog open to search engines (QA build used config.yml only (env production) and the head.html override of 2 Dec had no noindex branch)",
   "result": "QA run 48791918952: 64 of 64 sampled QA pages (posts, tags, page 2, search, archives) noindex, nofollow; production stays index, follow (blog.conholdate.com production build byte-identical, 126,184 files)"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-14",
+  "verified": "2026-12-15",
+  "found": "2026-12-05",
+  "found_by": "Health and Recovery Agent",
+  "check": "link_broken",
+  "commits": [
+   "23d572a5ab"
+  ],
+  "issue": "Broken related-article link /cells/convert-excel-file-to-word-in-nodejs/ (no such post) in the Cells team's Node.js migration post of 4 Dec and its 21 translations",
+  "result": "Line dropped in 22 files (Shoaib Khan's choice: the list's other titles are Node.js posts); live 15 Dec: English, de, ja, ar pages 200, link gone, Related Articles list intact"
  }
 ]
