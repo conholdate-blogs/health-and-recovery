@@ -349,9 +349,9 @@ two posts on one URL.
 
 | Step | Posts | State 15 Dec |
 |---|---|---|
-| 7a translated, wrong seoTitle | 27 | English titles drafted, wait for Shoaib Khan; then 21 translations each |
-| 7b English only, with impressions | 59 | blog commit bef1d3d77c, local, waits for push: 59 seoTitles, 57 descriptions (2 fitted) |
-| 7c English only, no impressions | 459 | blog commit 9313b8d677, local, waits for push: 459 seoTitles written, 429 copied descriptions replaced, 30 kept |
+| 7a translated, wrong seoTitle | 27 | blog commit 374b3ca880, local, waits for push: 594 seoTitles (English + 21 languages), 88 descriptions (4 email posts); 594 of 594 pages right in a Hugo 0.101 build. Open: 29 translations in 9 of these posts still have the English description (most: JWT token 11, install SDKs 8) |
+| 7b English only, with impressions | 59 | blog commit bef1d3d77c, pushed 15 Dec: 59 seoTitles, 57 descriptions (2 fitted) |
+| 7c English only, no impressions | 459 | blog commit 9313b8d677, pushed 15 Dec: 459 seoTitles written, 429 copied descriptions replaced, 30 kept |
 | 7d unclear | 45 | open: read one by one |
 
 7c (Shoaib Khan, 15 Dec: write a fitting title, do not just remove the wrong one; proper SEO in mind): titles and

@@ -31,7 +31,7 @@ FM = re.compile(r"\A﻿?---\s*\r?\n(.*?)\r?\n---", re.S)
 
 STEPS = [
     {"id": "7a", "name": "7a: translated", "short": "wrong title, has translations",
-     "fix": "Proposed: write a new search title in English and every translation; replace wrong descriptions."},
+     "fix": "New search title written in English and 21 languages; wrong descriptions replaced."},
     {"id": "7b", "name": "7b: English, seen in Google", "short": "wrong title, has impressions",
      "fix": "New search title and description written for each post, using its real searches where they fit."},
     {"id": "7c", "name": "7c: English, not seen", "short": "wrong title, no impressions",
