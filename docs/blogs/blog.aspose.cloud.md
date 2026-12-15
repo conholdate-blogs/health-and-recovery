@@ -352,14 +352,14 @@ two posts on one URL.
 | 7a translated, wrong seoTitle | 27 | blog commit 5f6d1668b2, pushed 15 Dec: 594 seoTitles (English + 21 languages), 88 descriptions (4 email posts); 594 of 594 pages right in a Hugo 0.101 build. 29 translations in 9 of these posts still had the English description: translated, blog commit 76d66931a4, pushed 15 Dec |
 | 7b English only, with impressions | 59 | blog commit bef1d3d77c, pushed 15 Dec: 59 seoTitles, 57 descriptions (2 fitted) |
 | 7c English only, no impressions | 459 | blog commit 9313b8d677, pushed 15 Dec: 459 seoTitles written, 429 copied descriptions replaced, 30 kept |
-| 7d unclear | 45 | open: read one by one |
+| 7d unclear, read one by one | 45 | 13 already fit; Zapier done in e8eb502fcb; 31 were wrong: blog commit 4a630a0fd8, local, waits for push (26 English-only with description, 5 translated posts in 22 languages; 136 of 136 pages right in a Hugo build) |
 
 **English text left in translations (15 Dec, found by Shoaib Khan on a Georgian page):** scan of all 12,701 translations
 with `scripts/ops/english_left_in_translations.py <blog repo>`: 44 page titles, 105 seoTitles, 87 descriptions. Titles:
 translated, blog commit 9bdeb26d95, pushed 15 Dec (44 of 44 H1s right in a Hugo build). seoTitles and
 descriptions: 4 posts had a wrong English seoTitle (FBX to PDF, PDF to MobiXML, PDF to Word, Aspose.PDF instead of
 Aspose.Words), corrected in all 22 languages, the Zapier post also got a real description (blog commit e8eb502fcb); the other
-90 seoTitles and 70 descriptions translated (blog commit 75645ac522); both local, wait for push. Rescan: 0 left.
+90 seoTitles and 70 descriptions translated (blog commit 75645ac522); both pushed 15 Dec. Rescan: 0 left.
 Trap: a description can span several lines in the front matter; a one-line replace leaves the rest behind and breaks
 the file. Parse every changed file before committing. Half-translated titles are a
 separate list (queue report, item F11: 35 candidates).
