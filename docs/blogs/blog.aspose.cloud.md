@@ -330,3 +330,17 @@ None of the posts is queued (queue report 15 Dec) or touched by the agent since 
 
 After the deploy: live figcaption count on html-to-xps (he, ja, es → 5) and the ar description; agent-fixes rows.
 Tool: `scripts/ops/hugo_check.py --keep DIR` keeps the built pages for inspection.
+
+## Copied seoTitles: cause (15 Dec 2026)
+
+Not the post authors: the WordPress to Hugo import of 1 Sep 2022. 545 of the 547 wrong seoTitles came in with it (543
+lines untouched since, 2 reworded in a Dec 2024 commit); the other 2 are one Cells article published twice (Oct, Nov 2026).
+
+- **Old site was right:** 16 of 16 wrong-titled posts found in the Internet Archive (WordPress 5.x, 2019 to Aug 2022)
+  showed their own title; 34 more sampled posts had no copy. The 8 without a description there carry another post's now;
+  the 8 (2019 to 2021) with one kept it. So the import filled empty fields.
+- **Carried forward by date:** all 891 imported posts have a seoTitle and a description, none empty. Sorted by date, the
+  shared titles form 164 runs (755 in random order); where a title fits a post of its group (31 groups of 3+), that post
+  is first or in the first quarter in 29. The import script itself was not found, so the reused-variable bug is inferred.
+- **For the fix:** removing the copied seoTitle (and description) on old posts restores what the WordPress site showed.
+- Review page: `scripts/ops/seo_title_copied.py` (local only, names authors). Plan 7a to 7d waits for Shoaib Khan.
