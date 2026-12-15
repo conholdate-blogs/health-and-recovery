@@ -381,7 +381,7 @@ but 2 Georgian ones, which share their URL with another post (`post_url_duplicat
 The translations were not read by a native speaker.
 `english_left_in_translations.py` now also finds half-translated and mistranslated texts; on 15 Dec it finds none in
 12,701 translations ("Mail Merge" and product names are allowed).
-**FAQ data and summaries (15 Dec; 2 commits, local, wait for push):**
+**FAQ data and summaries (15 Dec; 2 commits, pushed, wait for deploy):**
 
 | Blog commit | What | Files |
 |---|---|---|
@@ -391,11 +391,23 @@ The translations were not read by a native speaker.
 Checks: no FAQ text lost against the old files, post texts untouched, Hugo 0.101 build right for all 260 files.
 **The theme does not read `faqs:` or `steps:`** and pages carry no FAQPage data, so 17464ea171 changes nothing live.
 129 English posts have `faqs:`; 122 show an FAQ in the text.
-**Found, not fixed (same damage, live effect):** cover image lost in 483 translations (401 no
-`cover.image`, 82 with `\"`; part of `post_cover_lost`; checked live: de, fr /pdf/extract-pdf-text-using-csharp/ show
-no cover, English does); cover alt/caption with `\"` 92; author with `\"` 22; categories lost or translated 165; tags with
-`\"` 118, tags lost 45. Harmless doubled keys: `faqs:` in cells/2026-10-04-turn-spreadsheet-conversion-into-a-one-liner,
-`categories:` in words/2025-05-14-convert-word-to-jpg-in-nodejs. No check yet for damaged FAQ data or doubled keys.
+
+**Covers, categories, authors, captions (15 Dec; 4 commits, local, wait for push):**
+
+| Blog commit | What | Files |
+|---|---|---|
+| 501aac0e35 | Cover block rebuilt with the English post's image (block flattened, key translated, `\"`); 21 translations of the JSON to XML post pointed to images/jsontoxml.jpeg, a file that does not exist (404 live) | 596 |
+| 72a68fbcf8 | Categories as in the English post (translated, `\"` or lost) | 165 |
+| 3bb6b0d296 | Author without `\"` | 22 |
+| b80f947cbe | Captions and alt texts: 3 posts had another subject's caption in all 22 languages, English included (cells/2025-10-11-encrypt-excel: watermark; pdf/2025-07-23-convert-pdf-to-html: HTML to PDF; cells/2025-11-05-convert-json-to-xml: CSV to JSON); English or garbled ones translated, "Word" as an ordinary word | 200 |
+
+Checks: rescan finds no lost or damaged cover, category or author; post texts untouched; Hugo 0.101 build with images: 599 of
+599 covers shown and their file exists (the other 39 files are category fixes in 3 posts without a cover in English).
+**Found, not fixed:** (a) `og:image` and `twitter:image` point to /images/<file> at the site root, not to the post's
+folder: 404 on every page tried, English too (theme opengraph.html, twitter_cards.html, schema_json.html use absURL unless
+`cover.relative: true`); (b) tags with `\"` 118, tags lost 45 (tag clean-up); (c) harmless doubled keys: `faqs:` in
+cells/2026-10-04-turn-spreadsheet-conversion-into-a-one-liner, `categories:` in words/2025-05-14-convert-word-to-jpg-in-nodejs;
+(d) the encrypt-excel post's `faqs:` data speaks of watermarks. No check yet for damaged FAQ data, doubled keys or og:image 404.
 The English fixes make 22 posts outdated for the translation queue and restart its 72 h wait.
 
 7c (Shoaib Khan, 15 Dec: write a fitting title, do not just remove the wrong one; proper SEO in mind): titles and
