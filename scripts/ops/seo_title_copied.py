@@ -37,7 +37,7 @@ STEPS = [
     {"id": "7c", "name": "7c: English, not seen", "short": "wrong title, no impressions",
      "fix": "New search title and description written for each post, search phrase first."},
     {"id": "7d", "name": "7d: unclear", "short": "title fits partly",
-     "fix": "Proposed: read one by one and decide."},
+     "fix": "Read one by one: 14 already fit, 31 got a new title."},
     {"id": "fits", "name": "Fits", "short": "title matches the post",
      "fix": "Proposed: keep the title. A few are two posts on the same topic, and a few matches may be by chance."},
 ]

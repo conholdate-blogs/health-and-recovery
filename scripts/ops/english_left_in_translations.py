@@ -1,8 +1,9 @@
 """List translated posts whose title, seoTitle or description is still English (read-only).
 
 Usage: .venv/bin/python scripts/ops/english_left_in_translations.py <blog repo>
-Output (tab-separated): field, "same" (equals the English text) or "noscript" (no letter of the language's own
-script), language, post folder, text. Half-translated texts are not found.
+Output (tab-separated): field, kind, language, post folder, text. Kinds: "same" (equals the English text), "noscript"
+(no letter of the language's own script), "partly" (an English piece such as "HTML to PDF" or "Convert" is left),
+"mistranslated" (Markdown as a price reduction, Word to MD as a doctor, PDF as a defence force, or a typo like JPT).
 """
 import collections
 import re
@@ -18,6 +19,13 @@ SCRIPTS = {
     "he": "֐-׿", "el": "Ͱ-Ͽ", "ka": "Ⴀ-ჿ", "th": "฀-๿",
     "ko": "가-힯", "ja": "぀-ヿ" + HAN,
 }
+# "X to Y" between two names; Danish "to" (two) never stands between capitalised format names.
+PARTLY = re.compile(r"\b[A-Z][\w/#+.]* to [A-Z]|\b(?:Convert|Converting|Converter|Extract|How to|Merge|Split) [A-Z]")
+KEPT = re.compile(r"Convert API|Aspose\.\S+ Convert|GLB To FBX")
+PORTUGUESE = re.compile(r"\bConverter\b")
+MISTRANSLATED = re.compile(
+    r"доктор\w* медиц|уценк|уцінк|rebajas|[Rr]emarcação|تخفيض السعر|قوات الدفاع الشعبي|شجار|医師へ|"
+    r"\\\\\"|\b(?:JPT|JGP|DPF|JSOn|HTMl)\b|[jJ]ğeg")
 
 
 def norm(text) -> str:
@@ -37,9 +45,14 @@ def main(repo: Path) -> None:
                 if not text:
                     continue
                 same = norm(text) == norm(source.get(field))
-                if same or (lang in SCRIPTS and not re.search(f"[{SCRIPTS[lang]}]", text)):
-                    counts[field] += 1
-                    print(field, "same" if same else "noscript", lang, path.parent.relative_to(content), text, sep="\t")
+                own = PORTUGUESE.sub("", text) if lang == "pt" else text
+                kind = ("same" if same
+                        else "noscript" if lang in SCRIPTS and not re.search(f"[{SCRIPTS[lang]}]", text)
+                        else "mistranslated" if MISTRANSLATED.search(text)
+                        else "partly" if PARTLY.search(KEPT.sub("", own)) else "")
+                if kind:
+                    counts[f"{field} {kind}"] += 1
+                    print(field, kind, lang, path.parent.relative_to(content), text, sep="\t")
     print(f"{total} translations, English left: {dict(counts)}")
 
 

@@ -352,7 +352,7 @@ two posts on one URL.
 | 7a translated, wrong seoTitle | 27 | blog commit 5f6d1668b2, pushed 15 Dec: 594 seoTitles (English + 21 languages), 88 descriptions (4 email posts); 594 of 594 pages right in a Hugo 0.101 build. 29 translations in 9 of these posts still had the English description: translated, blog commit 76d66931a4, pushed 15 Dec |
 | 7b English only, with impressions | 59 | blog commit bef1d3d77c, pushed 15 Dec: 59 seoTitles, 57 descriptions (2 fitted) |
 | 7c English only, no impressions | 459 | blog commit 9313b8d677, pushed 15 Dec: 459 seoTitles written, 429 copied descriptions replaced, 30 kept |
-| 7d unclear, read one by one | 45 | 13 already fit; Zapier done in e8eb502fcb; 31 were wrong: blog commit 4a630a0fd8, local, waits for push (26 English-only with description, 5 translated posts in 22 languages; 136 of 136 pages right in a Hugo build) |
+| 7d unclear, read one by one | 45 | 13 already fit; Zapier done in e8eb502fcb; 31 were wrong: blog commit 4a630a0fd8, pushed 15 Dec (26 English-only with description, 5 translated posts in 22 languages; 136 of 136 pages right in a Hugo build) |
 
 **English text left in translations (15 Dec, found by Shoaib Khan on a Georgian page):** scan of all 12,701 translations
 with `scripts/ops/english_left_in_translations.py <blog repo>`: 44 page titles, 105 seoTitles, 87 descriptions. Titles:
@@ -361,8 +361,24 @@ descriptions: 4 posts had a wrong English seoTitle (FBX to PDF, PDF to MobiXML, 
 Aspose.Words), corrected in all 22 languages, the Zapier post also got a real description (blog commit e8eb502fcb); the other
 90 seoTitles and 70 descriptions translated (blog commit 75645ac522); both pushed 15 Dec. Rescan: 0 left.
 Trap: a description can span several lines in the front matter; a one-line replace leaves the rest behind and breaks
-the file. Parse every changed file before committing. Half-translated titles are a
-separate list (queue report, item F11: 35 candidates).
+the file. Parse every changed file before committing. Half-translated titles: next section.
+
+**Half-translated and mistranslated titles, typos (15 Dec; 4 commits, local, wait for push).** The queue report's 35
+candidates (item F11) were far too few. 1,245 files; front matter only, except "DPF" in the text of 2 posts (44 files).
+
+| Blog commit | What | Values, files |
+|---|---|---|
+| 34aa876ba2 | English pieces in titles and seoTitles translated ("HTML to PDF in .NET \| Convertire pagine web"); literal `\"` around titles of 4 to 6 posts removed (74 values); Arabic PDF no longer "People's Defence Forces" | 942 in 806 |
+| 83960486a0 | "Word" had been translated as an ordinary word ("Da parola a JPG"; Word to MD as "to the doctor of medicine"), Markdown as a price reduction, TIFF as an Arabic brawl; jğeg is JPEG (0 clicks in 16 months; the tag stays) | 362 in 268 |
+| e16f1bd79f | Typos DPF, JPT, JGP, PDT, JSOn, HTMl, PageNumbder, Viso, "eplace text", "to to"; "CSV to JSON Tutorial in Node.JS: a Quick" completed in 22 languages (title, seoTitle, caption) | 301 lines in 219 |
+| a17b8ea65d | PDF bookmarks post: seoTitle was about splitting Word files | 22 |
+
+Checks: every changed front matter parses; Hugo 0.101 build: title, H1 and description right on all 1,222 published files
+but 2 Georgian ones, which share their URL with another post (`post_url_duplicate`, known); 23 files are drafts.
+The translations were not read by a native speaker.
+`english_left_in_translations.py` now also finds half-translated and mistranslated texts. Left: 255 **descriptions** with an
+English piece ("HTML to XPS Converter"; ka 64, ko 36, hu 33), not fixed; 12 titles with "Mail Merge" are fine.
+The English fixes make about 17 posts outdated for the translation queue and restart its 72 h wait.
 
 7c (Shoaib Khan, 15 Dec: write a fitting title, do not just remove the wrong one; proper SEO in mind): titles and
 descriptions written from each post's title, headings and feature list. Rules: search phrase first (task, format, language), product and
