@@ -378,7 +378,7 @@ but 2 Georgian ones, which share their URL with another post (`post_url_duplicat
 The translations were not read by a native speaker.
 `english_left_in_translations.py` now also finds half-translated and mistranslated texts. Left: 255 **descriptions** with an
 English piece ("HTML to XPS Converter"; ka 64, ko 36, hu 33), not fixed; 12 titles with "Mail Merge" are fine.
-The English fixes make about 17 posts outdated for the translation queue and restart its 72 h wait.
+The English fixes make 22 posts outdated for the translation queue and restart its 72 h wait.
 
 7c (Shoaib Khan, 15 Dec: write a fitting title, do not just remove the wrong one; proper SEO in mind): titles and
 descriptions written from each post's title, headings and feature list. Rules: search phrase first (task, format, language), product and
