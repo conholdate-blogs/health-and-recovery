@@ -316,3 +316,17 @@ nofollow**, production unchanged. Infra asked for an `X-Robots-Tag: noindex, nof
 - **No-slash URLs** (`slash_redirect_temporary`): since the Ceph move they answer 200 without a redirect (AWS: 302).
   The check first closed the issue by mistake; it now counts a plain 200 too (3834d48) and the issue is open again.
   Canonical checked on one page: correct. Fix = server 301 (infra message, point 4).
+- 23d572a5ab deployed (Ceph production 14 Dec 18:39 UTC), **verified live 15 Dec** (en, de, ja, ar, zh, fr: link gone);
+  agent-fixes row 2ce10d3.
+
+## Batch 6: captions and Arabic leftover (15 Dec 2026; local, waits for push)
+
+None of the posts is queued (queue report 15 Dec) or touched by the agent since November.
+
+| Commit | Fix | Check |
+|---|---|---|
+| 9bf9f2dfe5 | 50 figure shortcodes in 21 translations of 5 old posts (2020–2021): translated parameter name (`título`, `キャプション`, `คำบรรยายภาพ`, `başlık`, `כיתוב`, `캡션`, `заголовок`) → `caption=`; 3 Hebrew lines also glued to `alt=""` (space added). Values unchanged | `post_shortcode_param_broken` 50 → 0 (grep); Hugo 0.101 build of html-to-xps: 5 figcaptions in every language (live: en 5, he/ja/es 3) |
+| af3ad913ec | ar text-case API post: "مع جهد minimal" → "بأقل جهد" in description and intro | `text_leftover` 1 |
+
+After the deploy: live figcaption count on html-to-xps (he, ja, es → 5) and the ar description; agent-fixes rows.
+Tool: `scripts/ops/hugo_check.py --keep DIR` keeps the built pages for inspection.

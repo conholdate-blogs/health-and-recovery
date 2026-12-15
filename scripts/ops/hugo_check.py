@@ -28,6 +28,7 @@ def main() -> int:
     ap.add_argument("post")
     ap.add_argument("--rev")
     ap.add_argument("--hugo", default=HUGO)
+    ap.add_argument("--keep", help="copy the built site to this folder (to inspect pages)")
     args = ap.parse_args()
     src = Path(args.repo)
     with tempfile.TemporaryDirectory() as tmp:
@@ -51,6 +52,9 @@ def main() -> int:
             return 1
         pages = sorted((work / "out").rglob("index.html"))
         print(f"built {len(pages)} pages")
+        if args.keep:
+            shutil.copytree(work / "out", args.keep, dirs_exist_ok=True)
+            print("kept the built site in", args.keep)
         for page in [p for p in pages if p.stat().st_size > 2000][:3]:
             t = LexborHTMLParser(page.read_bytes())
             print(" ", page.relative_to(work / "out"))
