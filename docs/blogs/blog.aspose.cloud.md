@@ -425,7 +425,7 @@ another post's image (advanced-workbook-management-patterns.jpg); broken cover i
 team; (b, fixed below) `#` tags in 29 English posts; (c) posts
 without a cover have no share image (10,380 files); (d) the same og:image fault is not checked on the other blogs.
 
-**Tag names (16 Dec; 4 commits, local, wait for push):**
+**Tag names (16 Dec; 4 commits, pushed, wait for the production deploy):**
 
 | Blog commit | What | Files |
 |---|---|---|
