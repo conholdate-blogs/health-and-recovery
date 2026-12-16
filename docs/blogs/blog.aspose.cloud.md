@@ -410,7 +410,7 @@ cells/2026-10-04-turn-spreadsheet-conversion-into-a-one-liner, `categories:` in 
 (d) the encrypt-excel post's `faqs:` data speaks of watermarks. No check yet for damaged FAQ data, doubled keys or og:image 404.
 The English fixes make 22 posts outdated for the translation queue and restart its 72 h wait.
 
-**Share images and tags (16 Dec; 2 commits, local, wait for push):**
+**Share images and tags (16 Dec; 2 commits, pushed):**
 
 | Blog commit | What | Files |
 |---|---|---|
@@ -422,8 +422,24 @@ exists for og, twitter and JSON-LD on 3,564 of 3,564 pages with a cover file; no
 **Trap:** `.gitignore` lists opengraph.html, twitter_cards.html and extend_footer.html (2024 leftovers): `git add -f`.
 **Found, not fixed:** (a) cells/2026-10-25-turn-spreadsheets-into-smart-work-with-ai: cover file never uploaded, the folder holds
 another post's image (advanced-workbook-management-patterns.jpg); broken cover in 22 languages, image needed from the Cells
-team; (b) `#` tags in 29 English posts (700 files in 32 posts with translations), their tag links are cut at `#`; (c) posts
+team; (b, fixed below) `#` tags in 29 English posts; (c) posts
 without a cover have no share image (10,380 files); (d) the same og:image fault is not checked on the other blogs.
+
+**Tag names (16 Dec; 4 commits, local, wait for push):**
+
+| Blog commit | What | Files |
+|---|---|---|
+| d981243e7e | C# → csharp (`taxonomy_fix.py --hash`) | 638 |
+| 54cc464de1 | .NET → dotnet, Node.js → nodejs, C++ → cpp, PDF/A → PDF-A, `.glb` → glb, brackets, `?`, `&amp;` (`scripts/ops/tag_names.py --symbols`) | 913 |
+| 2b7c162836 | Typos corrected (15 tags); removed: a drug name on an HTML to Markdown post, a car brand's catalog searches, another site's name, two person names, empty tags (`--fixes`) | 275 |
+| 357c8a57cb | Same tag twice in a post, once kept (`--duplicates`) | 446 |
+
+Live test of the old tag links: 14 C# tags 404 (`#` inside the tag); a `#` at the end is dropped by Hugo (`/tag/epub-to-pdf-c/`, 200);
+`.NET` and `node.js` tags answer 200 on this blog (unlike blog.groupdocs.cloud, 26 Nov), so those were tidied, not repaired.
+Kept on purpose: product names (`aspose.words-cloud`) and version numbers, all 200.
+Checks: 1,897 files, only tags changed; Hugo 0.101 build of 108 posts: 13,344 tag links, none cut, every one has its page.
+15 translations queued for retranslation were left alone (tasks/2016-02-16-new-node.js-sdk…: 13, pdf/2021-08-26-convert-jpg-to-pdf-in-csharp: es, ja).
+Not done: one post uses the category `Aspose.Pdf Cloud Product Family` (others `Aspose.PDF`; same URL, harmless).
 
 7c (Shoaib Khan, 15 Dec: write a fitting title, do not just remove the wrong one; proper SEO in mind): titles and
 descriptions written from each post's title, headings and feature list. Rules: search phrase first (task, format, language), product and
