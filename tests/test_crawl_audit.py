@@ -483,3 +483,28 @@ def test_title_keyword_list_home_pages_only():
         assert HOME_PATH.search(u)
     for u in ("https://b.example/pdf/annotate-pdf/", "https://b.example/de/pdf/x/", "https://b.example/tags/"):
         assert not HOME_PATH.search(u)
+
+
+def test_share_image_that_does_not_open():
+    """blog.aspose.cloud, 15 Dec 2026: og:image pointed to /images/x.jpg at the site root (404)."""
+    url = "https://h.example/pdf/merge/"
+    page = ("<html><head><title>x</title><meta property='og:image' content='/images/x.jpg'>"
+            "<meta name='twitter:image' content='https://h.example/images/x.jpg'>"
+            "<script type='application/ld+json'>{\"@type\":\"BlogPosting\",\"image\":\"images/ok.jpg\"}</script></head></html>")
+    facts = parse_page(page, url)
+    assert facts.share_images == ["https://h.example/images/x.jpg", "https://h.example/pdf/merge/images/ok.jpg"]
+
+    class Fetcher:
+        asked: list = []
+
+        def get(self, u, headers=None):
+            self.asked.append(u)
+            return FetchResult(u, 404 if u.endswith("x.jpg") else 200, final_url=u)
+
+    a = CrawlAudit.__new__(CrawlAudit)
+    a.fetcher = Fetcher()
+    a.pages = [{"ignored": None, "facts": facts.to_dict(), "issues": []} for _ in range(2)]
+    a._check_share_images()
+    assert [p["issues"][0][0] for p in a.pages] == ["social_image_broken"] * 2
+    assert a.pages[0]["issues"][0][1] == "https://h.example/images/x.jpg answers HTTP 404"
+    assert len(a.fetcher.asked) == 2  # each image once

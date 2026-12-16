@@ -41,6 +41,7 @@ class PageFacts:
     # head-only tags that the parser found in <body>: <head> was closed early, usually by a <div> or other body
     # element written into it; browsers and search engines do the same (Google ignores canonical/hreflang there)
     body_head_tags: list[str] = field(default_factory=list)
+    share_images: list[str] = field(default_factory=list)  # og:image, twitter:image and JSON-LD image, absolute
     body_social_tags: list[str] = field(default_factory=list)  # OG/Twitter in <body> (+ "JSON-LD" when also there)
 
     def to_dict(self) -> dict:
@@ -116,6 +117,9 @@ def parse_page(html: bytes | str, base_url: str, headers: dict | None = None) ->
         elif name == "generator":
             facts.generator = _clean(content)
 
+    images = [n.attributes.get("content") for n in tree.css(
+        "meta[property='og:image'], meta[name='og:image'], meta[name='twitter:image'], meta[property='twitter:image']")]
+
     for n in tree.css("head link"):
         rel = _rel_tokens(n.attributes.get("rel"))
         href = (n.attributes.get("href") or "").strip()
@@ -140,7 +144,11 @@ def parse_page(html: bytes | str, base_url: str, headers: dict | None = None) ->
             continue
         for item in data if isinstance(data, list) else data.get("@graph", [data]) if isinstance(data, dict) else []:
             t = item.get("@type") if isinstance(item, dict) else None
+            if isinstance(item, dict) and isinstance(item.get("image"), str):
+                images.append(item["image"])
             facts.jsonld_types += [str(x) for x in t] if isinstance(t, list) else [str(t)] if t else []
+
+    facts.share_images = list(dict.fromkeys(urljoin(base_url, i.strip()) for i in images if i and i.strip()))
 
     # What a crawler that does not run JavaScript reads: body text without code, page chrome and hidden templates.
     if tree.body is not None:

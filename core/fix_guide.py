@@ -219,6 +219,12 @@ _ROWS = [
      "the title and image; one more include above the element would push canonical and hreflang into <body> too.",
      "Render the element last in <head> (or move it into the page body).",
      "Parsed DOM: og: and twitter: meta inside <head>; next crawl audit has no finding."),
+    ("social_image_broken", "Canonical", "Share image does not open",
+     "og:image, twitter:image or the JSON-LD image names an address that answers an error, e.g. /images/x.jpg at the "
+     "site root while the file is in the post's own folder.",
+     "Links shared on LinkedIn, X, Facebook or chat apps show no picture, and Google cannot use the article image.",
+     "Let the template write the cover file's real address (the page resource's permalink), not the path as typed.",
+     "Open the og:image address of a live post: HTTP 200; next crawl audit has no finding."),
     # --- titles, descriptions, headings ---
     ("title_missing", "Titles & descriptions", "No <title>",
      "The page has no <title>.",
@@ -704,6 +710,37 @@ _ROWS = [
      "Indent image, alt, caption (and hidden) under cover: as in the English file and rename translated keys back to "
      "English; image is the English value, alt and caption stay translated.",
      "The live translated page shows the cover image; next repo check has no item."),
+    ("post_cover_file_missing", "Repo files", "Cover image file missing",
+     "cover.image names a file that is not in the post's folder: never uploaded, renamed, or a wrong name in the "
+     "translations.",
+     "The page shows a broken image at the top, and shared links have no picture.",
+     "Upload the file, or use the name of the file that exists (translations: the English post's image).",
+     "The live page shows the cover; next repo check has no item."),
+    ("post_faq_damaged", "Repo files", "Damaged FAQ or steps data",
+     "The faqs or steps block in the front matter lost its structure: questions outside the list, a missing answer, "
+     "\\\" in the values, or fewer entries than the English post.",
+     "The data cannot be used for FAQ or how-to output, and the translation says less than the English post.",
+     "Write the block as in the English file: one - q: / a: pair per question, one line per step, values in \"…\".",
+     "The translation has as many entries as the English post; next repo check has no item."),
+    ("post_tag_untidy", "Repo files", "Double, empty or unclear tag",
+     "A post lists the same tag twice, has an empty tag, or a tag holds a symbol that Hugo drops or keeps in the "
+     "address: C++ becomes /tag/c-/, PDF/A becomes the folder /pdf/a/, .NET stays /tag/x-.net/.",
+     "Tag addresses lose their meaning (C++ and C look the same) and the post shows the same tag link twice.",
+     "Write plain words: csharp, dotnet, nodejs, cpp, PDF-A (scripts/ops/tag_names.py), English post and translations "
+     "in one commit.",
+     "The tag links on the live post are readable and open; next repo check has no item."),
+    ("post_front_matter_key_twice", "Repo files", "Front-matter key written twice",
+     "The same key (description:, faqs:, categories: …) is there twice in one file. The parser keeps the last one "
+     "without a warning.",
+     "An edit of the first line changes nothing, so a fix seems done but the page keeps the old text.",
+     "Keep the right line and delete the other.",
+     "Each key once in the file; next repo check has no item."),
+    ("translation_mixed_script", "Links and translations", "Words of another script in a title",
+     "A translated title, search title or description holds a word in a script its language does not use, e.g. Chinese "
+     "in a Thai title. Latin product names are fine.",
+     "Readers see a word they cannot read in the search result, and the page looks machine-made.",
+     "Translate the word into the page's language.",
+     "The value holds only the language's own script and Latin names; next repo check has no item."),
     ("post_front_matter_escaped", "Repo files", "Front-matter value wrapped in \\\"…\\\"",
      "A value is written title: \\\"…\\\" instead of title: \"…\". YAML reads it as a plain string that starts with a "
      "backslash, so the page title, description or image caption shows \\\"…\\\".",

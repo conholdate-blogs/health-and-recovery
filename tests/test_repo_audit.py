@@ -605,3 +605,38 @@ def test_redirect_hides_a_published_post(tmp_path):
     got = [(i["line"], i["link"], i["note"]) for i in audit.check_posts(HOST)[0] if i["check"] == "redirect_hides_post"]
     assert got == [(2, "/es/pdf/h/", f"es post 2026-01-05-h is published here; redirects to https://{HOST}/pdf/h/"),
                    (3, "/ko/pdf/h", f"ko post 2026-01-05-h is published here; redirects to https://{HOST}/pdf/h/")]
+
+
+def test_front_matter_round_checks():
+    # blog.aspose.cloud, 15-16 Dec 2026: FAQ data, tags, doubled keys and words of another script
+    from core.audit.repo import faq_problem, foreign_script, keys_twice, tag_problem
+
+    en = {"faqs": [{"q": "Why?", "a": "So."}, {"q": "How?", "a": "Thus."}], "steps": ["One"]}
+    assert faq_problem(en) is None and faq_problem(en, en) is None
+    assert faq_problem({**en, "faqs": en["faqs"][:1]}, en) == "1 faqs, the English post has 2"
+    assert faq_problem({"faqs": [{"q": "Why?"}], "a": "So."}) == "a question or answer outside the faqs list"
+    assert faq_problem({"faqs": [{"q": "Why?"}]}) == "faqs is not a list of question and answer pairs"
+    assert faq_problem({"faqs": [{"q": '\\"Why?\\"', "a": "So."}]}) == 'values hold \\"'
+    assert faq_problem({"steps": ['Open "x" and it\'s done']}) is None
+    assert tag_problem(["csharp html2pdf", "dotnet sdk", "Brand.Words Cloud", "v4.0", "100% free"]) is None
+    assert tag_problem(["MPP to PDF", "mpp to pdf"]) == "'mpp to pdf' is there twice"
+    assert tag_problem(["pdf", ""]) == "empty tag"
+    for t in ("html to pdf .net", "C++ API", "PDF/A", "pdf in Node.js", "Template(OTG)", "How?", "Safe &amp; Fast"):
+        assert tag_problem([t]) == f"{t!r} holds a symbol"
+    assert keys_twice('title: a\ndescription: "x"\ncover:\n  alt: a\n  caption: "b: c"\ndescription: y\n') == ["description"]
+    assert foreign_script("แปลง 图片 เป็น PDF", "th") == "Chinese '图片'"
+    assert foreign_script("將 CSV 轉換為 XML", "zh-tw") is None and foreign_script("CSVをXMLに変換", "ja") is None
+    assert foreign_script("Convertir un PDF en Word avec C# .NET", "fr") is None
+
+
+def test_cover_file_missing(tmp_path):
+    repo = make_repo(tmp_path)
+    post = repo / "content/Blog/pdf/2025-01-01-c"
+    (post / "images").mkdir(parents=True)
+    (post / "images/c.jpg").write_bytes(b"x")
+    for name, img in (("index.md", "images/c.jpg"), ("index.fr.md", "images/c.jpeg"),
+                      ("index.de.md", "https://cdn.example/c.jpg")):
+        (post / name).write_text(f"---\ntitle: c\nurl: /{name}/c/\ncover:\n  image: {img}\n---\nT\n", encoding="utf-8")
+    audit = RepoAudit(make_tenant(repo), FakeFetcher(), AuditStore(":memory:"), sample=0, log=None)
+    hits = [i for i in audit.check_posts(HOST)[0] if i["check"] == "post_cover_file_missing"]
+    assert [(i["file"].rsplit("/", 1)[1], i["note"]) for i in hits] == [("index.fr.md", "images/c.jpeg")]

@@ -8,6 +8,7 @@ areas:
   RED: Redirects
   TR: Translations
   TD: Titles and descriptions
+  TAG: Tags
   IDX: Indexing
   TPL: Templates
   AI: AI readiness
@@ -168,14 +169,14 @@ rules:
     why: "blog.conholdate.com, 18 Nov 2026: 10 translated titles were the LLM's answer ('You can follow these steps to convert STL to PDF in C#: 1. …', code), one Dutch description ran into hundreds of zero-width characters."
     set_by: Health and Recovery Agent
     date: 2026-11-18
-    checks: [translation_text_garbled]
+    checks: [translation_text_garbled, translation_mixed_script]
     status: active
   - id: TR-8
     rule: "A translation keeps the English front-matter structure: same keys in English (cover:, caption:, never capa: or キャプション:), the cover block indented, values quoted \"…\" (never \\\"…\\\"); only the text values are translated."
     why: "blog.conholdate.com, 19 Nov 2026: the 2025 pipeline flattened the cover block in 424 translations (no cover image live) and wrapped values in \\\"…\\\" (ko/ja convert-html-to-bmp-in-java showed \\\"…\\\" as the Google title). Found by Shoaib Khan."
     set_by: Shoaib Khan
     date: 2026-11-19
-    checks: [post_cover_lost, post_front_matter_escaped]
+    checks: [post_cover_lost, post_front_matter_escaped, post_cover_file_missing, post_faq_damaged, post_front_matter_key_twice]
     status: active
   - id: TR-10
     rule: "The English version of every post in the translation queue is perfect before it is retranslated: it passes every English check of the check sheet and the English body check (scripts/ops/english_body_check.py), fixed here first."
@@ -281,4 +282,18 @@ rules:
     set_by: Shoaib Khan
     date: 2026-11-12
     checks: [llms_txt_missing, llms_txt_outdated]
+    status: active
+  - id: TAG-1
+    rule: "Tags are plain words, once per post, the same in every language: csharp (not C#), dotnet (not .NET), nodejs, cpp, PDF-A; no brackets, ?, quotes or empty tags. Product names and version numbers keep their dots."
+    why: "blog.aspose.cloud, 16 Dec 2026: 14 C# tags answered 404 (# inside the tag), others lost their meaning in the address (/tag/epub-to-pdf-c/); 800 translations had other tags than the English post. Found by Shoaib Khan."
+    set_by: Shoaib Khan
+    date: 2026-12-16
+    checks: [post_tag_untidy, url_part_unsafe, translation_taxonomy_differs]
+    status: active
+  - id: TPL-4
+    rule: "og:image, twitter:image and the JSON-LD image name an address that opens: the template uses the cover file's real address (page resource), never the path as typed in the front matter."
+    why: "blog.aspose.cloud, 15 Dec 2026: the theme turned images/x.jpg into /images/x.jpg at the site root, 404 on every page with a cover."
+    set_by: Health and Recovery Agent
+    date: 2026-12-16
+    checks: [social_image_broken]
     status: active

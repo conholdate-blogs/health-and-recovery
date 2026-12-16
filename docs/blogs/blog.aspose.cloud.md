@@ -439,6 +439,12 @@ Live test of the old tag links: 14 C# tags 404 (`#` inside the tag); a `#` at th
 Kept on purpose: product names (`aspose.words-cloud`) and version numbers, all 200.
 Checks: 1,897 files, only tags changed; Hugo 0.101 build of 108 posts: 13,344 tag links, none cut, every one has its page.
 15 translations queued for retranslation were left alone (tasks/2016-02-16-new-node.js-sdk…: 13, pdf/2021-08-26-convert-jpg-to-pdf-in-csharp: es, ja).
+**New checks (16 Dec, before the rescan):** `social_image_broken` (crawl), `post_cover_file_missing`, `post_faq_damaged`,
+`post_tag_untidy`, `post_front_matter_key_twice`, `translation_mixed_script` (repo). Proof on the state of 13 Dec: tags 1,162, FAQ
+244, double keys 55, script 12. Now: cover file 22 (one post), tags 13 (queued), double keys 2 (English, harmless), FAQ 6 (TXT to
+CSV barcode post, missed earlier; fixed in a local commit). Dry run on the fixed blogs (a real dip at their next scan):
+conholdate.com tags 791, FAQ 87, double keys 8, script 4; groupdocs.cloud tags 1,197, FAQ 256, double keys 38, script 1;
+conholdate.cloud none. Not a check: captions about another subject and half-translated titles (need judgement).
 Not done: one post uses the category `Aspose.Pdf Cloud Product Family` (others `Aspose.PDF`; same URL, harmless).
 
 7c (Shoaib Khan, 15 Dec: write a fitting title, do not just remove the wrong one; proper SEO in mind): titles and

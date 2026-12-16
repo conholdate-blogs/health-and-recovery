@@ -27,6 +27,7 @@ from core.findings import FindingIds, make_finding
 AUDITOR = "crawl-audit"
 EXAMPLES = 5
 MAX_CANONICAL_TARGETS = 50  # distinct canonical targets fetched per run, to show whether they exist
+MAX_SHARE_IMAGES = 80  # distinct og:image / twitter:image / JSON-LD image URLs opened per run
 RECENT_RUNS = 3  # the rotating half avoids pages crawled in this many previous runs
 COVERAGE_RUNS = 4  # "N of M pages checked in the last COVERAGE_RUNS runs"
 TITLE_LEN = (10, 70)  # display width (CJK characters count 2); outside this range is a finding
@@ -67,6 +68,9 @@ CHECKS = {
     "social_tags_in_body": ("crawl", "not_optimized",
                             "<head> ends early: Open Graph and Twitter tags (and JSON-LD) land in <body>",
                             "every head tag inside <head>; a <div> (e.g. language switcher) only after them", 1, "S"),
+    # found on a .cloud blog, 15 Dec 2026: the theme wrote /images/x.jpg (404), the file is in the post folder
+    "social_image_broken": ("onpage", "incorrect", "Share images (og:image, twitter:image, JSON-LD) do not open",
+                            "og:image, twitter:image and the JSON-LD image answer HTTP 200", 1, "S"),
     "title_missing": ("onpage", "broken", "Pages have no <title>", "a unique, descriptive title", 1, "S"),
     "title_multiple": ("onpage", "incorrect", "Pages have more than one <title>", "one <title> in <head>", 1, "S"),
     "title_length": ("onpage", "improvable", "Titles are too long or too short",
@@ -516,6 +520,22 @@ class CrawlAudit:
                            if c == "canonical_elsewhere" and norm_url(p["facts"]["canonicals"][0]) in self.target_status
                            else (c, n) for c, n in p["issues"]]
 
+    def _check_share_images(self) -> None:
+        """Open each distinct share image once; a 4xx/5xx answer is an issue of every page that names it. No answer
+        (timeout) or an image past the cap counts neither way."""
+        status: dict[str, int | None] = {}
+        for p in self.pages:
+            if p["ignored"] or not p["facts"]:
+                continue
+            bad = []
+            for url in p["facts"].get("share_images") or []:
+                if url not in status and len(status) < MAX_SHARE_IMAGES:
+                    status[url] = self.fetcher.get(url).status
+                if (status.get(url) or 0) >= 400:
+                    bad.append(f"{url} answers HTTP {status[url]}")
+            if bad:
+                p["issues"].append(("social_image_broken", "; ".join(bad)))
+
     def _parent(self, sitemap: str) -> str | None:
         """The sitemap index that lists `sitemap`, from the inventory."""
         if sitemap not in self._parents:
@@ -580,6 +600,7 @@ class CrawlAudit:
                 break
 
         self._check_canonical_targets()
+        self._check_share_images()
         duplicate_issues(self.pages, "titles", "title_duplicate")
         duplicate_issues(self.pages, "descriptions", "description_duplicate")
         default_lang = self.audit_cfg.get("default_lang", "en")

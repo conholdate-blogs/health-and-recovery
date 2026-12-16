@@ -20,7 +20,7 @@ repo, rule TR-9) or *retranslate* (Translation Agent, via an ISSUE row) or *Engl
 | F4b | seoTitle belongs to this post, not copied from another (24 groups / 49 posts on blog.groupdocs.cloud, 27 Nov) | ✓ | ✓ | `post_seo_title_copied`; live: `text_topic_mismatch` (text check) | Health & Recovery Agent: remove the copy in English + translations |
 | F5 | title, seoTitle, description plain text: no `**`, backticks, `[x](url)` (summary only matters without a description) | ✓ | ✓ | `post_front_matter_markup` (TD-4) | Health & Recovery Agent; English + current translations in one commit |
 | F6 | Values quoted `"…"`, never `\"…\"` | ✓ | ✓ | `post_front_matter_escaped` (TR-8) | Health & Recovery Agent (`fm_cover_repair.py`) |
-| F7 | `cover:` block with `image`, `alt`, `caption` indented under it; image file exists | ✓ | ✓ | `post_cover_lost` (TR-8); image file exists: `translation_queue_report.py` | Health & Recovery Agent |
+| F7 | `cover:` block with `image`, `alt`, `caption` indented under it; image file exists | ✓ | ✓ | `post_cover_lost` (TR-8); image file exists: `post_cover_file_missing` | Health & Recovery Agent |
 | F8 | Keys in English (`cover`, `caption`, never `capa`, `légende`, `キャプション`) | – | ✓ | via `post_cover_lost`; other keys: `translation_queue_report.py` (keys the English lacks, e.g. translated `featuredImage`) | Health & Recovery Agent |
 | F9 | title / seoTitle / description translated (not the English words) | – | ✓ | `post_text_untranslated` | Health & Recovery Agent (translate the field) |
 | F10 | Title / description is a translation: one line, about as long as the English (not an LLM answer, steps, code, zero-width characters) | – | ✓ | `translation_text_garbled` (TR-7) | Health & Recovery Agent, own commit |
@@ -29,6 +29,8 @@ repo, rule TR-9) or *retranslate* (Translation Agent, via an ISSUE row) or *Engl
 | F13 | Post folder under a `mainSections` section; categories used have a page | ✓ | – | `post_outside_main_sections`, `category_page_unused` | Health & Recovery Agent |
 | F14 | Not `draft: true` when it should be live | ✓ | ✓ | *by hand* | Health & Recovery Agent |
 | F15 | Tags and categories identical to the English post, under the keys `tags` and `categories` (never translated: the translation agent's `translatable_fields`; a translated tag builds a one-post tag page per language, a translated key such as `теги:` or `catégories :` is ignored by Hugo, so the page has no tags or category) | – | ✓ | `translation_taxonomy_differs` (26 Nov; before: by hand in `translation_queue_report.py`) | Health & Recovery Agent (`taxonomy_fix.py --keys`, `--tags`, `--categories`) |
+| F15b | Tags once per post, plain words (csharp, dotnet, nodejs) | ✓ | ✓ | `post_tag_untidy` (TAG-1) | Health & Recovery Agent |
+| F15c | `faqs` and `steps` complete, as many as in English; no key twice; no word of another script | ✓ | ✓ | `post_faq_damaged`, `post_front_matter_key_twice`, `translation_mixed_script` | Health & Recovery Agent |
 | F16 | Tag, category and post url values give URLs that open: no leading dot (`.NET x` → `/tag/.net-x/`, not uploaded, 404), no `#` (`c# x` → cut at `#`), no backslash or quotes (`\"x\"` → `/tag/\x\/`) | ✓ | ✓ | `url_part_unsafe` (26 Nov, found by Shoaib Khan on blog.groupdocs.cloud) | Health & Recovery Agent (`taxonomy_fix.py --escaped`, `--hash`; dot tags by hand: merge into an existing tag) |
 
 ## 2. Body
@@ -66,6 +68,7 @@ repo, rule TR-9) or *retranslate* (Translation Agent, via an ISSUE row) or *Engl
 | R1 | Title, description, canonical, hreflang (+ x-default), robots, Open Graph, JSON-LD in `<head>` | ✓ | ✓ | `head_closed_early`, `social_tags_in_body`, `canonical_*`, `hreflang_*`, `title_*`, `description_*` | Health & Recovery Agent (template) |
 | R2 | One H1 | ✓ | ✓ | `h1_missing`, `h1_multiple` | Health & Recovery Agent / template |
 | R3 | Cover image shows (`entry-cover`) | ✓ | ✓ | via `post_cover_lost`; live: *by hand* after each fix | Health & Recovery Agent |
+| R3b | og:image, twitter:image and JSON-LD image open (HTTP 200) | ✓ | ✓ | `social_image_broken` | Health & Recovery Agent |
 | R4 | `<html lang>` and `dir=rtl` for ar/fa/he | – | ✓ | `html_lang_*`, `rtl_direction_missing` | config |
 | R5 | Company menu bar in the page's language; native language names in the switcher | – | ✓ | `menu_id_*`, `language_name_wrong` | config |
 | R6 | Speed (Core Web Vitals) | ✓ | ✓ | `lcp_*`, `inp_*`, `cls_*` | template |

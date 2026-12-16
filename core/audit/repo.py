@@ -220,6 +220,20 @@ CHECKS = {
     # alt="…" and the deploy stopped ("got positional parameter"); older Hebrew files translated caption= itself
     "post_shortcode_param_broken": ("onpage", "broken", "Shortcode parameters broken by a quote or a translated name",
                                     "Shortcode parameter names stay English and values hold no plain \"", 1, "S"),
+    # the next five: found by hand on a .cloud blog, 15-16 Dec 2026 (titles, FAQ, covers and tags round)
+    "post_cover_file_missing": ("onpage", "broken", "Posts whose cover image file does not exist",
+                                "cover.image names a file in the post's folder (or a full https URL)", 1, "S"),
+    "post_faq_damaged": ("onpage", "incorrect", "Posts with damaged FAQ or steps data",
+                         "faqs is a list of question and answer pairs and steps a list of texts, as many as in the "
+                         "English post, without \\\"", 1, "S"),
+    "post_tag_untidy": ("crawl", "improvable", "Tags that are double, empty or hold symbols",
+                        "Each tag once per post, plain words: csharp, dotnet, nodejs, cpp, PDF-A, no brackets or ?",
+                        1, "S"),
+    "post_front_matter_key_twice": ("onpage", "improvable", "Front-matter keys written twice in a post",
+                                    "Every front-matter key appears once (the last one silently wins)", 1, "S"),
+    "translation_mixed_script": ("intl", "incorrect", "Translated titles or descriptions with words in another script",
+                                 "title, seoTitle and description use the page language's own script (and Latin for "
+                                 "product names)", 1, "S"),
     "slash_redirect_temporary": ("crawl", "improvable", "URLs without the trailing slash don't forward with a 301",
                                  "A URL without its trailing slash answers a permanent redirect (301/308)", 3, "S"),
 }
@@ -500,6 +514,78 @@ def unsafe_part(value: str, url: bool = False) -> str | None:
     return None
 
 
+def cover_file_missing(repo: Path, folder: Path, image: str | None) -> bool:
+    """True when a relative cover.image is neither in the post's folder nor in static/ (full URLs are not checked)."""
+    if not image or re.match(r"^(?:https?:)?//", image):
+        return False
+    rel = unquote(image).lstrip("/")
+    return not (folder / rel).is_file() and not (repo / "static" / rel).is_file()
+
+
+def faq_problem(data: dict, english: dict | None = None) -> str | None:
+    """What is wrong with a post's faqs / steps data, compared with the English post's; None when fine."""
+    faqs, steps = data.get("faqs"), data.get("steps")
+    if "q" in data or "a" in data:
+        return "a question or answer outside the faqs list"
+    if faqs is not None and not (isinstance(faqs, list) and all(
+            isinstance(x, dict) and set(x) == {"q", "a"} and all(str(v or "").strip() for v in x.values())
+            for x in faqs)):
+        return "faqs is not a list of question and answer pairs"
+    if steps is not None and not (isinstance(steps, list) and all(str(x or "").strip() for x in steps)):
+        return "steps is not a list of texts"
+    if '\\"' in f"{[list(x.values()) for x in faqs or []]}{steps or ''}".replace("\\\\", "\\"):
+        return 'values hold \\"'
+    for key, here in (("faqs", faqs), ("steps", steps)):
+        there = (english or {}).get(key)
+        if isinstance(there, list) and len(here or []) != len(there):
+            return f"{len(here or [])} {key}, the English post has {len(there)}"
+    return None
+
+
+# symbols Hugo drops, keeps or turns into a folder in /tag/<slug>/; '#', quotes and a leading dot: unsafe_part
+_TAG_SYMBOL = re.compile(r"(?i)(?<=\s)\.[a-z]|csharp\.net\b|\bnode\.js\b|[+()?]|&\w+;|/")
+
+
+def tag_problem(tags: list) -> str | None:
+    """Why a post's tag list is untidy: the same tag twice, an empty tag or a symbol that blurs the tag URL."""
+    seen: set[str] = set()
+    for t in ("" if t is None else str(t) for t in tags):
+        slug = "-".join(t.lower().split())
+        if not slug:
+            return "empty tag"
+        if slug in seen:
+            return f"{t.strip()!r} is there twice"
+        seen.add(slug)
+        if _TAG_SYMBOL.search(t):
+            return f"{t.strip()!r} holds a symbol"
+    return None
+
+
+_TOP_KEY = re.compile(r"^([^\s#:\"'\-\[\]{}][^:\n]*?)[ \t]*:(?:[ \t]|$)", re.M)
+
+
+def keys_twice(front_matter: str) -> list[str]:
+    return [k for k, n in Counter(_TOP_KEY.findall(front_matter)).items() if n > 1]
+
+
+_SCRIPTS = {"Cyrillic": "Ѐ-ԯ", "Arabic": "ء-يٱ-ۓ", "Hebrew": "א-ת", "Georgian": "ა-ჿᲐ-Ჿ", "Thai": "ก-๛",
+            "Hangul": "가-힣", "Kana": "ぁ-ゖァ-ヺ", "Chinese": "㐀-䶿一-鿿", "Greek": "Α-Ωά-ώ", "Devanagari": "ऀ-ॿ"}
+_OWN_SCRIPT = {"ru": {"Cyrillic"}, "uk": {"Cyrillic"}, "bg": {"Cyrillic"}, "sr": {"Cyrillic"}, "ar": {"Arabic"},
+               "fa": {"Arabic"}, "ur": {"Arabic"}, "he": {"Hebrew"}, "ka": {"Georgian"}, "th": {"Thai"},
+               "ko": {"Hangul", "Chinese"}, "ja": {"Kana", "Chinese"}, "zh": {"Chinese"}, "el": {"Greek"},
+               "hi": {"Devanagari"}}
+_SCRIPT_RES = {name: re.compile(f"[{chars}]+") for name, chars in _SCRIPTS.items()}
+
+
+def foreign_script(value: str, lang: str) -> str | None:
+    """The first word of a script the language does not use (Latin is always fine), e.g. Chinese in a Thai title."""
+    own = _OWN_SCRIPT.get(lang.lower().split("-")[0], set())
+    for name, rx in _SCRIPT_RES.items():
+        if name not in own and (m := rx.search(value)):
+            return f"{name} {m.group(0)[:20]!r}"
+    return None
+
+
 def cover_image(data: dict) -> str | None:
     cover = data.get("cover")
     return str(cover["image"]) if isinstance(cover, dict) and cover.get("image") else None
@@ -742,6 +828,7 @@ class RepoAudit:
         cats_used: set[str] = set()
         sc_names = shortcode_names(repo)
         covers: dict[str, dict[str, tuple]] = {}  # folder -> language -> (cover image, file, page)
+        faqs_by: dict[str, dict[str, tuple]] = {}  # folder -> language -> (faqs and steps data, file, page)
         taxonomy: dict[str, dict[str, tuple]] = {}  # folder -> language -> (tags, categories, translated keys, ...)
         for f in sorted(repo.glob("content/**/index*.md")):
             if not _NAME.match(f.name):
@@ -863,6 +950,25 @@ class RepoAudit:
                                "note": f"{', '.join(esc)}: {str(data.get(esc[0].split('.')[-1]) or '')[:60]!r}",
                                "commit": commit(rel)})
             covers.setdefault(str(f.parent.relative_to(repo)), {})[lang] = (cover_image(data), rel, page)
+            if cover_file_missing(repo, f.parent, cover_image(data)):
+                issues.append({"check": "post_cover_file_missing", "file": rel, "line": 1, "link": None, "page": page,
+                               "fix": "add the file or name the one that exists (the English post's image)",
+                               "note": cover_image(data), "commit": commit(rel)})
+            if isinstance(data.get("tags"), list) and (why := tag_problem(data["tags"])):
+                issues.append({"check": "post_tag_untidy", "file": rel, "line": 1, "link": None, "page": page,
+                               "fix": "scripts/ops/tag_names.py --symbols, then --duplicates", "note": why,
+                               "commit": commit(rel)})
+            for k in keys_twice(m.group(1)):
+                issues.append({"check": "post_front_matter_key_twice", "file": rel, "line": 1, "link": None,
+                               "page": page, "fix": "keep the right line, delete the other", "note": f"{k}: twice",
+                               "commit": commit(rel)})
+            faqs_by.setdefault(str(f.parent.relative_to(repo)), {})[lang] = (
+                {k: data[k] for k in ("faqs", "steps", "q", "a") if k in data}, rel, page)
+            for field in ("title", "seoTitle", "description"):
+                if lang and (why := foreign_script(str(data.get(field) or ""), lang)):
+                    issues.append({"check": "translation_mixed_script", "file": rel, "line": 1, "link": None,
+                                   "page": page, "fix": "translate the word into the page's language",
+                                   "note": f"{field}: {why}", "commit": commit(rel)})
             for field, marks, val in front_matter_markup(data):
                 issues.append({"check": "post_front_matter_markup", "file": rel, "line": 1, "link": None,
                                "page": page, "fix": f"remove {marks} from {field}",
@@ -901,6 +1007,12 @@ class RepoAudit:
                     issues.append({"check": "post_cover_lost", "file": rel, "line": 1, "link": None, "page": page,
                                    "fix": f"cover: with image: {en_img} (and alt, caption) indented under it",
                                    "note": "no cover image; the English post has one", "commit": commit(rel)})
+        for _folder, by in sorted(faqs_by.items()):
+            for lang, (data, rel, page) in sorted(by.items()):
+                if why := faq_problem(data, by[""][0] if lang and "" in by else None):
+                    issues.append({"check": "post_faq_damaged", "file": rel, "line": 1, "link": None, "page": page,
+                                   "fix": "write faqs and steps in the structure of the English post", "note": why,
+                                   "commit": commit(rel)})
         for _folder, by in sorted(taxonomy.items()):
             if "" not in by:
                 continue
