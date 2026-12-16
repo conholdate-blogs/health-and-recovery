@@ -89,23 +89,20 @@ Plan:
 pipeline also translated the other blogs, so expect the flat cover block and `\"…\"` values there; counted at each blog's next scan.
 Also seen on blog.conholdate.com, no check yet: half-translated titles ("Convert LaTeX zu PDF in Java", id "Convert PUB ke Word…").
 
-## blog.aspose.cloud
+## blog.aspose.cloud (scan 16 Dec 2026, health 86)
 
 | Issue | Count |
 |---|---|
-| **Company menu bar missing on /zh-tw/** (`asposecloud-zh-tw`, 3 parts; `asposecloud-zht` exists) | 1 language |
-| Post descriptions / titles out of range | 6,027 / 2,957 |
-| Stale translations | 630 |
-| Translations keeping English text | 304 |
-| Junk redirect entries (incl. 64 non-ASCII keys that do not redirect) | 75 |
-| Translated URLs not `/<lang>/<English url>/` (21 own slug, 1 French file under `fa/`) | 22 |
-| Section `_index.md` English only | 21 |
-| Wrong language names | 7 |
-| Redirects pointing at themselves | 4 |
-| RTL off | 3 |
-| Broken front matter | 1 |
-| No-slash 302 | host |
-| Listing page 2+ `index, follow` with canonical → page 1 (playbook row 25; live 19 Nov) | all listings |
+| Two posts with the same URL | 308 |
+| Code block marks in the wrong place | 214 |
+| Cover image never uploaded ("Turn Spreadsheets into Smart Work with AI"; Cells team) | 1 post, 22 files |
+| French merge-excel post with its url under `/fa/` | 1 |
+| Descriptions of replace-text-in-excel-csharp: most name "data conversion", the Arabic one TSV to CSV | 19 |
+| Posts on the same subject sharing a search title | 10 |
+| Translation tags that differ from English | 15 (queued) |
+| Post descriptions / titles out of range | 5,430 / 2,476 |
+| More than one H1 in the post body | 1,075 |
+| URL without a slash answers 200 (infra message, point 4) | host |
 
 ## blog.groupdocs.cloud (next blog, 19 Nov; log: docs/blogs/blog.groupdocs.cloud.md)
 
