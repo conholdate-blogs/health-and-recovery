@@ -392,7 +392,7 @@ Checks: no FAQ text lost against the old files, post texts untouched, Hugo 0.101
 **The theme does not read `faqs:` or `steps:`** and pages carry no FAQPage data, so 17464ea171 changes nothing live.
 129 English posts have `faqs:`; 122 show an FAQ in the text.
 
-**Covers, categories, authors, captions (15 Dec; 4 commits, local, wait for push):**
+**Covers, categories, authors, captions (15 Dec; 4 commits, pushed 16 Dec):**
 
 | Blog commit | What | Files |
 |---|---|---|
@@ -403,12 +403,27 @@ Checks: no FAQ text lost against the old files, post texts untouched, Hugo 0.101
 
 Checks: rescan finds no lost or damaged cover, category or author; post texts untouched; Hugo 0.101 build with images: 599 of
 599 covers shown and their file exists (the other 39 files are category fixes in 3 posts without a cover in English).
-**Found, not fixed:** (a) `og:image` and `twitter:image` point to /images/<file> at the site root, not to the post's
+**Found:** (a, fixed below) `og:image` and `twitter:image` point to /images/<file> at the site root, not to the post's
 folder: 404 on every page tried, English too (theme opengraph.html, twitter_cards.html, schema_json.html use absURL unless
-`cover.relative: true`); (b) tags with `\"` 118, tags lost 45 (tag clean-up); (c) harmless doubled keys: `faqs:` in
+`cover.relative: true`); (b, fixed below) tags with `\"` 118, tags lost 45; not fixed: (c) harmless doubled keys: `faqs:` in
 cells/2026-10-04-turn-spreadsheet-conversion-into-a-one-liner, `categories:` in words/2025-05-14-convert-word-to-jpg-in-nodejs;
 (d) the encrypt-excel post's `faqs:` data speaks of watermarks. No check yet for damaged FAQ data, doubled keys or og:image 404.
 The English fixes make 22 posts outdated for the translation queue and restart its 72 h wait.
+
+**Share images and tags (16 Dec; 2 commits, local, wait for push):**
+
+| Blog commit | What | Files |
+|---|---|---|
+| d5d5404ad2 | `og:image`, `twitter:image` and the JSON-LD image use the cover file's real address: new layouts/partials/cover_url.html; opengraph, twitter_cards and schema_json copied from the theme to layouts/partials/templates with only the image lines changed | 4 |
+| d9fa296998 | Tags as in the English post (`\"` 118, lost 45, translated or different 637), `scripts/ops/taxonomy_fix.py --keys`, then `--tags`; two leftover translated keys removed | 800 |
+
+Checks: 12,701 of 12,701 translations have the English tags; only tags changed. Hugo 0.101 build of 210 posts: image file
+exists for og, twitter and JSON-LD on 3,564 of 3,564 pages with a cover file; no tag URL with `\` or a quote.
+**Trap:** `.gitignore` lists opengraph.html, twitter_cards.html and extend_footer.html (2024 leftovers): `git add -f`.
+**Found, not fixed:** (a) cells/2026-10-25-turn-spreadsheets-into-smart-work-with-ai: cover file never uploaded, the folder holds
+another post's image (advanced-workbook-management-patterns.jpg); broken cover in 22 languages, image needed from the Cells
+team; (b) `#` tags in 29 English posts (700 files in 32 posts with translations), their tag links are cut at `#`; (c) posts
+without a cover have no share image (10,380 files); (d) the same og:image fault is not checked on the other blogs.
 
 7c (Shoaib Khan, 15 Dec: write a fitting title, do not just remove the wrong one; proper SEO in mind): titles and
 descriptions written from each post's title, headings and feature list. Rules: search phrase first (task, format, language), product and
