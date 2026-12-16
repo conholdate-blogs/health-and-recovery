@@ -1,0 +1,215 @@
+{
+  "tenant": "aspose.cloud",
+  "auditor": "text-audit",
+  "run_id": 61,
+  "params": {
+    "hosts": [
+      "blog.aspose.cloud"
+    ],
+    "crawl_runs": [
+      13,
+      20,
+      27,
+      33,
+      39,
+      45,
+      51,
+      58
+    ],
+    "model": "gpt-oss",
+    "prompt_version": 2
+  },
+  "duration_s": 42.6,
+  "stopped_early": false,
+  "pages_checked": 123,
+  "unchecked": [],
+  "incomplete": false,
+  "llm": {
+    "calls": 2,
+    "prompt_tokens": 6058,
+    "completion_tokens": 3590,
+    "cache_hits": 83
+  },
+  "ignored": 0,
+  "summary": {
+    "blog.aspose.cloud": {
+      "checked": 123,
+      "pages_with_issues": 5,
+      "issues": {
+        "text_topic_mismatch": 6
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "onpage-0001",
+      "tenant": "aspose.cloud",
+      "subdomain": "blog.aspose.cloud",
+      "template": "page",
+      "dimension": "onpage",
+      "check": "text_topic_mismatch",
+      "type": "incorrect",
+      "title": "Title or description is about a different product",
+      "evidence": {
+        "urls": [
+          "https://blog.aspose.cloud/imaging/object-detection-from-image-using-single-shot-detector-method/",
+          "https://blog.aspose.cloud/tasks/make-changes-in-project-extended-attribute-with-aspose.tasks-cloud-18.9/",
+          "https://blog.aspose.cloud/total/convert-word-to-pdf-mpp-to-html/",
+          "https://blog.aspose.cloud/3d/convert-json-to-xlsx-in-nodejs/",
+          "https://blog.aspose.cloud/cad/convert-mpp-to-xlsx-in-nodejs/"
+        ],
+        "observed": "5 of 123 checked pages: /imaging/object-detection-from-image-using-single-shot-detector-method/ title: 'Object Detection in Images using C#. Image OCR Online' → 'Object Detection in Images using Single Shot Detector'; /tasks/make-changes-in-project-extended-attribute-with-aspose.tasks-cloud-18.9/ title: 'Microsoft Project File Processing API | Convert MPP to HTML' → 'Change Project Extended Attribute using Aspose.Tasks Cloud'; /total/convert-word-to-pdf-mpp-to-html/ title: 'Import and Export WordPress Posts to PDF and DOC format' → 'REST API を使用して Word、PDF、MPP、Excel ワークシートを操作する'; /total/convert-word-to-pdf-mpp-to-html/ meta description: 'Import wordpress posts or export wordpress posts to PDF or Word or other word processing formats. You can export posts to PDF, DOC, and DOCX with it.' → 'Use the REST API to manipulate Word, PDF, MPP, and Excel worksheets.'; /3d/convert-json-to-xlsx-in-nodejs/ meta description: remove 'Convert JSON to XLSX in Node.JS with Aspose.3D Cloud SDK. This guide shows streaming, memory-efficient processing and provides a full working code example.'; and 1 more",
+        "expected": "Title and meta description describe the page's own product, like its H1",
+        "locations": [
+          {
+            "role": "page",
+            "url": "https://blog.aspose.cloud/imaging/object-detection-from-image-using-single-shot-detector-method/",
+            "note": "title: 'Object Detection in Images using C#. Image OCR Online' → 'Object Detection in Images using Single Shot Detector'"
+          },
+          {
+            "role": "page",
+            "url": "https://blog.aspose.cloud/tasks/make-changes-in-project-extended-attribute-with-aspose.tasks-cloud-18.9/",
+            "note": "title: 'Microsoft Project File Processing API | Convert MPP to HTML' → 'Change Project Extended Attribute using Aspose.Tasks Cloud'"
+          },
+          {
+            "role": "page",
+            "url": "https://blog.aspose.cloud/total/convert-word-to-pdf-mpp-to-html/",
+            "note": "title: 'Import and Export WordPress Posts to PDF and DOC format' → 'REST API を使用して Word、PDF、MPP、Excel ワークシートを操作する'"
+          },
+          {
+            "role": "page",
+            "url": "https://blog.aspose.cloud/total/convert-word-to-pdf-mpp-to-html/",
+            "note": "meta description: 'Import wordpress posts or export wordpress posts to PDF or Word or other word processing formats. You can export posts to PDF, DOC, and DOCX with it.' → 'Use the REST API to manipulate Word, PDF, MPP, and Excel worksheets.'"
+          },
+          {
+            "role": "page",
+            "url": "https://blog.aspose.cloud/3d/convert-json-to-xlsx-in-nodejs/",
+            "note": "meta description: remove 'Convert JSON to XLSX in Node.JS with Aspose.3D Cloud SDK. This guide shows streaming, memory-efficient processing and provides a full working code example.'"
+          },
+          {
+            "role": "page",
+            "url": "https://blog.aspose.cloud/cad/convert-mpp-to-xlsx-in-nodejs/",
+            "note": "meta description: remove 'Learn to convert MPP to XLSX in Node.JS using Aspose.CAD Cloud SDK for Node.js. This guide covers setup, code example, and REST API conversion.'"
+          }
+        ]
+      },
+      "affected_pages": 5,
+      "impact": {
+        "clicks_28d": 0,
+        "impressions_28d": 0,
+        "score": 0
+      },
+      "effort": "S",
+      "fix_tier": 1,
+      "fix_channel": "git-pr",
+      "status": "open",
+      "detected_at": "2026-12-16"
+    }
+  ],
+  "flagged": [
+    {
+      "url": "https://blog.aspose.cloud/3d/convert-json-to-xlsx-in-nodejs/",
+      "host": "blog.aspose.cloud"
+    },
+    {
+      "url": "https://blog.aspose.cloud/cad/convert-mpp-to-xlsx-in-nodejs/",
+      "host": "blog.aspose.cloud"
+    },
+    {
+      "url": "https://blog.aspose.cloud/imaging/object-detection-from-image-using-single-shot-detector-method/",
+      "host": "blog.aspose.cloud"
+    },
+    {
+      "url": "https://blog.aspose.cloud/tasks/make-changes-in-project-extended-attribute-with-aspose.tasks-cloud-18.9/",
+      "host": "blog.aspose.cloud"
+    },
+    {
+      "url": "https://blog.aspose.cloud/total/convert-word-to-pdf-mpp-to-html/",
+      "host": "blog.aspose.cloud"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://blog.aspose.cloud/3d/convert-json-to-xlsx-in-nodejs/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "lang": null,
+      "issues": [
+        {
+          "field": "description",
+          "kind": "topic_mismatch",
+          "wrong": "Convert JSON to XLSX in Node.JS with Aspose.3D Cloud SDK. This guide shows streaming, memory-efficient processing and provides a full working code example.",
+          "fix": "",
+          "why": "description cites Aspose.3D SDK, which is unrelated to JSON‑to‑XLSX conversion"
+        }
+      ]
+    },
+    {
+      "url": "https://blog.aspose.cloud/cad/convert-mpp-to-xlsx-in-nodejs/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "lang": null,
+      "issues": [
+        {
+          "field": "description",
+          "kind": "topic_mismatch",
+          "wrong": "Learn to convert MPP to XLSX in Node.JS using Aspose.CAD Cloud SDK for Node.js. This guide covers setup, code example, and REST API conversion.",
+          "fix": "",
+          "why": "description references Aspose.CAD SDK, unrelated to MPP‑to‑XLSX conversion"
+        }
+      ]
+    },
+    {
+      "url": "https://blog.aspose.cloud/imaging/object-detection-from-image-using-single-shot-detector-method/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "lang": null,
+      "issues": [
+        {
+          "field": "title",
+          "kind": "topic_mismatch",
+          "wrong": "Object Detection in Images using C#. Image OCR Online",
+          "fix": "Object Detection in Images using Single Shot Detector",
+          "why": "title adds unrelated OCR phrase"
+        }
+      ]
+    },
+    {
+      "url": "https://blog.aspose.cloud/tasks/make-changes-in-project-extended-attribute-with-aspose.tasks-cloud-18.9/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "lang": null,
+      "issues": [
+        {
+          "field": "title",
+          "kind": "topic_mismatch",
+          "wrong": "Microsoft Project File Processing API | Convert MPP to HTML",
+          "fix": "Change Project Extended Attribute using Aspose.Tasks Cloud",
+          "why": "title mentions conversion to HTML, page is about extended attribute changes"
+        }
+      ]
+    },
+    {
+      "url": "https://blog.aspose.cloud/total/convert-word-to-pdf-mpp-to-html/",
+      "host": "blog.aspose.cloud",
+      "section": "",
+      "lang": null,
+      "issues": [
+        {
+          "field": "title",
+          "kind": "topic_mismatch",
+          "wrong": "Import and Export WordPress Posts to PDF and DOC format",
+          "fix": "REST API を使用して Word、PDF、MPP、Excel ワークシートを操作する",
+          "why": "title does not match page about REST API for documents"
+        },
+        {
+          "field": "description",
+          "kind": "topic_mismatch",
+          "wrong": "Import wordpress posts or export wordpress posts to PDF or Word or other word processing formats. You can export posts to PDF, DOC, and DOCX with it.",
+          "fix": "Use the REST API to manipulate Word, PDF, MPP, and Excel worksheets.",
+          "why": "description unrelated to page content"
+        }
+      ]
+    }
+  ]
+}

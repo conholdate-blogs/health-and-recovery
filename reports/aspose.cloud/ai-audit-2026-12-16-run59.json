@@ -1,7 +1,7 @@
 {
   "tenant": "aspose.cloud",
   "auditor": "ai-audit",
-  "run_id": 46,
+  "run_id": 59,
   "params": {
     "hosts": [
       "blog.aspose.cloud"
@@ -19,7 +19,7 @@
       "firewall_training": {},
       "llms": {
         "state": "ok",
-        "note": "139 links, 31,544 characters",
+        "note": "139 links, 31,511 characters",
         "url": "https://blog.aspose.cloud/llms.txt"
       },
       "sections": 0,
@@ -39,13 +39,13 @@
       "firewall": {
         "url": "https://blog.aspose.cloud/",
         "baseline": 200,
-        "bytes": 45474,
+        "bytes": 39882,
         "blocked": {}
       },
       "llms": {
         "url": "https://blog.aspose.cloud/llms.txt",
         "state": "ok",
-        "note": "139 links, 31,544 characters",
+        "note": "139 links, 31,511 characters",
         "links": [
           "https://blog.aspose.cloud/words/export-wordpress-posts-to-msword-documents/",
           "https://blog.aspose.cloud/imaging/grayscale-image-in-java/",

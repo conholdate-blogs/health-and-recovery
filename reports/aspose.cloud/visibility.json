@@ -339,5 +339,54 @@
     "dr_date": "2026-11-19"
    }
   }
+ },
+ {
+  "date": "2026-12-16",
+  "windows": {
+   "current": [
+    "2026-11-16",
+    "2026-12-13"
+   ],
+   "six_months_ago": [
+    "2026-05-18",
+    "2026-06-14"
+   ]
+  },
+  "hosts": {
+   "blog.aspose.cloud": {
+    "keywords": {
+     "queries": 4833,
+     "top10": 1542,
+     "top3": 193,
+     "with_clicks": 155,
+     "impressions": 60623,
+     "hidden_share": 0.4,
+     "clicks": 650
+    },
+    "keywords_six_months_ago": {
+     "queries": 4379,
+     "top10": 792,
+     "top3": 88,
+     "with_clicks": 163,
+     "impressions": 63420,
+     "hidden_share": 0.576,
+     "clicks": 917
+    },
+    "ai": {
+     "sessions": 4,
+     "by_platform": {
+      "ChatGPT": 4
+     }
+    },
+    "ai_six_months_ago": {
+     "sessions": 1,
+     "by_platform": {
+      "Perplexity": 1
+     }
+    },
+    "dr": 57.0,
+    "dr_date": "2026-11-19"
+   }
+  }
  }
 ]

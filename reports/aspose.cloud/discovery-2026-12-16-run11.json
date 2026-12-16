@@ -1,6 +1,6 @@
 {
   "tenant": "aspose.cloud",
-  "run_id": 10,
+  "run_id": 11,
   "hosts": {
     "blog.aspose.cloud": {
       "robots": {
@@ -823,7 +823,7 @@
     "max_sitemaps": null
   },
   "requests": 24,
-  "duration_s": 126.3,
+  "duration_s": 23.6,
   "not_fetched": [],
   "findings": [
     {
@@ -888,7 +888,7 @@
       "fix_tier": 1,
       "fix_channel": "git-pr",
       "status": "open",
-      "detected_at": "2026-12-14"
+      "detected_at": "2026-12-16"
     },
     {
       "id": "crawl-0002",
@@ -916,7 +916,7 @@
       "fix_tier": 1,
       "fix_channel": "git-pr",
       "status": "open",
-      "detected_at": "2026-12-14"
+      "detected_at": "2026-12-16"
     }
   ],
   "items": {

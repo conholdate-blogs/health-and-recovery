@@ -23,7 +23,7 @@ have improved our blogs"). Every figure has a date and a source; fixes have comm
 | blog.conholdate.com | 11–19 Nov (+ feeds 28 Nov) | 58 (13 Nov) → **92** (19 Nov) | 31 → 14 | 11,697 → 11,478 ¹ | 1,531 | 33 |
 | blog.groupdocs.cloud | 19–28 Nov | 54 (19 Nov) → **97** (28 Nov) | 39 → 13 | 9,950 → 7,335 | 2,932 | 46 |
 | blog.aspose.com | 3 + 7 Nov (2 outage fixes) | 50 → 69 (11 Nov) | 24 → 23 | — | 47 | 2 |
-| blog.aspose.cloud | 2–5 Dec (batches 1–4f) | 8 (2 Dec, after new checks; 49 on 19 Nov) → 33 (3 Dec) → **68** (4 Dec; 68 again 5 Dec with 4 new checks counted) | 52 → 35 | 36,810 → 14,784 ² | 23,713 | 35 |
+| blog.aspose.cloud | 2–16 Dec (batches 1–7, share images, tags) | 8 (2 Dec, after new checks; 49 on 19 Nov) → 33 (3 Dec) → **68** (4 Dec; 68 again 5 Dec with 4 new checks counted) → **86** (16 Dec) | 52 → 21 | 36,810 → 9,749 ² | 28,972 | 53 |
 | blog.groupdocs.com | monitor only | 50 | 39 | 19,141 | — | — |
 
 ² 19,577 of these are post files holding API keys (placeholders later, Shoaib Khan, 2 Dec); this finding alone costs 40 points.
@@ -51,6 +51,9 @@ have improved our blogs"). Every figure has a date and a source; fixes have comm
 | Copied search titles: 49 posts carried another post's seoTitle (931 files) removed; 6 tutorials got new ones in 19 languages | blog.groupdocs.cloud | 27 Nov | 6eb6ea7e, 12d5c853 |
 | Committed git conflict markers removed (shown as text on live pages) | blog.groupdocs.cloud | 27 Nov | 18b29302 |
 | Translated / escaped tag URLs Google knew: 398, all now 404 (were real pages) | blog.groupdocs.cloud | 26–28 Nov | batch 3a |
+| Share images (`og:image`, X, JSON-LD) that answered 404: now an existing file on 3,564 of 3,564 pages with a cover file | blog.aspose.cloud | 16 Dec | d5d5404ad2 |
+| Copied search titles: posts sharing another post's title 573 → 10, new titles written per post | blog.aspose.cloud | 16 Dec | batch 7 |
+| Cover image restored in translations that had lost it: 401 | blog.aspose.cloud | 16 Dec | 501aac0e35 |
 
 ## 3. Tools improved because of what the agent found
 

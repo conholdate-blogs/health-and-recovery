@@ -319,7 +319,7 @@ nofollow**, production unchanged. Infra asked for an `X-Robots-Tag: noindex, nof
 - 23d572a5ab deployed (Ceph production 14 Dec 18:39 UTC), **verified live 15 Dec** (en, de, ja, ar, zh, fr: link gone);
   agent-fixes row 2ce10d3.
 
-## Batch 6: captions and Arabic leftover (15 Dec 2026; local, waits for push)
+## Batch 6: captions and Arabic leftover (15 Dec 2026; deployed, verified live 16 Dec)
 
 None of the posts is queued (queue report 15 Dec) or touched by the agent since November.
 
@@ -363,7 +363,7 @@ Aspose.Words), corrected in all 22 languages, the Zapier post also got a real de
 Trap: a description can span several lines in the front matter; a one-line replace leaves the rest behind and breaks
 the file. Parse every changed file before committing. Half-translated titles: next section.
 
-**Half-translated and mistranslated titles, typos (15 Dec; 7 commits, pushed, wait for deploy).** The queue report's 35
+**Half-translated and mistranslated titles, typos (15 Dec; 7 commits, deployed, verified live 16 Dec).** The queue report's 35
 candidates (item F11) were far too few. 1,245 files; front matter only, except "DPF" in the text of 2 posts (44 files).
 
 | Blog commit | What | Values, files |
@@ -381,7 +381,7 @@ but 2 Georgian ones, which share their URL with another post (`post_url_duplicat
 The translations were not read by a native speaker.
 `english_left_in_translations.py` now also finds half-translated and mistranslated texts; on 15 Dec it finds none in
 12,701 translations ("Mail Merge" and product names are allowed).
-**FAQ data and summaries (15 Dec; 2 commits, pushed, wait for deploy):**
+**FAQ data and summaries (15 Dec; 2 commits, deployed, verified live 16 Dec):**
 
 | Blog commit | What | Files |
 |---|---|---|
@@ -425,7 +425,7 @@ another post's image (advanced-workbook-management-patterns.jpg); broken cover i
 team; (b, fixed below) `#` tags in 29 English posts; (c) posts
 without a cover have no share image (10,380 files); (d) the same og:image fault is not checked on the other blogs.
 
-**Tag names (16 Dec; 4 commits, pushed, wait for the production deploy):**
+**Tag names (16 Dec; 4 commits, deployed, verified live 16 Dec):**
 
 | Blog commit | What | Files |
 |---|---|---|
@@ -442,7 +442,7 @@ Checks: 1,897 files, only tags changed; Hugo 0.101 build of 108 posts: 13,344 ta
 **New checks (16 Dec, before the rescan):** `social_image_broken` (crawl), `post_cover_file_missing`, `post_faq_damaged`,
 `post_tag_untidy`, `post_front_matter_key_twice`, `translation_mixed_script` (repo). Proof on the state of 13 Dec: tags 1,162, FAQ
 244, double keys 55, script 12. Now: cover file 22 (one post), tags 13 (queued), double keys 2 (English, harmless), FAQ 6 (TXT to
-CSV barcode post, missed earlier; fixed in a local commit). Dry run on the fixed blogs (a real dip at their next scan):
+CSV barcode post, missed earlier; fixed in 26603963de, pushed 16 Dec, goes live with the next deploy). Dry run on the fixed blogs (a real dip at their next scan):
 conholdate.com tags 791, FAQ 87, double keys 8, script 4; groupdocs.cloud tags 1,197, FAQ 256, double keys 38, script 1;
 conholdate.cloud none. Not a check: captions about another subject and half-translated titles (need judgement).
 Not done: one post uses the category `Aspose.Pdf Cloud Product Family` (others `Aspose.PDF`; same URL, harmless).
@@ -454,3 +454,27 @@ the post. An internal-LLM draft of 15 posts was dropped (it changed meanings). B
 right, no duplicate descriptions; 1 is a draft.
 Expect impressions to fall on some posts after the fix: the copied titles also drew unrelated searches (the GIF to DICOM
 post: 1,762 impressions for "c# pdf to png", Sep 2025 to Dec 2026). Judge by clicks and fitting queries.
+
+## Scan 16 Dec 2026 (after batches 6 and 7, share images, tags; snapshot 2026-12-16-2)
+
+Deploy run 49750088102 (357c8a57cb) finished 08:33 UTC. Live check: 157 of 158 sampled changed pages right (4,880 files
+changed); the exception is the post whose cover file was never uploaded. Scan 13:38 to 13:46 PKT, 90 pages crawled, no errors.
+
+| | 14 Dec | 16 Dec |
+|---|---|---|
+| Health | 68 | **86** |
+| Crawl & indexing / On-page / Languages / AI | 82 / 91 / 95 / 100 | 98 / 93 / 95 / 100 |
+| Issue types | 29 | 21 (6 new checks counted) |
+| Open items | 14,373 | 9,749 |
+
+- Closed: duplicate titles and descriptions (both sampled estimates), damaged tag URLs, escaped front matter 591, lost covers 401,
+  untranslated text 238, junk tag URLs 220, caption names 50, broken links 22, typos, garbled and leftover words.
+- Down: `translation_taxonomy_differs` 804 → 15, `post_seo_title_copied` 573 → 10, `text_topic_mismatch` 38 → 5,
+  `title_length` 1,278 → 656, `post_title_length` 2,681 → 2,476.
+- The 10 `post_seo_title_copied` left are pairs of posts on the same subject (e.g. two "Convert JSON to XLSX in Node.js" posts,
+  21 Sep and 23 Oct): merge or tell apart, a content decision.
+- `translation_stale` 19, real: cells/2024-09-27-replace-text-in-excel-csharp. The English description was corrected 15 Dec;
+  most translations still end with "data conversion approach", the Arabic one is about TSV to CSV. Fix here, 19 descriptions.
+- Broken, next: `post_url_duplicate` 308, `code_fence_misplaced` 214, `post_cover_file_missing` 22 (one post; the Cells team
+  has to supply the image), `translated_url_mismatch` 1 (cells/2024-05-29-merge-excel-in-csharp/index.fr.md, url under /fa/).
+- Largest count left: `post_description_length` 5,430 and `post_title_length` 2,476, low value.

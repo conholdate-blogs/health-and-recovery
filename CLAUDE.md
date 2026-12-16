@@ -22,7 +22,19 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 refresh with `.venv/bin/python scripts/ops/hosting_check.py` (~10 min) after each migration step, then commit + push.
 State 11 Dec: five blogs on Ceph (groupdocs.cloud repointed 10–11 Dec), blog.groupdocs.com + its QA on AWS.
 
-## Session notes (Mon 2026-12-14; read this first, then the 11 Dec handoff below)
+## Session notes (Wed 2026-12-16; read this first, then 14 Dec)
+
+- **blog.aspose.cloud: health 68 (14 Dec) → 86 (16 Dec)**, issue types 29 → 21, open items 14,373 → 9,749, 53 agent-fixes
+  rows, snapshot 2026-12-16-2. Titles, descriptions, FAQ data, covers, captions, share images and tags fixed, deployed, verified
+  live (log: "Scan 16 Dec 2026"). Only 26603963de (FAQ data, 6 files) waits for the next deploy; nothing local in the blog repo.
+- **Six new checks:** `social_image_broken`, `post_cover_file_missing`, `post_faq_damaged`, `post_tag_untidy`,
+  `post_front_matter_key_twice`, `translation_mixed_script`. They cause a real dip on blog.conholdate.com and
+  blog.groupdocs.cloud at their next scan (counts in the blog log). Tool: `scripts/ops/tag_names.py`.
+- **Next on blog.aspose.cloud:** `post_url_duplicate` 308, `code_fence_misplaced` 214, 19 descriptions of
+  replace-text-in-excel-csharp, the French merge-excel url under /fa/. Cells team: cover image for "Turn Spreadsheets into Smart
+  Work with AI".
+
+## Session notes (Mon 2026-12-14; read after the 16 Dec notes above)
 
 - **Full scans of the four fixed blogs, run in parallel (~10 min in all; own data folders, no shared output):** health
   unchanged: conholdate.cloud 100, groupdocs.cloud 97, conholdate.com 79, aspose.cloud 68. Open items rose on

@@ -1,7 +1,7 @@
 {
   "tenant": "aspose.cloud",
   "auditor": "perf-audit",
-  "run_id": 47,
+  "run_id": 60,
   "params": {
     "hosts": [
       "blog.aspose.cloud"
@@ -12,7 +12,7 @@
     "max_pages": null
   },
   "requests": 12,
-  "duration_s": 44.6,
+  "duration_s": 39.7,
   "pages_planned": 12,
   "stopped_early": false,
   "incomplete": false,
@@ -24,7 +24,7 @@
       "not_loaded": 0,
       "field": 0,
       "issues": {},
-      "median_score": 70
+      "median_score": 78
     }
   },
   "findings": [],
@@ -40,22 +40,22 @@
       "strategy": "mobile",
       "field": null,
       "origin": null,
-      "lab_score": 68,
+      "lab_score": 67,
       "lab": {
-        "lcp": 7198.086278725588,
-        "tbt": 101.5,
+        "lcp": 6135.259636143723,
+        "tbt": 168.5,
         "cls": 0,
-        "fcp": 3513.0936744045066,
-        "si": 3644.3867483276326
+        "fcp": 3749.8169375926054,
+        "si": 3749.8169375926054
       },
       "savings": [
         [
           "Reduce unused JavaScript",
-          1050
+          450
         ],
         [
           "Use efficient cache lifetimes",
-          300
+          150
         ],
         [
           "Render-blocking requests",
@@ -64,7 +64,7 @@
       ],
       "final_url": "https://blog.aspose.cloud/ar/aspose.cloud/",
       "lab_error": null,
-      "lighthouse": "13.6.0",
+      "lighthouse": "13.8.0",
       "error": null,
       "issues": []
     },
@@ -79,31 +79,23 @@
       "strategy": "mobile",
       "field": null,
       "origin": null,
-      "lab_score": 71,
+      "lab_score": 77,
       "lab": {
-        "lcp": 7647.500197607729,
-        "tbt": 191.5,
+        "lcp": 4500.452726918154,
+        "tbt": 275.5,
         "cls": 0.07290400972053462,
-        "fcp": 1630.8113827154584,
-        "si": 2493.1432111169324
+        "fcp": 1574.5680575575389,
+        "si": 2784.874137169888
       },
       "savings": [
         [
           "Render-blocking requests",
-          1050
-        ],
-        [
-          "Reduce unused JavaScript",
-          1050
-        ],
-        [
-          "Use efficient cache lifetimes",
-          300
+          1000
         ]
       ],
       "final_url": "https://blog.aspose.cloud/aspose.cloud/",
       "lab_error": null,
-      "lighthouse": "13.6.0",
+      "lighthouse": "13.8.0",
       "error": null,
       "issues": []
     },
@@ -118,23 +110,23 @@
       "strategy": "mobile",
       "field": null,
       "origin": null,
-      "lab_score": 91,
+      "lab_score": 82,
       "lab": {
-        "lcp": 2170.426382158791,
-        "tbt": 249,
+        "lcp": 2384.767808629105,
+        "tbt": 491,
         "cls": 0,
-        "fcp": 2170.426382158791,
-        "si": 3088.7823365034565
+        "fcp": 2384.767808629105,
+        "si": 3111.378509384563
       },
       "savings": [
         [
           "Render-blocking requests",
-          1000
+          1950
         ]
       ],
       "final_url": "https://blog.aspose.cloud/ar/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
       "lab_error": null,
-      "lighthouse": "13.6.0",
+      "lighthouse": "13.8.0",
       "error": null,
       "issues": []
     },
@@ -149,22 +141,22 @@
       "strategy": "mobile",
       "field": null,
       "origin": null,
-      "lab_score": 77,
+      "lab_score": 72,
       "lab": {
-        "lcp": 3650.978714538973,
-        "tbt": 219,
+        "lcp": 3839.052191065415,
+        "tbt": 284.5,
         "cls": 0.07290400972053462,
-        "fcp": 3650.978714538973,
-        "si": 3650.978714538973
+        "fcp": 3839.052191065415,
+        "si": 3839.052191065415
       },
       "savings": [
         [
-          "Render-blocking requests",
+          "Reduce unused JavaScript",
           300
         ],
         [
-          "Reduce unused JavaScript",
-          300
+          "Render-blocking requests",
+          150
         ],
         [
           "Use efficient cache lifetimes",
@@ -173,7 +165,7 @@
       ],
       "final_url": "https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
       "lab_error": null,
-      "lighthouse": "13.6.0",
+      "lighthouse": "13.8.0",
       "error": null,
       "issues": []
     },
@@ -188,19 +180,15 @@
       "strategy": "mobile",
       "field": null,
       "origin": null,
-      "lab_score": 64,
+      "lab_score": 79,
       "lab": {
-        "lcp": 9829.470968172745,
-        "tbt": 332,
+        "lcp": 4236.923772618518,
+        "tbt": 262.5,
         "cls": 0.07290400972053462,
-        "fcp": 1580.4179981727468,
-        "si": 4234.548754227407
+        "fcp": 1525.2498351422228,
+        "si": 1818.815246990528
       },
       "savings": [
-        [
-          "Reduce unused JavaScript",
-          1350
-        ],
         [
           "Render-blocking requests",
           750
@@ -208,12 +196,12 @@
       ],
       "final_url": "https://blog.aspose.cloud/",
       "lab_error": null,
-      "lighthouse": "13.6.0",
+      "lighthouse": "13.8.0",
       "error": null,
       "issues": []
     },
     {
-      "url": "https://blog.aspose.cloud/de/",
+      "url": "https://blog.aspose.cloud/ar/",
       "host": "blog.aspose.cloud",
       "section": "",
       "template": "home",
@@ -223,31 +211,23 @@
       "strategy": "mobile",
       "field": null,
       "origin": null,
-      "lab_score": 70,
+      "lab_score": 78,
       "lab": {
-        "lcp": 8469.406437019448,
-        "tbt": 131.5,
-        "cls": 0.07290400972053462,
-        "fcp": 1545.2189920194473,
-        "si": 4350.674655720019
+        "lcp": 4391.524105200409,
+        "tbt": 289.5,
+        "cls": 0,
+        "fcp": 1529.5930477404909,
+        "si": 2205.126034023673
       },
       "savings": [
         [
-          "Reduce unused JavaScript",
-          900
-        ],
-        [
           "Render-blocking requests",
           750
-        ],
-        [
-          "Use efficient cache lifetimes",
-          150
         ]
       ],
-      "final_url": "https://blog.aspose.cloud/de/",
+      "final_url": "https://blog.aspose.cloud/ar/",
       "lab_error": null,
-      "lighthouse": "13.6.0",
+      "lighthouse": "13.8.0",
       "error": null,
       "issues": []
     },
@@ -262,13 +242,13 @@
       "strategy": "mobile",
       "field": null,
       "origin": null,
-      "lab_score": 89,
+      "lab_score": 88,
       "lab": {
-        "lcp": 2053.1627086878034,
-        "tbt": 318.5,
+        "lcp": 2135.0507667089673,
+        "tbt": 328,
         "cls": 0.07290400972053462,
-        "fcp": 2053.1627086878034,
-        "si": 2380.7746151214305
+        "fcp": 2135.0507667089673,
+        "si": 2449.8227308277787
       },
       "savings": [
         [
@@ -278,7 +258,7 @@
       ],
       "final_url": "https://blog.aspose.cloud/archives/",
       "lab_error": null,
-      "lighthouse": "13.6.0",
+      "lighthouse": "13.8.0",
       "error": null,
       "issues": []
     },
@@ -293,23 +273,27 @@
       "strategy": "mobile",
       "field": null,
       "origin": null,
-      "lab_score": 92,
+      "lab_score": 76,
       "lab": {
-        "lcp": 1807.1914375997383,
-        "tbt": 268.5,
+        "lcp": 3786.5113938976765,
+        "tbt": 176,
         "cls": 0.07290400972053462,
-        "fcp": 1807.1914375997383,
-        "si": 1983.8537471146901
+        "fcp": 3786.5113938976765,
+        "si": 3786.5113938976765
       },
       "savings": [
         [
-          "Render-blocking requests",
-          750
+          "Reduce unused JavaScript",
+          450
+        ],
+        [
+          "Use efficient cache lifetimes",
+          150
         ]
       ],
       "final_url": "https://blog.aspose.cloud/es/archives/",
       "lab_error": null,
-      "lighthouse": "13.6.0",
+      "lighthouse": "13.8.0",
       "error": null,
       "issues": []
     },
@@ -324,19 +308,15 @@
       "strategy": "mobile",
       "field": null,
       "origin": null,
-      "lab_score": 66,
+      "lab_score": 78,
       "lab": {
-        "lcp": 6952.642006411348,
-        "tbt": 389.5,
+        "lcp": 4866.240567595763,
+        "tbt": 190,
         "cls": 0.07290400972053462,
-        "fcp": 1540.450180322695,
-        "si": 2114.4468572752344
+        "fcp": 1625.8396661149154,
+        "si": 1967.9152939903665
       },
       "savings": [
-        [
-          "Reduce unused JavaScript",
-          900
-        ],
         [
           "Render-blocking requests",
           750
@@ -344,7 +324,7 @@
       ],
       "final_url": "https://blog.aspose.cloud/fr/page/2/",
       "lab_error": null,
-      "lighthouse": "13.6.0",
+      "lighthouse": "13.8.0",
       "error": null,
       "issues": []
     },
@@ -359,19 +339,15 @@
       "strategy": "mobile",
       "field": null,
       "origin": null,
-      "lab_score": 64,
+      "lab_score": 74,
       "lab": {
-        "lcp": 9859.801355113128,
-        "tbt": 282.5,
+        "lcp": 4950.17372712846,
+        "tbt": 317.5,
         "cls": 0.07290400972053462,
-        "fcp": 1553.7849551131294,
-        "si": 4880.726947109439
+        "fcp": 1532.1912486712806,
+        "si": 2122.3747783521685
       },
       "savings": [
-        [
-          "Reduce unused JavaScript",
-          1350
-        ],
         [
           "Render-blocking requests",
           750
@@ -379,11 +355,15 @@
         [
           "Use efficient cache lifetimes",
           150
+        ],
+        [
+          "Improve image delivery",
+          150
         ]
       ],
       "final_url": "https://blog.aspose.cloud/page/2/",
       "lab_error": null,
-      "lighthouse": "13.6.0",
+      "lighthouse": "13.8.0",
       "error": null,
       "issues": []
     },
@@ -392,76 +372,68 @@
       "host": "blog.aspose.cloud",
       "section": "",
       "template": "post",
-      "group_urls": 13637,
-      "clicks": 46.0,
+      "group_urls": 13700,
+      "clicks": 60.0,
       "source": "search",
       "strategy": "mobile",
       "field": null,
       "origin": null,
-      "lab_score": 63,
+      "lab_score": 78,
       "lab": {
-        "lcp": 8105.724146576336,
-        "tbt": 436.5,
+        "lcp": 3948.021055621624,
+        "tbt": 390,
         "cls": 0,
-        "fcp": 1697.698431576338,
-        "si": 3621.58870331659
+        "fcp": 1676.0047441078423,
+        "si": 2165.0255887615776
       },
       "savings": [
         [
-          "Reduce unused JavaScript",
-          1050
-        ],
-        [
           "Render-blocking requests",
           750
-        ],
-        [
-          "Use efficient cache lifetimes",
-          300
         ]
       ],
       "final_url": "https://blog.aspose.cloud/fa/cells/convert-excel-to-txt-in-csharp/",
       "lab_error": null,
-      "lighthouse": "13.6.0",
+      "lighthouse": "13.8.0",
       "error": null,
       "issues": []
     },
     {
-      "url": "https://blog.aspose.cloud/fa/cells/set-excel-watermark-csharp/",
+      "url": "https://blog.aspose.cloud/es/words/convert-word-to-jpg-in-java/",
       "host": "blog.aspose.cloud",
       "section": "",
       "template": "post",
-      "group_urls": 13637,
-      "clicks": 24.0,
+      "group_urls": 13700,
+      "clicks": 25.0,
       "source": "search",
       "strategy": "mobile",
       "field": null,
       "origin": null,
-      "lab_score": 58,
+      "lab_score": 60,
       "lab": {
-        "lcp": 7175.031487208387,
-        "tbt": 655.4999999999995,
-        "cls": 0,
-        "fcp": 1773.281492526111,
-        "si": 2811.0843389499887
+        "lcp": 5817.545646456071,
+        "tbt": 350.5,
+        "cls": 0.07290400972053462,
+        "fcp": 3998.596014462347,
+        "si": 3998.596014462347
       },
       "savings": [
         [
           "Reduce unused JavaScript",
-          900
-        ],
-        [
-          "Render-blocking requests",
-          700
+          600
         ],
         [
           "Use efficient cache lifetimes",
-          600
+          300
+        ],
+        [
+          "Improve image delivery",
+          300
         ]
       ],
-      "final_url": "https://blog.aspose.cloud/fa/cells/set-excel-watermark-csharp/",
+      "final_url": "https://blog.aspose.cloud/es/words/convert-word-to-jpg-in-java/",
       "lab_error": null,
-      "lighthouse": "13.6.0",
+      "lighthouse": "13.8.0",
       "error": null,
       "issues": []
     }

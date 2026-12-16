@@ -562,5 +562,203 @@
   ],
   "issue": "Broken related-article link /cells/convert-excel-file-to-word-in-nodejs/ (no such post) in the Cells team's Node.js migration post of 4 Dec and its 21 translations",
   "result": "Line dropped in 22 files (Shoaib Khan's choice: the list's other titles are Node.js posts); live 15 Dec: English, de, ja, ar pages 200, link gone, Related Articles list intact"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-15",
+  "verified": "2026-12-16",
+  "found": "2026-12-05",
+  "found_by": "Health and Recovery Agent",
+  "check": "post_shortcode_param_broken",
+  "commits": [
+   "9bf9f2dfe5"
+  ],
+  "issue": "Image captions lost in 21 translations (parameter name caption= translated)",
+  "result": "Names back in English; live 16 Dec: captions shown on all 21 pages"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-15",
+  "verified": "2026-12-16",
+  "found": "2026-12-05",
+  "found_by": "Health and Recovery Agent",
+  "check": "text_leftover",
+  "commits": [
+   "af3ad913ec"
+  ],
+  "issue": "Stray English word 'minimal' in an Arabic Cells post",
+  "result": "Replaced; live 16 Dec: word gone"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-15",
+  "verified": "2026-12-16",
+  "found": "2026-10-22",
+  "found_by": "Health and Recovery Agent",
+  "check": "post_seo_title_copied",
+  "commits": [
+   "9313b8d677",
+   "bef1d3d77c",
+   "5f6d1668b2",
+   "e8eb502fcb",
+   "4a630a0fd8",
+   "a17b8ea65d"
+  ],
+  "issue": "Posts with another post's search title (and often description), found 22 Oct; translations too",
+  "result": "Own search title and description written for each post: 518 older English posts, then 63 posts with their translations; live 16 Dec: random sample of 158 changed pages matches the repo (title, H1, description, cover, share image, tags; one known exception, a cover file never uploaded)"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-15",
+  "verified": "2026-12-16",
+  "found": "2026-11-19",
+  "found_by": "Health and Recovery Agent",
+  "check": "post_text_untranslated",
+  "commits": [
+   "76d66931a4",
+   "9bdeb26d95",
+   "75645ac522",
+   "34aa876ba2",
+   "83960486a0",
+   "e16f1bd79f",
+   "bfa816c9b8"
+  ],
+  "issue": "Titles, search titles and descriptions of translations left in English, fully or partly, and typos",
+  "result": "Translated or corrected; live 16 Dec: random sample of 158 changed pages matches the repo (title, H1, description, cover, share image, tags; one known exception, a cover file never uploaded)"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-15",
+  "verified": "2026-12-16",
+  "found": "2026-12-15",
+  "found_by": "Health and Recovery Agent",
+  "check": "translation_mixed_script",
+  "commits": [
+   "090d1bb6ab",
+   "46bc8b4ab3"
+  ],
+  "issue": "Titles, descriptions and summaries with words of another script (Chinese in Thai, Georgian or Persian text)",
+  "result": "In the page's language only; repo check 0 left"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-16",
+  "verified": "2026-12-16",
+  "found": "2026-12-15",
+  "found_by": "Health and Recovery Agent",
+  "check": "post_faq_damaged",
+  "commits": [
+   "17464ea171",
+   "26603963de"
+  ],
+  "issue": "FAQ and steps data damaged in 250 translations and 2 English posts (broken structure, \\\" in the values)",
+  "result": "Structure of the English post restored, no text lost; 6 more found by the new check on 16 Dec and fixed; repo check 0 left (the page does not show this data)"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-15",
+  "verified": "2026-12-16",
+  "found": "2026-12-15",
+  "found_by": "Health and Recovery Agent",
+  "check": "post_cover_lost",
+  "commits": [
+   "501aac0e35"
+  ],
+  "issue": "Cover image missing on translated posts (cover block flattened or its key translated; 21 named a file that does not exist)",
+  "result": "Cover restored in 596 translations; live 16 Dec: random sample of 158 changed pages matches the repo (title, H1, description, cover, share image, tags; one known exception, a cover file never uploaded)"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-16",
+  "verified": "2026-12-16",
+  "found": "2026-12-15",
+  "found_by": "Health and Recovery Agent",
+  "check": "translation_taxonomy_differs",
+  "commits": [
+   "72a68fbcf8",
+   "d9fa296998"
+  ],
+  "issue": "Translations with other categories (165) or tags (800) than the English post: translated, lost or with \\\"",
+  "result": "Same as the English post; live 16 Dec: random sample of 158 changed pages matches the repo (title, H1, description, cover, share image, tags; one known exception, a cover file never uploaded)"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-15",
+  "verified": "2026-12-16",
+  "found": "2026-12-15",
+  "found_by": "Health and Recovery Agent",
+  "check": "post_front_matter_escaped",
+  "commits": [
+   "3bb6b0d296"
+  ],
+  "issue": "Author names with \\\" in 22 translations",
+  "result": "Removed; repo check 0 left"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-15",
+  "verified": "2026-12-16",
+  "found": "2026-12-15",
+  "found_by": "Health and Recovery Agent",
+  "check": "text_topic_mismatch",
+  "commits": [
+   "b80f947cbe"
+  ],
+  "issue": "Cover captions about another subject in 3 posts, all 22 languages (an Excel password post said watermark), and English or garbled captions in other translations",
+  "result": "Captions and alt texts match the post, 200 files"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-16",
+  "verified": "2026-12-16",
+  "found": "2026-12-15",
+  "found_by": "Health and Recovery Agent",
+  "check": "social_image_broken",
+  "commits": [
+   "d5d5404ad2"
+  ],
+  "issue": "Share images (og:image, twitter:image, JSON-LD) pointed to the site root: 404 on every page with a cover",
+  "result": "Template uses the cover file's real address: 3,564 pages; live 16 Dec: random sample of 158 changed pages matches the repo (title, H1, description, cover, share image, tags; one known exception, a cover file never uploaded)"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-16",
+  "verified": "2026-12-16",
+  "found": "2026-11-26",
+  "found_by": "Shoaib Khan",
+  "check": "url_part_unsafe",
+  "commits": [
+   "d981243e7e"
+  ],
+  "issue": "Tags with C#: 14 tag links answered 404, the others lost the # in their address",
+  "result": "csharp in 638 files; build: no tag link cut; live 16 Dec: random sample of 158 changed pages matches the repo (title, H1, description, cover, share image, tags; one known exception, a cover file never uploaded)"
+ },
+ {
+  "host": "blog.aspose.cloud",
+  "repo": "aspose-cloud/aspose-cloud-blog",
+  "fixed": "2026-12-16",
+  "verified": "2026-12-16",
+  "found": "2026-12-16",
+  "found_by": "Shoaib Khan",
+  "check": "post_tag_untidy",
+  "commits": [
+   "54cc464de1",
+   "2b7c162836",
+   "357c8a57cb"
+  ],
+  "issue": "Tags with symbols (.NET, Node.js, C++, PDF/A), typos, unrelated or empty tags, the same tag twice",
+  "result": "Plain words, once per post; 13,344 tag links in the test build all open; live 16 Dec: random sample of 158 changed pages matches the repo (title, H1, description, cover, share image, tags; one known exception, a cover file never uploaded)"
  }
 ]
