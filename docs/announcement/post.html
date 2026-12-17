@@ -21,9 +21,10 @@ code{background:var(--plane);padding:1px 5px;border-radius:3px;font-size:.9em;ov
 <article><h1>Meet the Health and Recovery Agent: our blogs found, fixed and checked live</h1>
 
 <p><strong>Short version:</strong> since October, an AI agent has been checking our blogs page by page, finding
-what is broken, wrong or weak for Google and AI answer engines, and fixing it with the Blogs Team. Three blogs have
-finished a full round and a fourth is well under way. Two of them now score 97 and 100 out of 100. The third went from
-58 to 92, then back to 79 when we added stricter checks. About 14,000 broken items are fixed, and API keys are gone from
+what is broken, wrong or weak for Google and AI answer engines, and fixing it with the Blogs Team. We are still in
+round 1: on each blog we first improve what the agent can detect, then fix what it finds. Three blogs are through it and
+a fourth is well under way. Two of them now score 97 and 100 out of 100. The third went from 58 to 92, then back to 79
+when we added stricter checks. About 14,000 broken items are fixed, and API keys are gone from
 about 8,600 post files. That took 216 agent commits, and fixes are checked on the live site.</p>
 
 <figure><img src="system/sys-1-home-cards.png" alt="Report home page with the health score, trend and share of closed issues of the six blogs">
@@ -44,7 +45,16 @@ translations made by our translation agent, and new articles and SEO optimizatio
   <li>One missing comma in <code>Redirects.json</code> made every old URL on blog.aspose.com answer 404 (2 Nov).</li>
   <li>Search traffic on several blogs was half of what it had been six months earlier.</li>
 </ul>
-<p><strong>Years of different translation methods.</strong> Our translations were not made one way. From 2022 to
+<p>Two things in our history caused much of this.</p>
+<p><strong>1. The move from WordPress to Hugo.</strong> Converting the blogs carried old problems along and added new
+ones:</p>
+<ul>
+  <li>links inside posts still point to the old dated WordPress addresses (<code>/2021/12/16/…</code>), more than
+  20,000 of them on blog.aspose.com alone;</li>
+  <li>on blog.aspose.cloud, 545 posts came out of the 2022 import with the search title of a different post;</li>
+  <li>links to old category pages and even to the WordPress editor stayed in the text.</li>
+</ul>
+<p><strong>2. Years of different translation methods.</strong> Our translations were not made one way. From 2022 to
 2025, different authors added them with different tools and techniques. In 2025 a daily translation pipeline took
 over, and since 2026 our translation agent translates and retranslates. blog.groupdocs.com uses yet another automated
 tool. Each method left its own kind of damage, and much of it was still live:</p>
@@ -57,7 +67,7 @@ tool. Each method left its own kind of damage, and much of it was still live:</p
   <li>short titles left in English, and model answers saved as titles;</li>
   <li>links "localized" to translations that don't exist, which gave 404s.</li>
 </ul>
-<p>Because every method failed differently, there was no single bug to fix. Each pattern needed its own check.</p>
+<p>Because the conversion and every translation method failed differently, there was no single bug to fix. Each pattern needed its own check.</p>
 
 <p>No one can read that many pages by hand, and our existing tools only count errors. They don't explain why an error
 happens or fix it.</p>
@@ -87,9 +97,13 @@ bugs it found in our translation agent are already fixed at the source.</p>
 
 <h2>Results so far</h2>
 
+<p><strong>This is round 1.</strong> Its first job is to make detection better: each blog shows us new kinds of
+problems, we turn them into checks, and then we fix what those checks find. That is why a score can fall before it
+rises. In round 2 we go back to the earlier blogs with the checks added since.</p>
+
 <table>
   <thead>
-    <tr><th>Blog</th><th>Round</th><th>Health before</th><th>Health after</th><th>Items fixed *</th><th>Fixes verified live</th></tr>
+    <tr><th>Blog</th><th>Round 1</th><th>Health before</th><th>Health after</th><th>Items fixed *</th><th>Fixes verified live</th></tr>
   </thead>
   <tbody>
     <tr><td>blog.conholdate.cloud</td><td>11–19 Nov</td><td>81</td><td><strong>100</strong></td><td>11</td><td>23</td></tr>
@@ -110,6 +124,22 @@ translation agent retranslated a post. API keys and outdated translations are no
 
 <figure><img src="system/sys-3-gdc-progress-graphs.png" alt="Graphs of open and fixed issues and of the health score of blog.groupdocs.cloud from 27 October to 14 December">
 <figcaption>blog.groupdocs.cloud: new checks in mid-November found many more issues and the score fell from 75 to 54. The fixes then took it to 97.</figcaption></figure>
+
+<h3>One blog up close: blog.conholdate.com</h3>
+
+<p>Every blog has a page like this one. The overview shows its health, search traffic and open work:</p>
+
+<figure><img src="system/sys-8-chc-overview.png" alt="Overview of blog.conholdate.com: health score 79, search clicks, visibility, open issues and health by area">
+<figcaption>blog.conholdate.com on 14 December. Of 55 kinds of issues found, 71% are closed. Most of the 16,913 open
+items are small: descriptions and titles of the wrong length, and addresses without a closing slash. The 4,159 fixed items include
+1,273 outdated translations, which the table above leaves out.</figcaption></figure>
+
+<p>The visibility charts follow how the blog does in Google and AI assistants, month by month:</p>
+
+<figure><img src="system/sys-9-chc-visibility.png" alt="Visibility charts of blog.conholdate.com from August 2025 to November 2026: keywords, top 3, top 10, search clicks and AI-assistant visits">
+<figcaption>Keywords in Google's top 10 more than doubled in six months, from 1,650 to 3,808. Search clicks are
+still 28% lower than six months ago, and AI-assistant visits are very few. The rise began in September, before our first
+fixes in November, so we don't claim it as a result. These charts are the baseline we will measure against.</figcaption></figure>
 
 <p><strong>Highlights</strong></p>
 <ul>
@@ -162,7 +192,7 @@ Fixed and verified live on 5 Dec.</figcaption></figure>
 <ul>
   <li>blog.aspose.cloud is still in its round (score 86). Next are posts that share
   a URL and broken code blocks.</li>
-  <li>blog.conholdate.com needs a second round for what the stricter checks found, mostly tags.</li>
+  <li>blog.conholdate.com has new findings from the stricter checks, mostly tags. They are for round 2.</li>
   <li>The translation agent still leaves about 2–3% of headings in English. The developer has a detailed report.</li>
   <li>Some issues sit in translations waiting in the queue. Retranslation fixes them.</li>
   <li>Search results are a baseline, not a result yet. Most fixes went live in late November, and search engines
@@ -171,8 +201,11 @@ Fixed and verified live on 5 Dec.</figcaption></figure>
 
 <h2>What's next</h2>
 <ol>
-  <li>Finish blog.aspose.cloud, then <strong>blog.aspose.com</strong>, the largest blog, starting with its 20,898
-  old dated links.</li>
+  <li><strong>Finish round 1:</strong> blog.aspose.cloud, then <strong>blog.aspose.com</strong>, the largest blog, starting
+  with its 20,000 and more old dated links.</li>
+  <li><strong>Round 2:</strong> scan the finished blogs again with every check added since, and fix what is left.</li>
+  <li><strong>Host the report site internally:</strong> move it from GitHub Pages to our own infrastructure, at an
+  address colleagues can easily find, updated after every scan.</li>
   <li><strong>Commit watch:</strong> check new articles, translations and optimizer commits the day they land, before
   problems reach Google.</li>
   <li><strong>Weekly automatic scans</strong> of the fixed blogs to catch regressions.</li>
@@ -197,9 +230,10 @@ Blogs Team.</p>
 &lt;h1&gt;Meet the Health and Recovery Agent: our blogs found, fixed and checked live&lt;/h1&gt;
 
 &lt;p&gt;&lt;strong&gt;Short version:&lt;/strong&gt; since October, an AI agent has been checking our blogs page by page, finding
-what is broken, wrong or weak for Google and AI answer engines, and fixing it with the Blogs Team. Three blogs have
-finished a full round and a fourth is well under way. Two of them now score 97 and 100 out of 100. The third went from
-58 to 92, then back to 79 when we added stricter checks. About 14,000 broken items are fixed, and API keys are gone from
+what is broken, wrong or weak for Google and AI answer engines, and fixing it with the Blogs Team. We are still in
+round 1: on each blog we first improve what the agent can detect, then fix what it finds. Three blogs are through it and
+a fourth is well under way. Two of them now score 97 and 100 out of 100. The third went from 58 to 92, then back to 79
+when we added stricter checks. About 14,000 broken items are fixed, and API keys are gone from
 about 8,600 post files. That took 216 agent commits, and fixes are checked on the live site.&lt;/p&gt;
 
 &lt;figure&gt;&lt;img src=&quot;system/sys-1-home-cards.png&quot; alt=&quot;Report home page with the health score, trend and share of closed issues of the six blogs&quot;&gt;
@@ -220,7 +254,16 @@ translations made by our translation agent, and new articles and SEO optimizatio
   &lt;li&gt;One missing comma in &lt;code&gt;Redirects.json&lt;/code&gt; made every old URL on blog.aspose.com answer 404 (2 Nov).&lt;/li&gt;
   &lt;li&gt;Search traffic on several blogs was half of what it had been six months earlier.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Years of different translation methods.&lt;/strong&gt; Our translations were not made one way. From 2022 to
+&lt;p&gt;Two things in our history caused much of this.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;1. The move from WordPress to Hugo.&lt;/strong&gt; Converting the blogs carried old problems along and added new
+ones:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;links inside posts still point to the old dated WordPress addresses (&lt;code&gt;/2021/12/16/…&lt;/code&gt;), more than
+  20,000 of them on blog.aspose.com alone;&lt;/li&gt;
+  &lt;li&gt;on blog.aspose.cloud, 545 posts came out of the 2022 import with the search title of a different post;&lt;/li&gt;
+  &lt;li&gt;links to old category pages and even to the WordPress editor stayed in the text.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;2. Years of different translation methods.&lt;/strong&gt; Our translations were not made one way. From 2022 to
 2025, different authors added them with different tools and techniques. In 2025 a daily translation pipeline took
 over, and since 2026 our translation agent translates and retranslates. blog.groupdocs.com uses yet another automated
 tool. Each method left its own kind of damage, and much of it was still live:&lt;/p&gt;
@@ -233,7 +276,7 @@ tool. Each method left its own kind of damage, and much of it was still live:&lt
   &lt;li&gt;short titles left in English, and model answers saved as titles;&lt;/li&gt;
   &lt;li&gt;links &quot;localized&quot; to translations that don&#x27;t exist, which gave 404s.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Because every method failed differently, there was no single bug to fix. Each pattern needed its own check.&lt;/p&gt;
+&lt;p&gt;Because the conversion and every translation method failed differently, there was no single bug to fix. Each pattern needed its own check.&lt;/p&gt;
 
 &lt;p&gt;No one can read that many pages by hand, and our existing tools only count errors. They don&#x27;t explain why an error
 happens or fix it.&lt;/p&gt;
@@ -263,9 +306,13 @@ bugs it found in our translation agent are already fixed at the source.&lt;/p&gt
 
 &lt;h2&gt;Results so far&lt;/h2&gt;
 
+&lt;p&gt;&lt;strong&gt;This is round 1.&lt;/strong&gt; Its first job is to make detection better: each blog shows us new kinds of
+problems, we turn them into checks, and then we fix what those checks find. That is why a score can fall before it
+rises. In round 2 we go back to the earlier blogs with the checks added since.&lt;/p&gt;
+
 &lt;table&gt;
   &lt;thead&gt;
-    &lt;tr&gt;&lt;th&gt;Blog&lt;/th&gt;&lt;th&gt;Round&lt;/th&gt;&lt;th&gt;Health before&lt;/th&gt;&lt;th&gt;Health after&lt;/th&gt;&lt;th&gt;Items fixed *&lt;/th&gt;&lt;th&gt;Fixes verified live&lt;/th&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;th&gt;Blog&lt;/th&gt;&lt;th&gt;Round 1&lt;/th&gt;&lt;th&gt;Health before&lt;/th&gt;&lt;th&gt;Health after&lt;/th&gt;&lt;th&gt;Items fixed *&lt;/th&gt;&lt;th&gt;Fixes verified live&lt;/th&gt;&lt;/tr&gt;
   &lt;/thead&gt;
   &lt;tbody&gt;
     &lt;tr&gt;&lt;td&gt;blog.conholdate.cloud&lt;/td&gt;&lt;td&gt;11–19 Nov&lt;/td&gt;&lt;td&gt;81&lt;/td&gt;&lt;td&gt;&lt;strong&gt;100&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;11&lt;/td&gt;&lt;td&gt;23&lt;/td&gt;&lt;/tr&gt;
@@ -286,6 +333,22 @@ translation agent retranslated a post. API keys and outdated translations are no
 
 &lt;figure&gt;&lt;img src=&quot;system/sys-3-gdc-progress-graphs.png&quot; alt=&quot;Graphs of open and fixed issues and of the health score of blog.groupdocs.cloud from 27 October to 14 December&quot;&gt;
 &lt;figcaption&gt;blog.groupdocs.cloud: new checks in mid-November found many more issues and the score fell from 75 to 54. The fixes then took it to 97.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;h3&gt;One blog up close: blog.conholdate.com&lt;/h3&gt;
+
+&lt;p&gt;Every blog has a page like this one. The overview shows its health, search traffic and open work:&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src=&quot;system/sys-8-chc-overview.png&quot; alt=&quot;Overview of blog.conholdate.com: health score 79, search clicks, visibility, open issues and health by area&quot;&gt;
+&lt;figcaption&gt;blog.conholdate.com on 14 December. Of 55 kinds of issues found, 71% are closed. Most of the 16,913 open
+items are small: descriptions and titles of the wrong length, and addresses without a closing slash. The 4,159 fixed items include
+1,273 outdated translations, which the table above leaves out.&lt;/figcaption&gt;&lt;/figure&gt;
+
+&lt;p&gt;The visibility charts follow how the blog does in Google and AI assistants, month by month:&lt;/p&gt;
+
+&lt;figure&gt;&lt;img src=&quot;system/sys-9-chc-visibility.png&quot; alt=&quot;Visibility charts of blog.conholdate.com from August 2025 to November 2026: keywords, top 3, top 10, search clicks and AI-assistant visits&quot;&gt;
+&lt;figcaption&gt;Keywords in Google&#x27;s top 10 more than doubled in six months, from 1,650 to 3,808. Search clicks are
+still 28% lower than six months ago, and AI-assistant visits are very few. The rise began in September, before our first
+fixes in November, so we don&#x27;t claim it as a result. These charts are the baseline we will measure against.&lt;/figcaption&gt;&lt;/figure&gt;
 
 &lt;p&gt;&lt;strong&gt;Highlights&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
@@ -338,7 +401,7 @@ Fixed and verified live on 5 Dec.&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;ul&gt;
   &lt;li&gt;blog.aspose.cloud is still in its round (score 86). Next are posts that share
   a URL and broken code blocks.&lt;/li&gt;
-  &lt;li&gt;blog.conholdate.com needs a second round for what the stricter checks found, mostly tags.&lt;/li&gt;
+  &lt;li&gt;blog.conholdate.com has new findings from the stricter checks, mostly tags. They are for round 2.&lt;/li&gt;
   &lt;li&gt;The translation agent still leaves about 2–3% of headings in English. The developer has a detailed report.&lt;/li&gt;
   &lt;li&gt;Some issues sit in translations waiting in the queue. Retranslation fixes them.&lt;/li&gt;
   &lt;li&gt;Search results are a baseline, not a result yet. Most fixes went live in late November, and search engines
@@ -347,8 +410,11 @@ Fixed and verified live on 5 Dec.&lt;/figcaption&gt;&lt;/figure&gt;
 
 &lt;h2&gt;What&#x27;s next&lt;/h2&gt;
 &lt;ol&gt;
-  &lt;li&gt;Finish blog.aspose.cloud, then &lt;strong&gt;blog.aspose.com&lt;/strong&gt;, the largest blog, starting with its 20,898
-  old dated links.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Finish round 1:&lt;/strong&gt; blog.aspose.cloud, then &lt;strong&gt;blog.aspose.com&lt;/strong&gt;, the largest blog, starting
+  with its 20,000 and more old dated links.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Round 2:&lt;/strong&gt; scan the finished blogs again with every check added since, and fix what is left.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Host the report site internally:&lt;/strong&gt; move it from GitHub Pages to our own infrastructure, at an
+  address colleagues can easily find, updated after every scan.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Commit watch:&lt;/strong&gt; check new articles, translations and optimizer commits the day they land, before
   problems reach Google.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Weekly automatic scans&lt;/strong&gt; of the fixed blogs to catch regressions.&lt;/li&gt;

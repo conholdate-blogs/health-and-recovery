@@ -62,8 +62,8 @@ and `scripts/ops/shot.py` (Playwright driving the installed Chrome, `channel="ch
 
 ## System pictures (15 Dec 2026, dark mode: Shoaib Khan)
 
-In `system/` (committed: no bylines), retaken 17 Dec after blog.aspose.cloud's 16 Dec scan (health 86). The four marked
-"in the post" were added to the draft on 17 Dec, and all its figures refreshed (as of 16 Dec).
+In `system/` (committed: no bylines), retaken 17 Dec after blog.aspose.cloud's 16 Dec scan (health 86). Those marked
+"in the post" were added to the draft on 17 Dec (sys-8 and sys-9 later that day), and all its figures refreshed (as of 16 Dec).
 
 | File | Use |
 |---|---|
@@ -71,6 +71,8 @@ In `system/` (committed: no bylines), retaken 17 Dec after blog.aspose.cloud's 1
 | `sys-7-issues-fixed-by-type.png` | In the post: "Results so far" (our own chart, not a page of the site) |
 | `sys-3-gdc-progress-graphs.png` | In the post: blog.groupdocs.cloud, 54 to 97 (the November drop = new checks) |
 | `sys-6-issue-log-fixed-rows.png` | In the post: beside the Verify step (rows found by hand left out) |
+| `sys-8-chc-overview.png` | In the post: blog.conholdate.com up close (14 Dec scan); its 4,159 fixed items = the table's 2,850 + 1,273 outdated translations + 36 sitemap duplicates |
+| `sys-9-chc-visibility.png` | In the post: 16 months of visibility. The rise began in September, before the first fixes: never present it as a result |
 | `sys-4-gdc-fixes-by-check.png`, `sys-5-issue-log-summary.png` | Spare |
 | `sys-2-gdc-overview.png` | Spare; shows search clicks -54% vs six months ago |
 
@@ -89,7 +91,7 @@ twice (74). Other totals, 16 Dec: 216 pushed agent commits, 161 agent-fixes rows
    totals (agent-fixes rows, `git log --grep 'Fixed by Health and Recovery Agent'` per blog repo) and `docs/impact.md`.
 3. **Consider adding** the week of 7–11 Dec (five blogs moved AWS → Ceph with deploy fixes, QA hosts noindex,
    `/hosting/` page) as a highlight, if Shoaib Khan wants it in the post.
-4. **Images in WordPress:** upload `pairs/*.png` and the four `system/*.png` in the post, and replace each `src` in the draft.
+4. **Images in WordPress:** upload `pairs/*.png` and the six `system/*.png` in the post, and replace each `src` in the draft.
 5. **Sharing:** the gallery is private (owner); it shows post bylines (public pages). Shoaib Khan shares it from claude.ai.
 6. Optional: pictures for fixes that are not visible on a page (SEO tags in `<body>`, the Redirects.json outage).
 7. Found while making the shots (in `docs/identified-issues.md`): conholdate.cloud "Home" label in English (already
