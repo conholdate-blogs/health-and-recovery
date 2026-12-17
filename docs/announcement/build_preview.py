@@ -22,7 +22,7 @@ body{{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grote
 .bar{{position:sticky;top:0;background:var(--plane);border-bottom:1px solid var(--line);padding:10px max(5vw,16px);display:flex;gap:12px;align-items:center;flex-wrap:wrap;z-index:2}}
 .bar a,.bar button{{font:600 15px "Hanken Grotesk",sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}}
 .bar span{{color:var(--mut);font-size:14px}}
-article{{max-width:760px;margin:0 auto;padding:32px max(5vw,16px) 64px}}
+article{{overflow-wrap:break-word;max-width:760px;margin:0 auto;padding:32px max(5vw,16px) 64px}}
 h1{{font-size:clamp(30px,4vw,42px);line-height:1.08;text-wrap:balance}}h2{{font-size:26px;line-height:1.15;margin-top:40px}}
 img{{width:100%;height:auto;border:1px solid var(--line);background:#fff}}figure{{margin:22px 0}}figcaption{{font-size:15px;color:var(--mut);margin-top:6px}}
 table{{border-collapse:collapse;width:100%;font-size:15px;display:block;overflow-x:auto}}th,td{{border-bottom:1px solid var(--line);padding:7px 10px;text-align:left}}td:nth-child(n+3),th:nth-child(n+3){{text-align:right}}
