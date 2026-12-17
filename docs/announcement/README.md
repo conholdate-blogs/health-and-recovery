@@ -62,32 +62,34 @@ and `scripts/ops/shot.py` (Playwright driving the installed Chrome, `channel="ch
 
 ## System pictures (15 Dec 2026, dark mode: Shoaib Khan)
 
-In `system/` (committed: no bylines), data of 14 Dec. Waiting for Shoaib Khan's review; not in the post draft yet.
+In `system/` (committed: no bylines), retaken 17 Dec after blog.aspose.cloud's 16 Dec scan (health 86). The four marked
+"in the post" were added to the draft on 17 Dec, and all its figures refreshed (as of 16 Dec).
 
 | File | Use |
 |---|---|
-| `sys-1-home-cards.png` | Proposed: after "Short version" (line "Read-only audits: nothing is changed" left out) |
-| `sys-7-issues-fixed-by-type.png` | Proposed: "Results so far" (our own chart, not a page of the site) |
-| `sys-3-gdc-progress-graphs.png` | Proposed: blog.groupdocs.cloud, 54 to 97 (the November drop = new checks) |
-| `sys-6-issue-log-fixed-rows.png` | Proposed: beside the Verify step (rows found by hand left out) |
+| `sys-1-home-cards.png` | In the post: after "Short version" (line "Read-only audits: nothing is changed" left out) |
+| `sys-7-issues-fixed-by-type.png` | In the post: "Results so far" (our own chart, not a page of the site) |
+| `sys-3-gdc-progress-graphs.png` | In the post: blog.groupdocs.cloud, 54 to 97 (the November drop = new checks) |
+| `sys-6-issue-log-fixed-rows.png` | In the post: beside the Verify step (rows found by hand left out) |
 | `sys-4-gdc-fixes-by-check.png`, `sys-5-issue-log-summary.png` | Spare |
 | `sys-2-gdc-overview.png` | Spare; shows search clicks -54% vs six months ago |
 
 Regenerate: `build_site.py --out <site>`, `system_chart.py <chart.html>`, `<venv>/bin/python system_shots.py <site>
 docs/announcement/system <chart.html>`; crops are fixed positions, so look at each picture.
 
-**Counting trap:** the ledger counts every occurrence of an API key (19,837), not files (about 8,600). The draft's "more
-than 28,000 broken items" includes those occurrences: reword when the figures are refreshed. blog.conholdate.com is 79
-since the 14 Dec scan, so "92-100" in the draft is out of date too.
+**Counting trap:** the ledger counts every occurrence of an API key (19,837), not files (about 8,600). The first
+draft's "more than 28,000 broken items" included those occurrences. The post now uses the chart's basis: 14,070 items on
+five blogs, without API keys, outdated translations (2,224, the translation agent's work) and sitemap duplicates counted
+twice (74). Other totals, 16 Dec: 216 pushed agent commits, 161 agent-fixes rows (156 verified live), 146 checks.
 
 ## Pending
 
 1. **Style:** Shoaib Khan sends sample announcement posts; restyle the draft to match (length, tone, headings).
-2. **Refresh figures right before posting:** they are as of 5 Dec (health, items, commits, verified fixes); re-run the
+2. **Refresh figures right before posting:** they are as of 16 Dec (health, items, commits, verified fixes), pictures too; re-run the
    totals (agent-fixes rows, `git log --grep 'Fixed by Health and Recovery Agent'` per blog repo) and `docs/impact.md`.
 3. **Consider adding** the week of 7–11 Dec (five blogs moved AWS → Ceph with deploy fixes, QA hosts noindex,
    `/hosting/` page) as a highlight, if Shoaib Khan wants it in the post.
-4. **Images in WordPress:** upload `pairs/*.png` and replace each `src="pairs/…"` in the draft.
+4. **Images in WordPress:** upload `pairs/*.png` and the four `system/*.png` in the post, and replace each `src` in the draft.
 5. **Sharing:** the gallery is private (owner); it shows post bylines (public pages). Shoaib Khan shares it from claude.ai.
 6. Optional: pictures for fixes that are not visible on a page (SEO tags in `<body>`, the Redirects.json outage).
 7. Found while making the shots (in `docs/identified-issues.md`): conholdate.cloud "Home" label in English (already

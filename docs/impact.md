@@ -14,6 +14,9 @@ have improved our blogs"). Every figure has a date and a source; fixes have comm
 - **Announcement (5 Dec 2026):** before/after screenshots + post draft in [announcement/](announcement/README.md),
   gallery (private) https://claude.ai/artifact/Y7ofrVKR5VyN69jdKKzeDe. Totals then: 157 agent commits in 5 blog repos,
   136 agent-fixes rows (131 verified live), 138 checks, 28,060 items fixed during the rounds.
+- **Correction (17 Dec 2026):** 28,060 counts every occurrence of an API key (19,837 on two blogs, in about 8,600 files).
+  Use instead, as of 16 Dec: **14,070 items fixed** on five blogs (API keys and outdated translations not included), 216
+  agent commits, 161 agent-fixes rows (156 verified live), 146 checks; blog.aspose.cloud health 86.
 
 ## 1. Per blog, before → after (scans)
 

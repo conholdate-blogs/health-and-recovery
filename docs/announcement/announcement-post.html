@@ -1,13 +1,18 @@
 <!-- Draft announcement for the internal WordPress blog (Big Brother theme). Paste into the Code editor.
-     Images: upload the files from docs/announcement/pairs/ and replace each src="pairs/…" with the uploaded URL.
-     Figures as of 5 Dec 2026; sources in docs/impact.md and reports/<tenant>/agent-fixes.json. -->
+     Images: upload the files from docs/announcement/pairs/ and docs/announcement/system/ and replace each src="pairs/…" and
+     src="system/…" with the uploaded URL.
+     Figures as of 16 Dec 2026; sources in docs/impact.md and reports/<tenant>/agent-fixes.json. -->
 
 <h1>Meet the Health and Recovery Agent: our blogs found, fixed and checked live</h1>
 
 <p><strong>Short version:</strong> since October, an AI agent has been checking our blogs page by page, finding
 what is broken, wrong or weak for Google and AI answer engines, and fixing it with the Blogs Team. Three blogs have
-finished a full round and a fourth is close. The three went from health scores of 54–81 to 92–100. More than
-28,000 broken items were fixed in 157 agent commits, and every fix was checked on the live site.</p>
+finished a full round and a fourth is well under way. Two of them now score 97 and 100 out of 100. The third went from
+58 to 92, then back to 79 when we added stricter checks. About 14,000 broken items are fixed, and API keys are gone from
+about 8,600 post files. That took 216 agent commits, and fixes are checked on the live site.</p>
+
+<figure><img src="system/sys-1-home-cards.png" alt="Report home page with the health score, trend and share of closed issues of the six blogs">
+<figcaption>The report home page on 16 December: health score, trend and share of issues closed for each blog. Scores can drop when we add new checks, because they find problems we did not look for before.</figcaption></figure>
 
 <h2>The problem</h2>
 
@@ -47,7 +52,7 @@ happens or fix it.</p>
 <p>The Health and Recovery Agent is built with Claude Code (Anthropic) and runs in our own repositories. It works in
 a fixed loop:</p>
 <ol>
-  <li><strong>Scan:</strong> 138 checks on every blog, using the Git repository (every post and translation file),
+  <li><strong>Scan:</strong> 146 checks on every blog, using the Git repository (every post and translation file),
   the live site (crawl, redirects, speed), Google Search Console and GA4 (traffic, so it fixes what matters
   first), and an LLM text check for wording problems.</li>
   <li><strong>Report:</strong> each blog gets a health score from 0 to 100, a ranked issue list with evidence (page,
@@ -57,27 +62,39 @@ a fixed loop:</p>
   <li><strong>Verify:</strong> after the deploy, the agent checks the live pages and rescans. A fix counts only when
   it is visible on the live site.</li>
 </ol>
+
+<figure><img src="system/sys-6-issue-log-fixed-rows.png" alt="Issue log of blog.groupdocs.cloud with fixed issues, their commits and the status Verified live">
+<figcaption>The Issue log of blog.groupdocs.cloud: what was found and when, how many pages it affected, the fix commit, and the date it was verified live.</figcaption></figure>
+
 <p>Two rules make it more than a scanner. First, every issue found by hand becomes a new automatic check, so the
-same issue is caught on every blog. Second, when the cause is in another tool, the fix goes to that tool. The
-agent found four bugs in our translation agent, and all four are now fixed at the source.</p>
+same issue is caught on every blog. Second, when the cause is in another tool, the fix goes to that tool. Four
+bugs it found in our translation agent are already fixed at the source.</p>
 
 <h2>Results so far</h2>
 
 <table>
   <thead>
-    <tr><th>Blog</th><th>Round</th><th>Health before</th><th>Health after</th><th>Items fixed (scans)</th><th>Fixes verified live</th></tr>
+    <tr><th>Blog</th><th>Round</th><th>Health before</th><th>Health after</th><th>Items fixed *</th><th>Fixes verified live</th></tr>
   </thead>
   <tbody>
     <tr><td>blog.conholdate.cloud</td><td>11–19 Nov</td><td>81</td><td><strong>100</strong></td><td>11</td><td>23</td></tr>
-    <tr><td>blog.conholdate.com</td><td>11–28 Nov</td><td>58</td><td><strong>92</strong></td><td>1,531</td><td>33</td></tr>
-    <tr><td>blog.groupdocs.cloud</td><td>19–28 Nov</td><td>54</td><td><strong>97</strong></td><td>2,932</td><td>42</td></tr>
-    <tr><td>blog.aspose.cloud</td><td>2–5 Dec (in progress)</td><td>8 *</td><td><strong>68</strong></td><td>23,539</td><td>31</td></tr>
-    <tr><td>blog.aspose.com</td><td>3 and 7 Nov (2 urgent fixes)</td><td>50</td><td><strong>69</strong></td><td>47</td><td>2</td></tr>
+    <tr><td>blog.conholdate.com</td><td>11–28 Nov</td><td>58</td><td><strong>79</strong> ***</td><td>2,850</td><td>35</td></tr>
+    <tr><td>blog.groupdocs.cloud</td><td>19–28 Nov</td><td>54</td><td><strong>97</strong></td><td>2,672</td><td>43</td></tr>
+    <tr><td>blog.aspose.cloud</td><td>2–16 Dec (in progress)</td><td>8 **</td><td><strong>86</strong></td><td>8,490</td><td>52</td></tr>
+    <tr><td>blog.aspose.com</td><td>3 fixes, Nov–Dec</td><td>50</td><td><strong>69</strong></td><td>47</td><td>3</td></tr>
     <tr><td>blog.groupdocs.com</td><td>monitored only</td><td>50</td><td>–</td><td>–</td><td>–</td></tr>
   </tbody>
 </table>
-<p><small>* The score after new checks were added (49 before them). "Items" are single broken things: one link, one file,
-one page. The scans count every fix, including a few made by others.</small></p>
+<p><small>* Single broken things, such as one link or one title, as counted by the scans. Some were closed when the
+translation agent retranslated a post. API keys and outdated translations are not included.<br>
+** The score after new checks were added (49 before them).<br>
+*** 92 on 19 November, before stricter checks were added.</small></p>
+
+<figure><img src="system/sys-7-issues-fixed-by-type.png" alt="Bar chart of fixed items by type, led by internal links with 3,419">
+<figcaption>What was fixed, by type. Broken and wrong-language links lead, followed by titles and descriptions.</figcaption></figure>
+
+<figure><img src="system/sys-3-gdc-progress-graphs.png" alt="Graphs of open and fixed issues and of the health score of blog.groupdocs.cloud from 27 October to 14 December">
+<figcaption>blog.groupdocs.cloud: new checks in mid-November found many more issues and the score fell from 75 to 54. The fixes then took it to 97.</figcaption></figure>
 
 <p><strong>Highlights</strong></p>
 <ul>
@@ -87,8 +104,8 @@ one page. The scans count every fix, including a few made by others.</small></p>
   language switcher had ended the <code>&lt;head&gt;</code> early, so Google ignored canonical and hreflang.</li>
   <li><strong>About 153,000 duplicate RSS feed files removed</strong> (one per tag, per category, per language).
   The blog.groupdocs.cloud build is 25% smaller, with no page lost.</li>
-  <li><strong>Translations repaired in place:</strong> 520 cover images restored, more than 2,500 internal links fixed
-  (wrong language, broken, damaged), about 800 front-matter values unescaped, LLM answers and English titles replaced by real
+  <li><strong>Translations repaired in place:</strong> about 1,280 cover images are back, about 3,400 internal links fixed
+  (wrong language, broken, old URLs), about 1,480 front-matter values unescaped, LLM answers and English titles replaced by real
   translations, and git conflict markers removed from live pages.</li>
   <li><strong>Credentials removed from code samples:</strong> about 8,600 post files now use placeholders.</li>
   <li><strong>Ready for AI answer engines:</strong> <code>llms.txt</code> is generated at every build, with the
@@ -128,7 +145,9 @@ Fixed and verified live on 5 Dec.</figcaption></figure>
 
 <h2>Not everything is fixed yet</h2>
 <ul>
-  <li>blog.aspose.cloud is still in its round (score 68). The biggest open item is tag clean-up.</li>
+  <li>blog.aspose.cloud is still in its round (score 86). Next are posts that share
+  a URL and broken code blocks.</li>
+  <li>blog.conholdate.com needs a second round for what the stricter checks found, mostly tags.</li>
   <li>The translation agent still leaves about 2–3% of headings in English. The developer has a detailed report.</li>
   <li>Some issues sit in translations waiting in the queue. Retranslation fixes them.</li>
   <li>Search results are a baseline, not a result yet. Most fixes went live in late November, and search engines
