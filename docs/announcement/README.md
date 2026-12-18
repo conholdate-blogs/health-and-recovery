@@ -71,7 +71,7 @@ In `system/` (committed: no bylines), retaken 17 Dec after blog.aspose.cloud's 1
 | `sys-7-issues-fixed-by-type.png` | In the post: "Results so far" (our own chart, not a page of the site) |
 | `sys-3-gdc-progress-graphs.png` | In the post: blog.groupdocs.cloud, 54 to 97 (the November drop = new checks) |
 | `sys-6-issue-log-fixed-rows.png` | In the post: beside the Verify step (rows found by hand left out) |
-| `sys-8-chc-overview.png` | In the post: blog.conholdate.com up close (14 Dec scan); its 4,159 fixed items = the table's 2,850 + 1,273 outdated translations + 36 sitemap duplicates |
+| `sys-8-chc-overview.png` | In the post: blog.conholdate.com up close (14 Dec scan); its 4,159 fixed items = 2,850 in the 14,070 total + 1,273 outdated translations + 36 sitemap duplicates (the post has no items column since 18 Dec: it confused items with fixes) |
 | `sys-9-chc-visibility.png` | In the post: 16 months of visibility. The rise began in September, before the first fixes: never present it as a result |
 | `sys-4-gdc-fixes-by-check.png`, `sys-5-issue-log-summary.png` | Spare |
 | `sys-2-gdc-overview.png` | Spare; shows search clicks -54% vs six months ago |
