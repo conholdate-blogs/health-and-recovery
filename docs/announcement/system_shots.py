@@ -27,7 +27,7 @@ with sync_playwright() as p:
     def go(u):
         pg.goto("http://127.0.0.1:8812" + u); pg.wait_for_timeout(700); pg.evaluate(HIDE)
     def shot(name, x, y, w, h):
-        pg.screenshot(path=f"{out}/{name}.png", full_page=True, clip={"x": x, "y": y, "width": w, "height": h}); print(name)
+        pg.screenshot(path=f"{out}/blog-health-and-recovery-{name}.png", full_page=True, clip={"x": x, "y": y, "width": w, "height": h}); print(name)
     # 1 home cards (drop the "Read-only audits" line: the post is about fixes)
     go("/")
     pg.evaluate("() => { for (const e of document.querySelectorAll('p')) if (e.textContent.includes('Read-only audits')) e.remove(); }")
@@ -55,5 +55,5 @@ with sync_playwright() as p:
     x, y, w, h = box(pg, "#visibility")
     shot("sys-9-chc-visibility", x - 8, y - 8, w + 16, h + 16)
     pg.goto(Path(chart).resolve().as_uri())
-    pg.locator(".c").screenshot(path=f"{out}/sys-7-issues-fixed-by-type.png")
+    pg.locator(".c").screenshot(path=f"{out}/blog-health-and-recovery-sys-7-issues-fixed-by-type.png")
     b.close()

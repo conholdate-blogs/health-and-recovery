@@ -27,7 +27,7 @@ a fourth is well under way. Two of them now score 97 and 100 out of 100. The thi
 when we added stricter checks. About 14,000 broken items are fixed, and API keys are gone from
 about 8,600 post files. That took 216 agent commits, and fixes are checked on the live site.</p>
 
-<figure><img src="system/sys-1-home-cards.png" alt="Report home page with the health score, trend and share of closed issues of the six blogs">
+<figure><img src="system/blog-health-and-recovery-sys-1-home-cards.png" alt="Report home page with the health score, trend and share of closed issues of the six blogs">
 <figcaption>The report home page on 16 December: health score, trend and share of issues closed for each blog. Scores can drop when we add new checks, because they find problems we did not look for before.</figcaption></figure>
 
 <h2>The problem</h2>
@@ -91,7 +91,7 @@ a fixed loop:</p>
   it is visible on the live site.</li>
 </ol>
 
-<figure><img src="system/sys-6-issue-log-fixed-rows.png" alt="Issue log of blog.groupdocs.cloud with fixed issues, their commits and the status Verified live">
+<figure><img src="system/blog-health-and-recovery-sys-6-issue-log-fixed-rows.png" alt="Issue log of blog.groupdocs.cloud with fixed issues, their commits and the status Verified live">
 <figcaption>The Issue log of blog.groupdocs.cloud: what was found and when, how many pages it affected, the fix commit, and the date it was verified live.</figcaption></figure>
 
 <p>Two rules make it more than a scanner. First, every issue found by hand becomes a new automatic check, so the
@@ -122,24 +122,24 @@ translation agent retranslated a post. API keys and outdated translations are no
 ** The score after new checks were added (49 before them).<br>
 *** 92 on 19 November, before stricter checks were added.</small></p>
 
-<figure><img src="system/sys-7-issues-fixed-by-type.png" alt="Bar chart of fixed items by type, led by internal links with 3,419">
+<figure><img src="system/blog-health-and-recovery-sys-7-issues-fixed-by-type.png" alt="Bar chart of fixed items by type, led by internal links with 3,419">
 <figcaption>What was fixed, by type. Broken and wrong-language links lead, followed by titles and descriptions.</figcaption></figure>
 
-<figure><img src="system/sys-3-gdc-progress-graphs.png" alt="Graphs of open and fixed issues and of the health score of blog.groupdocs.cloud from 27 October to 14 December">
+<figure><img src="system/blog-health-and-recovery-sys-3-gdc-progress-graphs.png" alt="Graphs of open and fixed issues and of the health score of blog.groupdocs.cloud from 27 October to 14 December">
 <figcaption>blog.groupdocs.cloud: new checks in mid-November found many more issues and the score fell from 75 to 54. The fixes then took it to 97.</figcaption></figure>
 
 <h3>One blog up close: blog.conholdate.com</h3>
 
 <p>Every blog has a page like this one. The overview shows its health, search traffic and open work:</p>
 
-<figure><img src="system/sys-8-chc-overview.png" alt="Overview of blog.conholdate.com: health score 79, search clicks, visibility, open issues and health by area">
+<figure><img src="system/blog-health-and-recovery-sys-8-chc-overview.png" alt="Overview of blog.conholdate.com: health score 79, search clicks, visibility, open issues and health by area">
 <figcaption>blog.conholdate.com on 14 December. Of 55 kinds of issues found, 71% are closed. Most of the 16,913 open
 items are small: descriptions and titles of the wrong length, and addresses without a closing slash. The 4,159 fixed items include
 1,273 outdated translations, which the table above leaves out.</figcaption></figure>
 
 <p>The visibility charts follow how the blog does in Google and AI assistants, month by month:</p>
 
-<figure><img src="system/sys-9-chc-visibility.png" alt="Visibility charts of blog.conholdate.com from August 2025 to November 2026: keywords, top 3, top 10, search clicks and AI-assistant visits">
+<figure><img src="system/blog-health-and-recovery-sys-9-chc-visibility.png" alt="Visibility charts of blog.conholdate.com from August 2025 to November 2026: keywords, top 3, top 10, search clicks and AI-assistant visits">
 <figcaption>Keywords in Google's top 10 more than doubled in six months, from 1,650 to 3,808. Search clicks are
 still 28% lower than six months ago, and AI-assistant visits are very few. The rise began in September, before our first
 fixes in November, so we don't claim it as a result. These charts are the baseline we will measure against.</figcaption></figure>
@@ -165,19 +165,19 @@ fixes in November, so we don't claim it as a result. These charts are the baseli
 <p>Most of our pages are translations, and most of the worst problems were in them. Some examples, before and after
 (the "before" pages were rebuilt from the Git history at the commit before the fix):</p>
 
-<figure><img src="pairs/ch-garbled-pair.png" alt="Korean page whose title was an LLM answer with steps and code, before and after">
+<figure><img src="pairs/blog-health-and-recovery-ch-garbled-pair.png" alt="Korean page whose title was an LLM answer with steps and code, before and after">
 <figcaption>blog.conholdate.com, Korean: the title was the translation model's answer, with numbered steps and Java
 code. Now it is a real title. 7 such titles were fixed.</figcaption></figure>
 
-<figure><img src="pairs/ch-cover-pair.png" alt="Japanese page without and with its cover image">
+<figure><img src="pairs/blog-health-and-recovery-ch-cover-pair.png" alt="Japanese page without and with its cover image">
 <figcaption>blog.conholdate.com, Japanese: the cover image was lost when the translator flattened the front matter.
 238 translations were fixed on this blog, plus 220 on blog.groupdocs.cloud and 62 on blog.conholdate.cloud.</figcaption></figure>
 
-<figure><img src="pairs/gd-conflict-pair.png" alt="Git conflict markers shown on a German page, before and after">
+<figure><img src="pairs/blog-health-and-recovery-gd-conflict-pair.png" alt="Git conflict markers shown on a German page, before and after">
 <figcaption>blog.groupdocs.cloud, German: a translation run committed unresolved git conflicts, and they showed on
 the live page. The markers were removed, and the cause was fixed in the translation agent.</figcaption></figure>
 
-<figure><img src="pairs/ac-cr-pair.png" alt="Japanese article shown as one paragraph, before and after">
+<figure><img src="pairs/blog-health-and-recovery-ac-cr-pair.png" alt="Japanese article shown as one paragraph, before and after">
 <figcaption>blog.aspose.cloud, Japanese: old Mac line endings made 47 translations render as a single paragraph.
 Fixed and verified live on 5 Dec.</figcaption></figure>
 
@@ -231,7 +231,7 @@ a fourth is well under way. Two of them now score 97 and 100 out of 100. The thi
 when we added stricter checks. About 14,000 broken items are fixed, and API keys are gone from
 about 8,600 post files. That took 216 agent commits, and fixes are checked on the live site.&lt;/p&gt;
 
-&lt;figure&gt;&lt;img src=&quot;system/sys-1-home-cards.png&quot; alt=&quot;Report home page with the health score, trend and share of closed issues of the six blogs&quot;&gt;
+&lt;figure&gt;&lt;img src=&quot;system/blog-health-and-recovery-sys-1-home-cards.png&quot; alt=&quot;Report home page with the health score, trend and share of closed issues of the six blogs&quot;&gt;
 &lt;figcaption&gt;The report home page on 16 December: health score, trend and share of issues closed for each blog. Scores can drop when we add new checks, because they find problems we did not look for before.&lt;/figcaption&gt;&lt;/figure&gt;
 
 &lt;h2&gt;The problem&lt;/h2&gt;
@@ -295,7 +295,7 @@ a fixed loop:&lt;/p&gt;
   it is visible on the live site.&lt;/li&gt;
 &lt;/ol&gt;
 
-&lt;figure&gt;&lt;img src=&quot;system/sys-6-issue-log-fixed-rows.png&quot; alt=&quot;Issue log of blog.groupdocs.cloud with fixed issues, their commits and the status Verified live&quot;&gt;
+&lt;figure&gt;&lt;img src=&quot;system/blog-health-and-recovery-sys-6-issue-log-fixed-rows.png&quot; alt=&quot;Issue log of blog.groupdocs.cloud with fixed issues, their commits and the status Verified live&quot;&gt;
 &lt;figcaption&gt;The Issue log of blog.groupdocs.cloud: what was found and when, how many pages it affected, the fix commit, and the date it was verified live.&lt;/figcaption&gt;&lt;/figure&gt;
 
 &lt;p&gt;Two rules make it more than a scanner. First, every issue found by hand becomes a new automatic check, so the
@@ -326,24 +326,24 @@ translation agent retranslated a post. API keys and outdated translations are no
 ** The score after new checks were added (49 before them).&lt;br&gt;
 *** 92 on 19 November, before stricter checks were added.&lt;/small&gt;&lt;/p&gt;
 
-&lt;figure&gt;&lt;img src=&quot;system/sys-7-issues-fixed-by-type.png&quot; alt=&quot;Bar chart of fixed items by type, led by internal links with 3,419&quot;&gt;
+&lt;figure&gt;&lt;img src=&quot;system/blog-health-and-recovery-sys-7-issues-fixed-by-type.png&quot; alt=&quot;Bar chart of fixed items by type, led by internal links with 3,419&quot;&gt;
 &lt;figcaption&gt;What was fixed, by type. Broken and wrong-language links lead, followed by titles and descriptions.&lt;/figcaption&gt;&lt;/figure&gt;
 
-&lt;figure&gt;&lt;img src=&quot;system/sys-3-gdc-progress-graphs.png&quot; alt=&quot;Graphs of open and fixed issues and of the health score of blog.groupdocs.cloud from 27 October to 14 December&quot;&gt;
+&lt;figure&gt;&lt;img src=&quot;system/blog-health-and-recovery-sys-3-gdc-progress-graphs.png&quot; alt=&quot;Graphs of open and fixed issues and of the health score of blog.groupdocs.cloud from 27 October to 14 December&quot;&gt;
 &lt;figcaption&gt;blog.groupdocs.cloud: new checks in mid-November found many more issues and the score fell from 75 to 54. The fixes then took it to 97.&lt;/figcaption&gt;&lt;/figure&gt;
 
 &lt;h3&gt;One blog up close: blog.conholdate.com&lt;/h3&gt;
 
 &lt;p&gt;Every blog has a page like this one. The overview shows its health, search traffic and open work:&lt;/p&gt;
 
-&lt;figure&gt;&lt;img src=&quot;system/sys-8-chc-overview.png&quot; alt=&quot;Overview of blog.conholdate.com: health score 79, search clicks, visibility, open issues and health by area&quot;&gt;
+&lt;figure&gt;&lt;img src=&quot;system/blog-health-and-recovery-sys-8-chc-overview.png&quot; alt=&quot;Overview of blog.conholdate.com: health score 79, search clicks, visibility, open issues and health by area&quot;&gt;
 &lt;figcaption&gt;blog.conholdate.com on 14 December. Of 55 kinds of issues found, 71% are closed. Most of the 16,913 open
 items are small: descriptions and titles of the wrong length, and addresses without a closing slash. The 4,159 fixed items include
 1,273 outdated translations, which the table above leaves out.&lt;/figcaption&gt;&lt;/figure&gt;
 
 &lt;p&gt;The visibility charts follow how the blog does in Google and AI assistants, month by month:&lt;/p&gt;
 
-&lt;figure&gt;&lt;img src=&quot;system/sys-9-chc-visibility.png&quot; alt=&quot;Visibility charts of blog.conholdate.com from August 2025 to November 2026: keywords, top 3, top 10, search clicks and AI-assistant visits&quot;&gt;
+&lt;figure&gt;&lt;img src=&quot;system/blog-health-and-recovery-sys-9-chc-visibility.png&quot; alt=&quot;Visibility charts of blog.conholdate.com from August 2025 to November 2026: keywords, top 3, top 10, search clicks and AI-assistant visits&quot;&gt;
 &lt;figcaption&gt;Keywords in Google&#x27;s top 10 more than doubled in six months, from 1,650 to 3,808. Search clicks are
 still 28% lower than six months ago, and AI-assistant visits are very few. The rise began in September, before our first
 fixes in November, so we don&#x27;t claim it as a result. These charts are the baseline we will measure against.&lt;/figcaption&gt;&lt;/figure&gt;
@@ -369,19 +369,19 @@ fixes in November, so we don&#x27;t claim it as a result. These charts are the b
 &lt;p&gt;Most of our pages are translations, and most of the worst problems were in them. Some examples, before and after
 (the &quot;before&quot; pages were rebuilt from the Git history at the commit before the fix):&lt;/p&gt;
 
-&lt;figure&gt;&lt;img src=&quot;pairs/ch-garbled-pair.png&quot; alt=&quot;Korean page whose title was an LLM answer with steps and code, before and after&quot;&gt;
+&lt;figure&gt;&lt;img src=&quot;pairs/blog-health-and-recovery-ch-garbled-pair.png&quot; alt=&quot;Korean page whose title was an LLM answer with steps and code, before and after&quot;&gt;
 &lt;figcaption&gt;blog.conholdate.com, Korean: the title was the translation model&#x27;s answer, with numbered steps and Java
 code. Now it is a real title. 7 such titles were fixed.&lt;/figcaption&gt;&lt;/figure&gt;
 
-&lt;figure&gt;&lt;img src=&quot;pairs/ch-cover-pair.png&quot; alt=&quot;Japanese page without and with its cover image&quot;&gt;
+&lt;figure&gt;&lt;img src=&quot;pairs/blog-health-and-recovery-ch-cover-pair.png&quot; alt=&quot;Japanese page without and with its cover image&quot;&gt;
 &lt;figcaption&gt;blog.conholdate.com, Japanese: the cover image was lost when the translator flattened the front matter.
 238 translations were fixed on this blog, plus 220 on blog.groupdocs.cloud and 62 on blog.conholdate.cloud.&lt;/figcaption&gt;&lt;/figure&gt;
 
-&lt;figure&gt;&lt;img src=&quot;pairs/gd-conflict-pair.png&quot; alt=&quot;Git conflict markers shown on a German page, before and after&quot;&gt;
+&lt;figure&gt;&lt;img src=&quot;pairs/blog-health-and-recovery-gd-conflict-pair.png&quot; alt=&quot;Git conflict markers shown on a German page, before and after&quot;&gt;
 &lt;figcaption&gt;blog.groupdocs.cloud, German: a translation run committed unresolved git conflicts, and they showed on
 the live page. The markers were removed, and the cause was fixed in the translation agent.&lt;/figcaption&gt;&lt;/figure&gt;
 
-&lt;figure&gt;&lt;img src=&quot;pairs/ac-cr-pair.png&quot; alt=&quot;Japanese article shown as one paragraph, before and after&quot;&gt;
+&lt;figure&gt;&lt;img src=&quot;pairs/blog-health-and-recovery-ac-cr-pair.png&quot; alt=&quot;Japanese article shown as one paragraph, before and after&quot;&gt;
 &lt;figcaption&gt;blog.aspose.cloud, Japanese: old Mac line endings made 47 translations render as a single paragraph.
 Fixed and verified live on 5 Dec.&lt;/figcaption&gt;&lt;/figure&gt;
 

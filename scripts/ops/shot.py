@@ -52,6 +52,7 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("spec")
     ap.add_argument("--outdir", required=True)
+    ap.add_argument("--prefix", default="", help="put before every file name (announcement: blog-health-and-recovery-)")
     ap.add_argument("--only")
     args = ap.parse_args()
     shots = json.loads(Path(args.spec).read_text())
@@ -80,7 +81,7 @@ def main() -> int:
             height = s.get("height", 520)
             full = page.evaluate("document.documentElement.scrollHeight")
             y = max(0, min(int(hits[0]) - s.get("above", 140), full - height)) if hits else 0
-            page.screenshot(path=str(out / f"{s['id']}.png"), full_page=True,
+            page.screenshot(path=str(out / f"{args.prefix}{s['id']}.png"), full_page=True,
                             clip={"x": 0, "y": y, "width": 1280, "height": height})
             print(f"{s['id']}: ok (y={y}, found {len(hits)}/{len(finds)})")
         browser.close()

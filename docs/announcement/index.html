@@ -162,8 +162,8 @@ const shot = (src, lab, cls, alt) => `<figure><span class="lab ${cls}">${lab}</s
 const card = c => {
   const [sc, sl] = ST[c.st];
   const pics = c.g === "open"
-    ? `<div class="shots one">${shot(`screenshots/${c.id}.png`, "LIVE TODAY", "n", c.title)}</div>`
-    : `<div class="shots">${shot(`screenshots/${c.id}-before.png`, "BEFORE", "b", "Before: " + c.title)}${shot(`screenshots/${c.id}-after.png`, "AFTER", "a", "After: " + c.title)}</div>`;
+    ? `<div class="shots one">${shot(`screenshots/blog-health-and-recovery-${c.id}.png`, "LIVE TODAY", "n", c.title)}</div>`
+    : `<div class="shots">${shot(`screenshots/blog-health-and-recovery-${c.id}-before.png`, "BEFORE", "b", "Before: " + c.title)}${shot(`screenshots/blog-health-and-recovery-${c.id}-after.png`, "AFTER", "a", "After: " + c.title)}</div>`;
   return `<article class="case" id="${c.id}"><div class="meta"><span class="blog">${esc(c.blog)}</span><span>${esc(c.lang)}</span><span class="status ${sc}">${sl}</span></div>
   <h3>${esc(c.title)}</h3>${pics}
   <dl><dt>Why</dt><dd>${esc(c.cause)}</dd><dt>Fix</dt><dd>${esc(c.fix)}</dd><dt>Scale</dt><dd>${esc(c.scale)}</dd>

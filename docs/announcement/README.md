@@ -22,7 +22,7 @@ and `scripts/ops/shot.py` (Playwright driving the installed Chrome, `channel="ch
 
 1. `bash docs/announcement/builds.sh` (after setting `B=`).
 2. A venv with `pip install playwright pillow` (Shoaib Khan allows installing it; no browser download needed), then
-   `<venv>/bin/python scripts/ops/shot.py docs/announcement/shots-spec.json --outdir docs/announcement/screenshots`.
+   `<venv>/bin/python scripts/ops/shot.py docs/announcement/shots-spec.json --outdir docs/announcement/screenshots --prefix blog-health-and-recovery-`.
 3. Crop to the text column: x 250–1030 for every shot except `cc-lang-*` and `gd-template-*` (header cases).
 4. `<venv>/bin/python docs/announcement/pair.py docs/announcement/screenshots docs/announcement/pairs`, then
    `.venv/bin/python docs/announcement/build_preview.py`, then republish the artifact (publish_files with the slug).
@@ -60,6 +60,8 @@ and `scripts/ops/shot.py` (Playwright driving the installed Chrome, `channel="ch
 - 12 Dec: ac-cr marked verified live, after shot retaken from the live page; artifact republished.
 - Pushed: origin, shoaibkhan, gitlab (gitlab needs the internal network; login in macOS Keychain since 5 Dec).
 
+**File names (18 Dec, Shoaib Khan):** every picture starts with `blog-health-and-recovery-` so it is recognisable in the WordPress media library; the scripts write that prefix.
+
 ## System pictures (15 Dec 2026, dark mode: Shoaib Khan)
 
 In `system/` (committed: no bylines), retaken 17 Dec after blog.aspose.cloud's 16 Dec scan (health 86). Those marked
@@ -67,14 +69,14 @@ In `system/` (committed: no bylines), retaken 17 Dec after blog.aspose.cloud's 1
 
 | File | Use |
 |---|---|
-| `sys-1-home-cards.png` | In the post: after "Short version" (line "Read-only audits: nothing is changed" left out) |
-| `sys-7-issues-fixed-by-type.png` | In the post: "Results so far" (our own chart, not a page of the site) |
-| `sys-3-gdc-progress-graphs.png` | In the post: blog.groupdocs.cloud, 54 to 97 (the November drop = new checks) |
-| `sys-6-issue-log-fixed-rows.png` | In the post: beside the Verify step (rows found by hand left out) |
-| `sys-8-chc-overview.png` | In the post: blog.conholdate.com up close (14 Dec scan); its 4,159 fixed items = the table's 2,850 + 1,273 outdated translations + 36 sitemap duplicates. The post's table has no "Fixes verified live" column since 18 Dec (Shoaib Khan): beside items it read as a contradiction (11 items, 23 fixes) |
-| `sys-9-chc-visibility.png` | In the post: 16 months of visibility. The rise began in September, before the first fixes: never present it as a result |
-| `sys-4-gdc-fixes-by-check.png`, `sys-5-issue-log-summary.png` | Spare |
-| `sys-2-gdc-overview.png` | Spare; shows search clicks -54% vs six months ago |
+| `blog-health-and-recovery-sys-1-home-cards.png` | In the post: after "Short version" (line "Read-only audits: nothing is changed" left out) |
+| `blog-health-and-recovery-sys-7-issues-fixed-by-type.png` | In the post: "Results so far" (our own chart, not a page of the site) |
+| `blog-health-and-recovery-sys-3-gdc-progress-graphs.png` | In the post: blog.groupdocs.cloud, 54 to 97 (the November drop = new checks) |
+| `blog-health-and-recovery-sys-6-issue-log-fixed-rows.png` | In the post: beside the Verify step (rows found by hand left out) |
+| `blog-health-and-recovery-sys-8-chc-overview.png` | In the post: blog.conholdate.com up close (14 Dec scan); its 4,159 fixed items = the table's 2,850 + 1,273 outdated translations + 36 sitemap duplicates. The post's table has no "Fixes verified live" column since 18 Dec (Shoaib Khan): beside items it read as a contradiction (11 items, 23 fixes) |
+| `blog-health-and-recovery-sys-9-chc-visibility.png` | In the post: 16 months of visibility. The rise began in September, before the first fixes: never present it as a result |
+| `blog-health-and-recovery-sys-4-gdc-fixes-by-check.png`, `blog-health-and-recovery-sys-5-issue-log-summary.png` | Spare |
+| `blog-health-and-recovery-sys-2-gdc-overview.png` | Spare; shows search clicks -54% vs six months ago |
 
 Regenerate: `build_site.py --out <site>`, `system_chart.py <chart.html>`, `<venv>/bin/python system_shots.py <site>
 docs/announcement/system <chart.html>`; crops are fixed positions, so look at each picture.
@@ -91,7 +93,7 @@ twice (74). Other totals, 16 Dec: 216 pushed agent commits, 161 agent-fixes rows
    totals (agent-fixes rows, `git log --grep 'Fixed by Health and Recovery Agent'` per blog repo) and `docs/impact.md`.
 3. **Consider adding** the week of 7–11 Dec (five blogs moved AWS → Ceph with deploy fixes, QA hosts noindex,
    `/hosting/` page) as a highlight, if Shoaib Khan wants it in the post.
-4. **Images in WordPress:** upload the 4 `pairs/` pictures in the post (ch-garbled, ch-cover, gd-conflict, ac-cr; the other pairs stay in the gallery only) and the six `system/*.png`, and replace each `src` in the draft.
+4. **Images in WordPress:** upload the 4 `pairs/` pictures in the post (blog-health-and-recovery-ch-garbled, -ch-cover, -gd-conflict, -ac-cr; the other pairs stay in the gallery only) and the six `system/*.png`, and replace each `src` in the draft.
 5. **Sharing:** the gallery is private (owner); it shows post bylines (public pages). Shoaib Khan shares it from claude.ai.
 6. Optional: pictures for fixes that are not visible on a page (SEO tags in `<body>`, the Redirects.json outage).
 7. Found while making the shots (in `docs/identified-issues.md`): conholdate.cloud "Home" label in English (already
