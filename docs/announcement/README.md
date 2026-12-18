@@ -91,7 +91,7 @@ twice (74). Other totals, 16 Dec: 216 pushed agent commits, 161 agent-fixes rows
    totals (agent-fixes rows, `git log --grep 'Fixed by Health and Recovery Agent'` per blog repo) and `docs/impact.md`.
 3. **Consider adding** the week of 7–11 Dec (five blogs moved AWS → Ceph with deploy fixes, QA hosts noindex,
    `/hosting/` page) as a highlight, if Shoaib Khan wants it in the post.
-4. **Images in WordPress:** upload `pairs/*.png` and the six `system/*.png` in the post, and replace each `src` in the draft.
+4. **Images in WordPress:** upload the 4 `pairs/` pictures in the post (ch-garbled, ch-cover, gd-conflict, ac-cr; the other pairs stay in the gallery only) and the six `system/*.png`, and replace each `src` in the draft.
 5. **Sharing:** the gallery is private (owner); it shows post bylines (public pages). Shoaib Khan shares it from claude.ai.
 6. Optional: pictures for fixes that are not visible on a page (SEO tags in `<body>`, the Redirects.json outage).
 7. Found while making the shots (in `docs/identified-issues.md`): conholdate.cloud "Home" label in English (already
