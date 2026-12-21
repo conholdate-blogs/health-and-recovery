@@ -1,16 +1,17 @@
-<!-- Draft announcement for the internal WordPress blog (Big Brother theme). Paste into the Code editor.
+<!-- Announcement on the internal WordPress blog, published 19 Dec 2026:
+     https://professionalizeagents.wordpress.com/2026/12/19/blog-health-recovery-agent-problems-found-fixed-and-checked-live/
+     This file matches the published text (the post also ends with @-mentions of colleagues, left out here).
      Images: upload the files from docs/announcement/pairs/ and docs/announcement/system/ and replace each src="pairs/…" and
      src="system/…" with the uploaded URL.
      Figures as of 16 Dec 2026; sources in docs/impact.md and reports/<tenant>/agent-fixes.json. -->
 
-<h1>Meet the Health and Recovery Agent for our blogs: problems found, fixed and checked live</h1>
+<h1>Blog Health &amp; Recovery Agent – Problems found, fixed, and checked live</h1>
 
-<p><strong>Short version:</strong> since October, an AI agent has been checking our blogs page by page, finding
-what is broken, wrong or weak for Google and AI answer engines, and fixing it with the Blogs Team. We are still in
+<p><strong>Summary:</strong> Since October, an AI agent has been checking our blogs page by page, finding
+what is broken, wrong or weak for Google and AI answer engines, and fixing it with the Blogs Team. It is still in
 round 1: on each blog we first improve what the agent can detect, then fix what it finds. Three blogs are through it and
 a fourth is well under way. Two of them now score 97 and 100 out of 100. The third went from 58 to 92, then back to 79
-when we added stricter checks. About 14,000 broken items are fixed, and API keys are gone from
-about 8,600 post files. That took 216 agent commits, and fixes are checked on the live site.</p>
+when we added stricter checks. About 14,000 broken items are fixed. That took 216 agent commits, and fixes are checked on the live site.</p>
 
 <figure><img src="system/blog-health-and-recovery-sys-1-home-cards.png" alt="Report home page with the health score, trend and share of closed issues of the six blogs">
 <figcaption>The report home page on 16 December: health score, trend and share of issues closed for each blog. Scores can drop when we add new checks, because they find problems we did not look for before.</figcaption></figure>
@@ -36,12 +37,12 @@ ones:</p>
 <ul>
   <li>links inside posts still point to the old dated WordPress addresses (<code>/2021/12/16/…</code>), more than
   20,000 of them on blog.aspose.com alone;</li>
-  <li>on blog.aspose.cloud, 545 posts came out of the 2022 import with the search title of a different post;</li>
+  <li>on blog.aspose.cloud, hundreds of posts came out of the 2022 import with the search title of a different post;</li>
   <li>links to old category pages and even to the WordPress editor stayed in the text.</li>
 </ul>
 <p><strong>2. Years of different translation methods.</strong> Our translations were not made one way. From 2022 to
-2025, different authors added them with different tools and techniques. In 2025 a daily translation pipeline took
-over, and since 2026 our translation agent translates and retranslates. blog.groupdocs.com uses yet another automated
+2026, different authors added them with different tools and techniques. In 2025 a daily translation pipeline took
+over most of the part, and since 2026 our translation agent translates new and retranslates the updated posts. blog.groupdocs.com uses yet another automated
 tool. Each method left its own kind of damage, and much of it was still live:</p>
 <ul>
   <li>front-matter keys translated (<code>キャプション</code>, <code>теги</code>, <code>catégories</code>), so cover
@@ -62,7 +63,7 @@ happens or fix it.</p>
 
 <h2>What the agent is</h2>
 
-<p>The Health and Recovery Agent is built with Claude Code (Anthropic) and runs in our own repositories. It works in
+<p>The Health and Recovery Agent is built and runs in our own repositories. It works in
 a fixed loop:</p>
 <ol>
   <li><strong>Scan:</strong> 146 checks on every blog, using the Git repository (every post and translation file),
@@ -98,8 +99,8 @@ rises. In round 2 we go back to the earlier blogs with the checks added since.</
     <tr><td>blog.conholdate.com</td><td>11–28 Nov</td><td>58</td><td><strong>79</strong> ***</td><td>2,850</td></tr>
     <tr><td>blog.groupdocs.cloud</td><td>19–28 Nov</td><td>54</td><td><strong>97</strong></td><td>2,672</td></tr>
     <tr><td>blog.aspose.cloud</td><td>2–16 Dec (in progress)</td><td>8 **</td><td><strong>86</strong></td><td>8,490</td></tr>
-    <tr><td>blog.aspose.com</td><td>3 fixes, Nov–Dec</td><td>50</td><td><strong>69</strong></td><td>47</td></tr>
-    <tr><td>blog.groupdocs.com</td><td>monitored only</td><td>50</td><td>–</td><td>–</td></tr>
+    <tr><td>blog.aspose.com</td><td>3 fixes, Nov–Dec<br>(Not a complete round 1). Its in queue.</td><td>50</td><td><strong>69</strong></td><td>47</td></tr>
+    <tr><td>blog.groupdocs.com</td><td>monitored only.<br>Managed by GroupDocs Team</td><td>50</td><td>–</td><td>–</td></tr>
   </tbody>
 </table>
 <p><small>* Single broken things, such as one link or one title, as counted by the scans. Some were closed when the
@@ -131,7 +132,7 @@ fixes in November, so we don't claim it as a result. These charts are the baseli
 
 <p><strong>Highlights</strong></p>
 <ul>
-  <li><strong>Outage fixed in one day:</strong> an invalid <code>Redirects.json</code> on blog.aspose.com made
+  <li><strong>Outage fixed:</strong> an invalid <code>Redirects.json</code> on blog.aspose.com made
   40 of 40 sampled old URLs answer 404. After the fix, 40 of 40 answer 301.</li>
   <li><strong>SEO tags back in the page head</strong> on about 148,000 pages on four blogs. A
   language switcher had ended the <code>&lt;head&gt;</code> early, so Google ignored canonical and hreflang.</li>
@@ -145,7 +146,7 @@ fixes in November, so we don't claim it as a result. These charts are the baseli
   most-read articles first. Tag, search and archive pages are kept out of the index.</li>
 </ul>
 
-<h2>What it found in translations</h2>
+<h2>What it found and fixed in translations</h2>
 
 <p>Most of our pages are translations, and most of the worst problems were in them. Some examples, before and after
 (the "before" pages were rebuilt from the Git history at the commit before the fix):</p>
@@ -182,8 +183,7 @@ Fixed and verified live on 5 Dec.</figcaption></figure>
   <li><strong>Finish round 1:</strong> blog.aspose.cloud, then <strong>blog.aspose.com</strong>, the largest blog, starting
   with its 20,000 and more old dated links.</li>
   <li><strong>Round 2:</strong> scan the finished blogs again with every check added since, and fix what is left.</li>
-  <li><strong>Host the report site internally:</strong> move it from GitHub Pages to our own infrastructure, at an
-  address colleagues can easily find, updated after every scan.</li>
+  <li><strong>Host the report site internally:</strong> move it from GitHub Pages to our own infrastructure, updated after every scan.</li>
   <li><strong>Commit watch:</strong> check new articles, translations and optimizer commits the day they land, before
   problems reach Google.</li>
   <li><strong>Weekly automatic scans</strong> of the fixed blogs to catch regressions.</li>
@@ -196,9 +196,4 @@ Fixed and verified live on 5 Dec.</figcaption></figure>
 <h2>See it yourself</h2>
 <p>Every blog has a live report with its score, open issues and a "Fixed by Health &amp; Recovery Agent" table:
 <a href="https://conholdate-blogs.github.io/health-and-recovery/">conholdate-blogs.github.io/health-and-recovery</a>.</p>
-<p>The agent's code, checks, fix log and documentation are in our GitLab repository (internal network and project
-access needed): <a href="https://gitlab.recruitize.ai/sialkot/lahore-aspose/lahore-blogs-team/site-health-and-recovery">gitlab.recruitize.ai/sialkot/lahore-aspose/lahore-blogs-team/site-health-and-recovery</a>.</p>
-<p>If you own a blog, a product section or a tool that writes to the blogs, and you want it checked, contact the
-Blogs Team.</p>
-
-<p>— Shoaib Khan, Blogs Team</p>
+<p>The agent's code, checks, fix log and documentation are in our GitLab repository: <a href="https://gitlab.recruitize.ai/sialkot/lahore-aspose/lahore-blogs-team/site-health-and-recovery">gitlab.recruitize.ai/sialkot/lahore-aspose/lahore-blogs-team/site-health-and-recovery</a>.</p>

@@ -8,7 +8,7 @@ agent (problem, why and how it is used, major stats, next plan).
 
 | File | What |
 |---|---|
-| `announcement-post.html` | Post draft for the WordPress Code editor; figures as of 5 Dec (sources: `docs/impact.md`, `reports/<tenant>/agent-fixes.json`) |
+| `announcement-post.html` | The post as published 19 Dec (text synced with the live post 21 Dec; @-mentions left out); figures as of 16 Dec (sources: `docs/impact.md`, `reports/<tenant>/agent-fixes.json`) |
 | `index.html`, `post.html` | Gallery and post preview (with a "Copy post HTML" button), published privately: https://claude.ai/artifact/Y7ofrVKR5VyN69jdKKzeDe (slug fbfe85bd-23fd-4afd-aaac-53d4175cc459, version 1797059010-e1fd, read: owner) |
 | `screenshots/`, `pairs/` | 28 shots and 12 side-by-side BEFORE/AFTER images (**gitignored**: they show post bylines; regenerate below) |
 | `shots-spec.json` | Shot list: page, text to outline, crop |
@@ -86,14 +86,22 @@ draft's "more than 28,000 broken items" included those occurrences. The post now
 five blogs, without API keys, outdated translations (2,224, the translation agent's work) and sitemap duplicates counted
 twice (74). Other totals, 16 Dec: 216 pushed agent commits, 161 agent-fixes rows (156 verified live), 146 checks.
 
-## Pending
+## Published (19 Dec 2026)
 
-1. **Style:** Shoaib Khan sends sample announcement posts; restyle the draft to match (length, tone, headings).
-2. **Refresh figures right before posting:** they are as of 16 Dec (health, items, commits, verified fixes), pictures too; re-run the
-   totals (agent-fixes rows, `git log --grep 'Fixed by Health and Recovery Agent'` per blog repo) and `docs/impact.md`.
-3. **Consider adding** the week of 7–11 Dec (five blogs moved AWS → Ceph with deploy fixes, QA hosts noindex,
+https://professionalizeagents.wordpress.com/2026/12/19/blog-health-recovery-agent-problems-found-fixed-and-checked-live/
+(title "Blog Health & Recovery Agent – Problems found, fixed, and checked live"). Shoaib Khan's edits before posting,
+copied into the draft 21 Dec: "Summary:" for "Short version:", API keys left out of the summary, "hundreds of posts"
+for "545 posts", translation history 2022–2026, "built with Claude Code (Anthropic)" removed, notes under
+blog.aspose.com ("Not a complete round 1") and blog.groupdocs.com ("Managed by GroupDocs Team"), "Outage fixed" without
+"in one day", "What it found and fixed in translations", shorter hosting and GitLab lines, closing contact line and
+signature removed, colleagues @-mentioned (not kept here: public repo).
+
+## Left over (after publishing)
+
+1. ~~Style, refresh figures, WordPress images~~ done with publishing (figures as of 16 Dec).
+3. **Consider adding** (in a later post) the week of 7–11 Dec (five blogs moved AWS → Ceph with deploy fixes, QA hosts noindex,
    `/hosting/` page) as a highlight, if Shoaib Khan wants it in the post.
-4. **Images in WordPress:** upload the 4 `pairs/` pictures in the post (blog-health-and-recovery-ch-garbled, -ch-cover, -gd-conflict, -ac-cr; the other pairs stay in the gallery only) and the six `system/*.png`, and replace each `src` in the draft.
+4. ~~Images in WordPress~~ uploaded by Shoaib Khan. Was: upload the 4 `pairs/` pictures in the post (blog-health-and-recovery-ch-garbled, -ch-cover, -gd-conflict, -ac-cr; the other pairs stay in the gallery only) and the six `system/*.png`, and replace each `src` in the draft.
 5. **Sharing:** the gallery is private (owner); it shows post bylines (public pages). Shoaib Khan shares it from claude.ai.
 6. Optional: pictures for fixes that are not visible on a page (SEO tags in `<body>`, the Redirects.json outage).
 7. Found while making the shots (in `docs/identified-issues.md`): conholdate.cloud "Home" label in English (already
