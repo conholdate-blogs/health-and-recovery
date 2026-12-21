@@ -88,6 +88,9 @@ twice (74). Other totals, 16 Dec: 216 pushed agent commits, 161 agent-fixes rows
 
 ## Announced (Friday 18 Dec 2026; WordPress dates the post 19 Dec)
 
+On the team's **private** WordPress.com blog (readers must be signed in and invited; not a public page, so the link
+opens only for its members and cannot be fetched by our scripts).
+
 https://professionalizeagents.wordpress.com/2026/12/19/blog-health-recovery-agent-problems-found-fixed-and-checked-live/
 (title "Blog Health & Recovery Agent – Problems found, fixed, and checked live"). Shoaib Khan's edits before posting,
 copied into the draft 21 Dec: "Summary:" for "Short version:", API keys left out of the summary, "hundreds of posts"

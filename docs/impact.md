@@ -11,7 +11,7 @@ have improved our blogs"). Every figure has a date and a source; fixes have comm
   They are a **baseline**, not a result: most fixes went live 24–28 Nov 2026, and search engines need weeks to
   re-crawl. Compare the monthly figures (section 4) from January 2027 on; never credit a change in the same month.
 - Keep this file current: add a row in the same session as each verified fix round (rule in CLAUDE.md).
-- **Announced Fri 18 Dec 2026:** https://professionalizeagents.wordpress.com/2026/12/19/blog-health-recovery-agent-problems-found-fixed-and-checked-live/ (WordPress date 19 Dec), with figures as of 16 Dec: 216 agent commits, 161
+- **Announced Fri 18 Dec 2026** on the private team blog (members only): https://professionalizeagents.wordpress.com/2026/12/19/blog-health-recovery-agent-problems-found-fixed-and-checked-live/ (WordPress date 19 Dec), with figures as of 16 Dec: 216 agent commits, 161
   agent-fixes rows (156 verified live), 146 checks, about 14,000 items fixed. Search readings from here on show the
   effect after the announcement too.
 - **Announcement draft (5 Dec 2026):** before/after screenshots + post draft in [announcement/](announcement/README.md),
