@@ -8,7 +8,7 @@ agent (problem, why and how it is used, major stats, next plan).
 
 | File | What |
 |---|---|
-| `announcement-post.html` | The post as published 19 Dec (text synced with the live post 21 Dec; @-mentions left out); figures as of 16 Dec (sources: `docs/impact.md`, `reports/<tenant>/agent-fixes.json`) |
+| `announcement-post.html` | The post as announced Fri 18 Dec (text synced with the live post 21 Dec; @-mentions left out); figures as of 16 Dec (sources: `docs/impact.md`, `reports/<tenant>/agent-fixes.json`) |
 | `index.html`, `post.html` | Gallery and post preview (with a "Copy post HTML" button), published privately: https://claude.ai/artifact/Y7ofrVKR5VyN69jdKKzeDe (slug fbfe85bd-23fd-4afd-aaac-53d4175cc459, version 1797059010-e1fd, read: owner) |
 | `screenshots/`, `pairs/` | 28 shots and 12 side-by-side BEFORE/AFTER images (**gitignored**: they show post bylines; regenerate below) |
 | `shots-spec.json` | Shot list: page, text to outline, crop |
@@ -86,7 +86,7 @@ draft's "more than 28,000 broken items" included those occurrences. The post now
 five blogs, without API keys, outdated translations (2,224, the translation agent's work) and sitemap duplicates counted
 twice (74). Other totals, 16 Dec: 216 pushed agent commits, 161 agent-fixes rows (156 verified live), 146 checks.
 
-## Published (19 Dec 2026)
+## Announced (Friday 18 Dec 2026; WordPress dates the post 19 Dec)
 
 https://professionalizeagents.wordpress.com/2026/12/19/blog-health-recovery-agent-problems-found-fixed-and-checked-live/
 (title "Blog Health & Recovery Agent – Problems found, fixed, and checked live"). Shoaib Khan's edits before posting,

@@ -116,7 +116,7 @@ workflow-dispatch API for the 10 runs; GitHub crons kept as fallback). Current c
    `/cells/export-excel-data-to-word-documents-using-asposecells-cloud-sdk-for-dotnet/` (Nov 2026), C = drop the line
    (**recommended**: the list's other titles say "in Node.js").
 5. Then the open list of the 5 Dec handoff below (tag clean-up, duplicates, next blog when Shoaib Khan says).
-6. **Announcement of the agent: PUBLISHED 19 Dec 2026** (https://professionalizeagents.wordpress.com/2026/12/19/blog-health-recovery-agent-problems-found-fixed-and-checked-live/; draft synced with it 21 Dec). Earlier state (full list: [docs/announcement/README.md](docs/announcement/README.md)):
+6. **Announcement of the agent: ANNOUNCED Fri 18 Dec 2026** (WordPress dates the post 19 Dec) (https://professionalizeagents.wordpress.com/2026/12/19/blog-health-recovery-agent-problems-found-fixed-and-checked-live/; draft synced with it 21 Dec). Earlier state (full list: [docs/announcement/README.md](docs/announcement/README.md)):
    gallery https://claude.ai/artifact/Y7ofrVKR5VyN69jdKKzeDe (16 cases: 12 before/after, 4 open; private) and WordPress
    draft `docs/announcement/announcement-post.html` (problem incl. the different translation methods over the years,
    how the agent works, results, 7 translation screenshots, next plan). Done to 12 Dec: all shots, draft, figures
