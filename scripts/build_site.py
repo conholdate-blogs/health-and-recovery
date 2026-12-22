@@ -82,7 +82,12 @@ a { color: var(--accent) }
 .card { display: grid; gap: 6px; align-content: start; padding: 12px 14px; border: 1px solid var(--line);
   border-top: 4px solid var(--gc, var(--line)); border-radius: 8px; background: var(--surface); text-decoration: none; color: var(--fg) }
 .card:hover { border-color: var(--gc); border-top-color: var(--gc) } .card code { font-size: 14px; overflow-wrap: break-word }
-.card .head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px }
+/* header band with the subdomain and its Ceph / AWS label in its own colour (Shoaib Khan, 22 Dec 2026) */
+.card { --head-bg: #e9f0f7 }
+@media (prefers-color-scheme: dark) { .card { --head-bg: #22303e } }
+.card .head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px;
+  margin: -12px -14px 4px; padding: 9px 14px; background: var(--head-bg); border-bottom: 1px solid var(--line);
+  border-radius: 4px 4px 0 0 }
 .card .head .htag { flex: none }
 """ + site_pages.HTAG_CSS + """
 .card .score { display: flex; align-items: baseline; gap: 6px } .card .score b { font-size: 32px; line-height: 1.1; color: var(--gc); font-variant-numeric: tabular-nums }
