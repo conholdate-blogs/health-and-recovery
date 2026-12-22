@@ -542,3 +542,37 @@ Offered: fix 1, 3, 4, 6 (one commit per fix type, push asks). Not done.
   broken items.
 - **Next here, in order:** the 7 pairs (after the replies), French url, `code_fence_misplaced` 214, the 19 replace-text
   descriptions, the 17 Dec items above, 10 `post_seo_title_copied` pairs (content decision), cover image from the Cells team.
+
+## Scan 22 Dec 2026 and fix batch 8 (local, waits for push)
+
+Five blogs scanned in parallel (`scripts/ops/scan_parallel.sh`), live page archived first; snapshot "Full scan 22 Dec
+(five blogs in parallel)". The scan read the repo **before** batch 8 (made in a separate worktree meanwhile).
+
+- Health 86 → **79**; issue types 21 → 28; open items 9,749 → 9,823. Causes: the four seed findings of 17 Dec now count
+  (new area "content" 95), and two new findings from the 42 commits since 16 Dec:
+  - `translation_mixed_script` 1: ka description of pdf/2021-12-03-convert-image-pdf-to-text-pdf-using-python has the Greek
+    word "ώστε" (translation agent's retranslation).
+  - `post_faq_damaged` 1: th Excel watermark post has 7 FAQs, the English post 4. The optimizer added 3 FAQs on 16 Dec
+    (d0f4ba1676) on purpose; the translation now differs from English (a retranslation would drop them). Shoaib Khan's call.
+- Shoaib Khan, 22 Dec: seed-content-02 (compress-excel code only in tr): no need to ask, Mustafa is testing something.
+
+**Batch 8 (branch `hr-fixes-2026-12-22`, worktree; one commit per fix type; Hugo 0.101 build before/after compared):**
+
+| Commit | What | Files |
+|---|---|---|
+| 24d4a31b14 | Merge JPEG links → its /pdf/ address (all 22 targets 200) | 88 |
+| 34702416eb | llms_popular.json: 9 entries → /pdf/ (the old ones matched no page: the post had dropped out of the most-read list) | 1 |
+| 61a427fc2e | ru watermark post: "каждого листа" in two code comments | 1 |
+| 6605b402f0 | fa PDF annotation post: model's English line removed | 1 |
+| f12b2e33f9 | fr merge Excel post: url /fr/… (was /fa/…; the French page was 404) | 1 |
+| 1b2dda2f35 | 7 hidden duplicate posts removed (pairs table above; Shoaib Khan, 22 Dec: delete as planned, table shown first) | 166 |
+
+Build check: 149,594 pages; the French page appears; 721 HTML files go (the removed pages, plus listing pages and tag
+pages emptied by them); sitemaps lose only those entries; no SEO tag in `<body>`; 154 pages of the 7 kept posts: 0
+missing images before and after. Translation queue: the 4 English posts with relinked Merge JPEG links show as
+outdated (72 h wait restarts).
+
+**FAQ data for search engines (Shoaib Khan, 22 Dec: yes), held:** of 2,772 posts with `faqs:`, only 745 show the
+questions in the text; 2,027 keep them in front matter only. Google allows FAQPage markup only for questions readers
+can see (else a manual action is possible). Options given to Shoaib Khan: (A) the theme shows an FAQ section from
+`faqs:` at the end of posts whose text has none, plus FAQPage data on all (recommended); (B) data only on the 745.

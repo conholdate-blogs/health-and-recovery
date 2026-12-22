@@ -191,3 +191,10 @@ file from the repo; else after the QA deploy).
 - **No-slash URLs** (`slash_redirect_temporary`): since the Ceph move they answer 200 without a redirect (AWS: 302).
   The check first closed the issue by mistake; it now counts a plain 200 too (3834d48) and the issue is open again.
   Canonical checked on one page: correct. Fix = server 301 (infra message, point 4).
+
+## Scan 22 Dec 2026
+
+Five blogs scanned in parallel 22 Dec (`scripts/ops/scan_parallel.sh`; blog.aspose.com left out, Shoaib Khan); live pages archived first (`scripts/ops/archive_live.py`), snapshot "Full scan 22 Dec (five blogs in parallel)".
+
+- Health 100 → **83**; issue types 1 → 2; open items 2 → 2 (page-level finding, not items).
+- New: `social_image_broken` on 115 pages. `social_image_broken` is real: og:image / twitter:image point to `/images/<file>` at the site root (404), the theme fault fixed on blog.aspose.cloud 16 Dec (d5d5404ad2, layouts/partials/cover_url.html): same fix here, in its round.

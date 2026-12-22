@@ -34,3 +34,19 @@ no longer translates its posts. Tenant `groupdocs.com`, repo `/Users/Apple/Work/
 - Same miscount on blog.groupdocs.cloud (922) and blog.aspose.cloud (1,125): the `paginated` template was added to
   all other tenants the same day (blog.aspose.com `/p/N/`); their counts correct at the next crawl. The blog fix
   (playbook row 25) is documented for every blog except this one: **SK, 19 Nov: "we won't fix blog.groupdocs.com"**.
+
+## Scan 22 Dec 2026 (monitor only)
+
+Five blogs scanned in parallel 22 Dec (`scripts/ops/scan_parallel.sh`; blog.aspose.com left out, Shoaib Khan); live pages archived first (`scripts/ops/archive_live.py`), snapshot "Full scan 22 Dec (five blogs in parallel)".
+
+- Health 50 → **36**; issue types 39 → 45; open items 19,141 → 28,891 (first scan since 19 Nov; all checks since then count).
+- New: `taxonomy_feeds_built` 40,724, `url_part_unsafe` 5,179, `post_tag_untidy` 1,713, `link_date_url` 201,
+  `link_no_trailing_slash` 149, `code_fence_misplaced` 15, `translation_mixed_script` 2, `llms_txt_outdated` 1.
+  Resolved: `llms_txt_missing` (the blog has an llms.txt now), `section_lists_home_posts`.
+- **`url_part_unsafe` overstated here:** the 2,966 `.NET` tags link to `/tag/.net/`, which this host answers with 301 to
+  `/tag/net/` (200); on Ceph blogs such a URL is a 404. Tags with `#` inside (`c#-image-annotation`) are really cut at
+  the `#`. Audit fix to make: test the dot rule live per host (open item).
+- **Audit bug found and fixed:** `post_cover_file_missing` flagged 4,023 covers written as a site path
+  (`/annotation/<post>/images/x.png`, the bundle's own published copy, 200 live). `cover_file_missing` now resolves a path
+  that starts with the post's URL in the post's folder (test added); the finding and its 4,023 ledger items were deleted
+  (`scripts/ops/drop_false_items.py groupdocs.com post_cover_file_missing --go`), never published.

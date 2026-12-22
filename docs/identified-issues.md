@@ -100,6 +100,8 @@ Also seen on blog.conholdate.com, no check yet: half-translated titles ("Convert
 | Compress Excel post: new code only in tr (seed-content-02; ask the optimizer) | 21 files |
 | fa PDF annotation post: English model line in the body (seed-content-01) | 1 |
 | ru watermark post: "каждой листа" in two code comments (seed-onpage-01) | 1 |
+| **Fixed locally 22 Dec (batch 8, waits for push):** the 7 pairs, 88 links, llms list, ru comments, fa line, French url | — |
+| Share images 404 on conholdate.com / groupdocs.cloud / conholdate.cloud (fixed here 16 Dec) | 6,460 / 2,522 / 115 pages |
 | Cover image never uploaded ("Turn Spreadsheets into Smart Work with AI"; Cells team) | 1 post, 22 files |
 | French merge-excel post with its url under `/fa/` | 1 |
 | Descriptions of replace-text-in-excel-csharp: most name "data conversion", the Arabic one TSV to CSV | 19 |
@@ -160,6 +162,9 @@ types): log [docs/blogs/blog.groupdocs.com.md](blogs/blog.groupdocs.com.md). **T
 "we won't fix blog.groupdocs.com"), incl. the listing page 2+ canonical (playbook row 25).
 
 ## Our audit and site
+
+- `url_part_unsafe` dot rule overstated on blog.groupdocs.com: `/tag/.net/` answers 301 → `/tag/net/` 200 there (22 Dec);
+  test the rule live per host.
 
 | Item | State |
 |---|---|

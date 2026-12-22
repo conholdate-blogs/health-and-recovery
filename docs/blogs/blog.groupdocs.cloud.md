@@ -459,3 +459,15 @@ nofollow**, production unchanged. Infra asked for an `X-Robots-Tag: noindex, nof
 - **No-slash URLs** (`slash_redirect_temporary`): since the Ceph move they answer 200 without a redirect (AWS: 302).
   The check first closed the issue by mistake; it now counts a plain 200 too (3834d48) and the issue is open again.
   Canonical checked on one page: correct. Fix = server 301 (infra message, point 4).
+
+## Scan 22 Dec 2026
+
+Five blogs scanned in parallel 22 Dec (`scripts/ops/scan_parallel.sh`; blog.aspose.com left out, Shoaib Khan); live pages archived first (`scripts/ops/archive_live.py`), snapshot "Full scan 22 Dec (five blogs in parallel)".
+
+- Health 97 → **91**; issue types 16 → 21; open items 9,404 → 10,897. No regression: the drop is the six checks of 16 Dec
+  counting here for the first time: `social_image_broken` 2,522 pages, `post_tag_untidy` 1,197, `post_faq_damaged` 256,
+  `post_front_matter_key_twice` 38, `translation_mixed_script` 1.
+- `social_image_broken` is real: og:image / twitter:image point to `/images/<file>` at the site root (404), the theme fault fixed on blog.aspose.cloud 16 Dec (d5d5404ad2, layouts/partials/cover_url.html): same fix here, in its round.
+- Speed: Google's test failed twice on /ar/archives/ and /fr/page/2/ (FAILED_DOCUMENT_REQUEST, both `noindex`), which
+  cost about 10 points as `lab_load_failed`. Both answered 200 in 1–2 s; a rerun of the speed audit passed. The finding
+  was deleted from the store (temporary glitch, not a fix) and the superseded runs removed before the snapshot.
