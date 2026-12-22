@@ -478,3 +478,67 @@ changed); the exception is the post whose cover file was never uploaded. Scan 13
 - Broken, next: `post_url_duplicate` 308, `code_fence_misplaced` 214, `post_cover_file_missing` 22 (one post; the Cells team
   has to supply the image), `translated_url_mismatch` 1 (cells/2024-05-29-merge-excel-in-csharp/index.fr.md, url under /fa/).
 - Largest count left: `post_description_length` 5,430 and `post_title_length` 2,476, low value.
+
+## Duplicate URL pairs (16–17 Dec; nothing deleted yet)
+
+`post_url_duplicate` 308 = **7 pairs** × 22 languages × 2 posts. Hugo builds only one post of each pair; the other is hidden.
+Recommended (not approved yet): keep the post live now, delete the hidden one in all languages (154 files), no redirects
+(same address). In every pair the same author wrote both posts.
+
+| # | Address | Keep (live) | Delete (hidden) | Author | Text match |
+|---|---|---|---|---|---|
+| 1 | `/html/docx-to-html-conversion-in-php-high-fidelity-tutorial/` | html/2026-07-24-… (d1eaee44d4) | barcode/2026-07-24-… (862dc64e6a, auto-merge) | Muhammad Mustafa | 100% |
+| 2 | `/html/complete-html-to-jpg-conversion-tutorial-in-python/` | html/2026-07-31-… (044bfda986) | barcode/2026-07-31-… (ea04b4d4c4, auto-merge) | Muhammad Mustafa | 100% |
+| 3 | `/cells/find-it-fix-it-validate-every-link/` | cells/2026-11-24-… (c468092f6c) | cells/2026-10-08-… (60d7de8d0a) | Roy Wang (Cells) | 97% |
+| 4 | `/cells/convert-excel-to-html-in-java/` | 2024-01-19 | 2022-09-08 | Nayyer Shahbaz (left) | different text; 1 click / 23 impr. |
+| 5 | `/cells/convert-excel-to-html-in-csharp/` | 2024-01-18 | 2023-02-09 | Nayyer Shahbaz | 1 / 106 |
+| 6 | `/cells/convert-excel-to-csv-in-csharp/` | 2024-01-25 | 2023-02-10 | Nayyer Shahbaz | 1 / 109 |
+| 7 | `/pdf/convert-epub-to-pdf-in-csharp/` | 2026-01-01 | 2021-09-08 | Nayyer Shahbaz | 0 / 3 |
+
+- **Two more clashes, harmless while drafts:** `/imaging/convert-png-to-jpg-in-java/` (draft imaging/2024-10-29-…, its
+  title says JPG to PNG) and `/pdf/annotate-pdf-documents-in-csharp/` (draft pdf/2023-05-08-…, same title). Left alone.
+- **Alert to the authors (17 Dec):** WordPress post draft (HTML, internal blog, Big Brother theme) mentioning Muhammad
+  Mustafa (pairs 1–2, and 4–7 as Nayyer Shahbaz's replacement) and Roy Wang (pair 3), Shoaib Khan in cc; reply asked by
+  **Thu 24 Dec**. The draft and the author list are private, outside the repo (memory `private-author-list`). Posted or not:
+  ask Shoaib Khan. Delete nothing before the replies.
+- **French merge-excel url under `/fa/`** (`translated_url_mismatch` 1): independent of the replies, one line
+  (`/fr/cells/merge-excel-files-in-csharp/`); offered 17 Dec, not done.
+
+## Content commits checked, 17 Dec (optimizer, Muhammad Mustafa)
+
+Read-only check (Shoaib Khan asked). Six commits on four posts, all live since the 17 Dec production deploy:
+
+| Commit | What |
+|---|---|
+| d0f4ba1676 (16 Dec) | Excel watermark post, th: new title/description, no-code steps, 3 FAQs |
+| 0b129e7bf9, 7baf7712bd (16 Dec) | Merge JPEG post **moved /imaging/ → /pdf/** in 22 languages, redirects added (old 301, new 200 in 5 sampled languages); fa code rewritten |
+| 6edd331f96 (17 Dec) | Compress Excel post, tr only: new C# code, v4.0 cURL, steps, image |
+| 75cab69267, 71561e5a2a (17 Dec) | Excel watermark post ru/fr: new code and images; cURL corrected (it uploaded a file instead of setting the watermark) |
+
+Found (re-checked 22 Dec; items 3–6 are seed findings in `tenants/aspose.cloud.seed-findings.yaml`, item 1 is counted by
+`link_redirected` at the next scan):
+
+| # | Issue | State 22 Dec |
+|---|---|---|
+| 1 | 88 links to the old `/imaging/` address of the Merge JPEG post (4 posts × 22: extract TIFF frame, JPG to PNG, PNG to PDF, Word to PDF in Dart) | open |
+| 2 | Image `jpg-merge.png` 1.3 MB | **fixed by Mustafa** (acfb28c087, 17 Dec) |
+| 3 | 9 old addresses in the blog's `data/llms_popular.json` | open (seed-ai-01) |
+| 4 | ru code comments "каждой листа" → "каждого листа" (lines 59, 108) | open (seed-onpage-01) |
+| 5 | Compress Excel: new code only in tr; English + 20 languages keep the old code. Ask Mustafa: English first | open (seed-content-02) |
+| 6 | fa PDF annotation post (retranslated 15 Dec): English model line "Here are the steps in Persian, to match the code comments:" (line 120) | open (seed-content-01) |
+
+Offered: fix 1, 3, 4, 6 (one commit per fix type, push asks). Not done.
+
+## Since the 16 Dec scan (state 22 Dec; check before the next scan)
+
+- **Commits** (no merges, 16 Dec 14:00 PKT → 22 Dec): optimizer `mustafabutt-dev` 17 ("replicate … optimization" #112–#115,
+  English title/meta optimizations, image size), translation agent 23 retranslation commits, Farhan Raza 2 ("Enhance blog posts
+  (manual instructions)", 17 and 19 Dec). 215 content files changed since 5f99277716. Run
+  `scripts/ops/translation_commit_check.py --tenant aspose.cloud --since 2026-12-16` and the English body check on them.
+- **Deploys** (Ceph): production 17, 18, 21 and 22 Dec (latest 732316d976, 22 Dec 09:53 UTC, success). 26603963de (FAQ data,
+  6 files) is live since 17 Dec. Not live yet: 9cde714d35, 5cde77d0b1 (22 Dec, optimizer).
+- **Decision open (Shoaib Khan, not urgent):** the theme ignores `faqs:` and `steps:` (no FAQPage data; 129 English posts
+  have FAQs). A small template change; expected gain modest (Google shows FAQ results for few sites). Recommended after the
+  broken items.
+- **Next here, in order:** the 7 pairs (after the replies), French url, `code_fence_misplaced` 214, the 19 replace-text
+  descriptions, the 17 Dec items above, 10 `post_seo_title_copied` pairs (content decision), cover image from the Cells team.

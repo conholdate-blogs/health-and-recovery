@@ -22,11 +22,53 @@ Domain-agnostic agents that audit a web property, report what is broken, not opt
 refresh with `.venv/bin/python scripts/ops/hosting_check.py` (~10 min) after each migration step, then commit + push.
 State 11 Dec: five blogs on Ceph (groupdocs.cloud repointed 10–11 Dec), blog.groupdocs.com + its QA on AWS.
 
-## Session notes (Wed 2026-12-16; read this first, then 14 Dec)
+## Pending and next (consolidated Tue 2026-12-22 from every session since 11 Dec; read this first)
+
+**State 22 Dec:** nothing waits locally in any repo (our repo, 5 blog repos, 2 workflow repos, translation agent: 0 ahead).
+Local clones behind origin (pull before work): aspose-blog 72, conholdate-blog 58, groupdocs-cloud-blog 7.
+**GitLab is missing 340612a, a15ba6e (21 Dec) and this commit:** 403 off the internal network; push when connected.
+Translation agent clone has **no repo-local commit email**: set it before committing there.
+
+**Waiting for Shoaib Khan (answers or actions):**
+
+| # | What | Since | Where noted |
+|---|---|---|---|
+| 1 | Duplicate-post alert posted on the internal WordPress blog? Replies from Muhammad Mustafa / Roy Wang (asked by **Thu 24 Dec**); then delete the 7 hidden posts | 17 Dec | blog.aspose.cloud log "Duplicate URL pairs" |
+| 2 | Go for the 17 Dec items on blog.aspose.cloud (88 `/imaging/` links, llms_popular, ru comments, fa model line) and the French `/fa/` url | 17 Dec | log "Content commits checked, 17 Dec"; seed file |
+| 3 | Compress Excel post: ask Mustafa to put the new code in the English post first | 17 Dec | seed-content-02 |
+| 4 | FAQ data in the theme (FAQPage) yes/no (recommended later, modest gain) | 15 Dec | log "Since the 16 Dec scan" |
+| 5 | Deploy schedule proposal (Sat 12 Dec addendum) approved? Then crons in the 5 workflow repos | 12 Dec | 11 Dec handoff, Monday item 0 |
+| 6 | Infra message (`docs/ceph-migration/infra-message-2026-12-11.md`, points 1–5) sent? AWS buckets/CloudFront/Lambda removal asked? (then delete AWS secrets) | 11 Dec | 14 Dec notes |
+| 7 | GitLab runner for the weekly scan: not installed on the Mac (checked 22 Dec). Choice: Mac shell runner (form: tag `site-health`, run untagged, protected, locked; `brew install gitlab-runner`, `gitlab-runner register`, executor shell; never paste the `glrt-` token) or ask infra for a Linux VM (2 CPU, 4 GB, 20 GB). The "pipeline did not run" on Validate is expected (no push jobs) | 14 Dec | 14 Dec notes, `.gitlab-ci.yml` |
+| 8 | Cover image for "Turn Spreadsheets into Smart Work with AI" from the Cells team | 16 Dec | issue register |
+| 9 | Older: API key in the public groupdocs-cloud gists (rotation); notes to the generator/optimizer owners; translation-agent handoffs sent (headings 1 Dec, shortcode params 5 Dec); dedicated LLM key; delete the old service account; GitLab force-push off | Nov | handoffs below |
+| 10 | Announcement: live post says "Its in queue" ("It's queued"); tell me if fixed in WordPress | 21 Dec | docs/announcement/README.md |
+
+**Next work (my side, in order; blog pushes ask):**
+1. **Translation agent url slash (decided 12 Dec, not started):** `update_url_with_language`
+   (`tools/translation_agent/translator.py:370`) still only prefixes `/<lang>`; make it always end with `/`, tests (slash
+   missing, present, prefix already there); push asks. Then per blog: English `url:` first, then translations (check that a
+   slash-only English commit does not queue a retranslation).
+2. **blog.aspose.cloud, before its next scan:** check the 42 commits since the 16 Dec scan (optimizer 17, translation agent
+   23, Farhan Raza 2) with `translation_commit_check.py --since 2026-12-16` and the English body check; then the "Next here"
+   list in its log (pairs after the replies, French url, `code_fence_misplaced` 214, 19 descriptions, 17 Dec items).
+3. **Next blog round when Shoaib Khan says:** blog.conholdate.com or blog.groupdocs.cloud (new-check dips waiting, counts in
+   their logs); blog.aspose.com (14 sitemap 404s, 1 hidden translation, dated links before removing redirects) later.
+4. **Weekly GitLab scan step 2** (scan job) after the runner exists.
+
+**Dates:** ~26 Dec llms.txt most-read refresh on blog.groupdocs.cloud (`scripts/ops/llms_popular.py --top 30`, approved
+commit); end of Dec and end of Jan search readings in `docs/impact.md` (end of Jan = first fair after/before, Google
+recrawl).
+
+**Closed since 11 Dec (for reference):** Monday items 1–2 (pulls, blog.aspose.com Ceph runs verified 15 Dec); item 4
+(Node.js line dropped 23d572a5ab; captions, ar leftover and tr `\'` gone by the 16 Dec scan); item 6 (announced 18 Dec);
+26603963de live since the 17 Dec deploy; the 1.3 MB Merge JPEG image (Mustafa, acfb28c087).
+
+## Session notes (Wed 2026-12-16; read after the 22 Dec list above)
 
 - **blog.aspose.cloud: health 68 (14 Dec) → 86 (16 Dec)**, issue types 29 → 21, open items 14,373 → 9,749, 53 agent-fixes
   rows, snapshot 2026-12-16-2. Titles, descriptions, FAQ data, covers, captions, share images and tags fixed, deployed, verified
-  live (log: "Scan 16 Dec 2026"). Only 26603963de (FAQ data, 6 files) waits for the next deploy; nothing local in the blog repo.
+  live (log: "Scan 16 Dec 2026"). 26603963de (FAQ data, 6 files) went live with the 17 Dec deploy; nothing local in the blog repo.
 - **Six new checks:** `social_image_broken`, `post_cover_file_missing`, `post_faq_damaged`, `post_tag_untidy`,
   `post_front_matter_key_twice`, `translation_mixed_script`. They cause a real dip on blog.conholdate.com and
   blog.groupdocs.cloud at their next scan (counts in the blog log). Tool: `scripts/ops/tag_names.py`.

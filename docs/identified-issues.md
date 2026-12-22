@@ -89,12 +89,17 @@ Plan:
 pipeline also translated the other blogs, so expect the flat cover block and `\"…\"` values there; counted at each blog's next scan.
 Also seen on blog.conholdate.com, no check yet: half-translated titles ("Convert LaTeX zu PDF in Java", id "Convert PUB ke Word…").
 
-## blog.aspose.cloud (scan 16 Dec 2026, health 86)
+## blog.aspose.cloud (scan 16 Dec 2026, health 86; hand-found items added 22 Dec)
 
 | Issue | Count |
 |---|---|
-| Two posts with the same URL | 308 |
+| Two posts with the same URL (= 7 pairs × 22 × 2; authors asked 17 Dec, reply by 24 Dec; log "Duplicate URL pairs") | 308 |
 | Code block marks in the wrong place | 214 |
+| Links to the Merge JPEG post's old `/imaging/` address (moved to /pdf/ 16 Dec; work via 301) | 88 |
+| Old Merge JPEG address in `data/llms_popular.json` (seed-ai-01) | 9 |
+| Compress Excel post: new code only in tr (seed-content-02; ask the optimizer) | 21 files |
+| fa PDF annotation post: English model line in the body (seed-content-01) | 1 |
+| ru watermark post: "каждой листа" in two code comments (seed-onpage-01) | 1 |
 | Cover image never uploaded ("Turn Spreadsheets into Smart Work with AI"; Cells team) | 1 post, 22 files |
 | French merge-excel post with its url under `/fa/` | 1 |
 | Descriptions of replace-text-in-excel-csharp: most name "data conversion", the Arabic one TSV to CSV | 19 |

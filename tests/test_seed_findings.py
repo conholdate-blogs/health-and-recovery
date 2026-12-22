@@ -4,6 +4,7 @@ import re
 import sys
 from pathlib import Path
 
+import pytest
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -19,12 +20,17 @@ DIMENSIONS = {
 CODE_KEY = re.compile(r"^[a-z]+/[a-z_]+/[a-z0-9.-]+/[^/]+$")  # <dimension>/<check>/<subdomain>/<template>
 
 
-def _load():
-    return yaml.safe_load((ROOT / "tenants" / "aspose.app.seed-findings.yaml").read_text(encoding="utf-8"))
+SEED_FILES = sorted((ROOT / "tenants").glob("*.seed-findings.yaml"))
 
 
-def test_seed_findings_follow_schema():
-    doc = _load()
+def _load(path=ROOT / "tenants" / "aspose.app.seed-findings.yaml"):
+    return yaml.safe_load(path.read_text(encoding="utf-8"))
+
+
+@pytest.mark.parametrize("path", SEED_FILES, ids=lambda p: p.name)
+def test_seed_findings_follow_schema(path):
+    doc = _load(path)
+    assert path.name == f"{doc['tenant']}.seed-findings.yaml"
     hosts = {h["host"] for h in load_tenant(doc["tenant"]).hosts}
     ids = set()
     assert doc["findings"]
@@ -47,7 +53,8 @@ def test_seed_findings_follow_schema():
         assert f["verification"]["recheck"], f"{f['id']}: name the auditor check that re-detects it"
 
 
-def test_seed_notes_point_at_code_findings():
-    for n in _load().get("notes") or []:
+@pytest.mark.parametrize("path", SEED_FILES, ids=lambda p: p.name)
+def test_seed_notes_point_at_code_findings(path):
+    for n in _load(path).get("notes") or []:
         assert CODE_KEY.match(n["applies_to"]), n["applies_to"]
         assert n["note"].strip()

@@ -1,0 +1,127 @@
+tenant: aspose.cloud
+source: 'Found by hand on blog.aspose.cloud while checking the content commits of 16-17 Dec 2026 (session of 17 Dec; re-checked
+  in the repo 22 Dec). Not produced by code. Details: docs/blogs/blog.aspose.cloud.md, "Content commits checked, 17 Dec".'
+rules:
+- status 'unverified' = seen once by a web fetcher or inferred; an auditor must re-check before it goes into a report
+- status 'open' = verified (repo file, live page and/or scan data)
+- every entry names the auditor check that should detect it automatically ('verification.recheck')
+- issues an existing check already reports are NOT repeated here; context for one goes under 'notes', keyed by its finding key
+- fix_channel is one of core.findings.FIX_CHANNELS or null (unknown)
+findings:
+- id: seed-content-01
+  tenant: aspose.cloud
+  subdomain: blog.aspose.cloud
+  template: post
+  dimension: content
+  type: incorrect
+  title: Persian PDF annotation post shows the model's English reply line in the body
+  evidence:
+    urls:
+    - https://blog.aspose.cloud/fa/pdf/annotate-pdf-documents-in-csharp/
+    observed: 'Line 120 of content/Aspose.Cloud/pdf/2023-04-29-pdf-documents-annotation-in-csharp/index.fa.md, live since the
+      15 Dec retranslation: "Here are the steps in Persian, to match the code comments:"'
+    expected: no English line from the model in a Persian post
+  affected_pages: 1
+  impact:
+    clicks_28d: 0
+    impressions_28d: 0
+    score: 0
+  effort: S
+  fix_tier: 1
+  fix_channel: git-pr
+  status: open
+  detected_at: '2026-12-17'
+  verification:
+    verified: true
+    how: repo file (22 Dec) + live page (17 Dec)
+    recheck: 'translation_commit_check.py / repo check: model reply line left in a translation body (not built)'
+- id: seed-content-02
+  tenant: aspose.cloud
+  subdomain: blog.aspose.cloud
+  template: post
+  dimension: content
+  type: improvable
+  title: Compress Excel post has new C# code and v4.0 cURL only in Turkish; English and 20 languages keep the old code
+  evidence:
+    urls:
+    - https://blog.aspose.cloud/tr/cells/compress-excel-using-csharp/
+    - https://blog.aspose.cloud/cells/compress-excel-using-csharp/
+    observed: 'Optimizer commit 6edd331f96 (17 Dec) rewrote code, steps and result image in index.tr.md only
+      (content/Aspose.Cloud/cells/2025-08-29-compress-excel-using-csharp)'
+    expected: the same code in English and every translation; new code goes into the English post first (ask the optimizer)
+  affected_pages: 22
+  impact:
+    clicks_28d: 0
+    impressions_28d: 0
+    score: 0
+  effort: M
+  fix_tier: 2
+  fix_channel: git-pr
+  status: open
+  detected_at: '2026-12-17'
+  verification:
+    verified: true
+    how: repo files (22 Dec)
+    recheck: 'repo check: code blocks of a translation differ from its English post (translation_code_differs, not built)'
+- id: seed-onpage-01
+  tenant: aspose.cloud
+  subdomain: blog.aspose.cloud
+  template: post
+  dimension: onpage
+  type: improvable
+  title: Russian watermark post has a grammar error in two code comments
+  evidence:
+    urls:
+    - https://blog.aspose.cloud/ru/cells/set-excel-watermark-csharp/
+    observed: 'Lines 59 and 108 of content/Aspose.Cloud/cells/2023-03-24-set-excel-watermark-using-csharp/index.ru.md:
+      "каждой листа" (commit 75cab69267, 17 Dec)'
+    expected: '"каждого листа"'
+  affected_pages: 1
+  impact:
+    clicks_28d: 0
+    impressions_28d: 0
+    score: 0
+  effort: S
+  fix_tier: 1
+  fix_channel: git-pr
+  status: open
+  detected_at: '2026-12-17'
+  verification:
+    verified: true
+    how: repo file (22 Dec)
+    recheck: 'text check on code comments of translated posts (not built)'
+- id: seed-ai-01
+  tenant: aspose.cloud
+  subdomain: blog.aspose.cloud
+  template: llms
+  dimension: ai
+  type: improvable
+  title: llms.txt most-read list still names the Merge JPEG post at its old /imaging/ address
+  evidence:
+    urls:
+    - https://blog.aspose.cloud/llms.txt
+    observed: '9 entries "/<lang>/imaging/merge-jpeg-images-online-free-api-to-merge-images-in-csharp" in data/llms_popular.json
+      of the blog repo; the post moved to /pdf/ on 16 Dec (0b129e7bf9), the old address answers 301'
+    expected: the /pdf/ address, so llms.txt links answer 200 without a redirect
+  affected_pages: 1
+  impact:
+    clicks_28d: 0
+    impressions_28d: 0
+    score: 0
+  effort: S
+  fix_tier: 1
+  fix_channel: git-pr
+  status: open
+  detected_at: '2026-12-17'
+  verification:
+    verified: true
+    how: repo file (22 Dec)
+    recheck: 'AI audit: llms.txt links that redirect (llms_txt_invalid checks only 4xx/5xx today)'
+notes:
+- applies_to: crawl/link_redirected/blog.aspose.cloud/post
+  note: '17 Dec: the Merge JPEG post moved from /imaging/ to /pdf/ (0b129e7bf9, 7baf7712bd). 88 links in 4 posts x 22 languages
+    still use the old address (extract TIFF frame, JPG to PNG, PNG to PDF, Word to PDF in Dart); they work through the redirect.'
+- applies_to: crawl/post_url_duplicate/blog.aspose.cloud/post
+  note: '7 pairs x 22 languages x 2 posts = 308 items. Authors asked 17 Dec (alert draft, reply by Thu 24 Dec): Muhammad Mustafa
+    pairs 1-2 and 4-7, Roy Wang pair 3. Recommended: keep the live post, delete the hidden one; no redirects. Two drafts would
+    clash too if published.'
