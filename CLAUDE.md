@@ -41,7 +41,8 @@ State 11 Dec: five blogs on Ceph (groupdocs.cloud repointed 10–11 Dec), blog.g
   `post_cover_file_missing`. Trap: the report counts every repo-file run of the newest day, so after a same-day rerun
   delete the superseded run files before the snapshot.
 - Local clones behind origin (pull before work): aspose-blog 72, conholdate-blog 58, groupdocs-cloud-blog 7.
-- **GitLab is missing every commit since 340612a (21 Dec):** 403 off the internal network; push when connected.
+- GitLab: caught up 22 Dec evening (1b07115). Its 403 "only available from internal networks" means off the office
+  network, not a login problem: credentials do not help, connect and push again.
 - Translation agent clone has **no repo-local commit email**: set it before committing there.
 
 **Shoaib Khan's answers, 22 Dec:** FAQ data: yes (held: see item 4); delete the 7 hidden posts (table shown first, done
