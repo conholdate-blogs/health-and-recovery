@@ -514,12 +514,24 @@ def unsafe_part(value: str, url: bool = False) -> str | None:
     return None
 
 
-def cover_file_missing(repo: Path, folder: Path, image: str | None) -> bool:
-    """True when a relative cover.image is neither in the post's folder nor in static/ (full URLs are not checked)."""
+def cover_file_missing(repo: Path, folder: Path, image: str | None, url: str | None = None,
+                       lang: str | None = None) -> bool:
+    """True when a cover.image is neither in the post's folder nor in static/ (full URLs are not checked).
+    A site path that starts with the post's own URL ("/annotation/<post>/images/x.png", blog.groupdocs.com, 22 Dec
+    2026) is the bundle's published copy: it is looked up in the post's folder (a translation may name the English
+    URL, without its language prefix)."""
     if not image or re.match(r"^(?:https?:)?//", image):
         return False
     rel = unquote(image).lstrip("/")
-    return not (folder / rel).is_file() and not (repo / "static" / rel).is_file()
+    if (folder / rel).is_file() or (repo / "static" / rel).is_file():
+        return False
+    base = str(url or "").strip().strip("/")
+    if lang and base.startswith(lang + "/"):
+        base = base[len(lang) + 1:]
+    for prefix in {base, str(url or "").strip().strip("/")} - {""}:
+        if rel.startswith(prefix + "/") and (folder / rel[len(prefix) + 1:]).is_file():
+            return False
+    return True
 
 
 def faq_problem(data: dict, english: dict | None = None) -> str | None:
@@ -950,7 +962,7 @@ class RepoAudit:
                                "note": f"{', '.join(esc)}: {str(data.get(esc[0].split('.')[-1]) or '')[:60]!r}",
                                "commit": commit(rel)})
             covers.setdefault(str(f.parent.relative_to(repo)), {})[lang] = (cover_image(data), rel, page)
-            if cover_file_missing(repo, f.parent, cover_image(data)):
+            if cover_file_missing(repo, f.parent, cover_image(data), data.get("url"), lang):
                 issues.append({"check": "post_cover_file_missing", "file": rel, "line": 1, "link": None, "page": page,
                                "fix": "add the file or name the one that exists (the English post's image)",
                                "note": cover_image(data), "commit": commit(rel)})

@@ -6,6 +6,8 @@ them as "fixed" (rule: a false positive that was published is deleted, never res
 Which items are false is decided by the current check code. Supported:
 - redirect_key_malformed: items whose key core.audit.repo.key_problem() no longer flags (2026-11-11: a double slash
   was wrongly counted as malformed; such keys answer 301 on every blog).
+- post_cover_file_missing: items whose post file the corrected core.audit.repo.cover_file_missing() no longer flags
+  (2026-12-22: blog.groupdocs.com writes covers as /<post url>/images/x.png, the bundle's own published copy).
 Dry run without --go. The ledger is in git, so the old version stays recoverable.
 """
 import json
@@ -15,9 +17,28 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
 
-from core.audit.repo import key_problem  # noqa: E402
+from core.audit.repo import cover_file_missing, cover_image, key_problem  # noqa: E402
+from core.tenant import load_tenant  # noqa: E402
 
-FALSE = {"redirect_key_malformed": lambda item: key_problem(item.get("link") or "") is None}
+
+def cover_ok(tenant: str):
+    import yaml
+    repos = {h["host"]: Path(h["local_path"]) for h in load_tenant(tenant).hosts if h.get("local_path")}
+
+    def ok(item: dict) -> bool:
+        repo = repos.get(item.get("host"))
+        f = repo / item["file"] if repo else None
+        if not f or not f.is_file():
+            return False
+        head = f.read_text(encoding="utf-8", errors="ignore").replace("\r", "").lstrip("-\n").split("\n---", 1)[0]
+        data = yaml.safe_load(head) or {}
+        lang = f.name[len("index."):-len(".md")] if f.name != "index.md" else ""
+        return not cover_file_missing(repo, f.parent, cover_image(data), data.get("url"), lang)
+    return ok
+
+
+FALSE = {"redirect_key_malformed": lambda tenant: lambda item: key_problem(item.get("link") or "") is None,
+         "post_cover_file_missing": cover_ok}
 
 
 def main() -> int:
@@ -25,7 +46,8 @@ def main() -> int:
     go = "--go" in sys.argv
     path = REPO / "reports" / tenant / "items.json"
     ledger = json.loads(path.read_text())
-    false = [k for k, v in ledger["items"].items() if v.get("check") == check and FALSE[check](v)]
+    is_false = FALSE[check](tenant)
+    false = [k for k, v in ledger["items"].items() if v.get("check") == check and is_false(v)]
     for k in false[:5]:
         print("  ", k)
     print(f"{tenant}: {len(false)} false {check} items{'' if go else ' (dry run)'}")

@@ -640,3 +640,16 @@ def test_cover_file_missing(tmp_path):
     audit = RepoAudit(make_tenant(repo), FakeFetcher(), AuditStore(":memory:"), sample=0, log=None)
     hits = [i for i in audit.check_posts(HOST)[0] if i["check"] == "post_cover_file_missing"]
     assert [(i["file"].rsplit("/", 1)[1], i["note"]) for i in hits] == [("index.fr.md", "images/c.jpeg")]
+
+
+def test_cover_site_path_of_own_bundle(tmp_path):
+    """blog.groupdocs.com writes /<post url>/images/x.png: the bundle's published copy, so it exists (22 Dec 2026)."""
+    from core.audit.repo import cover_file_missing
+    post = tmp_path / "content/b/2025-11-01-p"
+    (post / "images").mkdir(parents=True)
+    (post / "images/p.png").write_bytes(b"x")
+    img = "/annotation/p-25-11/images/p.png"
+    assert not cover_file_missing(tmp_path, post, img, "/annotation/p-25-11/")
+    assert not cover_file_missing(tmp_path, post, img, "/ar/annotation/p-25-11/", "ar")  # translation names English URL
+    assert cover_file_missing(tmp_path, post, "/annotation/p-25-11/images/q.png", "/annotation/p-25-11/")
+    assert cover_file_missing(tmp_path, post, "/other-post/images/p.png", "/annotation/p-25-11/")
