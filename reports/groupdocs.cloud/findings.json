@@ -1716,23 +1716,23 @@
     },
     "affected_pages": 131,
     "impact": {
-      "clicks_28d": 3,
-      "impressions_28d": 1594,
+      "clicks_28d": 2,
+      "impressions_28d": 1441,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 21,
-      "past_impressions": 1650,
-      "lost_clicks": 18,
-      "lost_impressions": 56,
+      "past_clicks": 16,
+      "past_impressions": 1407,
+      "lost_clicks": 14,
+      "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 5,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -1743,7 +1743,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-06",
     "first_seen_run": "link-audit-run16",
-    "last_seen_run": "link-audit-run79",
+    "last_seen_run": "link-audit-run90",
     "resolved_run": null,
     "resolved_at": null,
     "check": "link_redirected",
@@ -2405,22 +2405,22 @@
     "affected_pages": 2,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 18,
+      "impressions_28d": 13,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 217,
+      "past_impressions": 153,
       "lost_clicks": 0,
-      "lost_impressions": 199,
+      "lost_impressions": 140,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "lost",
       "score": 1,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -2431,7 +2431,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run81",
+    "last_seen_run": "repo-audit-run91",
     "resolved_run": null,
     "resolved_at": null,
     "check": "slash_redirect_temporary",
@@ -2940,22 +2940,22 @@
     "affected_pages": 114,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 6,
+      "impressions_28d": 9,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 40,
+      "past_impressions": 29,
       "lost_clicks": 0,
-      "lost_impressions": 34,
+      "lost_impressions": 20,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "lost",
       "score": 0,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -2966,7 +2966,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-14",
     "first_seen_run": "repo-audit-run80",
-    "last_seen_run": "repo-audit-run81",
+    "last_seen_run": "repo-audit-run91",
     "resolved_run": null,
     "resolved_at": null,
     "check": "link_date_url",
@@ -3363,22 +3363,22 @@
     "affected_pages": 2013,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 47,
+      "impressions_28d": 53,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 97,
+      "past_impressions": 25,
       "lost_clicks": 0,
-      "lost_impressions": 50,
+      "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 1,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -3389,7 +3389,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-14",
     "first_seen_run": "repo-audit-run80",
-    "last_seen_run": "repo-audit-run81",
+    "last_seen_run": "repo-audit-run91",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_url_no_trailing_slash",
@@ -3596,23 +3596,23 @@
     },
     "affected_pages": 19,
     "impact": {
-      "clicks_28d": 3,
-      "impressions_28d": 133,
+      "clicks_28d": 2,
+      "impressions_28d": 102,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 22,
-      "past_impressions": 315,
-      "lost_clicks": 19,
-      "lost_impressions": 182,
+      "past_clicks": 12,
+      "past_impressions": 230,
+      "lost_clicks": 10,
+      "lost_impressions": 128,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "lost",
-      "score": 4,
+      "score": 3,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -3623,7 +3623,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-14",
     "first_seen_run": "repo-audit-run80",
-    "last_seen_run": "repo-audit-run81",
+    "last_seen_run": "repo-audit-run91",
     "resolved_run": null,
     "resolved_at": null,
     "check": "link_no_trailing_slash",
@@ -3728,14 +3728,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -3746,10 +3746,433 @@
     "superseded_by": null,
     "detected_at": "2026-12-14",
     "first_seen_run": "repo-audit-run80",
-    "last_seen_run": "repo-audit-run81",
+    "last_seen_run": "repo-audit-run91",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_url_not_english",
+    "notes": []
+  },
+  {
+    "id": "crawl-261222-1",
+    "key": "crawl/post_tag_untidy/blog.groupdocs.cloud/post",
+    "source": "repo-audit",
+    "tenant": "groupdocs.cloud",
+    "subdomain": "blog.groupdocs.cloud",
+    "template": "post",
+    "dimension": "crawl",
+    "type": "improvable",
+    "title": "Tags that are double, empty or hold symbols",
+    "evidence": {
+      "urls": [
+        "https://blog.groupdocs.cloud/ar/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+        "https://blog.groupdocs.cloud/de/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+        "https://blog.groupdocs.cloud/es/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+        "https://blog.groupdocs.cloud/fa/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+        "https://blog.groupdocs.cloud/fr/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+        "https://blog.groupdocs.cloud/id/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+        "https://blog.groupdocs.cloud/it/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+        "https://blog.groupdocs.cloud/ja/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+        "https://blog.groupdocs.cloud/ko/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+        "https://blog.groupdocs.cloud/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/"
+      ],
+      "observed": "1,197 entries or files; 'Add Annotations using Node.js' holds a symbol: 38, 'extract text node.js api' holds a symbol: 38, 'Sign PDF Documents in Node.js' holds a symbol: 38, 'GroupDocs Annotation for .NET' holds a symbol: 38",
+      "expected": "Each tag once per post, plain words: csharp, dotnet, nodejs, cpp, PDF-A, no brackets or ?",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.ar.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.de.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.es.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.fa.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fr/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.fr.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/id/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.id.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/it/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.it.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ja/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.ja.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ko/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.ko.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "9feb983d 2024-06-28 Added Product wise subfolders"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pl/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.pl.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pt/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.pt.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ru/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.ru.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/th/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.th.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/tr/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.tr.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/uk/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.uk.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/vi/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.vi.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh-hant/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.zh-hant.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh/annotation/extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-14-extract-or-remove-annotations-from-pdf-using-rest-api-in-node-js/index.zh.md",
+          "line": 1,
+          "note": "'Extract Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.ar.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.de.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.es.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.fa.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fr/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.fr.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/id/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.id.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/it/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.it.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ja/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.ja.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ko/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.ko.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "9a6c87a5 2026-11-02 Optimized Blog Posts"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pl/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.pl.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pt/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.pt.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ru/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.ru.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/th/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.th.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/tr/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.tr.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/uk/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.uk.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/vi/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.vi.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh-hant/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.zh-hant.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh/annotation/annotate-pdf-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-08-21-annotate-pdf-documents-using-a-rest-api-in-node-js/index.zh.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "8c9f9f8f 2026-11-25 Retranslate articles for: \"Annotate PDF Documents using a REST API in Node.js\" - (18 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/annotation/add-annotations-in-word-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-11-24-add-annotations-in-word-documents-using-a-rest-api-in-node-js/index.ar.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/annotation/add-annotations-in-word-documents-using-a-rest-api-in-node-js/",
+          "file": "content/GroupDocs.Cloud/annotation/2021-11-24-add-annotations-in-word-documents-using-a-rest-api-in-node-js/index.de.md",
+          "line": 1,
+          "note": "'Add Annotations using Node.js' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "b9868988 2026-11-27 API client id and secret replaced with placeholders (1,496 files, 84 posts)"
+        }
+      ]
+    },
+    "affected_pages": 1197,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 15,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 12,
+      "lost_clicks": 0,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "at stake",
+      "score": 0,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-22",
+    "first_seen_run": "repo-audit-run87",
+    "last_seen_run": "repo-audit-run91",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "post_tag_untidy",
     "notes": []
   },
   {
@@ -5284,14 +5707,14 @@
       "lost_clicks": 0,
       "lost_impressions": 3,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "lost",
       "score": 0,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "M",
@@ -5302,7 +5725,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run81",
+    "last_seen_run": "repo-audit-run91",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_text_untranslated",
@@ -5697,6 +6120,69 @@
     "notes": []
   },
   {
+    "id": "intl-261222-1",
+    "key": "intl/translation_mixed_script/blog.groupdocs.cloud/post",
+    "source": "repo-audit",
+    "tenant": "groupdocs.cloud",
+    "subdomain": "blog.groupdocs.cloud",
+    "template": "post",
+    "dimension": "intl",
+    "type": "incorrect",
+    "title": "Translated titles or descriptions with words in another script",
+    "evidence": {
+      "urls": [
+        "https://blog.groupdocs.cloud/id/conversion/convert-html-to-powerpoint-online"
+      ],
+      "observed": "1 entries or files; seoTitle: Chinese '嵌入': 1",
+      "expected": "title, seoTitle and description use the page language's own script (and Latin for product names)",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/id/conversion/convert-html-to-powerpoint-online",
+          "file": "content/GroupDocs.Cloud/conversion/2025-03-28-convert-html-to-powerpoint-in-java/index.id.md",
+          "line": 1,
+          "note": "seoTitle: Chinese '嵌入'",
+          "fix": "translate the word into the page's language",
+          "commit": "05f3feca 2025-05-13 Language prefix added to all blog categories"
+        }
+      ]
+    },
+    "affected_pages": 1,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 0,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 2,
+      "lost_clicks": 0,
+      "lost_impressions": 2,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "lost",
+      "score": 0,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-22",
+    "first_seen_run": "repo-audit-run87",
+    "last_seen_run": "repo-audit-run91",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "translation_mixed_script",
+    "notes": []
+  },
+  {
     "id": "onpage-0001",
     "key": "onpage/description_length/blog.groupdocs.cloud/page",
     "source": "crawl-audit",
@@ -5761,22 +6247,22 @@
     "affected_pages": 10,
     "impact": {
       "clicks_28d": 1,
-      "impressions_28d": 94,
+      "impressions_28d": 86,
       "source": "gsc-host",
       "share": 0.001,
-      "past_clicks": 2,
-      "past_impressions": 93,
-      "lost_clicks": 1,
+      "past_clicks": 1,
+      "past_impressions": 86,
+      "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 2,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -5787,7 +6273,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run2",
-    "last_seen_run": "crawl-audit-run75",
+    "last_seen_run": "crawl-audit-run82",
     "resolved_run": null,
     "resolved_at": null,
     "check": "description_length",
@@ -5807,16 +6293,16 @@
       "urls": [
         "https://blog.groupdocs.cloud/",
         "https://blog.groupdocs.cloud/pt/",
+        "https://blog.groupdocs.cloud/id/",
         "https://blog.groupdocs.cloud/ar/",
         "https://blog.groupdocs.cloud/fa/",
         "https://blog.groupdocs.cloud/fr/page/2/",
         "https://blog.groupdocs.cloud/it/",
         "https://blog.groupdocs.cloud/page/2/",
         "https://blog.groupdocs.cloud/th/",
-        "https://blog.groupdocs.cloud/tr/",
-        "https://blog.groupdocs.cloud/uk/"
+        "https://blog.groupdocs.cloud/tr/"
       ],
-      "observed": "3 of 25 sampled pages (by template: home 3/3); 9 more among pages rechecked because they failed last run. e.g. https://blog.groupdocs.cloud/: no non-empty <h1>; https://blog.groupdocs.cloud/pt/: no non-empty <h1>; https://blog.groupdocs.cloud/ar/: no non-empty <h1>; https://blog.groupdocs.cloud/fa/: no non-empty <h1>; https://blog.groupdocs.cloud/fr/page/2/: no non-empty <h1>",
+      "observed": "3 of 25 sampled pages (by template: home 3/3); 10 more among pages rechecked because they failed last run. e.g. https://blog.groupdocs.cloud/: no non-empty <h1>; https://blog.groupdocs.cloud/pt/: no non-empty <h1>; https://blog.groupdocs.cloud/id/: no non-empty <h1>; https://blog.groupdocs.cloud/ar/: no non-empty <h1>; https://blog.groupdocs.cloud/fa/: no non-empty <h1>",
       "expected": "one H1 that states the page topic",
       "locations": [
         {
@@ -5831,17 +6317,17 @@
         },
         {
           "role": "page",
+          "url": "https://blog.groupdocs.cloud/id/",
+          "note": "no non-empty <h1>"
+        },
+        {
+          "role": "page",
           "url": "https://blog.groupdocs.cloud/ar/",
           "note": "no non-empty <h1>"
         },
         {
           "role": "page",
           "url": "https://blog.groupdocs.cloud/fa/",
-          "note": "no non-empty <h1>"
-        },
-        {
-          "role": "page",
-          "url": "https://blog.groupdocs.cloud/fr/page/2/",
           "note": "no non-empty <h1>"
         },
         {
@@ -5855,6 +6341,10 @@
         {
           "role": "listed in",
           "url": "https://blog.groupdocs.cloud/pt/sitemap.xml"
+        },
+        {
+          "role": "listed in",
+          "url": "https://blog.groupdocs.cloud/id/sitemap.xml"
         },
         {
           "role": "listed in",
@@ -5875,22 +6365,22 @@
     "affected_pages": 19,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 42,
+      "impressions_28d": 55,
       "source": "gsc-template",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 159,
+      "past_impressions": 130,
       "lost_clicks": 0,
-      "lost_impressions": 117,
+      "lost_impressions": 75,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
-      "scored_on": "lost",
+      "scored_on": "at stake",
       "score": 1,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -5901,7 +6391,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run2",
-    "last_seen_run": "crawl-audit-run75",
+    "last_seen_run": "crawl-audit-run82",
     "resolved_run": null,
     "resolved_at": null,
     "check": "h1_missing",
@@ -5976,23 +6466,23 @@
     },
     "affected_pages": 1009,
     "impact": {
-      "clicks_28d": 73,
-      "impressions_28d": 9183,
+      "clicks_28d": 65,
+      "impressions_28d": 8408,
       "source": "gsc-template",
       "share": null,
-      "past_clicks": 161,
-      "past_impressions": 8938,
-      "lost_clicks": 88,
+      "past_clicks": 110,
+      "past_impressions": 8264,
+      "lost_clicks": 45,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 9,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -6003,7 +6493,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run2",
-    "last_seen_run": "crawl-audit-run75",
+    "last_seen_run": "crawl-audit-run82",
     "resolved_run": null,
     "resolved_at": null,
     "check": "title_length",
@@ -6110,22 +6600,22 @@
     "affected_pages": 2,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 19,
+      "impressions_28d": 17,
       "source": "gsc-host",
       "share": 0.0,
       "past_clicks": 0,
-      "past_impressions": 19,
+      "past_impressions": 17,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -6136,7 +6626,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "crawl-audit-run19",
-    "last_seen_run": "crawl-audit-run75",
+    "last_seen_run": "crawl-audit-run82",
     "resolved_run": null,
     "resolved_at": null,
     "check": "h1_multiple",
@@ -6158,7 +6648,7 @@
         "https://blog.groupdocs.cloud/comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/",
         "https://blog.groupdocs.cloud/annotation/first-public-release-next-generation-groupdocs.annotation-cloud/"
       ],
-      "observed": "3 of 112 checked pages: /viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/ title: 'annoucing' → 'announcing'; /viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/ title: 'groupdcs' → 'groupdocs'; /comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/ meta description: 'manipulatation' → 'manipulation'; /comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/ meta description: 'alongwith' → 'along with'; /annotation/first-public-release-next-generation-groupdocs.annotation-cloud/ title: 'Clou' → 'Cloud'",
+      "observed": "3 of 113 checked pages: /viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/ title: 'annoucing' → 'announcing'; /viewer/next-generation-groupdocs.viewer-for-cloud-is-coming-soon/ title: 'groupdcs' → 'groupdocs'; /comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/ meta description: 'manipulatation' → 'manipulation'; /comparison/announcing-first-release-of-next-generation-groupdocs.comparison-for-cloud-api/ meta description: 'alongwith' → 'along with'; /annotation/first-public-release-next-generation-groupdocs.annotation-cloud/ title: 'Clou' → 'Cloud'",
       "expected": "Correctly spelled titles, H1s and meta descriptions",
       "locations": [
         {
@@ -6199,14 +6689,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -6217,7 +6707,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "text-audit-run22",
-    "last_seen_run": "text-audit-run78",
+    "last_seen_run": "text-audit-run89",
     "resolved_run": null,
     "resolved_at": null,
     "check": "text_typo",
@@ -6622,14 +7112,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -6640,7 +7130,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run81",
+    "last_seen_run": "repo-audit-run91",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_title_length",
@@ -6669,7 +7159,7 @@
         "https://blog.groupdocs.cloud/fr/annotation/integrate-groupdocs-annotation-for-net-into-your-getsimple-website/",
         "https://blog.groupdocs.cloud/it/annotation/integrate-groupdocs-annotation-for-net-into-your-getsimple-website/"
       ],
-      "observed": "3,600 entries or files; too long (width 175): 'GroupDocs bietet eine .NET-Bibliothek mit flexibler API, die zum Erstellen recht': 5, too long (width 182): 'GroupDocs ofrece una biblioteca .NET con API flexible que se puede usar para cre': 5, too long (width 220): 'GroupDocs propose une bibliothèque .NET avec une API flexible qui peut être util': 5, too long (width 201): 'GroupDocs menawarkan pustaka .NET dengan API fleksibel yang dapat digunakan untu': 5",
+      "observed": "3,601 entries or files; too long (width 175): 'GroupDocs bietet eine .NET-Bibliothek mit flexibler API, die zum Erstellen recht': 5, too long (width 182): 'GroupDocs ofrece una biblioteca .NET con API flexible que se puede usar para cre': 5, too long (width 220): 'GroupDocs propose une bibliothèque .NET avec une API flexible qui peut être util': 5, too long (width 201): 'GroupDocs menawarkan pustaka .NET dengan API fleksibel yang dapat digunakan untu': 5",
       "expected": "Every post's description (description, else summary) is 50-170 characters wide",
       "locations": [
         {
@@ -7034,7 +7524,7 @@
         }
       ]
     },
-    "affected_pages": 3600,
+    "affected_pages": 3601,
     "impact": {
       "clicks_28d": 0,
       "impressions_28d": 0,
@@ -7045,14 +7535,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -7063,7 +7553,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run81",
+    "last_seen_run": "repo-audit-run91",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_description_length",
@@ -7468,14 +7958,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -7486,7 +7976,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run81",
+    "last_seen_run": "repo-audit-run91",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_body_h1",
@@ -8139,18 +8629,18 @@
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 4,
+      "past_impressions": 3,
       "lost_clicks": 0,
-      "lost_impressions": 3,
+      "lost_impressions": 2,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
-      "scored_on": "lost",
+      "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -8161,7 +8651,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run24",
-    "last_seen_run": "repo-audit-run81",
+    "last_seen_run": "repo-audit-run91",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_front_matter_markup",
@@ -9527,6 +10017,933 @@
     "resolved_run": "repo-audit-run56",
     "resolved_at": "2026-11-27T17:19:58+00:00",
     "check": "post_secret_literal",
+    "notes": []
+  },
+  {
+    "id": "onpage-261222-1",
+    "key": "onpage/social_image_broken/blog.groupdocs.cloud/page",
+    "source": "crawl-audit",
+    "tenant": "groupdocs.cloud",
+    "subdomain": "blog.groupdocs.cloud",
+    "template": "page",
+    "dimension": "onpage",
+    "type": "incorrect",
+    "title": "Share images (og:image, twitter:image, JSON-LD) do not open",
+    "evidence": {
+      "urls": [
+        "https://blog.groupdocs.cloud/parser/extract-images-from-word-in-nodejs-image-extractor/",
+        "https://blog.groupdocs.cloud/editor/edit-powerpoint-files-using-java-library/",
+        "https://blog.groupdocs.cloud/conversion/convert-word-to-jpg-using-java/",
+        "https://blog.groupdocs.cloud/rewriter/paraphrase-documents-online/",
+        "https://blog.groupdocs.cloud/merger/split-pdf-into-multiple-pdf-in-nodejs/",
+        "https://blog.groupdocs.cloud/total/security-updates-self-hosted-docker-images/",
+        "https://blog.groupdocs.cloud/watermark/add-image-watermark-to-word-using-csharp/"
+      ],
+      "observed": "5 of 25 sampled pages (by template: post 5/22); 2 more among pages rechecked because they failed last run. e.g. https://blog.groupdocs.cloud/parser/extract-images-from-word-in-nodejs-image-extractor/: https://blog.groupdocs.cloud/images/extract-images-from-word-in-nodejs.jpg answers HTTP 404; https://blog.groupdocs.cloud/editor/edit-powerpoint-files-using-java-library/: https://blog.groupdocs.cloud/images/edit-powerpoint-files-using-java-library.png answers HTTP 404; https://blog.groupdocs.cloud/conversion/convert-word-to-jpg-using-java/: https://blog.groupdocs.cloud/images/groupdocs-conversion-cloud-sdk-for-java.png answers HTTP 404; https://blog.groupdocs.cloud/rewriter/paraphrase-documents-online/: https://blog.groupdocs.cloud/images/rewriter-banner.jpg answers HTTP 404; https://blog.groupdocs.cloud/merger/split-pdf-into-multiple-pdf-in-nodejs/: https://blog.groupdocs.cloud/images/split-pdf-into-multiple-pdf-in-nodejs.jpg answers HTTP 404",
+      "expected": "og:image, twitter:image and the JSON-LD image answer HTTP 200",
+      "locations": [
+        {
+          "role": "page",
+          "url": "https://blog.groupdocs.cloud/parser/extract-images-from-word-in-nodejs-image-extractor/",
+          "note": "https://blog.groupdocs.cloud/images/extract-images-from-word-in-nodejs.jpg answers HTTP 404"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.groupdocs.cloud/editor/edit-powerpoint-files-using-java-library/",
+          "note": "https://blog.groupdocs.cloud/images/edit-powerpoint-files-using-java-library.png answers HTTP 404"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.groupdocs.cloud/conversion/convert-word-to-jpg-using-java/",
+          "note": "https://blog.groupdocs.cloud/images/groupdocs-conversion-cloud-sdk-for-java.png answers HTTP 404"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.groupdocs.cloud/rewriter/paraphrase-documents-online/",
+          "note": "https://blog.groupdocs.cloud/images/rewriter-banner.jpg answers HTTP 404"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.groupdocs.cloud/merger/split-pdf-into-multiple-pdf-in-nodejs/",
+          "note": "https://blog.groupdocs.cloud/images/split-pdf-into-multiple-pdf-in-nodejs.jpg answers HTTP 404"
+        },
+        {
+          "role": "listed in",
+          "url": "https://blog.groupdocs.cloud/en/sitemap.xml"
+        },
+        {
+          "role": "sitemap index",
+          "url": "https://blog.groupdocs.cloud/sitemap.xml"
+        }
+      ],
+      "sample": {
+        "post": [
+          5,
+          22
+        ]
+      }
+    },
+    "affected_pages": 2522,
+    "impact": {
+      "clicks_28d": 162,
+      "impressions_28d": 21020,
+      "source": "gsc-template",
+      "share": null,
+      "past_clicks": 275,
+      "past_impressions": 20660,
+      "lost_clicks": 113,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "at stake",
+      "score": 36,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-22",
+    "first_seen_run": "crawl-audit-run82",
+    "last_seen_run": "crawl-audit-run82",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "social_image_broken",
+    "notes": []
+  },
+  {
+    "id": "onpage-261222-2",
+    "key": "onpage/post_front_matter_key_twice/blog.groupdocs.cloud/post",
+    "source": "repo-audit",
+    "tenant": "groupdocs.cloud",
+    "subdomain": "blog.groupdocs.cloud",
+    "template": "post",
+    "dimension": "onpage",
+    "type": "improvable",
+    "title": "Front-matter keys written twice in a post",
+    "evidence": {
+      "urls": [
+        "https://blog.groupdocs.cloud/ar/comparison/compare-excel-files-using-csharp/",
+        "https://blog.groupdocs.cloud/de/comparison/compare-excel-files-using-csharp/",
+        "https://blog.groupdocs.cloud/es/comparison/compare-excel-files-using-csharp/",
+        "https://blog.groupdocs.cloud/fa/comparison/compare-excel-files-using-csharp/",
+        "https://blog.groupdocs.cloud/fr/comparison/compare-excel-files-using-csharp/",
+        "https://blog.groupdocs.cloud/id/comparison/compare-excel-files-using-csharp/",
+        "https://blog.groupdocs.cloud/it/comparison/compare-excel-files-using-csharp/",
+        "https://blog.groupdocs.cloud/ja/comparison/compare-excel-files-using-csharp/",
+        "https://blog.groupdocs.cloud/ko/comparison/compare-excel-files-using-csharp/",
+        "https://blog.groupdocs.cloud/comparison/compare-excel-files-using-csharp/"
+      ],
+      "observed": "38 entries or files; description: twice: 38",
+      "expected": "Every front-matter key appears once (the last one silently wins)",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.ar.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.de.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.es.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.fa.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fr/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.fr.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/id/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.id.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/it/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.it.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ja/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.ja.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ko/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.ko.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "8b0ec070 2026-11-26 Tags with 'c#' -> 'csharp' (323 files, 17 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pl/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.pl.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pt/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.pt.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ru/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.ru.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/th/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.th.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/tr/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.tr.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/uk/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.uk.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/vi/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.vi.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh-hant/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.zh-hant.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh/comparison/compare-excel-files-using-csharp/",
+          "file": "content/GroupDocs.Cloud/comparison/2025-09-19-compare-excel-files-in-csharp/index.zh.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.ar.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.de.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.es.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.fa.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fr/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.fr.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/id/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.id.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/it/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.it.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ja/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.ja.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ko/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.ko.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "fb391521 2025-10-05 optimized version"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pl/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.pl.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pt/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.pt.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ru/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.ru.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/th/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.th.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/tr/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.tr.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/uk/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.uk.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/vi/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.vi.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh-hant/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.zh-hant.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh/parser/extract-text-from-pdf-using-csharp/",
+          "file": "content/GroupDocs.Cloud/parser/2025-09-23-extract-text-from-pdf-using-csharp/index.zh.md",
+          "line": 1,
+          "note": "description: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        }
+      ]
+    },
+    "affected_pages": 38,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 0,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 0,
+      "lost_clicks": 0,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "at stake",
+      "score": 0,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-22",
+    "first_seen_run": "repo-audit-run87",
+    "last_seen_run": "repo-audit-run91",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "post_front_matter_key_twice",
+    "notes": []
+  },
+  {
+    "id": "onpage-261222-3",
+    "key": "onpage/post_faq_damaged/blog.groupdocs.cloud/post",
+    "source": "repo-audit",
+    "tenant": "groupdocs.cloud",
+    "subdomain": "blog.groupdocs.cloud",
+    "template": "post",
+    "dimension": "onpage",
+    "type": "incorrect",
+    "title": "Posts with damaged FAQ or steps data",
+    "evidence": {
+      "urls": [
+        "https://blog.groupdocs.cloud/ar/conversion/convert-pdf-to-pdf-using-csharp",
+        "https://blog.groupdocs.cloud/de/conversion/convert-pdf-to-pdf-using-csharp",
+        "https://blog.groupdocs.cloud/es/conversion/convert-pdf-to-pdf-using-csharp",
+        "https://blog.groupdocs.cloud/fa/conversion/convert-pdf-to-pdf-using-csharp",
+        "https://blog.groupdocs.cloud/fr/conversion/convert-pdf-to-pdf-using-csharp",
+        "https://blog.groupdocs.cloud/id/conversion/convert-pdf-to-pdf-using-csharp",
+        "https://blog.groupdocs.cloud/it/conversion/convert-pdf-to-pdf-using-csharp",
+        "https://blog.groupdocs.cloud/ja/conversion/convert-pdf-to-pdf-using-csharp",
+        "https://blog.groupdocs.cloud/ko/conversion/convert-pdf-to-pdf-using-csharp",
+        "https://blog.groupdocs.cloud/pl/conversion/convert-pdf-to-pdf-using-csharp"
+      ],
+      "observed": "256 entries or files; values hold \\\": 247, faqs is not a list of question and answer pairs: 7, 0 faqs, the English post has 4: 2",
+      "expected": "faqs is a list of question and answer pairs and steps a list of texts, as many as in the English post, without \\\"",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.ar.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.de.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.es.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.fa.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fr/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.fr.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/id/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.id.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/it/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.it.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ja/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.ja.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ko/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.ko.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pl/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.pl.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pt/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.pt.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ru/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.ru.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/th/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.th.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/tr/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.tr.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/uk/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.uk.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/vi/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.vi.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.zh.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh-hant/conversion/convert-pdf-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-08-convert-pdf-to-jpg-csharp/index.zh-hant.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.ar.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.de.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.es.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.fa.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fr/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.fr.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/id/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.id.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/it/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.it.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ja/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.ja.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ko/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.ko.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pl/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.pl.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/pt/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.pt.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "e581ca80 2026-11-27 Cover image restored in current translations (220 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ru/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.ru.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/th/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.th.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/tr/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.tr.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/uk/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.uk.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/vi/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.vi.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.zh.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/zh-hant/conversion/convert-html-to-pdf-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-10-09-convert-html-to-pdf-using-cshar/index.zh-hant.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/ar/conversion/convert-word-to-html-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-12-24-convert-doc-to-html-with-csharp/index.ar.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "93ea772d 2026-11-26 Translations use the English post's tags (485 files, 29 posts)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/de/conversion/convert-word-to-html-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-12-24-convert-doc-to-html-with-csharp/index.de.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/es/conversion/convert-word-to-html-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-12-24-convert-doc-to-html-with-csharp/index.es.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.groupdocs.cloud/fa/conversion/convert-word-to-html-using-csharp",
+          "file": "content/GroupDocs.Cloud/conversion/2025-12-24-convert-doc-to-html-with-csharp/index.fa.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "8c78679f 2026-11-27 Front-matter values without \\\"…\\\" escapes in current translations (488 files)"
+        }
+      ]
+    },
+    "affected_pages": 256,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 1,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 1,
+      "lost_clicks": 0,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "at stake",
+      "score": 0,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-22",
+    "first_seen_run": "repo-audit-run87",
+    "last_seen_run": "repo-audit-run91",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "post_faq_damaged",
     "notes": []
   },
   {

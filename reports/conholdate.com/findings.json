@@ -1063,18 +1063,18 @@
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 6,
+      "past_impressions": 2,
       "lost_clicks": 0,
-      "lost_impressions": 4,
+      "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -1085,7 +1085,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-13",
     "first_seen_run": "repo-audit-run27",
-    "last_seen_run": "repo-audit-run142",
+    "last_seen_run": "repo-audit-run148",
     "resolved_run": null,
     "resolved_at": null,
     "check": "slash_redirect_temporary",
@@ -1982,22 +1982,22 @@
     "affected_pages": 2854,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 18,
+      "impressions_28d": 15,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 15,
+      "past_impressions": 12,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 1,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -2008,7 +2008,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "repo-audit-run129",
-    "last_seen_run": "repo-audit-run142",
+    "last_seen_run": "repo-audit-run148",
     "resolved_run": null,
     "resolved_at": null,
     "check": "url_part_unsafe",
@@ -2047,32 +2047,32 @@
         "https://blog.conholdate.com/ja/tag/2-%E3%81%A4%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E6%AF%94%E8%BC%83%E3%81%97%E3%81%A6%E9%81%95%E3%81%84%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B%E7%94%BB%E5%83%8F%E3%82%92%E6%AF%94%E8%BC%83%E3%81%99%E3%82%8B%E7%84%A1%E6%96%99%E3%81%AE%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3-%E3%83%84%E3%83%BC%E3%83%AB2-%E3%81%A4%E3%81%AE%E7%94%BB%E5%83%8F%E3%82%92%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E3%81%A7%E6%AF%94%E8%BC%83%E3%81%97%E3%81%A6%E9%81%95%E3%81%84%E3%82%92%E8%A6%8B%E3%81%A4%E3%81%91%E3%82%8B/",
         "https://blog.conholdate.com/ko/tag/%EB%91%90-%EC%82%AC%EC%A7%84%EC%9D%84-%EB%B9%84%EA%B5%90%ED%95%98%EC%97%AC-%EC%B0%A8%EC%9D%B4%EC%A0%90-%EC%B0%BE%EA%B8%B0/"
       ],
-      "observed": "22 of 25 junk URLs Search Console knows (['2025-08-18', '2026-12-11']) answer 200: non-English characters 22",
+      "observed": "22 of 25 junk URLs Search Console knows (['2025-08-26', '2026-12-19']) answer 200: non-English characters 22",
       "expected": "URLs left by old translations and broken generators (translated or escaped tag names, placeholders, double slashes, dropped feeds) answer 404, or 301 to the right page",
       "traffic": {
         "clicks": 0,
-        "impressions": 672
+        "impressions": 618
       }
     },
     "affected_pages": 22,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 672,
+      "impressions_28d": 618,
       "source": "gsc-tag-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 672,
+      "past_impressions": 618,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 5,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "M",
@@ -2083,7 +2083,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "structure-audit-2026-12-01",
-    "last_seen_run": "structure-audit-2026-12-14",
+    "last_seen_run": "structure-audit-2026-12-22",
     "resolved_run": null,
     "resolved_at": null,
     "check": "url_junk_served",
@@ -2480,22 +2480,22 @@
     "affected_pages": 3884,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 75,
+      "impressions_28d": 82,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 19,
+      "past_impressions": 9,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 1,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -2506,7 +2506,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-14",
     "first_seen_run": "repo-audit-run141",
-    "last_seen_run": "repo-audit-run142",
+    "last_seen_run": "repo-audit-run148",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_url_no_trailing_slash",
@@ -2535,7 +2535,7 @@
         "https://blog.conholdate.com/ko/total/convert-png-to-pdf-using-java",
         "https://blog.conholdate.com/total/convert-png-to-pdf-using-java"
       ],
-      "observed": "415 entries or files; None: 415",
+      "observed": "414 entries or files; None: 414",
       "expected": "Internal links to pages end with / (the no-slash address answers a redirect)",
       "locations": [
         {
@@ -2900,25 +2900,25 @@
         }
       ]
     },
-    "affected_pages": 415,
+    "affected_pages": 414,
     "impact": {
       "clicks_28d": 1,
-      "impressions_28d": 70,
+      "impressions_28d": 49,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 10,
+      "past_impressions": 9,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 2,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -2929,10 +2929,433 @@
     "superseded_by": null,
     "detected_at": "2026-12-14",
     "first_seen_run": "repo-audit-run141",
-    "last_seen_run": "repo-audit-run142",
+    "last_seen_run": "repo-audit-run148",
     "resolved_run": null,
     "resolved_at": null,
     "check": "link_no_trailing_slash",
+    "notes": []
+  },
+  {
+    "id": "crawl-261222-1",
+    "key": "crawl/post_tag_untidy/blog.conholdate.com/post",
+    "source": "repo-audit",
+    "tenant": "conholdate.com",
+    "subdomain": "blog.conholdate.com",
+    "template": "post",
+    "dimension": "crawl",
+    "type": "improvable",
+    "title": "Tags that are double, empty or hold symbols",
+    "evidence": {
+      "urls": [
+        "https://blog.conholdate.com/ar/total/convert-html-to-pdf-using-csharp-net-api/",
+        "https://blog.conholdate.com/de/total/convert-html-to-pdf-using-csharp-net-api/",
+        "https://blog.conholdate.com/es/total/convert-html-to-pdf-using-csharp-net-api/",
+        "https://blog.conholdate.com/fa/total/convert-html-to-pdf-using-csharp-net-api/",
+        "https://blog.conholdate.com/fr/total/convert-html-to-pdf-using-csharp-net-api/",
+        "https://blog.conholdate.com/id/total/convert-html-to-pdf-using-csharp-net-api/",
+        "https://blog.conholdate.com/it/total/convert-html-to-pdf-using-csharp-net-api/",
+        "https://blog.conholdate.com/ja/total/convert-html-to-pdf-using-csharp-net-api/",
+        "https://blog.conholdate.com/ko/total/convert-html-to-pdf-using-csharp-net-api/",
+        "https://blog.conholdate.com/total/convert-html-to-pdf-using-csharp-net-api/"
+      ],
+      "observed": "791 entries or files; 'GroupDocs.Viewer for .NET' holds a symbol: 54, 'Node.js Excel library' holds a symbol: 36, 'CSharp .NET API for PDF to HTML' holds a symbol: 33, 'PDF .NET library' holds a symbol: 33",
+      "expected": "Each tag once per post, plain words: csharp, dotnet, nodejs, cpp, PDF-A, no brackets or ?",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ar/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.ar.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/de/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.de.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/es/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.es.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.fa.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fr/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.fr.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/id/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.id.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/it/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.it.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ja/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.ja.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ko/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.ko.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/nl/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.nl.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pl/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.pl.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pt/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.pt.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ru/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.ru.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/th/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.th.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/tr/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.tr.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/vi/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.vi.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/zh/total/convert-html-to-pdf-using-csharp-net-api/",
+          "file": "content/Conholdate.Total/total/2021-04-08-convert-html-to-pdf-using-csharp-net-api/index.zh.md",
+          "line": 1,
+          "note": "'CSharp .NET API for PDF to HTML' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ar/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.ar.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/de/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.de.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/es/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.es.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.fa.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fr/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.fr.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "ef8be14d 2026-11-19 Translations: ** and Markdown links removed from front matter of 365 current translations of the 78 English posts with ** in the description"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/id/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.id.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "ef8be14d 2026-11-19 Translations: ** and Markdown links removed from front matter of 365 current translations of the 78 English posts with ** in the description"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/it/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.it.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ja/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.ja.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ko/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.ko.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/nl/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.nl.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "ef8be14d 2026-11-19 Translations: ** and Markdown links removed from front matter of 365 current translations of the 78 English posts with ** in the description"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pl/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.pl.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pt/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.pt.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ru/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.ru.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/th/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.th.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/tr/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.tr.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/vi/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.vi.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/zh/total/render-zip-archives-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-07-06-render-zip-archives-using-csharp/index.zh.md",
+          "line": 1,
+          "note": "'GroupDocs.Viewer for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ar/total/sign-pdf-with-form-field-signatures-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-08-12-sign-pdf-with-form-field-signatures-using-csharp/index.ar.md",
+          "line": 1,
+          "note": "'GroupDocs.Signature for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/de/total/sign-pdf-with-form-field-signatures-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-08-12-sign-pdf-with-form-field-signatures-using-csharp/index.de.md",
+          "line": 1,
+          "note": "'GroupDocs.Signature for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/es/total/sign-pdf-with-form-field-signatures-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-08-12-sign-pdf-with-form-field-signatures-using-csharp/index.es.md",
+          "line": 1,
+          "note": "'GroupDocs.Signature for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/sign-pdf-with-form-field-signatures-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-08-12-sign-pdf-with-form-field-signatures-using-csharp/index.fa.md",
+          "line": 1,
+          "note": "'GroupDocs.Signature for .NET' holds a symbol",
+          "fix": "scripts/ops/tag_names.py --symbols, then --duplicates",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        }
+      ]
+    },
+    "affected_pages": 791,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 363,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 1145,
+      "lost_clicks": 0,
+      "lost_impressions": 782,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "lost",
+      "score": 3,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-22",
+    "first_seen_run": "repo-audit-run148",
+    "last_seen_run": "repo-audit-run148",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "post_tag_untidy",
     "notes": []
   },
   {
@@ -4297,7 +4720,7 @@
         "https://blog.conholdate.com/nl/total/build-your-own-google-docs-like-app-part-two/",
         "https://blog.conholdate.com/pl/total/build-your-own-google-docs-like-app-part-two/"
       ],
-      "observed": "2,399 entries or files; English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel': 17, English rewritten 2026-03-24 after the translation (2025-02-11); description: 'Follow this blog post to learn how to achieve Imag' -> 'Learn to convert images (JPEG, PNG, BMP, GIF, TIFF': 17, English rewritten 2026-04-13 after the translation (2025-02-11); description: 'You can add a custom XMP metadata package to your ' -> 'Learn how to programmatically add, read, and remov': 17, English rewritten 2026-03-26 after the translation (2025-02-11); description: 'Easily extract text from Word or PDF documents pro' -> 'Programmatically extract text from Word (DOC/DOCX)': 17",
+      "observed": "1,918 entries or files; English rewritten 2026-08-18 after the translation (2025-02-11); seoTitle: 'Delete Blank Rows and Columns in Excel using C#' -> 'C# Code to Delete Blank Rows & Columns in Excel'; description: 'In this article, I will explain how to delete blan' -> 'C# guide to delete blank rows and columns in Excel': 17, English rewritten 2026-03-24 after the translation (2025-02-11); description: 'Follow this blog post to learn how to achieve Imag' -> 'Learn to convert images (JPEG, PNG, BMP, GIF, TIFF': 17, English rewritten 2026-04-13 after the translation (2025-02-11); description: 'You can add a custom XMP metadata package to your ' -> 'Learn how to programmatically add, read, and remov': 17, English rewritten 2026-03-26 after the translation (2025-02-11); description: 'Easily extract text from Word or PDF documents pro' -> 'Programmatically extract text from Word (DOC/DOCX)': 17",
       "expected": "A translation is updated whenever the English title or description changes",
       "locations": [
         {
@@ -4662,7 +5085,7 @@
         }
       ]
     },
-    "affected_pages": 2399,
+    "affected_pages": 1918,
     "impact": {
       "clicks_28d": 0,
       "impressions_28d": 0,
@@ -4673,14 +5096,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "M",
@@ -4691,7 +5114,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-13",
     "first_seen_run": "repo-audit-run27",
-    "last_seen_run": "repo-audit-run142",
+    "last_seen_run": "repo-audit-run148",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translation_stale",
@@ -4869,34 +5292,34 @@
         },
         {
           "role": "file",
-          "url": "https://blog.conholdate.com/id/total/convert-pdf-to-xml-java",
-          "file": "content/Conholdate.Total/total/2024-03-25-convert-pdf-to-xml-java/index.id.md",
+          "url": "https://blog.conholdate.com/th/total/convert-zip-to-pdf-csharp/",
+          "file": "content/Conholdate.Total/total/2024-04-18-convert-zip-to-pdf-csharp/index.th.md",
           "line": 1,
-          "note": "title in English: 'Convert PDF to XML in Java'",
-          "fix": "translate title",
-          "commit": "a3cf13cf 2025-02-24 Translations"
+          "note": "seoTitle in English: 'C# ZIP to PDF Conversion – Unzip, Merge PDFs'",
+          "fix": "translate seoTitle",
+          "commit": "e6fadcc6 2026-12-17 Retranslate articles for: \"Convert ZIP to PDF in C#\" - (8 files)"
         }
       ]
     },
     "affected_pages": 17,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 0,
+      "impressions_28d": 3,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 3,
+      "past_impressions": 2,
       "lost_clicks": 0,
-      "lost_impressions": 3,
+      "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
-      "scored_on": "lost",
+      "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "M",
@@ -4907,7 +5330,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-13",
     "first_seen_run": "repo-audit-run27",
-    "last_seen_run": "repo-audit-run142",
+    "last_seen_run": "repo-audit-run148",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_text_untranslated",
@@ -5490,19 +5913,19 @@
       "impressions_28d": 33,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 1,
-      "past_impressions": 286,
-      "lost_clicks": 1,
-      "lost_impressions": 253,
+      "past_clicks": 2,
+      "past_impressions": 272,
+      "lost_clicks": 2,
+      "lost_impressions": 239,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "lost",
-      "score": 6,
+      "score": 7,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -5513,7 +5936,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-18",
     "first_seen_run": "link-audit-run104",
-    "last_seen_run": "link-audit-run140",
+    "last_seen_run": "link-audit-run147",
     "resolved_run": null,
     "resolved_at": null,
     "check": "link_differs_from_original",
@@ -5910,22 +6333,22 @@
     "affected_pages": 837,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 9,
+      "impressions_28d": 8,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 44,
+      "past_impressions": 18,
       "lost_clicks": 0,
-      "lost_impressions": 35,
+      "lost_impressions": 10,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
-      "scored_on": "lost",
-      "score": 1,
+      "scored_on": "at stake",
+      "score": 0,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -5936,10 +6359,103 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "repo-audit-run129",
-    "last_seen_run": "repo-audit-run142",
+    "last_seen_run": "repo-audit-run148",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translation_taxonomy_differs",
+    "notes": []
+  },
+  {
+    "id": "intl-261222-1",
+    "key": "intl/translation_mixed_script/blog.conholdate.com/post",
+    "source": "repo-audit",
+    "tenant": "conholdate.com",
+    "subdomain": "blog.conholdate.com",
+    "template": "post",
+    "dimension": "intl",
+    "type": "incorrect",
+    "title": "Translated titles or descriptions with words in another script",
+    "evidence": {
+      "urls": [
+        "https://blog.conholdate.com/fr/total/sign-documents-with-digital-signatures-using-java/",
+        "https://blog.conholdate.com/fa/total/extract-text-and-images-from-pdf-documents-using-java/",
+        "https://blog.conholdate.com/fa/total/exif-data-viewer",
+        "https://blog.conholdate.com/th/total/convert-webp-to-jpg-png-in-csharp/"
+      ],
+      "observed": "4 entries or files; title: Arabic 'امضای': 1, description: Chinese '您': 1, description: Cyrillic 'изображения': 1, seoTitle: Chinese '转换': 1",
+      "expected": "title, seoTitle and description use the page language's own script (and Latin for product names)",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fr/total/sign-documents-with-digital-signatures-using-java/",
+          "file": "content/Conholdate.Total/total/2021-04-23-sign-documents-with-digital-signatures-using-java/index.fr.md",
+          "line": 1,
+          "note": "title: Arabic 'امضای'",
+          "fix": "translate the word into the page's language",
+          "commit": "ef8be14d 2026-11-19 Translations: ** and Markdown links removed from front matter of 365 current translations of the 78 English posts with ** in the description"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/extract-text-and-images-from-pdf-documents-using-java/",
+          "file": "content/Conholdate.Total/total/2022-04-12-extract-text-and-images-from-pdf-documents-using-java/index.fa.md",
+          "line": 1,
+          "note": "description: Chinese '您'",
+          "fix": "translate the word into the page's language",
+          "commit": "15837896 2026-11-16 Tag typo: 'Image Extration API' -> 'Image Extraction API' (one post, 18 languages)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/exif-data-viewer",
+          "file": "content/Conholdate.Total/total/2023-06-08-exif-data-viewer/index.fa.md",
+          "line": 1,
+          "note": "description: Cyrillic 'изображения'",
+          "fix": "translate the word into the page's language",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/th/total/convert-webp-to-jpg-png-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-06-04-convert-webp-to-jpg-png-in-csharp/index.th.md",
+          "line": 1,
+          "note": "seoTitle: Chinese '转换'",
+          "fix": "translate the word into the page's language",
+          "commit": "66eecac3 2025-06-18 translations"
+        }
+      ]
+    },
+    "affected_pages": 4,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 10,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 15,
+      "lost_clicks": 0,
+      "lost_impressions": 5,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "at stake",
+      "score": 1,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-22",
+    "first_seen_run": "repo-audit-run148",
+    "last_seen_run": "repo-audit-run148",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "translation_mixed_script",
     "notes": []
   },
   {
@@ -5955,7 +6471,6 @@
     "evidence": {
       "urls": [
         "https://blog.conholdate.com/total/convert-mpp-to-mpx-in-csharp/",
-        "https://blog.conholdate.com/ko/total/convert-pptx-to-markdown-in-java/",
         "https://blog.conholdate.com/ar/search/",
         "https://blog.conholdate.com/ar/total/convert-pptx-to-markdown-in-java/",
         "https://blog.conholdate.com/archives/",
@@ -5963,20 +6478,16 @@
         "https://blog.conholdate.com/fa/total/convert-pptx-to-markdown-in-java/",
         "https://blog.conholdate.com/id/total/convert-pptx-to-markdown-in-java/",
         "https://blog.conholdate.com/it/total/convert-pptx-to-markdown-in-java/",
-        "https://blog.conholdate.com/ja/search/"
+        "https://blog.conholdate.com/ja/search/",
+        "https://blog.conholdate.com/ja/total/convert-pptx-to-markdown-in-java/"
       ],
-      "observed": "2 of 25 sampled pages (by template: post 2/22); 51 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/total/convert-mpp-to-mpx-in-csharp/: width 194: 'Learn how to convert MPP to MPX in C# using Conholdate.Total for .NET SDK. Export Microsof'; https://blog.conholdate.com/ko/total/convert-pptx-to-markdown-in-java/: width 218: 'Conholdate.Total for Java SDK를 사용하여 Java에서 PPTX를 Markdown으로 변환하는 방법을 배우세요. PowerPoint 프레젠테'; https://blog.conholdate.com/ar/search/: width 3: 'بحث'; https://blog.conholdate.com/ar/total/convert-pptx-to-markdown-in-java/: width 174: 'تعلم كيفية تحويل ملفات PPTX إلى Markdown في Java باستخدام Conholdate.Total for Java SDK. ح'; https://blog.conholdate.com/archives/: width 8: 'archives'",
+      "observed": "1 of 25 sampled pages (by template: post 1/22); 52 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/total/convert-mpp-to-mpx-in-csharp/: width 194: 'Learn how to convert MPP to MPX in C# using Conholdate.Total for .NET SDK. Export Microsof'; https://blog.conholdate.com/ar/search/: width 3: 'بحث'; https://blog.conholdate.com/ar/total/convert-pptx-to-markdown-in-java/: width 174: 'تعلم كيفية تحويل ملفات PPTX إلى Markdown في Java باستخدام Conholdate.Total for Java SDK. ح'; https://blog.conholdate.com/archives/: width 8: 'archives'; https://blog.conholdate.com/de/total/convert-pptx-to-markdown-in-java/: width 268: 'Erfahren Sie, wie Sie PPTX in Markdown in Java mit dem Conholdate.Total for Java SDK konve'",
       "expected": "50-170 characters (CJK count double)",
       "locations": [
         {
           "role": "page",
           "url": "https://blog.conholdate.com/total/convert-mpp-to-mpx-in-csharp/",
           "note": "width 194: 'Learn how to convert MPP to MPX in C# using Conholdate.Total for .NET SDK. Export Microsof'"
-        },
-        {
-          "role": "page",
-          "url": "https://blog.conholdate.com/ko/total/convert-pptx-to-markdown-in-java/",
-          "note": "width 218: 'Conholdate.Total for Java SDK를 사용하여 Java에서 PPTX를 Markdown으로 변환하는 방법을 배우세요. PowerPoint 프레젠테'"
         },
         {
           "role": "page",
@@ -5994,6 +6505,11 @@
           "note": "width 8: 'archives'"
         },
         {
+          "role": "page",
+          "url": "https://blog.conholdate.com/de/total/convert-pptx-to-markdown-in-java/",
+          "note": "width 268: 'Erfahren Sie, wie Sie PPTX in Markdown in Java mit dem Conholdate.Total for Java SDK konve'"
+        },
+        {
           "role": "listed in",
           "url": "https://blog.conholdate.com/en/sitemap.xml"
         },
@@ -6003,39 +6519,39 @@
         },
         {
           "role": "listed in",
-          "url": "https://blog.conholdate.com/ko/sitemap.xml"
+          "url": "https://blog.conholdate.com/ar/sitemap.xml"
         },
         {
           "role": "listed in",
-          "url": "https://blog.conholdate.com/ar/sitemap.xml"
+          "url": "https://blog.conholdate.com/de/sitemap.xml"
         }
       ],
       "sample": {
         "post": [
-          2,
+          1,
           22
         ]
       }
     },
-    "affected_pages": 923,
+    "affected_pages": 461,
     "impact": {
-      "clicks_28d": 252,
-      "impressions_28d": 14835,
+      "clicks_28d": 113,
+      "impressions_28d": 6871,
       "source": "gsc-template",
       "share": null,
-      "past_clicks": 349,
-      "past_impressions": 13317,
-      "lost_clicks": 97,
+      "past_clicks": 143,
+      "past_impressions": 6183,
+      "lost_clicks": 30,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
-      "score": 10,
+      "score": 9,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -6046,7 +6562,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-02",
     "first_seen_run": "crawl-audit-run1",
-    "last_seen_run": "crawl-audit-run136",
+    "last_seen_run": "crawl-audit-run143",
     "resolved_run": null,
     "resolved_at": null,
     "check": "description_length",
@@ -6066,7 +6582,7 @@
       "urls": [
         "https://blog.conholdate.com/",
         "https://blog.conholdate.com/ar/",
-        "https://blog.conholdate.com/tr/",
+        "https://blog.conholdate.com/th/",
         "https://blog.conholdate.com/de/",
         "https://blog.conholdate.com/es/",
         "https://blog.conholdate.com/fa/",
@@ -6075,7 +6591,7 @@
         "https://blog.conholdate.com/id/",
         "https://blog.conholdate.com/it/"
       ],
-      "observed": "3 of 25 sampled pages (by template: home 3/3); 17 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/: no non-empty <h1>; https://blog.conholdate.com/ar/: no non-empty <h1>; https://blog.conholdate.com/tr/: no non-empty <h1>; https://blog.conholdate.com/de/: no non-empty <h1>; https://blog.conholdate.com/es/: no non-empty <h1>",
+      "observed": "3 of 25 sampled pages (by template: home 3/3); 17 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/: no non-empty <h1>; https://blog.conholdate.com/ar/: no non-empty <h1>; https://blog.conholdate.com/th/: no non-empty <h1>; https://blog.conholdate.com/de/: no non-empty <h1>; https://blog.conholdate.com/es/: no non-empty <h1>",
       "expected": "one H1 that states the page topic",
       "locations": [
         {
@@ -6090,7 +6606,7 @@
         },
         {
           "role": "page",
-          "url": "https://blog.conholdate.com/tr/",
+          "url": "https://blog.conholdate.com/th/",
           "note": "no non-empty <h1>"
         },
         {
@@ -6117,7 +6633,7 @@
         },
         {
           "role": "listed in",
-          "url": "https://blog.conholdate.com/tr/sitemap.xml"
+          "url": "https://blog.conholdate.com/th/sitemap.xml"
         },
         {
           "role": "listed in",
@@ -6138,22 +6654,22 @@
     "affected_pages": 20,
     "impact": {
       "clicks_28d": 1,
-      "impressions_28d": 20,
+      "impressions_28d": 30,
       "source": "gsc-template",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 83,
+      "past_impressions": 42,
       "lost_clicks": 0,
-      "lost_impressions": 63,
+      "lost_impressions": 12,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 1,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -6164,7 +6680,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-02",
     "first_seen_run": "crawl-audit-run1",
-    "last_seen_run": "crawl-audit-run136",
+    "last_seen_run": "crawl-audit-run143",
     "resolved_run": null,
     "resolved_at": null,
     "check": "h1_missing",
@@ -6322,22 +6838,22 @@
     "affected_pages": 19,
     "impact": {
       "clicks_28d": 5,
-      "impressions_28d": 314,
+      "impressions_28d": 290,
       "source": "gsc-host",
       "share": 0.002,
-      "past_clicks": 7,
-      "past_impressions": 283,
-      "lost_clicks": 2,
+      "past_clicks": 6,
+      "past_impressions": 262,
+      "lost_clicks": 1,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 4,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -6348,7 +6864,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-02",
     "first_seen_run": "crawl-audit-run1",
-    "last_seen_run": "crawl-audit-run136",
+    "last_seen_run": "crawl-audit-run143",
     "resolved_run": null,
     "resolved_at": null,
     "check": "title_length",
@@ -6560,7 +7076,7 @@
         "https://blog.conholdate.com/pl/total/export-data-to-excel-in-csharp/",
         "https://blog.conholdate.com/ar/total/conholdate-offers-discount/"
       ],
-      "observed": "4,435 entries or files; too short (width 0): '': 3, too long (width 177): 'Folgen Sie diesem Blogbeitrag, um zu erfahren, wie Sie mithilfe einer einfach zu': 1, too long (width 174): 'Śledź ten post na blogu, aby dowiedzieć się, jak tworzyć własne Dokumenty Google': 1, too long (width 182): 'Folgen Sie diesem Blogbeitrag, um zu erfahren, wie Sie ASP.NET PDF Editor mit Ba': 1",
+      "observed": "4,280 entries or files; too short (width 0): '': 3, too long (width 177): 'Folgen Sie diesem Blogbeitrag, um zu erfahren, wie Sie mithilfe einer einfach zu': 1, too long (width 174): 'Śledź ten post na blogu, aby dowiedzieć się, jak tworzyć własne Dokumenty Google': 1, too long (width 182): 'Folgen Sie diesem Blogbeitrag, um zu erfahren, wie Sie ASP.NET PDF Editor mit Ba': 1",
       "expected": "Every post's description (description, else summary) is 50-170 characters wide",
       "locations": [
         {
@@ -6925,25 +7441,25 @@
         }
       ]
     },
-    "affected_pages": 4435,
+    "affected_pages": 4280,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 0,
+      "impressions_28d": 1,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 2,
+      "past_impressions": 0,
       "lost_clicks": 0,
-      "lost_impressions": 2,
+      "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
-      "scored_on": "lost",
+      "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -6954,7 +7470,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-13",
     "first_seen_run": "repo-audit-run27",
-    "last_seen_run": "repo-audit-run142",
+    "last_seen_run": "repo-audit-run148",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_description_length",
@@ -6983,7 +7499,7 @@
         "https://blog.conholdate.com/nl/total/discount-offer-ends-soon/",
         "https://blog.conholdate.com/pl/total/discount-offer-ends-soon/"
       ],
-      "observed": "1,503 entries or files; too long (width 82): 'Remove PDF Pages | Java PDF Page Remover - Java Library & Free Online Tool (Bonu': 11, too long (width 95): 'C# Berbagai Cara untuk Mengekspor Data ke Excel (XLSX, XLS) - Panduan Langkah de': 1, too long (width 101): 'C# Meerdere manieren om gegevens naar Excel te exporteren (XLSX, XLS) - Stap voo': 1, too long (width 96): 'Eksport do C# Excel: Przewodnik krok po kroku dotyczący eksportowania danych do ': 1",
+      "observed": "1,344 entries or files; too long (width 82): 'Remove PDF Pages | Java PDF Page Remover - Java Library & Free Online Tool (Bonu': 11, too long (width 95): 'C# Berbagai Cara untuk Mengekspor Data ke Excel (XLSX, XLS) - Panduan Langkah de': 1, too long (width 101): 'C# Meerdere manieren om gegevens naar Excel te exporteren (XLSX, XLS) - Stap voo': 1, too long (width 96): 'Eksport do C# Excel: Przewodnik krok po kroku dotyczący eksportowania danych do ': 1",
       "expected": "Every post's search title (seoTitle, else title) is 10-70 characters wide (CJK count double)",
       "locations": [
         {
@@ -7348,25 +7864,25 @@
         }
       ]
     },
-    "affected_pages": 1503,
+    "affected_pages": 1344,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 32,
+      "impressions_28d": 34,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 35,
+      "past_impressions": 33,
       "lost_clicks": 0,
-      "lost_impressions": 3,
+      "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
-      "score": 0,
+      "score": 1,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -7377,7 +7893,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-13",
     "first_seen_run": "repo-audit-run27",
-    "last_seen_run": "repo-audit-run142",
+    "last_seen_run": "repo-audit-run148",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_title_length",
@@ -7904,22 +8420,22 @@
     "affected_pages": 461,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 370,
+      "impressions_28d": 320,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 111,
+      "past_impressions": 126,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
-      "score": 3,
+      "score": 2,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -7930,7 +8446,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-18",
     "first_seen_run": "repo-audit-run103",
-    "last_seen_run": "repo-audit-run142",
+    "last_seen_run": "repo-audit-run148",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_front_matter_markup",
@@ -8795,7 +9311,6 @@
     "evidence": {
       "urls": [
         "https://blog.conholdate.com/fa/total/how-to-convert-email-to-html-in-java/",
-        "https://blog.conholdate.com/ko/total/convert-xml-to-pdf-csharp/",
         "https://blog.conholdate.com/ko/total/convert-pptx-to-xml-java/",
         "https://blog.conholdate.com/tr/total/convert-pptx-to-xml-java/",
         "https://blog.conholdate.com/tr/total/create-z-archive-in-csharp/",
@@ -8803,9 +9318,10 @@
         "https://blog.conholdate.com/fa/total/convert-cmyk-to-rgb-online/",
         "https://blog.conholdate.com/ko/total/convert-mpp-to-mpx-in-csharp/",
         "https://blog.conholdate.com/ar/total/add-barcode-to-pdf-in-java/",
-        "https://blog.conholdate.com/de/total/add-barcode-to-pdf-in-java/"
+        "https://blog.conholdate.com/de/total/add-barcode-to-pdf-in-java/",
+        "https://blog.conholdate.com/es/total/add-barcode-to-pdf-in-java/"
       ],
-      "observed": "23 entries or files; a code block is never closed: 22, bare ``` right after a closing fence opens a stray block: 1",
+      "observed": "22 entries or files; a code block is never closed: 21, bare ``` right after a closing fence opens a stray block: 1",
       "expected": "Every code block opens and closes once: no bare ``` right after a closing fence, no text after a closing ```",
       "locations": [
         {
@@ -8816,15 +9332,6 @@
           "note": "a code block is never closed",
           "fix": "retranslate, or close the block as in the English post",
           "commit": "fb943ef0 2025-02-11 Restructured category"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.conholdate.com/ko/total/convert-xml-to-pdf-csharp/",
-          "file": "content/Conholdate.Total/total/2024-03-06-convert-xml-to-pdf-csharp/index.ko.md",
-          "line": 1,
-          "note": "a code block is never closed",
-          "fix": "retranslate, or close the block as in the English post",
-          "commit": "a3cf13cf 2025-02-24 Translations"
         },
         {
           "role": "file",
@@ -9017,25 +9524,25 @@
         }
       ]
     },
-    "affected_pages": 23,
+    "affected_pages": 22,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 22,
+      "impressions_28d": 21,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 2,
-      "past_impressions": 32,
-      "lost_clicks": 2,
-      "lost_impressions": 10,
+      "past_clicks": 0,
+      "past_impressions": 23,
+      "lost_clicks": 0,
+      "lost_impressions": 2,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
-      "scored_on": "lost",
-      "score": 6,
+      "scored_on": "at stake",
+      "score": 2,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -9046,7 +9553,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "repo-audit-run129",
-    "last_seen_run": "repo-audit-run142",
+    "last_seen_run": "repo-audit-run148",
     "resolved_run": null,
     "resolved_at": null,
     "check": "code_fence_misplaced",
@@ -9443,7 +9950,7 @@
     "affected_pages": 49,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 28,
+      "impressions_28d": 24,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
@@ -9451,14 +9958,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 2,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -9469,10 +9976,668 @@
     "superseded_by": null,
     "detected_at": "2026-12-14",
     "first_seen_run": "repo-audit-run141",
-    "last_seen_run": "repo-audit-run142",
+    "last_seen_run": "repo-audit-run148",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_shortcode_param_broken",
+    "notes": []
+  },
+  {
+    "id": "onpage-261222-1",
+    "key": "onpage/social_image_broken/blog.conholdate.com/page",
+    "source": "crawl-audit",
+    "tenant": "conholdate.com",
+    "subdomain": "blog.conholdate.com",
+    "template": "page",
+    "dimension": "onpage",
+    "type": "incorrect",
+    "title": "Share images (og:image, twitter:image, JSON-LD) do not open",
+    "evidence": {
+      "urls": [
+        "https://blog.conholdate.com/total/convert-mpp-to-mpx-in-csharp/",
+        "https://blog.conholdate.com/total/extract-images-from-epub-java/",
+        "https://blog.conholdate.com/total/split-excel-workbook-in-java/",
+        "https://blog.conholdate.com/total/convert-xbrl-to-excel-in-csharp/",
+        "https://blog.conholdate.com/total/flip-image-in-csharp/",
+        "https://blog.conholdate.com/total/convert-xbrl-to-pdf-online/",
+        "https://blog.conholdate.com/total/convert-pdf-to-grayscale-in-csharp/",
+        "https://blog.conholdate.com/total/merge-docx-to-pdf-java/",
+        "https://blog.conholdate.com/total/convert-webp-to-pdf-in-java/",
+        "https://blog.conholdate.com/total/convert-msg-to-pdf-java/"
+      ],
+      "observed": "14 of 25 sampled pages (by template: post 14/22); 43 more among pages rechecked because they failed last run. e.g. https://blog.conholdate.com/total/convert-mpp-to-mpx-in-csharp/: https://blog.conholdate.com/images/convert-mpp-to-mpx-csharp.jpg answers HTTP 404; https://blog.conholdate.com/total/extract-images-from-epub-java/: https://blog.conholdate.com/images/extract-images-from-epub-java.jpg answers HTTP 404; https://blog.conholdate.com/total/split-excel-workbook-in-java/: https://blog.conholdate.com/images/split-excel-workbook-in-java.jpg answers HTTP 404; https://blog.conholdate.com/total/convert-xbrl-to-excel-in-csharp/: https://blog.conholdate.com/images/convert-xbrl-to-excel-csharp.jpg answers HTTP 404; https://blog.conholdate.com/total/flip-image-in-csharp/: https://blog.conholdate.com/images/flip-image-csharp.jpg answers HTTP 404",
+      "expected": "og:image, twitter:image and the JSON-LD image answer HTTP 200",
+      "locations": [
+        {
+          "role": "page",
+          "url": "https://blog.conholdate.com/total/convert-mpp-to-mpx-in-csharp/",
+          "note": "https://blog.conholdate.com/images/convert-mpp-to-mpx-csharp.jpg answers HTTP 404"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.conholdate.com/total/extract-images-from-epub-java/",
+          "note": "https://blog.conholdate.com/images/extract-images-from-epub-java.jpg answers HTTP 404"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.conholdate.com/total/split-excel-workbook-in-java/",
+          "note": "https://blog.conholdate.com/images/split-excel-workbook-in-java.jpg answers HTTP 404"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.conholdate.com/total/convert-xbrl-to-excel-in-csharp/",
+          "note": "https://blog.conholdate.com/images/convert-xbrl-to-excel-csharp.jpg answers HTTP 404"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.conholdate.com/total/flip-image-in-csharp/",
+          "note": "https://blog.conholdate.com/images/flip-image-csharp.jpg answers HTTP 404"
+        },
+        {
+          "role": "listed in",
+          "url": "https://blog.conholdate.com/en/sitemap.xml"
+        },
+        {
+          "role": "sitemap index",
+          "url": "https://blog.conholdate.com/sitemap.xml"
+        }
+      ],
+      "sample": {
+        "post": [
+          14,
+          22
+        ]
+      }
+    },
+    "affected_pages": 6460,
+    "impact": {
+      "clicks_28d": 1577,
+      "impressions_28d": 96190,
+      "source": "gsc-template",
+      "share": null,
+      "past_clicks": 2001,
+      "past_impressions": 86568,
+      "lost_clicks": 424,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "at stake",
+      "score": 48,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-22",
+    "first_seen_run": "crawl-audit-run143",
+    "last_seen_run": "crawl-audit-run143",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "social_image_broken",
+    "notes": []
+  },
+  {
+    "id": "onpage-261222-2",
+    "key": "onpage/post_front_matter_key_twice/blog.conholdate.com/post",
+    "source": "repo-audit",
+    "tenant": "conholdate.com",
+    "subdomain": "blog.conholdate.com",
+    "template": "post",
+    "dimension": "onpage",
+    "type": "improvable",
+    "title": "Front-matter keys written twice in a post",
+    "evidence": {
+      "urls": [
+        "https://blog.conholdate.com/fa/total/convert-pdf-to-images-using-csharp/",
+        "https://blog.conholdate.com/id/total/convert-pdf-to-images-using-csharp/",
+        "https://blog.conholdate.com/total/convert-pdf-to-images-using-csharp/",
+        "https://blog.conholdate.com/nl/total/convert-pdf-to-images-using-csharp/",
+        "https://blog.conholdate.com/pl/total/convert-pdf-to-images-using-csharp/",
+        "https://blog.conholdate.com/th/total/convert-pdf-to-images-using-csharp/",
+        "https://blog.conholdate.com/tr/total/convert-pdf-to-images-using-csharp/",
+        "https://blog.conholdate.com/vi/total/convert-pdf-to-images-using-csharp/"
+      ],
+      "observed": "8 entries or files; title: twice: 8",
+      "expected": "Every front-matter key appears once (the last one silently wins)",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/convert-pdf-to-images-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-09-23-convert-pdf-to-images-using-csharp/index.fa.md",
+          "line": 1,
+          "note": "title: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/id/total/convert-pdf-to-images-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-09-23-convert-pdf-to-images-using-csharp/index.id.md",
+          "line": 1,
+          "note": "title: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "ef8be14d 2026-11-19 Translations: ** and Markdown links removed from front matter of 365 current translations of the 78 English posts with ** in the description"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/total/convert-pdf-to-images-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-09-23-convert-pdf-to-images-using-csharp/index.md",
+          "line": 1,
+          "note": "title: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/nl/total/convert-pdf-to-images-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-09-23-convert-pdf-to-images-using-csharp/index.nl.md",
+          "line": 1,
+          "note": "title: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "ef8be14d 2026-11-19 Translations: ** and Markdown links removed from front matter of 365 current translations of the 78 English posts with ** in the description"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pl/total/convert-pdf-to-images-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-09-23-convert-pdf-to-images-using-csharp/index.pl.md",
+          "line": 1,
+          "note": "title: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "4b9a76d1 2025-06-20 localized internal link FIX"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/th/total/convert-pdf-to-images-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-09-23-convert-pdf-to-images-using-csharp/index.th.md",
+          "line": 1,
+          "note": "title: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/tr/total/convert-pdf-to-images-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-09-23-convert-pdf-to-images-using-csharp/index.tr.md",
+          "line": 1,
+          "note": "title: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/vi/total/convert-pdf-to-images-using-csharp/",
+          "file": "content/Conholdate.Total/total/2021-09-23-convert-pdf-to-images-using-csharp/index.vi.md",
+          "line": 1,
+          "note": "title: twice",
+          "fix": "keep the right line, delete the other",
+          "commit": "fb943ef0 2025-02-11 Restructured category"
+        }
+      ]
+    },
+    "affected_pages": 8,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 1567,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 44,
+      "lost_clicks": 0,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "at stake",
+      "score": 5,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-22",
+    "first_seen_run": "repo-audit-run148",
+    "last_seen_run": "repo-audit-run148",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "post_front_matter_key_twice",
+    "notes": []
+  },
+  {
+    "id": "onpage-261222-3",
+    "key": "onpage/post_faq_damaged/blog.conholdate.com/post",
+    "source": "repo-audit",
+    "tenant": "conholdate.com",
+    "subdomain": "blog.conholdate.com",
+    "template": "post",
+    "dimension": "onpage",
+    "type": "incorrect",
+    "title": "Posts with damaged FAQ or steps data",
+    "evidence": {
+      "urls": [
+        "https://blog.conholdate.com/ar/total/convert-pptx-to-emf-in-java/",
+        "https://blog.conholdate.com/de/total/convert-pptx-to-emf-in-java/",
+        "https://blog.conholdate.com/es/total/convert-pptx-to-emf-in-java/",
+        "https://blog.conholdate.com/fa/total/convert-pptx-to-emf-in-java/",
+        "https://blog.conholdate.com/fr/total/convert-pptx-to-emf-in-java/",
+        "https://blog.conholdate.com/id/total/convert-pptx-to-emf-in-java/",
+        "https://blog.conholdate.com/it/total/convert-pptx-to-emf-in-java/",
+        "https://blog.conholdate.com/ja/total/convert-pptx-to-emf-in-java/",
+        "https://blog.conholdate.com/ko/total/convert-pptx-to-emf-in-java/",
+        "https://blog.conholdate.com/nl/total/convert-pptx-to-emf-in-java/"
+      ],
+      "observed": "87 entries or files; values hold \\\": 68, faqs is not a list of question and answer pairs: 19",
+      "expected": "faqs is a list of question and answer pairs and steps a list of texts, as many as in the English post, without \\\"",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ar/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.ar.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/de/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.de.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/es/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.es.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.fa.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fr/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.fr.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/id/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.id.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/it/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.it.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ja/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.ja.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ko/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.ko.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/nl/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.nl.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pl/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.pl.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pt/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.pt.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ru/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.ru.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/th/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.th.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/tr/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.tr.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/vi/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.vi.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/zh/total/convert-pptx-to-emf-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-07-convert-pptx-to-emf-in-java/index.zh.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ar/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.ar.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/de/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.de.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/es/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.es.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.fa.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fr/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.fr.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/id/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.id.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/it/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.it.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ja/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.ja.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ko/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.ko.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/nl/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.nl.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pl/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.pl.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/pt/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.pt.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ru/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.ru.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/th/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.th.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/tr/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.tr.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/vi/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.vi.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/zh/total/convert-mpp-to-mpx-in-csharp/",
+          "file": "content/Conholdate.Total/total/2025-10-10-convert-mpp-to-mpx-in-csharp/index.zh.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/ar/total/convert-html-to-bmp-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-17-convert-html-to-bmp-in-java/index.ar.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/de/total/convert-html-to-bmp-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-17-convert-html-to-bmp-in-java/index.de.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/es/total/convert-html-to-bmp-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-17-convert-html-to-bmp-in-java/index.es.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fa/total/convert-html-to-bmp-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-17-convert-html-to-bmp-in-java/index.fa.md",
+          "line": 1,
+          "note": "faqs is not a list of question and answer pairs",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/fr/total/convert-html-to-bmp-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-17-convert-html-to-bmp-in-java/index.fr.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.conholdate.com/id/total/convert-html-to-bmp-in-java/",
+          "file": "content/Conholdate.Total/total/2025-10-17-convert-html-to-bmp-in-java/index.id.md",
+          "line": 1,
+          "note": "values hold \\\"",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "3832d94d 2026-11-19 Translations: cover image restored in 238 translations and \\\" removed from front-matter values in 306 files"
+        }
+      ]
+    },
+    "affected_pages": 87,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 0,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 0,
+      "lost_clicks": 0,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "at stake",
+      "score": 0,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-22",
+    "first_seen_run": "repo-audit-run148",
+    "last_seen_run": "repo-audit-run148",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "post_faq_damaged",
     "notes": []
   },
   {

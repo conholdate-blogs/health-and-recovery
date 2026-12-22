@@ -102,5 +102,56 @@
     "dr_date": "2026-11-19"
    }
   }
+ },
+ {
+  "date": "2026-12-22",
+  "windows": {
+   "current": [
+    "2026-11-22",
+    "2026-12-19"
+   ],
+   "six_months_ago": [
+    "2026-05-24",
+    "2026-06-20"
+   ]
+  },
+  "hosts": {
+   "blog.groupdocs.com": {
+    "keywords": {
+     "queries": 21257,
+     "top10": 8863,
+     "top3": 955,
+     "with_clicks": 1438,
+     "impressions": 503745,
+     "hidden_share": 0.368,
+     "clicks": 7576
+    },
+    "keywords_six_months_ago": {
+     "queries": 23108,
+     "top10": 8123,
+     "top3": 1246,
+     "with_clicks": 2252,
+     "impressions": 833215,
+     "hidden_share": 0.244,
+     "clicks": 13856
+    },
+    "ai": {
+     "sessions": 12,
+     "by_platform": {
+      "ChatGPT": 12
+     }
+    },
+    "ai_six_months_ago": {
+     "sessions": 6,
+     "by_platform": {
+      "Perplexity": 4,
+      "ChatGPT": 1,
+      "Gemini": 1
+     }
+    },
+    "dr": 54.0,
+    "dr_date": "2026-11-19"
+   }
+  }
  }
 ]

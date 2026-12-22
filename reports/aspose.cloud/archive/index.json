@@ -244,5 +244,18 @@
     "date": "2026-12-16 (2)",
     "label": "Full scan 16 Dec: titles, descriptions, covers, share images, FAQ data and tags fixed",
     "runs": "discovery run 11, crawl audit run 58, speed audit run 60, AI audit run 59, text check run 61, link check run 62, repo file check run 63"
+  },
+  {
+    "file": "2026-12-22.html",
+    "date": "2026-12-22",
+    "label": "Live version before the 22 Dec scan (downloaded)",
+    "runs": "discovery run 11, crawl audit run 58, speed audit run 60, AI audit run 59, text check run 61, link check run 62, repo file check run 63",
+    "downloaded": true
+  },
+  {
+    "file": "2026-12-22-2.html",
+    "date": "2026-12-22 (2)",
+    "label": "Full scan 22 Dec (five blogs in parallel)",
+    "runs": "discovery run 12, crawl audit run 64, speed audit run 66, AI audit run 65, text check run 67, link check run 68, repo file check run 69"
   }
 ]

@@ -221,5 +221,50 @@
     "dr_date": "2026-11-19"
    }
   }
+ },
+ {
+  "date": "2026-12-22",
+  "windows": {
+   "current": [
+    "2026-11-22",
+    "2026-12-19"
+   ],
+   "six_months_ago": [
+    "2026-05-24",
+    "2026-06-20"
+   ]
+  },
+  "hosts": {
+   "blog.conholdate.cloud": {
+    "keywords": {
+     "queries": 11,
+     "top10": 6,
+     "top3": 0,
+     "with_clicks": 0,
+     "impressions": 184,
+     "hidden_share": 0.658,
+     "clicks": 2
+    },
+    "keywords_six_months_ago": {
+     "queries": 11,
+     "top10": 5,
+     "top3": 0,
+     "with_clicks": 0,
+     "impressions": 72,
+     "hidden_share": 0.75,
+     "clicks": 0
+    },
+    "ai": {
+     "sessions": 0,
+     "by_platform": {}
+    },
+    "ai_six_months_ago": {
+     "sessions": 0,
+     "by_platform": {}
+    },
+    "dr": 21.0,
+    "dr_date": "2026-11-19"
+   }
+  }
  }
 ]

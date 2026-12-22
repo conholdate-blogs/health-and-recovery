@@ -1,0 +1,144 @@
+{
+ "tenant": "aspose.cloud",
+ "date": "2026-12-22",
+ "search_window": [
+  "2026-11-22",
+  "2026-12-19"
+ ],
+ "hosts": {
+  "blog.aspose.cloud": {
+   "paginate": 10,
+   "posts": 1261,
+   "posts_all_languages": 13899,
+   "languages": 22,
+   "tags": 3584,
+   "tags_one_post": 2734,
+   "tags_two_or_less": 3223,
+   "tags_per_post": 4.8,
+   "tag_pages_all_languages": 65741,
+   "top_tags": [
+    [
+     "aspose for cloud",
+     156
+    ],
+    [
+     "rest api",
+     122
+    ],
+    [
+     "sdk",
+     97
+    ],
+    [
+     "cloud api",
+     79
+    ],
+    [
+     "news release",
+     54
+    ],
+    [
+     "file format api",
+     40
+    ],
+    [
+     "rest",
+     22
+    ],
+    [
+     "api",
+     21
+    ],
+    [
+     "presentations",
+     21
+    ],
+    [
+     "word to pdf",
+     20
+    ]
+   ],
+   "categories": 16,
+   "listing_pages": 68857,
+   "tag_listing_pages": 65926,
+   "pages_beyond_cap": 306,
+   "cap": 50,
+   "discovery_run": 12,
+   "sitemap_urls": 13766,
+   "sitemap_tag_urls": 0,
+   "search": {
+    "clicks": 602,
+    "tag_clicks": 95,
+    "tag_impressions": 6231,
+    "tag_pages_with_clicks": 43,
+    "paged_clicks": 0,
+    "paged_impressions": 7,
+    "paged_pages_seen": 5,
+    "deep_paged_clicks": 0
+   },
+   "tag_robots": {
+    "pages": [
+     {
+      "url": "https://blog.aspose.cloud/tags/",
+      "status": 200,
+      "blocked": false,
+      "noindex": true
+     },
+     {
+      "url": "https://blog.aspose.cloud/tag/100-free-wordpress-docx-export-plugin/",
+      "status": 200,
+      "blocked": false,
+      "noindex": true
+     },
+     {
+      "url": "https://blog.aspose.cloud/tag/1d-barcode/",
+      "status": 200,
+      "blocked": false,
+      "noindex": true
+     }
+    ],
+    "all_noindex": true
+   },
+   "section_robots": {
+    "sections": [
+     "Aspose.Cloud"
+    ],
+    "url": "https://blog.aspose.cloud/aspose.cloud/",
+    "status": 200,
+    "noindex": true
+   },
+   "taxonomy_feeds": {
+    "config": "config.yml",
+    "taxonomy": false,
+    "term": false
+   },
+   "known_junk": {
+    "urls": 537,
+    "checked": 400,
+    "by_kind": {
+     "escaped": {
+      "urls": 294,
+      "clicks": 181,
+      "impressions": 8400,
+      "live": {
+       "404": 229
+      }
+     },
+     "non_english": {
+      "urls": 243,
+      "clicks": 87,
+      "impressions": 3896,
+      "live": {
+       "404": 171
+      }
+     }
+    },
+    "served": [],
+    "window": [
+     "2025-08-26",
+     "2026-12-19"
+    ]
+   }
+  }
+ }
+}

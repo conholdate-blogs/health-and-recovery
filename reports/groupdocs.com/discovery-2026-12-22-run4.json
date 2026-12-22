@@ -1,0 +1,988 @@
+{
+  "tenant": "groupdocs.com",
+  "run_id": 4,
+  "hosts": {
+    "blog.groupdocs.com": {
+      "robots": {
+        "status": 200,
+        "error": null,
+        "is_html": false,
+        "sitemaps": [
+          "https://blog.groupdocs.com/sitemap.xml"
+        ],
+        "disallow_rules": 10,
+        "ai_bots_named": []
+      },
+      "sitemaps_fetched": 23,
+      "sitemaps_ok": 23,
+      "sitemaps_failed": [],
+      "urls": 14578
+    }
+  },
+  "sections": {
+    "blog.groupdocs.com": {
+      "": {
+        "urls": 22,
+        "hreflang_urls": 22,
+        "langs": {
+          "default": 1,
+          "ar": 1,
+          "cs": 1,
+          "de": 1,
+          "es": 1,
+          "fa": 1,
+          "fr": 1,
+          "he": 1,
+          "id": 1,
+          "it": 1,
+          "ja": 1,
+          "ko": 1,
+          "nl": 1,
+          "pl": 1,
+          "pt": 1,
+          "ru": 1,
+          "th": 1,
+          "tr": 1,
+          "uk": 1,
+          "vi": 1,
+          "zh": 1,
+          "zh-hant": 1
+        },
+        "templates": {
+          "home": 22
+        }
+      },
+      "annotation": {
+        "urls": 622,
+        "hreflang_urls": 550,
+        "langs": {
+          "default": 97,
+          "ar": 25,
+          "cs": 25,
+          "de": 25,
+          "es": 25,
+          "fa": 25,
+          "fr": 25,
+          "he": 25,
+          "id": 25,
+          "it": 25,
+          "ja": 25,
+          "ko": 25,
+          "nl": 25,
+          "pl": 25,
+          "pt": 25,
+          "ru": 25,
+          "th": 25,
+          "tr": 25,
+          "uk": 25,
+          "vi": 25,
+          "zh": 25,
+          "zh-hant": 25
+        },
+        "templates": {
+          "post": 622
+        }
+      },
+      "archives": {
+        "urls": 22,
+        "hreflang_urls": 22,
+        "langs": {
+          "default": 1,
+          "ar": 1,
+          "cs": 1,
+          "de": 1,
+          "es": 1,
+          "fa": 1,
+          "fr": 1,
+          "he": 1,
+          "id": 1,
+          "it": 1,
+          "ja": 1,
+          "ko": 1,
+          "nl": 1,
+          "pl": 1,
+          "pt": 1,
+          "ru": 1,
+          "th": 1,
+          "tr": 1,
+          "uk": 1,
+          "vi": 1,
+          "zh": 1,
+          "zh-hant": 1
+        },
+        "templates": {
+          "listing": 22
+        }
+      },
+      "assembly": {
+        "urls": 574,
+        "hreflang_urls": 528,
+        "langs": {
+          "default": 70,
+          "ar": 24,
+          "cs": 24,
+          "de": 24,
+          "es": 24,
+          "fa": 24,
+          "fr": 24,
+          "he": 24,
+          "id": 24,
+          "it": 24,
+          "ja": 24,
+          "ko": 24,
+          "nl": 24,
+          "pl": 24,
+          "pt": 24,
+          "ru": 24,
+          "th": 24,
+          "tr": 24,
+          "uk": 24,
+          "vi": 24,
+          "zh": 24,
+          "zh-hant": 24
+        },
+        "templates": {
+          "post": 574
+        }
+      },
+      "classification": {
+        "urls": 67,
+        "hreflang_urls": 66,
+        "langs": {
+          "default": 4,
+          "ar": 3,
+          "cs": 3,
+          "de": 3,
+          "es": 3,
+          "fa": 3,
+          "fr": 3,
+          "he": 3,
+          "id": 3,
+          "it": 3,
+          "ja": 3,
+          "ko": 3,
+          "nl": 3,
+          "pl": 3,
+          "pt": 3,
+          "ru": 3,
+          "th": 3,
+          "tr": 3,
+          "uk": 3,
+          "vi": 3,
+          "zh": 3,
+          "zh-hant": 3
+        },
+        "templates": {
+          "post": 67
+        }
+      },
+      "comparison": {
+        "urls": 1237,
+        "hreflang_urls": 1175,
+        "langs": {
+          "default": 116,
+          "ar": 53,
+          "cs": 53,
+          "de": 53,
+          "es": 53,
+          "fa": 53,
+          "fr": 53,
+          "he": 54,
+          "id": 54,
+          "it": 53,
+          "ja": 54,
+          "ko": 54,
+          "nl": 53,
+          "pl": 53,
+          "pt": 53,
+          "ru": 53,
+          "th": 54,
+          "tr": 53,
+          "uk": 53,
+          "vi": 54,
+          "zh": 54,
+          "zh-hant": 54
+        },
+        "templates": {
+          "post": 1237
+        }
+      },
+      "conversion": {
+        "urls": 1749,
+        "hreflang_urls": 1686,
+        "langs": {
+          "default": 140,
+          "ar": 77,
+          "cs": 77,
+          "de": 76,
+          "es": 76,
+          "fa": 77,
+          "fr": 76,
+          "he": 76,
+          "id": 77,
+          "it": 77,
+          "ja": 77,
+          "ko": 76,
+          "nl": 76,
+          "pl": 77,
+          "pt": 77,
+          "ru": 77,
+          "th": 77,
+          "tr": 76,
+          "uk": 76,
+          "vi": 77,
+          "zh": 77,
+          "zh-hant": 77
+        },
+        "templates": {
+          "post": 1749
+        }
+      },
+      "editor": {
+        "urls": 562,
+        "hreflang_urls": 550,
+        "langs": {
+          "default": 37,
+          "ar": 25,
+          "cs": 25,
+          "de": 25,
+          "es": 25,
+          "fa": 25,
+          "fr": 25,
+          "he": 25,
+          "id": 25,
+          "it": 25,
+          "ja": 25,
+          "ko": 25,
+          "nl": 25,
+          "pl": 25,
+          "pt": 25,
+          "ru": 25,
+          "th": 25,
+          "tr": 25,
+          "uk": 25,
+          "vi": 25,
+          "zh": 25,
+          "zh-hant": 25
+        },
+        "templates": {
+          "post": 562
+        }
+      },
+      "groupdocs-merger": {
+        "urls": 22,
+        "hreflang_urls": 22,
+        "langs": {
+          "default": 1,
+          "ar": 1,
+          "cs": 1,
+          "de": 1,
+          "es": 1,
+          "fa": 1,
+          "fr": 1,
+          "he": 1,
+          "id": 1,
+          "it": 1,
+          "ja": 1,
+          "ko": 1,
+          "nl": 1,
+          "pl": 1,
+          "pt": 1,
+          "ru": 1,
+          "th": 1,
+          "tr": 1,
+          "uk": 1,
+          "vi": 1,
+          "zh": 1,
+          "zh-hant": 1
+        },
+        "templates": {
+          "post": 22
+        }
+      },
+      "groupdocs.blog": {
+        "urls": 22,
+        "hreflang_urls": 21,
+        "langs": {
+          "default": 1,
+          "ar": 1,
+          "cs": 1,
+          "de": 1,
+          "es": 1,
+          "fa": 1,
+          "fr": 1,
+          "he": 1,
+          "id": 1,
+          "it": 1,
+          "ja": 1,
+          "ko": 1,
+          "nl": 1,
+          "pl": 1,
+          "pt": 1,
+          "ru": 1,
+          "th": 1,
+          "tr": 1,
+          "uk": 1,
+          "vi": 1,
+          "zh": 1,
+          "zh-hant": 1
+        },
+        "templates": {
+          "category": 22
+        }
+      },
+      "groupdocs.merger": {
+        "urls": 44,
+        "hreflang_urls": 44,
+        "langs": {
+          "default": 2,
+          "ar": 2,
+          "cs": 2,
+          "de": 2,
+          "es": 2,
+          "fa": 2,
+          "fr": 2,
+          "he": 2,
+          "id": 2,
+          "it": 2,
+          "ja": 2,
+          "ko": 2,
+          "nl": 2,
+          "pl": 2,
+          "pt": 2,
+          "ru": 2,
+          "th": 2,
+          "tr": 2,
+          "uk": 2,
+          "vi": 2,
+          "zh": 2,
+          "zh-hant": 2
+        },
+        "templates": {
+          "post": 44
+        }
+      },
+      "markdown": {
+        "urls": 176,
+        "hreflang_urls": 176,
+        "langs": {
+          "default": 8,
+          "ar": 8,
+          "cs": 8,
+          "de": 8,
+          "es": 8,
+          "fa": 8,
+          "fr": 8,
+          "he": 8,
+          "id": 8,
+          "it": 8,
+          "ja": 8,
+          "ko": 8,
+          "nl": 8,
+          "pl": 8,
+          "pt": 8,
+          "ru": 8,
+          "th": 8,
+          "tr": 8,
+          "uk": 8,
+          "vi": 8,
+          "zh": 8,
+          "zh-hant": 8
+        },
+        "templates": {
+          "post": 176
+        }
+      },
+      "merger": {
+        "urls": 1500,
+        "hreflang_urls": 1483,
+        "langs": {
+          "default": 85,
+          "ar": 68,
+          "cs": 67,
+          "de": 67,
+          "es": 67,
+          "fa": 68,
+          "fr": 67,
+          "he": 67,
+          "id": 68,
+          "it": 68,
+          "ja": 68,
+          "ko": 68,
+          "nl": 67,
+          "pl": 67,
+          "pt": 67,
+          "ru": 67,
+          "th": 67,
+          "tr": 68,
+          "uk": 68,
+          "vi": 67,
+          "zh": 67,
+          "zh-hant": 67
+        },
+        "templates": {
+          "post": 1500
+        }
+      },
+      "metadata": {
+        "urls": 1157,
+        "hreflang_urls": 1100,
+        "langs": {
+          "default": 107,
+          "ar": 50,
+          "cs": 50,
+          "de": 50,
+          "es": 50,
+          "fa": 50,
+          "fr": 50,
+          "he": 50,
+          "id": 50,
+          "it": 50,
+          "ja": 50,
+          "ko": 50,
+          "nl": 50,
+          "pl": 50,
+          "pt": 50,
+          "ru": 50,
+          "th": 50,
+          "tr": 50,
+          "uk": 50,
+          "vi": 50,
+          "zh": 50,
+          "zh-hant": 50
+        },
+        "templates": {
+          "post": 1157
+        }
+      },
+      "parser": {
+        "urls": 1036,
+        "hreflang_urls": 1007,
+        "langs": {
+          "default": 75,
+          "ar": 46,
+          "cs": 46,
+          "de": 46,
+          "es": 46,
+          "fa": 46,
+          "fr": 46,
+          "he": 46,
+          "id": 46,
+          "it": 46,
+          "ja": 46,
+          "ko": 45,
+          "nl": 45,
+          "pl": 46,
+          "pt": 46,
+          "ru": 46,
+          "th": 44,
+          "tr": 46,
+          "uk": 46,
+          "vi": 45,
+          "zh": 46,
+          "zh-hant": 46
+        },
+        "templates": {
+          "post": 1036
+        }
+      },
+      "redaction": {
+        "urls": 668,
+        "hreflang_urls": 660,
+        "langs": {
+          "default": 38,
+          "ar": 30,
+          "cs": 30,
+          "de": 30,
+          "es": 30,
+          "fa": 30,
+          "fr": 30,
+          "he": 30,
+          "id": 30,
+          "it": 30,
+          "ja": 30,
+          "ko": 30,
+          "nl": 30,
+          "pl": 30,
+          "pt": 30,
+          "ru": 30,
+          "th": 30,
+          "tr": 30,
+          "uk": 30,
+          "vi": 30,
+          "zh": 30,
+          "zh-hant": 30
+        },
+        "templates": {
+          "post": 668
+        }
+      },
+      "search": {
+        "urls": 849,
+        "hreflang_urls": 814,
+        "langs": {
+          "default": 72,
+          "ar": 37,
+          "cs": 37,
+          "de": 37,
+          "es": 37,
+          "fa": 37,
+          "fr": 37,
+          "he": 37,
+          "id": 37,
+          "it": 37,
+          "ja": 37,
+          "ko": 37,
+          "nl": 37,
+          "pl": 37,
+          "pt": 37,
+          "ru": 37,
+          "th": 37,
+          "tr": 37,
+          "uk": 37,
+          "vi": 37,
+          "zh": 37,
+          "zh-hant": 37
+        },
+        "templates": {
+          "listing": 22,
+          "post": 827
+        }
+      },
+      "signature": {
+        "urls": 1208,
+        "hreflang_urls": 1149,
+        "langs": {
+          "default": 112,
+          "ar": 53,
+          "cs": 52,
+          "de": 52,
+          "es": 52,
+          "fa": 53,
+          "fr": 51,
+          "he": 53,
+          "id": 52,
+          "it": 52,
+          "ja": 53,
+          "ko": 52,
+          "nl": 52,
+          "pl": 51,
+          "pt": 52,
+          "ru": 52,
+          "th": 53,
+          "tr": 52,
+          "uk": 52,
+          "vi": 52,
+          "zh": 52,
+          "zh-hant": 53
+        },
+        "templates": {
+          "post": 1208
+        }
+      },
+      "total": {
+        "urls": 602,
+        "hreflang_urls": 528,
+        "langs": {
+          "default": 98,
+          "ar": 24,
+          "cs": 24,
+          "de": 24,
+          "es": 24,
+          "fa": 24,
+          "fr": 24,
+          "he": 24,
+          "id": 24,
+          "it": 24,
+          "ja": 24,
+          "ko": 24,
+          "nl": 24,
+          "pl": 24,
+          "pt": 24,
+          "ru": 24,
+          "th": 24,
+          "tr": 24,
+          "uk": 24,
+          "vi": 24,
+          "zh": 24,
+          "zh-hant": 24
+        },
+        "templates": {
+          "post": 602
+        }
+      },
+      "viewer": {
+        "urls": 1405,
+        "hreflang_urls": 1263,
+        "langs": {
+          "default": 201,
+          "ar": 57,
+          "cs": 58,
+          "de": 58,
+          "es": 58,
+          "fa": 57,
+          "fr": 57,
+          "he": 57,
+          "id": 57,
+          "it": 57,
+          "ja": 57,
+          "ko": 57,
+          "nl": 57,
+          "pl": 58,
+          "pt": 57,
+          "ru": 57,
+          "th": 57,
+          "tr": 59,
+          "uk": 58,
+          "vi": 57,
+          "zh": 57,
+          "zh-hant": 57
+        },
+        "templates": {
+          "post": 1405
+        }
+      },
+      "watermark": {
+        "urls": 1034,
+        "hreflang_urls": 1012,
+        "langs": {
+          "default": 68,
+          "ar": 46,
+          "cs": 46,
+          "de": 46,
+          "es": 46,
+          "fa": 46,
+          "fr": 46,
+          "he": 46,
+          "id": 46,
+          "it": 46,
+          "ja": 46,
+          "ko": 46,
+          "nl": 46,
+          "pl": 46,
+          "pt": 46,
+          "ru": 46,
+          "th": 46,
+          "tr": 46,
+          "uk": 46,
+          "vi": 46,
+          "zh": 46,
+          "zh-hant": 46
+        },
+        "templates": {
+          "generic:/{section}/*/*": 22,
+          "post": 1012
+        }
+      }
+    }
+  },
+  "gsc_comparison": [
+    {
+      "path": "/sitemap.xml",
+      "url": "https://blog.groupdocs.com/sitemap.xml",
+      "gsc_status": "Success",
+      "gsc_discovered": 12337,
+      "live_status": 200,
+      "live_kind": "index",
+      "live_urls": 14578
+    }
+  ],
+  "sitemaps": {
+    "blog.groupdocs.com": {
+      "": [
+        {
+          "url": "https://blog.groupdocs.com/sitemap.xml",
+          "parent": null,
+          "depth": 0,
+          "status": 200,
+          "kind": "index",
+          "urls": 14578,
+          "children": 22,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/ar/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 632,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/cs/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 631,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/de/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 630,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/en/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 1334,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/es/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 630,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/fa/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 632,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/fr/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 628,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/he/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 631,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/id/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 632,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/it/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 631,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/ja/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 633,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/ko/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 630,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/nl/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 628,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/pl/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 630,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/pt/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 630,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/ru/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 630,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/th/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 630,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/tr/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 632,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/uk/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 631,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/vi/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 630,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/zh-hant/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 632,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        },
+        {
+          "url": "https://blog.groupdocs.com/zh/sitemap.xml",
+          "parent": "https://blog.groupdocs.com/sitemap.xml",
+          "depth": 1,
+          "status": 200,
+          "kind": "urlset",
+          "urls": 631,
+          "children": 0,
+          "ok": true,
+          "error": null,
+          "corrected": false
+        }
+      ]
+    }
+  },
+  "new_hosts": {},
+  "sitemaps_fetched": 23,
+  "params": {
+    "hosts": [
+      "blog.groupdocs.com"
+    ],
+    "sections": null,
+    "max_sitemaps": null
+  },
+  "requests": 24,
+  "duration_s": 23.9,
+  "not_fetched": [],
+  "findings": [],
+  "items": {
+    "blog.groupdocs.com": []
+  }
+}

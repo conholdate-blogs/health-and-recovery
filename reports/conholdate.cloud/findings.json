@@ -240,14 +240,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-16",
-        "2026-06-12"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-14",
-        "2026-12-11"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -258,7 +258,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-12",
     "first_seen_run": "repo-audit-run45",
-    "last_seen_run": "repo-audit-run110",
+    "last_seen_run": "repo-audit-run116",
     "resolved_run": null,
     "resolved_at": null,
     "check": "slash_redirect_temporary",
@@ -1300,6 +1300,120 @@
     "resolved_run": "text-audit-run62",
     "resolved_at": "2026-11-12T07:18:19+00:00",
     "check": "text_typo",
+    "notes": []
+  },
+  {
+    "id": "onpage-261222-1",
+    "key": "onpage/social_image_broken/blog.conholdate.cloud/page",
+    "source": "crawl-audit",
+    "tenant": "conholdate.cloud",
+    "subdomain": "blog.conholdate.cloud",
+    "template": "page",
+    "dimension": "onpage",
+    "type": "incorrect",
+    "title": "Share images (og:image, twitter:image, JSON-LD) do not open",
+    "evidence": {
+      "urls": [
+        "https://blog.conholdate.cloud/total/manipulate-excel-spreadsheets/",
+        "https://blog.conholdate.cloud/pl/total/manipulate-excel-spreadsheets/",
+        "https://blog.conholdate.cloud/total/insert-header-footer-in-pdf/",
+        "https://blog.conholdate.cloud/nl/total/manipulate-pdf-documents/",
+        "https://blog.conholdate.cloud/pt/total/convert-html-files/",
+        "https://blog.conholdate.cloud/it/total/convert-html-files/",
+        "https://blog.conholdate.cloud/id/total/insert-header-footer-in-pdf/",
+        "https://blog.conholdate.cloud/uk/total/manipulate-excel-spreadsheets/",
+        "https://blog.conholdate.cloud/zh-hant/total/insert-header-footer-in-pdf/",
+        "https://blog.conholdate.cloud/uk/total/merge-pdf-documents-using-java-cloud-api/"
+      ],
+      "observed": "115 of 138 pages (every sitemap URL crawled) (by template: post 115/115). e.g. https://blog.conholdate.cloud/total/manipulate-excel-spreadsheets/: https://blog.conholdate.cloud/images/manipulate-xlsx-spreadsheets.jpg answers HTTP 404; https://blog.conholdate.cloud/pl/total/manipulate-excel-spreadsheets/: https://blog.conholdate.cloud/images/manipulate-xlsx-spreadsheets.jpg answers HTTP 404; https://blog.conholdate.cloud/total/insert-header-footer-in-pdf/: https://blog.conholdate.cloud/images/insert-header-footer-pdf.jpg answers HTTP 404; https://blog.conholdate.cloud/nl/total/manipulate-pdf-documents/: https://blog.conholdate.cloud/images/manipulate-pdf-documents.jpg answers HTTP 404; https://blog.conholdate.cloud/pt/total/convert-html-files/: https://blog.conholdate.cloud/images/convert-html-files.jpg answers HTTP 404",
+      "expected": "og:image, twitter:image and the JSON-LD image answer HTTP 200",
+      "locations": [
+        {
+          "role": "page",
+          "url": "https://blog.conholdate.cloud/total/manipulate-excel-spreadsheets/",
+          "note": "https://blog.conholdate.cloud/images/manipulate-xlsx-spreadsheets.jpg answers HTTP 404"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.conholdate.cloud/pl/total/manipulate-excel-spreadsheets/",
+          "note": "https://blog.conholdate.cloud/images/manipulate-xlsx-spreadsheets.jpg answers HTTP 404"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.conholdate.cloud/total/insert-header-footer-in-pdf/",
+          "note": "https://blog.conholdate.cloud/images/insert-header-footer-pdf.jpg answers HTTP 404"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.conholdate.cloud/nl/total/manipulate-pdf-documents/",
+          "note": "https://blog.conholdate.cloud/images/manipulate-pdf-documents.jpg answers HTTP 404"
+        },
+        {
+          "role": "page",
+          "url": "https://blog.conholdate.cloud/pt/total/convert-html-files/",
+          "note": "https://blog.conholdate.cloud/images/convert-html-files.jpg answers HTTP 404"
+        },
+        {
+          "role": "listed in",
+          "url": "https://blog.conholdate.cloud/en/sitemap.xml"
+        },
+        {
+          "role": "sitemap index",
+          "url": "https://blog.conholdate.cloud/sitemap.xml"
+        },
+        {
+          "role": "listed in",
+          "url": "https://blog.conholdate.cloud/pl/sitemap.xml"
+        },
+        {
+          "role": "listed in",
+          "url": "https://blog.conholdate.cloud/nl/sitemap.xml"
+        },
+        {
+          "role": "listed in",
+          "url": "https://blog.conholdate.cloud/pt/sitemap.xml"
+        }
+      ],
+      "sample": {
+        "post": [
+          115,
+          115
+        ]
+      }
+    },
+    "affected_pages": 115,
+    "impact": {
+      "clicks_28d": 2,
+      "impressions_28d": 49,
+      "source": "gsc-template",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 28,
+      "lost_clicks": 0,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "at stake",
+      "score": 8,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-22",
+    "first_seen_run": "crawl-audit-run111",
+    "last_seen_run": "crawl-audit-run111",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "social_image_broken",
     "notes": []
   }
 ]

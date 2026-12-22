@@ -1,16 +1,16 @@
 {
  "windows": {
   "current": [
-   "2026-11-14",
-   "2026-12-11"
+   "2026-11-22",
+   "2026-12-19"
   ],
   "previous": [
-   "2026-10-17",
-   "2026-11-13"
+   "2026-10-25",
+   "2026-11-21"
   ],
   "six_months_ago": [
-   "2026-05-16",
-   "2026-06-12"
+   "2026-05-24",
+   "2026-06-20"
   ]
  },
  "hosts": {},
@@ -19,18 +19,18 @@
    "source": "gsc",
    "current": {
     "clicks": 2,
-    "impressions": 168,
-    "pages": 50
+    "impressions": 188,
+    "pages": 48
    },
    "previous": {
-    "clicks": 2,
-    "impressions": 187,
-    "pages": 48
+    "clicks": 3,
+    "impressions": 182,
+    "pages": 49
    },
    "six_months_ago": {
     "clicks": 0,
-    "impressions": 121,
-    "pages": 55
+    "impressions": 76,
+    "pages": 25
    }
   }
  }

@@ -1,0 +1,124 @@
+{
+ "tenant": "groupdocs.com",
+ "date": "2026-12-22",
+ "search_window": [
+  "2026-11-22",
+  "2026-12-19"
+ ],
+ "hosts": {
+  "blog.groupdocs.com": {
+   "paginate": 10,
+   "posts": 1326,
+   "posts_all_languages": 14507,
+   "languages": 22,
+   "tags": 2367,
+   "tags_one_post": 1575,
+   "tags_two_or_less": 1952,
+   "tags_per_post": 4.8,
+   "tag_pages_all_languages": 39998,
+   "top_tags": [
+    [
+     "zarchive",
+     150
+    ],
+    [
+     ".net",
+     147
+    ],
+    [
+     "release",
+     93
+    ],
+    [
+     "mcp",
+     64
+    ],
+    [
+     "model context protocol",
+     63
+    ],
+    [
+     "cursor",
+     62
+    ],
+    [
+     "github copilot",
+     62
+    ],
+    [
+     "ai agents",
+     61
+    ],
+    [
+     "claude",
+     60
+    ],
+    [
+     "java",
+     55
+    ]
+   ],
+   "categories": 31,
+   "listing_pages": 45773,
+   "tag_listing_pages": 42540,
+   "pages_beyond_cap": 356,
+   "cap": 50,
+   "discovery_run": 4,
+   "sitemap_urls": 14578,
+   "sitemap_tag_urls": 0,
+   "search": {
+    "clicks": 7590,
+    "tag_clicks": 77,
+    "tag_impressions": 9819,
+    "tag_pages_with_clicks": 58,
+    "paged_clicks": 0,
+    "paged_impressions": 262,
+    "paged_pages_seen": 79,
+    "deep_paged_clicks": 0
+   },
+   "tag_robots": {
+    "pages": [
+     {
+      "url": "https://blog.groupdocs.com/tags/",
+      "status": null,
+      "blocked": true,
+      "noindex": false
+     }
+    ],
+    "all_noindex": false
+   },
+   "section_robots": {
+    "sections": [
+     "Groupdocs.Blog"
+    ],
+    "url": "https://blog.groupdocs.com/groupdocs.blog/",
+    "status": 301,
+    "noindex": false
+   },
+   "taxonomy_feeds": {
+    "config": "config.yml",
+    "taxonomy": true,
+    "term": true
+   },
+   "known_junk": {
+    "urls": 162,
+    "checked": 162,
+    "by_kind": {
+     "non_english": {
+      "urls": 162,
+      "clicks": 40,
+      "impressions": 2704,
+      "live": {
+       "301": 162
+      }
+     }
+    },
+    "served": [],
+    "window": [
+     "2025-08-26",
+     "2026-12-19"
+    ]
+   }
+  }
+ }
+}

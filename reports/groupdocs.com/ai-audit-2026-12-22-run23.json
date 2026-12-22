@@ -1,0 +1,58 @@
+{
+  "tenant": "groupdocs.com",
+  "auditor": "ai-audit",
+  "run_id": 23,
+  "params": {
+    "hosts": [
+      "blog.groupdocs.com"
+    ]
+  },
+  "requests": 15,
+  "duration_s": 15.2,
+  "stopped_early": false,
+  "summary": {
+    "blog.groupdocs.com": {
+      "robots": 200,
+      "answer_blocked": [],
+      "training_blocked": [],
+      "firewall_blocked": {},
+      "firewall_training": {},
+      "llms": {
+        "state": "ok",
+        "note": "4 links, 2,833 characters",
+        "url": "https://blog.groupdocs.com/llms.txt"
+      },
+      "sections": 0,
+      "sections_covered": 0,
+      "section_files": []
+    }
+  },
+  "findings": [],
+  "hosts": {
+    "blog.groupdocs.com": {
+      "robots": {
+        "status": 200,
+        "error": null,
+        "answer_blocked": {},
+        "training_blocked": {}
+      },
+      "firewall": {
+        "url": "https://blog.groupdocs.com/",
+        "baseline": 200,
+        "bytes": 31253,
+        "blocked": {}
+      },
+      "llms": {
+        "url": "https://blog.groupdocs.com/llms.txt",
+        "state": "ok",
+        "note": "4 links, 2,833 characters",
+        "links": [
+          "https://blog.groupdocs.com/mcp-index.json",
+          "https://blog.groupdocs.com/index.xml",
+          "https://blog.groupdocs.com/sitemap.xml",
+          "https://docs.groupdocs.com/llms.txt"
+        ]
+      }
+    }
+  }
+}

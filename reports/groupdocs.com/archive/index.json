@@ -52,5 +52,18 @@
     "date": "2026-11-19 (2)",
     "label": "Full scan 19 Nov, all checks (monitor only)",
     "runs": "discovery run 3, crawl audit run 21, speed audit run 16, AI audit run 15, text check run 17, link check run 18, repo file check run 19"
+  },
+  {
+    "file": "2026-12-22.html",
+    "date": "2026-12-22",
+    "label": "Live version before the 22 Dec scan (downloaded)",
+    "runs": "discovery run 3, crawl audit run 21, speed audit run 16, AI audit run 15, text check run 17, link check run 18, repo file check run 19",
+    "downloaded": true
+  },
+  {
+    "file": "2026-12-22-2.html",
+    "date": "2026-12-22 (2)",
+    "label": "Full scan 22 Dec (five blogs in parallel)",
+    "runs": "discovery run 4, crawl audit run 22, speed audit run 24, AI audit run 23, text check run 25, link check run 26, repo file check run 28"
   }
 ]

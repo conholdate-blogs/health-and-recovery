@@ -250,22 +250,22 @@
     "affected_pages": 154,
     "impact": {
       "clicks_28d": 7,
-      "impressions_28d": 753,
+      "impressions_28d": 699,
       "source": "gsc-host",
       "share": 0.011,
-      "past_clicks": 10,
-      "past_impressions": 758,
-      "lost_clicks": 3,
-      "lost_impressions": 5,
+      "past_clicks": 9,
+      "past_impressions": 689,
+      "lost_clicks": 2,
+      "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
-      "score": 10,
+      "score": 9,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -276,7 +276,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "discovery-run1",
-    "last_seen_run": "discovery-run11",
+    "last_seen_run": "discovery-run12",
     "resolved_run": null,
     "resolved_at": null,
     "check": "dup_in_file",
@@ -371,18 +371,18 @@
       "source": "gsc-host",
       "share": 0.0,
       "past_clicks": 0,
-      "past_impressions": 5,
+      "past_impressions": 4,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -393,7 +393,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "discovery-run1",
-    "last_seen_run": "discovery-run11",
+    "last_seen_run": "discovery-run12",
     "resolved_run": null,
     "resolved_at": null,
     "check": "cross_sitemap_dups",
@@ -747,62 +747,272 @@
     "title": "Posts link to old URLs that redirect",
     "evidence": {
       "urls": [
-        "https://blog.aspose.cloud/zh-tw/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/"
+        "https://blog.aspose.cloud/ar/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/ar/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/ar/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/ar/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/da/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/da/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/da/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/da/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/de/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/de/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/de/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/de/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/el/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/el/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/el/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/el/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/es/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/es/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/es/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/es/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/fa/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/fa/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/fa/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/fa/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/fr/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/fr/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/fr/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/fr/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/he/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/he/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/he/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/he/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/hu/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/hu/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/hu/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/hu/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/it/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/it/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/it/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/it/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/ja/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/ja/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/ja/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/ja/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/ka/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/ka/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/ka/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/ka/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/ko/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/ko/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/ko/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/ko/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/pt/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/pt/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/pt/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/pt/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/ru/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/ru/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/ru/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/ru/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/th/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/th/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/th/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/th/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/tr/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/tr/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/tr/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/tr/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/uk/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/uk/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/uk/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/uk/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/vi/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/vi/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/vi/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/vi/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/zh-tw/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/zh-tw/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/zh-tw/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/zh-tw/words/convert-word-to-pdf-using-dart/",
+        "https://blog.aspose.cloud/zh/imaging/convert-jpg-to-png-in-csharp/",
+        "https://blog.aspose.cloud/zh/imaging/convert-png-to-pdf-in-csharp/",
+        "https://blog.aspose.cloud/zh/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+        "https://blog.aspose.cloud/zh/words/convert-word-to-pdf-using-dart/"
       ],
-      "observed": "1 links on 1 pages (1 distinct targets); by language: zh-tw 1; 0 written by translation commits",
+      "observed": "88 links on 88 pages (22 distinct targets); by language: ar 4, da 4, de 4, el 4, es 4, fa 4, fr 4, he 4, ...; 0 written by translation commits",
       "expected": "Every internal link points at the page's current URL, not one that redirects",
       "locations": [
         {
           "role": "link",
-          "url": "https://blog.aspose.cloud/zh-tw/email/email-sending-using-aspose.email-cloud-in-heroku-php-app/",
-          "page": "https://blog.aspose.cloud/zh-tw/email/email-sending-using-aspose.email-cloud-in-heroku-java-app/",
-          "file": "content/Aspose.Cloud/email/2022-04-01-email-sending-using-aspose.email-cloud-in-heroku-java-app/index.zh-tw.md",
-          "line": 194,
-          "fix": "https://blog.aspose.cloud/zh-tw/email/email-sending-using-aspose.email-cloud-in-heroku-php-app-2/",
-          "commit": "78f93c9b 2025-01-31: translations for Aspose.Email blogs",
-          "history": {
-            "english_line": "2022-10-06",
-            "english_commit": "42b8b658ee 2022-10-06: Updated URLs of blog posts",
-            "translated": "2025-01-31",
-            "english_newer": false
-          }
+          "url": "https://blog.aspose.cloud/imaging/merge-jpeg-images-online-free-api-to-merge-images-in-csharp/",
+          "page": "https://blog.aspose.cloud/imaging/convert-jpg-to-png-in-csharp/",
+          "file": "content/Aspose.Cloud/imaging/2021-08-29-convert-jpg-to-png-in-csharp/index.md",
+          "line": 116,
+          "fix": "https://blog.aspose.cloud/pdf/merge-jpeg-images-online-free-api-to-merge-images-in-csharp/",
+          "commit": "42b8b658 2022-10-06: Updated URLs of blog posts",
+          "copies": 21,
+          "copy_langs": [
+            "ar",
+            "da",
+            "de",
+            "el",
+            "es",
+            "fa",
+            "fr",
+            "he",
+            "hu",
+            "it",
+            "ja",
+            "ka",
+            "ko",
+            "pt",
+            "ru",
+            "th",
+            "tr",
+            "uk",
+            "vi",
+            "zh",
+            "zh-tw"
+          ],
+          "origin": "english"
+        },
+        {
+          "role": "link",
+          "url": "https://blog.aspose.cloud/imaging/merge-jpeg-images-online-free-api-to-merge-images-in-csharp/",
+          "page": "https://blog.aspose.cloud/imaging/convert-png-to-pdf-in-csharp/",
+          "file": "content/Aspose.Cloud/imaging/2021-09-01-convert-png-to-pdf-in-csharp/index.md",
+          "line": 158,
+          "fix": "https://blog.aspose.cloud/pdf/merge-jpeg-images-online-free-api-to-merge-images-in-csharp/",
+          "commit": "f7473493 2024-11-26: Removed few invalid // resulting 404",
+          "copies": 21,
+          "copy_langs": [
+            "ar",
+            "da",
+            "de",
+            "el",
+            "es",
+            "fa",
+            "fr",
+            "he",
+            "hu",
+            "it",
+            "ja",
+            "ka",
+            "ko",
+            "pt",
+            "ru",
+            "th",
+            "tr",
+            "uk",
+            "vi",
+            "zh",
+            "zh-tw"
+          ],
+          "origin": "english"
+        },
+        {
+          "role": "link",
+          "url": "https://blog.aspose.cloud/imaging/merge-jpeg-images-online-free-api-to-merge-images-in-csharp/",
+          "page": "https://blog.aspose.cloud/imaging/extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/",
+          "file": "content/Aspose.Cloud/imaging/2021-06-19-extract-frame-from-a-multi-frame-tiff-image-using-csharp-rest-api/index.md",
+          "line": 108,
+          "fix": "https://blog.aspose.cloud/pdf/merge-jpeg-images-online-free-api-to-merge-images-in-csharp/",
+          "commit": "42b8b658 2022-10-06: Updated URLs of blog posts",
+          "copies": 21,
+          "copy_langs": [
+            "ar",
+            "da",
+            "de",
+            "el",
+            "es",
+            "fa",
+            "fr",
+            "he",
+            "hu",
+            "it",
+            "ja",
+            "ka",
+            "ko",
+            "pt",
+            "ru",
+            "th",
+            "tr",
+            "uk",
+            "vi",
+            "zh",
+            "zh-tw"
+          ],
+          "origin": "english"
+        },
+        {
+          "role": "link",
+          "url": "https://blog.aspose.cloud/imaging/merge-jpeg-images-online-free-api-to-merge-images-in-csharp/",
+          "page": "https://blog.aspose.cloud/words/convert-word-to-pdf-using-dart/",
+          "file": "content/Aspose.Cloud/words/2021-08-08-convert-word-to-pdf-using-dart/index.md",
+          "line": 125,
+          "fix": "https://blog.aspose.cloud/pdf/merge-jpeg-images-online-free-api-to-merge-images-in-csharp/",
+          "commit": "d402227a 2025-02-22: Translations added for Aspose.Words blog posts",
+          "copies": 21,
+          "copy_langs": [
+            "ar",
+            "da",
+            "de",
+            "el",
+            "es",
+            "fa",
+            "fr",
+            "he",
+            "hu",
+            "it",
+            "ja",
+            "ka",
+            "ko",
+            "pt",
+            "ru",
+            "th",
+            "tr",
+            "uk",
+            "vi",
+            "zh",
+            "zh-tw"
+          ],
+          "origin": "english"
         }
       ]
     },
-    "affected_pages": 1,
+    "affected_pages": 88,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 0,
+      "impressions_28d": 802,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 0,
-      "past_impressions": 0,
-      "lost_clicks": 0,
+      "past_clicks": 1,
+      "past_impressions": 93,
+      "lost_clicks": 1,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-07",
-        "2026-06-03"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
-      "score": 0,
+      "score": 4,
       "window": [
-        "2026-11-05",
-        "2026-12-02"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
     "fix_tier": 1,
     "fix_channel": "git-pr",
-    "status": "resolved",
+    "status": "open",
     "verification": null,
     "superseded_by": null,
     "detected_at": "2026-11-06",
     "first_seen_run": "link-audit-run17",
-    "last_seen_run": "link-audit-run49",
-    "resolved_run": "link-audit-run55",
-    "resolved_at": "2026-12-14T11:02:29+00:00",
+    "last_seen_run": "link-audit-run68",
+    "resolved_run": null,
+    "resolved_at": null,
     "check": "link_redirected",
-    "notes": []
+    "notes": [
+      "17 Dec: the Merge JPEG post moved from /imaging/ to /pdf/ (0b129e7bf9, 7baf7712bd). 88 links in 4 posts x 22 languages still use the old address (extract TIFF frame, JPG to PNG, PNG to PDF, Word to PDF in Dart); they work through the redirect."
+    ]
   },
   {
     "id": "crawl-261119-1",
@@ -1824,14 +2034,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -1842,11 +2052,13 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run63",
+    "last_seen_run": "repo-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_url_duplicate",
-    "notes": []
+    "notes": [
+      "7 pairs x 22 languages x 2 posts = 308 items. Authors asked 17 Dec (alert draft, reply by Thu 24 Dec): Muhammad Mustafa pairs 1-2 and 4-7, Roy Wang pair 3. Recommended: keep the live post, delete the hidden one; no redirects. Two drafts would clash too if published."
+    ]
   },
   {
     "id": "crawl-261119-5",
@@ -1883,22 +2095,22 @@
     "affected_pages": 2,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 22,
+      "impressions_28d": 24,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 756,
+      "past_impressions": 532,
       "lost_clicks": 0,
-      "lost_impressions": 734,
+      "lost_impressions": 508,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "lost",
-      "score": 3,
+      "score": 2,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -1909,7 +2121,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run63",
+    "last_seen_run": "repo-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "slash_redirect_temporary",
@@ -3072,14 +3284,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -3090,7 +3302,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-16",
     "first_seen_run": "repo-audit-run63",
-    "last_seen_run": "repo-audit-run63",
+    "last_seen_run": "repo-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_tag_untidy",
@@ -3819,18 +4031,18 @@
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 3,
+      "past_impressions": 2,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -3841,7 +4053,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "link-audit-run1",
-    "last_seen_run": "link-audit-run62",
+    "last_seen_run": "link-audit-run68",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translation_partial",
@@ -4178,18 +4390,18 @@
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 2,
+      "past_impressions": 1,
       "lost_clicks": 0,
-      "lost_impressions": 2,
+      "lost_impressions": 1,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "lost",
       "score": 0,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "M",
@@ -4200,7 +4412,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run63",
+    "last_seen_run": "repo-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translated_url_mismatch",
@@ -4218,212 +4430,401 @@
     "title": "Translations older than the English title or description",
     "evidence": {
       "urls": [
-        "https://blog.aspose.cloud/ar/cells/replace-text-in-excel-with-csharp/",
-        "https://blog.aspose.cloud/da/cells/replace-text-in-excel-with-csharp/",
-        "https://blog.aspose.cloud/de/cells/replace-text-in-excel-with-csharp/",
-        "https://blog.aspose.cloud/el/cells/replace-text-in-excel-with-csharp/",
-        "https://blog.aspose.cloud/es/cells/replace-text-in-excel-with-csharp/",
-        "https://blog.aspose.cloud/fr/cells/replace-text-in-excel-with-csharp/",
-        "https://blog.aspose.cloud/he/cells/replace-text-in-excel-with-csharp/",
-        "https://blog.aspose.cloud/hu/cells/replace-text-in-excel-with-csharp/",
-        "https://blog.aspose.cloud/it/cells/replace-text-in-excel-with-csharp/",
-        "https://blog.aspose.cloud/ja/cells/replace-text-in-excel-with-csharp/"
+        "https://blog.aspose.cloud/ar/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/da/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/de/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/el/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/es/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/fa/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/fr/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/he/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/hu/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/it/cells/unprotect-excel-using-csharp/"
       ],
-      "observed": "19 entries or files; English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w': 17, English rewritten 2026-12-15 after the translation (2025-06-20); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w': 1, English rewritten 2026-12-15 after the translation (2026-03-31); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w': 1",
+      "observed": "63 entries or files; English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q': 21, English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat': 19, English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'Develop PowerPoint Viewer | Online PPT Viewer usin' -> 'Develop PowerPoint Viewer | Presentation Slides to': 18, English rewritten 2026-12-22 after the translation (2026-12-15); seoTitle: 'Develop PowerPoint Viewer | Online PPT Viewer usin' -> 'Develop PowerPoint Viewer | Presentation Slides to': 3",
       "expected": "A translation is updated whenever the English title or description changes",
       "locations": [
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/ar/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.ar.md",
+          "url": "https://blog.aspose.cloud/ar/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.ar.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2025-06-20); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "92c9b8b72a 2025-06-20 localized internal link FIX"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-21); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "f61124d280 2026-12-21 Optimized: https://blog.aspose.cloud/ar/cells/unprotect-excel-using-csharp/"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/da/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.da.md",
+          "url": "https://blog.aspose.cloud/da/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.da.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-18); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "f055f1e376 2026-12-18 Optimized:  https://blog.aspose.cloud/da/cells/unprotect-excel-using-csharp/"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/de/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.de.md",
+          "url": "https://blog.aspose.cloud/de/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.de.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/el/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.el.md",
+          "url": "https://blog.aspose.cloud/el/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.el.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/es/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.es.md",
+          "url": "https://blog.aspose.cloud/es/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.es.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/fr/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.fr.md",
+          "url": "https://blog.aspose.cloud/fa/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.fa.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/he/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.he.md",
+          "url": "https://blog.aspose.cloud/fr/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.fr.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/hu/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.hu.md",
+          "url": "https://blog.aspose.cloud/he/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.he.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/it/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.it.md",
+          "url": "https://blog.aspose.cloud/hu/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.hu.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/ja/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.ja.md",
+          "url": "https://blog.aspose.cloud/it/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.it.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/ka/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.ka.md",
+          "url": "https://blog.aspose.cloud/ja/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.ja.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/ko/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.ko.md",
+          "url": "https://blog.aspose.cloud/ka/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.ka.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/pt/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.pt.md",
+          "url": "https://blog.aspose.cloud/ko/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.ko.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/ru/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.ru.md",
+          "url": "https://blog.aspose.cloud/pt/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.pt.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/tr/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.tr.md",
+          "url": "https://blog.aspose.cloud/ru/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.ru.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/uk/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.uk.md",
+          "url": "https://blog.aspose.cloud/th/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.th.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-03-31); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "91c9673b86 2026-03-31 Translations by Quality Control Retranslation Agent"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/vi/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.vi.md",
+          "url": "https://blog.aspose.cloud/tr/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.tr.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/zh-tw/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.zh-tw.md",
+          "url": "https://blog.aspose.cloud/uk/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.uk.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/zh/cells/replace-text-in-excel-with-csharp/",
-          "file": "content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.zh.md",
+          "url": "https://blog.aspose.cloud/vi/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.vi.md",
           "line": 1,
-          "note": "English rewritten 2026-12-15 after the translation (2026-12-15); description: 'How to replace text in excel using .NET REST API w' -> 'How to replace text in Excel using .NET REST API w'",
-          "fix": "re-translate from content/Aspose.Cloud/cells/2024-09-27-replace-text-in-excel-csharp/index.md",
-          "commit": "75645ac522 2026-12-15 149 translations: search title or meta description translated, it was still the English one"
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/zh-tw/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.zh-tw.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/zh/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.zh.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-22 after the translation (2026-12-03); seoTitle: 'How to Unprotect Excel Sheet | Unlock Excel Workbo' -> 'How to Unprotect Excel File in C# - Remove Passwor'; description: 'Learn how to unprotect Excel worksheets using C# .' -> 'Learn how to unprotect Excel file in C# programmat'",
+          "fix": "re-translate from content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.md",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ar/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.ar.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/da/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.da.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/de/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.de.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/el/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.el.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/es/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.es.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/fa/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.fa.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/fr/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.fr.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/he/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.he.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/hu/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.hu.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/it/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.it.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ja/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.ja.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ka/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.ka.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ko/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.ko.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/pt/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.pt.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ru/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.ru.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/th/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.th.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/tr/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.tr.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/uk/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.uk.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/vi/pdf/convert-pdf-to-pdf-a-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.vi.md",
+          "line": 1,
+          "note": "English rewritten 2026-12-19 after the translation (2026-12-16); description: 'Easily convert PDFs to archival PDF/A format using' -> 'Learn how to convert pdf to pdf/a in python rest q'",
+          "fix": "re-translate from content/Aspose.Cloud/pdf/2021-12-10-convert-pdf-to-pdf-a-using-python/index.md",
+          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
         }
       ]
     },
-    "affected_pages": 19,
+    "affected_pages": 63,
     "impact": {
-      "clicks_28d": 1,
-      "impressions_28d": 1,
+      "clicks_28d": 21,
+      "impressions_28d": 1095,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 0,
-      "past_impressions": 7,
+      "past_clicks": 21,
+      "past_impressions": 1161,
       "lost_clicks": 0,
-      "lost_impressions": 6,
+      "lost_impressions": 66,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
-      "score": 1,
+      "score": 4,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "M",
@@ -4434,7 +4835,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run63",
+    "last_seen_run": "repo-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translation_stale",
@@ -5391,24 +5792,24 @@
     "title": "Translations whose tags or category differ from the English post",
     "evidence": {
       "urls": [
-        "https://blog.aspose.cloud/es/pdf/convert-jpg-to-pdf-in-csharp/",
-        "https://blog.aspose.cloud/ja/pdf/convert-jpg-to-pdf-in-csharp/",
-        "https://blog.aspose.cloud/ar/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-        "https://blog.aspose.cloud/da/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-        "https://blog.aspose.cloud/de/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-        "https://blog.aspose.cloud/es/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-        "https://blog.aspose.cloud/fr/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-        "https://blog.aspose.cloud/hu/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-        "https://blog.aspose.cloud/it/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-        "https://blog.aspose.cloud/ja/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/"
+        "https://blog.aspose.cloud/de/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/el/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/es/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/fa/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/fr/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/he/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/hu/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/it/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/ja/cells/unprotect-excel-using-csharp/",
+        "https://blog.aspose.cloud/ka/cells/unprotect-excel-using-csharp/"
       ],
-      "observed": "15 entries or files; tags differ: 15",
+      "observed": "78 entries or files; tags differ: 78",
       "expected": "A translation has exactly the English post's tags and categories, under the keys 'tags' and 'categories'",
       "locations": [
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/es/pdf/convert-jpg-to-pdf-in-csharp/",
-          "file": "content/Aspose.Cloud/pdf/2021-08-26-convert-jpg-to-pdf-in-csharp/index.es.md",
+          "url": "https://blog.aspose.cloud/de/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.de.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
@@ -5416,8 +5817,8 @@
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/ja/pdf/convert-jpg-to-pdf-in-csharp/",
-          "file": "content/Aspose.Cloud/pdf/2021-08-26-convert-jpg-to-pdf-in-csharp/index.ja.md",
+          "url": "https://blog.aspose.cloud/el/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.el.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
@@ -5425,17 +5826,206 @@
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/ar/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-          "file": "content/Aspose.Cloud/tasks/2016-02-16-new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/index.ar.md",
+          "url": "https://blog.aspose.cloud/es/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.es.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "44ce9e6a13 2024-07-01 Optimized version of blog and its translations"
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/da/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-          "file": "content/Aspose.Cloud/tasks/2016-02-16-new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/index.da.md",
+          "url": "https://blog.aspose.cloud/fa/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.fa.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/fr/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.fr.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/he/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.he.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/hu/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.hu.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/it/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.it.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ja/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.ja.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ka/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.ka.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ko/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.ko.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/pt/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.pt.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ru/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.ru.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/th/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.th.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/tr/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.tr.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/uk/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.uk.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/vi/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.vi.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/zh/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.zh.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/zh-tw/cells/unprotect-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-22-unprotect-excel-using-csharp/index.zh-tw.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ru/cells/set-excel-watermark-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-24-set-excel-watermark-using-csharp/index.ru.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "4ff1e156a3 2026-12-21 optimized: https://blog.aspose.cloud/th/cells/set-excel-watermark-csharp/"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/th/cells/set-excel-watermark-csharp/",
+          "file": "content/Aspose.Cloud/cells/2023-03-24-set-excel-watermark-using-csharp/index.th.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "4ff1e156a3 2026-12-21 optimized: https://blog.aspose.cloud/th/cells/set-excel-watermark-csharp/"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/tr/cells/compress-excel-using-csharp/",
+          "file": "content/Aspose.Cloud/cells/2025-08-29-compress-excel-using-csharp/index.tr.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "6edd331f96 2026-12-17 optimized: https://blog.aspose.cloud/tr/cells/compress-excel-using-csharp/"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/fa/pdf/merge-jpeg-images-online-free-api-to-merge-images-in-csharp/",
+          "file": "content/Aspose.Cloud/pdf/2021-06-18-merge-jpeg-images-online-free-api-to-merge-images-in-csharp/index.fa.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "acfb28c087 2026-12-17 reduced the size of an image for https://blog.aspose.cloud/fa/pdf/merge-jpeg-images-online-free-api-to-merge-images-in-csharp/"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ar/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.ar.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/da/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.da.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
@@ -5443,62 +6033,62 @@
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/de/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-          "file": "content/Aspose.Cloud/tasks/2016-02-16-new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/index.de.md",
+          "url": "https://blog.aspose.cloud/de/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.de.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "44ce9e6a13 2024-07-01 Optimized version of blog and its translations"
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/es/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-          "file": "content/Aspose.Cloud/tasks/2016-02-16-new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/index.es.md",
+          "url": "https://blog.aspose.cloud/el/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.el.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "44ce9e6a13 2024-07-01 Optimized version of blog and its translations"
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/fr/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-          "file": "content/Aspose.Cloud/tasks/2016-02-16-new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/index.fr.md",
+          "url": "https://blog.aspose.cloud/es/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.es.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "44ce9e6a13 2024-07-01 Optimized version of blog and its translations"
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/hu/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-          "file": "content/Aspose.Cloud/tasks/2016-02-16-new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/index.hu.md",
+          "url": "https://blog.aspose.cloud/fa/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.fa.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "44ce9e6a13 2024-07-01 Optimized version of blog and its translations"
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/it/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-          "file": "content/Aspose.Cloud/tasks/2016-02-16-new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/index.it.md",
+          "url": "https://blog.aspose.cloud/fr/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.fr.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "44ce9e6a13 2024-07-01 Optimized version of blog and its translations"
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/ja/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-          "file": "content/Aspose.Cloud/tasks/2016-02-16-new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/index.ja.md",
+          "url": "https://blog.aspose.cloud/he/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.he.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "44ce9e6a13 2024-07-01 Optimized version of blog and its translations"
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/ka/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-          "file": "content/Aspose.Cloud/tasks/2016-02-16-new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/index.ka.md",
+          "url": "https://blog.aspose.cloud/hu/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.hu.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
@@ -5506,61 +6096,97 @@
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/ko/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-          "file": "content/Aspose.Cloud/tasks/2016-02-16-new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/index.ko.md",
+          "url": "https://blog.aspose.cloud/it/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.it.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "44ce9e6a13 2024-07-01 Optimized version of blog and its translations"
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/pt/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-          "file": "content/Aspose.Cloud/tasks/2016-02-16-new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/index.pt.md",
+          "url": "https://blog.aspose.cloud/ja/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.ja.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "44ce9e6a13 2024-07-01 Optimized version of blog and its translations"
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/ru/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-          "file": "content/Aspose.Cloud/tasks/2016-02-16-new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/index.ru.md",
+          "url": "https://blog.aspose.cloud/ka/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.ka.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "44ce9e6a13 2024-07-01 Optimized version of blog and its translations"
+          "commit": "34aa876ba2 2026-12-15 Translate the English left in titles and Google titles of translations"
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/tr/total/new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/",
-          "file": "content/Aspose.Cloud/tasks/2016-02-16-new-node.js-sdk-for-integrating-microsoft-and-primavera-project-document-using-powerful-aspose.tasks-cloud-apis/index.tr.md",
+          "url": "https://blog.aspose.cloud/ko/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.ko.md",
           "line": 1,
           "note": "tags differ",
           "fix": "use the English post's tags and categories (keys in English)",
-          "commit": "44ce9e6a13 2024-07-01 Optimized version of blog and its translations"
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/pt/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.pt.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ru/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.ru.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/th/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.th.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/tr/slides/develop-powerpoint-viewer-using-dotnet-cloud-sdk/",
+          "file": "content/Aspose.Cloud/slides/2023-05-23-develop-powerpoint-viewer-in-csharp/index.tr.md",
+          "line": 1,
+          "note": "tags differ",
+          "fix": "use the English post's tags and categories (keys in English)",
+          "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
         }
       ]
     },
-    "affected_pages": 15,
+    "affected_pages": 78,
     "impact": {
-      "clicks_28d": 0,
-      "impressions_28d": 0,
+      "clicks_28d": 7,
+      "impressions_28d": 729,
       "source": "gsc-pages",
       "share": null,
-      "past_clicks": 0,
-      "past_impressions": 3,
-      "lost_clicks": 0,
-      "lost_impressions": 3,
+      "past_clicks": 14,
+      "past_impressions": 646,
+      "lost_clicks": 7,
+      "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
-      "scored_on": "lost",
-      "score": 0,
+      "scored_on": "at stake",
+      "score": 17,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -5571,10 +6197,73 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "repo-audit-run32",
-    "last_seen_run": "repo-audit-run63",
+    "last_seen_run": "repo-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "translation_taxonomy_differs",
+    "notes": []
+  },
+  {
+    "id": "intl-261222-1",
+    "key": "intl/translation_mixed_script/blog.aspose.cloud/post",
+    "source": "repo-audit",
+    "tenant": "aspose.cloud",
+    "subdomain": "blog.aspose.cloud",
+    "template": "post",
+    "dimension": "intl",
+    "type": "incorrect",
+    "title": "Translated titles or descriptions with words in another script",
+    "evidence": {
+      "urls": [
+        "https://blog.aspose.cloud/ka/pdf/convert-image-pdf-to-text-pdf-using-python/"
+      ],
+      "observed": "1 entries or files; description: Greek 'ώστε': 1",
+      "expected": "title, seoTitle and description use the page language's own script (and Latin for product names)",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ka/pdf/convert-image-pdf-to-text-pdf-using-python/",
+          "file": "content/Aspose.Cloud/pdf/2021-12-03-convert-image-pdf-to-text-pdf-using-python/index.ka.md",
+          "line": 1,
+          "note": "description: Greek 'ώστε'",
+          "fix": "translate the word into the page's language",
+          "commit": "972a741c40 2026-12-20 Retranslate articles for: \"Convert an Image PDF to a Searchable PDF using Python and Aspose.PDF Cloud\" - (5 files)"
+        }
+      ]
+    },
+    "affected_pages": 1,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 0,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 0,
+      "lost_clicks": 0,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "at stake",
+      "score": 0,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-22",
+    "first_seen_run": "repo-audit-run69",
+    "last_seen_run": "repo-audit-run69",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "translation_mixed_script",
     "notes": []
   },
   {
@@ -5695,14 +6384,14 @@
         "https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
         "https://blog.aspose.cloud/cells/convert-csv-to-html-with-dotnet-cloud-sdk/",
         "https://blog.aspose.cloud/he/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
-        "https://blog.aspose.cloud/tr/barcode/generate-barcode-in-jpg-dotnet-rest-api/",
+        "https://blog.aspose.cloud/vi/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
+        "https://blog.aspose.cloud/barcode/generate-barcode-in-jpg-dotnet-rest-api/",
+        "https://blog.aspose.cloud/cells/convert-csv-to-txt-with-dotnet-cloud-sdk/",
         "https://blog.aspose.cloud/ar/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
         "https://blog.aspose.cloud/archives/",
-        "https://blog.aspose.cloud/cells/combine-excel-files-using-csharp/",
-        "https://blog.aspose.cloud/cells/convert-json-to-html-with-dotnet-cloud-sdk/",
-        "https://blog.aspose.cloud/da/html/convert-html-files-to-pdf-with-aspose.html-cloud-api/"
+        "https://blog.aspose.cloud/cells/combine-excel-files-using-csharp/"
       ],
-      "observed": "5 of 29 sampled pages (by template: generic:/{section}/*/* 3/4, post 2/22); 17 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/cells/spreadsheet-text-formatting-api/excel-words-case-fix/: width 265: 'Managing inconsistent text case in spreadsheets (Excel, Google Sheets, CSV) can be frustra'; https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: width 264: 'Aspose.Cells Cloud's PostTrimContent API automates spreadsheet cleaning: removes extra spa'; https://blog.aspose.cloud/cells/convert-csv-to-html-with-dotnet-cloud-sdk/: width 175: 'Discover the simplicity of transforming CSV data into dynamic HTML content with our compre'; https://blog.aspose.cloud/he/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: width 241: 'API PostTrimContent של Aspose.Cells Cloud אוטומטית מנקה גיליונות אלקטרוניים: מסיר רווחים מ'; https://blog.aspose.cloud/tr/barcode/generate-barcode-in-jpg-dotnet-rest-api/: width 234: 'Güçlü bir .NET REST API kullanarak barkod oluşturma dünyasını kolaylıkla keşfedin. Bu kaps'",
+      "observed": "7 of 29 sampled pages (by template: generic:/{section}/*/* 4/4, post 3/22); 17 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/cells/spreadsheet-text-formatting-api/excel-words-case-fix/: width 265: 'Managing inconsistent text case in spreadsheets (Excel, Google Sheets, CSV) can be frustra'; https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: width 264: 'Aspose.Cells Cloud's PostTrimContent API automates spreadsheet cleaning: removes extra spa'; https://blog.aspose.cloud/cells/convert-csv-to-html-with-dotnet-cloud-sdk/: width 175: 'Discover the simplicity of transforming CSV data into dynamic HTML content with our compre'; https://blog.aspose.cloud/he/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: width 241: 'API PostTrimContent של Aspose.Cells Cloud אוטומטית מנקה גיליונות אלקטרוניים: מסיר רווחים מ'; https://blog.aspose.cloud/vi/cells/spreadsheet-text-formatting-api/excel-words-case-fix/: width 302: 'Quản lý định dạng kiểu chữ không đồng nhất trong bảng tính (Excel, Google Sheets, CSV) có '",
       "expected": "50-170 characters (CJK count double)",
       "locations": [
         {
@@ -5727,8 +6416,8 @@
         },
         {
           "role": "page",
-          "url": "https://blog.aspose.cloud/tr/barcode/generate-barcode-in-jpg-dotnet-rest-api/",
-          "note": "width 234: 'Güçlü bir .NET REST API kullanarak barkod oluşturma dünyasını kolaylıkla keşfedin. Bu kaps'"
+          "url": "https://blog.aspose.cloud/vi/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
+          "note": "width 302: 'Quản lý định dạng kiểu chữ không đồng nhất trong bảng tính (Excel, Google Sheets, CSV) có '"
         },
         {
           "role": "listed in",
@@ -5744,39 +6433,39 @@
         },
         {
           "role": "listed in",
-          "url": "https://blog.aspose.cloud/tr/sitemap.xml"
+          "url": "https://blog.aspose.cloud/vi/sitemap.xml"
         }
       ],
       "sample": {
         "generic:/{section}/*/*": [
-          3,
+          4,
           4
         ],
         "post": [
-          2,
+          3,
           22
         ]
       }
     },
-    "affected_pages": 1278,
+    "affected_pages": 1912,
     "impact": {
-      "clicks_28d": 50,
-      "impressions_28d": 5489,
+      "clicks_28d": 69,
+      "impressions_28d": 7650,
       "source": "gsc-template",
       "share": null,
-      "past_clicks": 75,
-      "past_impressions": 5269,
-      "lost_clicks": 25,
+      "past_clicks": 99,
+      "past_impressions": 7202,
+      "lost_clicks": 30,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
-      "score": 8,
+      "score": 9,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -5787,7 +6476,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run3",
-    "last_seen_run": "crawl-audit-run58",
+    "last_seen_run": "crawl-audit-run64",
     "resolved_run": null,
     "resolved_at": null,
     "check": "description_length",
@@ -5807,16 +6496,16 @@
       "urls": [
         "https://blog.aspose.cloud/",
         "https://blog.aspose.cloud/ka/",
+        "https://blog.aspose.cloud/el/",
         "https://blog.aspose.cloud/ar/",
         "https://blog.aspose.cloud/de/",
         "https://blog.aspose.cloud/fa/",
         "https://blog.aspose.cloud/fr/page/2/",
         "https://blog.aspose.cloud/he/",
         "https://blog.aspose.cloud/page/2/",
-        "https://blog.aspose.cloud/pt/",
-        "https://blog.aspose.cloud/tr/"
+        "https://blog.aspose.cloud/pt/"
       ],
-      "observed": "3 of 29 sampled pages (by template: home 3/3); 9 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/: no non-empty <h1>; https://blog.aspose.cloud/ka/: no non-empty <h1>; https://blog.aspose.cloud/ar/: no non-empty <h1>; https://blog.aspose.cloud/de/: no non-empty <h1>; https://blog.aspose.cloud/fa/: no non-empty <h1>",
+      "observed": "3 of 29 sampled pages (by template: home 3/3); 10 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/: no non-empty <h1>; https://blog.aspose.cloud/ka/: no non-empty <h1>; https://blog.aspose.cloud/el/: no non-empty <h1>; https://blog.aspose.cloud/ar/: no non-empty <h1>; https://blog.aspose.cloud/de/: no non-empty <h1>",
       "expected": "one H1 that states the page topic",
       "locations": [
         {
@@ -5831,17 +6520,17 @@
         },
         {
           "role": "page",
+          "url": "https://blog.aspose.cloud/el/",
+          "note": "no non-empty <h1>"
+        },
+        {
+          "role": "page",
           "url": "https://blog.aspose.cloud/ar/",
           "note": "no non-empty <h1>"
         },
         {
           "role": "page",
           "url": "https://blog.aspose.cloud/de/",
-          "note": "no non-empty <h1>"
-        },
-        {
-          "role": "page",
-          "url": "https://blog.aspose.cloud/fa/",
           "note": "no non-empty <h1>"
         },
         {
@@ -5858,15 +6547,15 @@
         },
         {
           "role": "listed in",
+          "url": "https://blog.aspose.cloud/el/sitemap.xml"
+        },
+        {
+          "role": "listed in",
           "url": "https://blog.aspose.cloud/ar/sitemap.xml"
         },
         {
           "role": "listed in",
           "url": "https://blog.aspose.cloud/de/sitemap.xml"
-        },
-        {
-          "role": "listed in",
-          "url": "https://blog.aspose.cloud/fa/sitemap.xml"
         }
       ],
       "sample": {
@@ -5879,22 +6568,22 @@
     "affected_pages": 22,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 75,
+      "impressions_28d": 90,
       "source": "gsc-template",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 163,
+      "past_impressions": 120,
       "lost_clicks": 0,
-      "lost_impressions": 88,
+      "lost_impressions": 30,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 1,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -5905,7 +6594,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run3",
-    "last_seen_run": "crawl-audit-run58",
+    "last_seen_run": "crawl-audit-run64",
     "resolved_run": null,
     "resolved_at": null,
     "check": "h1_missing",
@@ -6028,15 +6717,15 @@
         "https://blog.aspose.cloud/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
         "https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
         "https://blog.aspose.cloud/he/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/",
-        "https://blog.aspose.cloud/tr/barcode/generate-barcode-in-jpg-dotnet-rest-api/",
+        "https://blog.aspose.cloud/vi/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
+        "https://blog.aspose.cloud/barcode/generate-barcode-in-jpg-dotnet-rest-api/",
         "https://blog.aspose.cloud/ar/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
         "https://blog.aspose.cloud/archives/",
         "https://blog.aspose.cloud/es/archives/",
         "https://blog.aspose.cloud/fa/archives/",
-        "https://blog.aspose.cloud/fr/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
-        "https://blog.aspose.cloud/hu/archives/"
+        "https://blog.aspose.cloud/fr/cells/spreadsheet-text-formatting-api/excel-words-case-fix/"
       ],
-      "observed": "4 of 29 sampled pages (by template: generic:/{section}/*/* 3/4, post 1/22); 12 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/cells/spreadsheet-text-formatting-api/excel-words-case-fix/: width 84: 'Spreadsheet Text Formatting API: Text Case Formatting for Excel | Aspose.Cells Cloud'; https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: width 77: 'Spreadsheet Cleaning API: Fix Excel Spaces & Line Breaks | Aspose.Cells Cloud'; https://blog.aspose.cloud/he/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: width 84: 'API לניקוי גיליונות אלקטרוניים: תיקון רווחים ושורות חדשות באקסל | Aspose.Cells Cloud'; https://blog.aspose.cloud/tr/barcode/generate-barcode-in-jpg-dotnet-rest-api/: width 86: 'Barkod Oluştur | Barkod Oluşturucu | .NET REST API kullanan Ücretsiz Barkod Oluşturucu'; https://blog.aspose.cloud/ar/cells/spreadsheet-text-formatting-api/excel-words-case-fix/: width 92: 'واجهة برمجة تطبيقات تنسيق نصوص الجداول: تنسيق حالة النصوص لبرنامج Excel | Aspose.Cells Clo'",
+      "observed": "5 of 29 sampled pages (by template: generic:/{section}/*/* 4/4, post 1/22); 12 more among pages rechecked because they failed last run. e.g. https://blog.aspose.cloud/cells/spreadsheet-text-formatting-api/excel-words-case-fix/: width 84: 'Spreadsheet Text Formatting API: Text Case Formatting for Excel | Aspose.Cells Cloud'; https://blog.aspose.cloud/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: width 77: 'Spreadsheet Cleaning API: Fix Excel Spaces & Line Breaks | Aspose.Cells Cloud'; https://blog.aspose.cloud/he/cells/spreadsheet-cleaning-api/excel-spaces-line-breaks-fix/: width 84: 'API לניקוי גיליונות אלקטרוניים: תיקון רווחים ושורות חדשות באקסל | Aspose.Cells Cloud'; https://blog.aspose.cloud/vi/cells/spreadsheet-text-formatting-api/excel-words-case-fix/: width 82: 'API Định Dạng Văn Bản Bảng Tính: Định Dạng Kiểu Chữ cho Excel | Aspose.Cells Cloud'; https://blog.aspose.cloud/barcode/generate-barcode-in-jpg-dotnet-rest-api/: width 79: 'Generate Barcode | Barcode Builder | Free Barcode Generator using .NET REST API'",
       "expected": "10-70 characters (CJK count double)",
       "locations": [
         {
@@ -6056,13 +6745,13 @@
         },
         {
           "role": "page",
-          "url": "https://blog.aspose.cloud/tr/barcode/generate-barcode-in-jpg-dotnet-rest-api/",
-          "note": "width 86: 'Barkod Oluştur | Barkod Oluşturucu | .NET REST API kullanan Ücretsiz Barkod Oluşturucu'"
+          "url": "https://blog.aspose.cloud/vi/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
+          "note": "width 82: 'API Định Dạng Văn Bản Bảng Tính: Định Dạng Kiểu Chữ cho Excel | Aspose.Cells Cloud'"
         },
         {
           "role": "page",
-          "url": "https://blog.aspose.cloud/ar/cells/spreadsheet-text-formatting-api/excel-words-case-fix/",
-          "note": "width 92: 'واجهة برمجة تطبيقات تنسيق نصوص الجداول: تنسيق حالة النصوص لبرنامج Excel | Aspose.Cells Clo'"
+          "url": "https://blog.aspose.cloud/barcode/generate-barcode-in-jpg-dotnet-rest-api/",
+          "note": "width 79: 'Generate Barcode | Barcode Builder | Free Barcode Generator using .NET REST API'"
         },
         {
           "role": "listed in",
@@ -6078,16 +6767,12 @@
         },
         {
           "role": "listed in",
-          "url": "https://blog.aspose.cloud/tr/sitemap.xml"
-        },
-        {
-          "role": "listed in",
-          "url": "https://blog.aspose.cloud/ar/sitemap.xml"
+          "url": "https://blog.aspose.cloud/vi/sitemap.xml"
         }
       ],
       "sample": {
         "generic:/{section}/*/*": [
-          3,
+          4,
           4
         ],
         "post": [
@@ -6096,25 +6781,25 @@
         ]
       }
     },
-    "affected_pages": 656,
+    "affected_pages": 667,
     "impact": {
-      "clicks_28d": 25,
-      "impressions_28d": 2759,
+      "clicks_28d": 23,
+      "impressions_28d": 2557,
       "source": "gsc-template",
       "share": null,
-      "past_clicks": 38,
-      "past_impressions": 2645,
-      "lost_clicks": 13,
+      "past_clicks": 33,
+      "past_impressions": 2413,
+      "lost_clicks": 10,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 7,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -6125,7 +6810,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "crawl-audit-run3",
-    "last_seen_run": "crawl-audit-run58",
+    "last_seen_run": "crawl-audit-run64",
     "resolved_run": null,
     "resolved_at": null,
     "check": "title_length",
@@ -6149,7 +6834,7 @@
         "https://blog.aspose.cloud/3d/convert-json-to-xlsx-in-nodejs/",
         "https://blog.aspose.cloud/cad/convert-mpp-to-xlsx-in-nodejs/"
       ],
-      "observed": "5 of 123 checked pages: /imaging/object-detection-from-image-using-single-shot-detector-method/ title: 'Object Detection in Images using C#. Image OCR Online' → 'Object Detection in Images using Single Shot Detector'; /tasks/make-changes-in-project-extended-attribute-with-aspose.tasks-cloud-18.9/ title: 'Microsoft Project File Processing API | Convert MPP to HTML' → 'Change Project Extended Attribute using Aspose.Tasks Cloud'; /total/convert-word-to-pdf-mpp-to-html/ title: 'Import and Export WordPress Posts to PDF and DOC format' → 'REST API を使用して Word、PDF、MPP、Excel ワークシートを操作する'; /total/convert-word-to-pdf-mpp-to-html/ meta description: 'Import wordpress posts or export wordpress posts to PDF or Word or other word processing formats. You can export posts to PDF, DOC, and DOCX with it.' → 'Use the REST API to manipulate Word, PDF, MPP, and Excel worksheets.'; /3d/convert-json-to-xlsx-in-nodejs/ meta description: remove 'Convert JSON to XLSX in Node.JS with Aspose.3D Cloud SDK. This guide shows streaming, memory-efficient processing and provides a full working code example.'; and 1 more",
+      "observed": "5 of 130 checked pages: /imaging/object-detection-from-image-using-single-shot-detector-method/ title: 'Object Detection in Images using C#. Image OCR Online' → 'Object Detection in Images using Single Shot Detector'; /tasks/make-changes-in-project-extended-attribute-with-aspose.tasks-cloud-18.9/ title: 'Microsoft Project File Processing API | Convert MPP to HTML' → 'Change Project Extended Attribute using Aspose.Tasks Cloud'; /total/convert-word-to-pdf-mpp-to-html/ title: 'Import and Export WordPress Posts to PDF and DOC format' → 'REST API を使用して Word、PDF、MPP、Excel ワークシートを操作する'; /total/convert-word-to-pdf-mpp-to-html/ meta description: 'Import wordpress posts or export wordpress posts to PDF or Word or other word processing formats. You can export posts to PDF, DOC, and DOCX with it.' → 'Use the REST API to manipulate Word, PDF, MPP, and Excel worksheets.'; /3d/convert-json-to-xlsx-in-nodejs/ meta description: remove 'Convert JSON to XLSX in Node.JS with Aspose.3D Cloud SDK. This guide shows streaming, memory-efficient processing and provides a full working code example.'; and 1 more",
       "expected": "Title and meta description describe the page's own product, like its H1",
       "locations": [
         {
@@ -6187,22 +6872,22 @@
     "affected_pages": 5,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 45,
+      "impressions_28d": 33,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 1,
-      "past_impressions": 29,
+      "past_impressions": 24,
       "lost_clicks": 1,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "lost",
       "score": 2,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -6213,7 +6898,7 @@
     "superseded_by": null,
     "detected_at": "2026-10-22",
     "first_seen_run": "text-audit-run7",
-    "last_seen_run": "text-audit-run61",
+    "last_seen_run": "text-audit-run67",
     "resolved_run": null,
     "resolved_at": null,
     "check": "text_topic_mismatch",
@@ -6242,7 +6927,7 @@
         "https://blog.aspose.cloud/el/3d/glb-to-fbx-conversion-using-cloud-apis/",
         "https://blog.aspose.cloud/es/3d/glb-to-fbx-conversion-using-cloud-apis/"
       ],
-      "observed": "5,430 entries or files; too long (width 175): 'Apprenez la conversion DOCX vers HTML haute fidélité en PHP avec Aspose.HTML Clo': 2, too long (width 174): 'Ismerje meg a magas hűségű DOCX‑ről HTML‑re konvertálást PHP‑ben az Aspose.HTML ': 2, too long (width 201): 'Search and replace text across Excel cells, shapes and hyperlinks, and detect br': 2, too long (width 188): 'Konvertieren Sie FBX in PDF und GLB in PDF auf jeder Plattform. Verarbeiten Sie ': 1",
+      "observed": "5,355 entries or files; too long (width 175): 'Apprenez la conversion DOCX vers HTML haute fidélité en PHP avec Aspose.HTML Clo': 2, too long (width 174): 'Ismerje meg a magas hűségű DOCX‑ről HTML‑re konvertálást PHP‑ben az Aspose.HTML ': 2, too long (width 201): 'Search and replace text across Excel cells, shapes and hyperlinks, and detect br': 2, too long (width 188): 'Konvertieren Sie FBX in PDF und GLB in PDF auf jeder Plattform. Verarbeiten Sie ': 1",
       "expected": "Every post's description (description, else summary) is 50-170 characters wide",
       "locations": [
         {
@@ -6499,33 +7184,6 @@
         },
         {
           "role": "file",
-          "url": "https://blog.aspose.cloud/de/3d/how-to-install-glb-to-fbx-python-library-in-your-project/",
-          "file": "content/Aspose.Cloud/3d/2021-11-15-how-to-install-glb-to-fbx-python-library-in-your-project/index.de.md",
-          "line": 1,
-          "note": "too long (width 183): 'Konvertieren Sie GLB in FBX mithilfe der leistungsstarken  Python Bibliothek „GL'",
-          "fix": null,
-          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/fr/3d/how-to-install-glb-to-fbx-python-library-in-your-project/",
-          "file": "content/Aspose.Cloud/3d/2021-11-15-how-to-install-glb-to-fbx-python-library-in-your-project/index.fr.md",
-          "line": 1,
-          "note": "too long (width 193): \"Convertissez GLB en FBX à l'aide de la puissante bibliothèque Python de conversi\"",
-          "fix": null,
-          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/hu/3d/how-to-install-glb-to-fbx-python-library-in-your-project/",
-          "file": "content/Aspose.Cloud/3d/2021-11-15-how-to-install-glb-to-fbx-python-library-in-your-project/index.hu.md",
-          "line": 1,
-          "note": "too long (width 173): 'Konvertálja a GLB-t FBX-be a hatékony GLB-ből FBX-be Python Library segítségével'",
-          "fix": null,
-          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
-        },
-        {
-          "role": "file",
           "url": "https://blog.aspose.cloud/ar/3d/convert-glb-to-pdf-using-python.-convert-fbx-to-pdf-using-python/",
           "file": "content/Aspose.Cloud/3d/2022-02-10-convert-glb-to-pdf-using-python.-convert-fbx-to-pdf-using-python/index.ar.md",
           "line": 1,
@@ -6604,28 +7262,55 @@
           "note": "too long (width 187): '3D PDF-ში გადაყვანა Python SDK-ის გამოყენებით. გადაიყვანეთ 3D PDF-ად, FBX-ად PDF'",
           "fix": null,
           "commit": "34aa876ba2 2026-12-15 Translate the English left in titles and Google titles of translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/pt/3d/convert-glb-to-pdf-using-python.-convert-fbx-to-pdf-using-python/",
+          "file": "content/Aspose.Cloud/3d/2022-02-10-convert-glb-to-pdf-using-python.-convert-fbx-to-pdf-using-python/index.pt.md",
+          "line": 1,
+          "note": "too long (width 191): 'Conversão de 3D para PDF usando Python SDK. Converta 3D para PDF, FBX para PDF, '",
+          "fix": null,
+          "commit": "2637f70ed1 2026-12-04 API keys replaced with placeholders in 510 translations that wait for retranslation"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ru/3d/convert-glb-to-pdf-using-python.-convert-fbx-to-pdf-using-python/",
+          "file": "content/Aspose.Cloud/3d/2022-02-10-convert-glb-to-pdf-using-python.-convert-fbx-to-pdf-using-python/index.ru.md",
+          "line": 1,
+          "note": "too long (width 171): 'Преобразование 3D в PDF с помощью Python SDK. Преобразование 3D в PDF, FBX в PDF'",
+          "fix": null,
+          "commit": "2637f70ed1 2026-12-04 API keys replaced with placeholders in 510 translations that wait for retranslation"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/tr/3d/convert-glb-to-pdf-using-python.-convert-fbx-to-pdf-using-python/",
+          "file": "content/Aspose.Cloud/3d/2022-02-10-convert-glb-to-pdf-using-python.-convert-fbx-to-pdf-using-python/index.tr.md",
+          "line": 1,
+          "note": "too long (width 184): \"Python SDK kullanarak 3B'den PDF'e dönüştürme. Python'da 3B'yi PDF'ye, FBX'i PDF\"",
+          "fix": null,
+          "commit": "2637f70ed1 2026-12-04 API keys replaced with placeholders in 510 translations that wait for retranslation"
         }
       ]
     },
-    "affected_pages": 5430,
+    "affected_pages": 5355,
     "impact": {
       "clicks_28d": 0,
       "impressions_28d": 5,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 3,
+      "past_impressions": 2,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -6636,7 +7321,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run63",
+    "last_seen_run": "repo-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_description_length",
@@ -6661,11 +7346,11 @@
         "https://blog.aspose.cloud/ka/3d/glb-to-fbx-conversion-using-cloud-apis/",
         "https://blog.aspose.cloud/hu/3d/3ds-to-amf-in-java/",
         "https://blog.aspose.cloud/ja/3d/3ds-to-amf-in-java/",
-        "https://blog.aspose.cloud/ka/3d/how-to-install-glb-to-fbx-python-library-in-your-project/",
-        "https://blog.aspose.cloud/tr/3d/how-to-install-glb-to-fbx-python-library-in-your-project/",
-        "https://blog.aspose.cloud/vi/3d/how-to-install-glb-to-fbx-python-library-in-your-project/"
+        "https://blog.aspose.cloud/ar/3d/convert-glb-to-pdf-using-python.-convert-fbx-to-pdf-using-python/",
+        "https://blog.aspose.cloud/fa/3d/convert-glb-to-pdf-using-python.-convert-fbx-to-pdf-using-python/",
+        "https://blog.aspose.cloud/he/3d/convert-glb-to-pdf-using-python.-convert-fbx-to-pdf-using-python/"
       ],
-      "observed": "2,476 entries or files; too long (width 75): 'إرسال البريد الإلكتروني باستخدام Aspose.Email Cloud في تطبيق Heroku Node.js': 5, too long (width 85): 'Envío de correo electrónico usando Aspose.Email Cloud en la aplicación Heroku No': 5, too long (width 79): \"Envoi d'e-mails à l'aide d'Aspose.Email Cloud dans l'application Heroku Node.js\": 5, too long (width 90): 'Отправка электронной почты с использованием Aspose.Email Cloud в приложении Hero': 5",
+      "observed": "2,428 entries or files; too long (width 75): 'إرسال البريد الإلكتروني باستخدام Aspose.Email Cloud في تطبيق Heroku Node.js': 5, too long (width 85): 'Envío de correo electrónico usando Aspose.Email Cloud en la aplicación Heroku No': 5, too long (width 79): \"Envoi d'e-mails à l'aide d'Aspose.Email Cloud dans l'application Heroku Node.js\": 5, too long (width 90): 'Отправка электронной почты с использованием Aspose.Email Cloud в приложении Hero': 5",
       "expected": "Every post's search title (seoTitle, else title) is 10-70 characters wide (CJK count double)",
       "locations": [
         {
@@ -6730,33 +7415,6 @@
           "note": "too long (width 72): 'Java で 3DS を AMF に変換する | 3DS を AMF に変換する | 3DS コンバーター'",
           "fix": null,
           "commit": "ae3588e4ed 2026-12-03 API keys in code examples replaced with YOUR_CLIENT_ID / YOUR_CLIENT_SECRET"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/ka/3d/how-to-install-glb-to-fbx-python-library-in-your-project/",
-          "file": "content/Aspose.Cloud/3d/2021-11-15-how-to-install-glb-to-fbx-python-library-in-your-project/index.ka.md",
-          "line": 1,
-          "note": "too long (width 71): 'GLB-დან FBX-ში | GLB-ის FBX-ში გადაყვანა ონლაინ | Python GLB-დან FBX-ში'",
-          "fix": null,
-          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/tr/3d/how-to-install-glb-to-fbx-python-library-in-your-project/",
-          "file": "content/Aspose.Cloud/3d/2021-11-15-how-to-install-glb-to-fbx-python-library-in-your-project/index.tr.md",
-          "line": 1,
-          "note": "too long (width 72): \"GLB'den FBX'e | GLB'yi FBX'e Çevrimiçi Dönüştürme | Python GLB'den FBX'e\"",
-          "fix": null,
-          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
-        },
-        {
-          "role": "file",
-          "url": "https://blog.aspose.cloud/vi/3d/how-to-install-glb-to-fbx-python-library-in-your-project/",
-          "file": "content/Aspose.Cloud/3d/2021-11-15-how-to-install-glb-to-fbx-python-library-in-your-project/index.vi.md",
-          "line": 1,
-          "note": "too long (width 71): 'GLB sang FBX | Chuyển đổi GLB sang FBX trực tuyến | Python GLB sang FBX'",
-          "fix": null,
-          "commit": "54cc464de1 2026-12-16 Tags: .NET written as dotnet, Node.js as nodejs, other symbols removed (C++, PDF/A, brackets)"
         },
         {
           "role": "file",
@@ -7027,28 +7685,55 @@
           "note": "too long (width 73): 'Java : FBX vers OBJ | Convertir FBX vers OBJ | Convertisseur FBX vers OBJ'",
           "fix": null,
           "commit": "2d268939a5 2026-12-05 Post URLs written without the trailing slash now end with / (28 English posts + translations, 611 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ja/3d/fbx-to-obj-in-java/",
+          "file": "content/Aspose.Cloud/3d/2024-10-11-fbx-to-obj-in-java/index.ja.md",
+          "line": 1,
+          "note": "too long (width 74): 'Java: FBX から OBJ | FBX から OBJ への変換 | FBX から OBJ へのコンバーター'",
+          "fix": null,
+          "commit": "2d268939a5 2026-12-05 Post URLs written without the trailing slash now end with / (28 English posts + translations, 611 files)"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/ka/3d/fbx-to-obj-in-java/",
+          "file": "content/Aspose.Cloud/3d/2024-10-11-fbx-to-obj-in-java/index.ka.md",
+          "line": 1,
+          "note": "too long (width 73): 'Java: FBX-დან OBJ-ში | გადაიყვანეთ FBX OBJ-ში | FBX-დან OBJ-ში კონვერტორი'",
+          "fix": null,
+          "commit": "bfa816c9b8 2026-12-15 Translate the English pieces left in descriptions of translations"
+        },
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/tr/3d/fbx-to-obj-in-java/",
+          "file": "content/Aspose.Cloud/3d/2024-10-11-fbx-to-obj-in-java/index.tr.md",
+          "line": 1,
+          "note": "too long (width 73): \"Java: FBX'ten OBJ'ye | FBX'i OBJ'ye Dönüştür | FBX'ten OBJ'ye Dönüştürücü\"",
+          "fix": null,
+          "commit": "2d268939a5 2026-12-05 Post URLs written without the trailing slash now end with / (28 English posts + translations, 611 files)"
         }
       ]
     },
-    "affected_pages": 2476,
+    "affected_pages": 2428,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 6,
+      "impressions_28d": 3,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 2,
+      "past_impressions": 13,
       "lost_clicks": 0,
-      "lost_impressions": 0,
+      "lost_impressions": 10,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
-      "scored_on": "at stake",
+      "scored_on": "lost",
       "score": 0,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -7059,7 +7744,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run63",
+    "last_seen_run": "repo-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_title_length",
@@ -7587,14 +8272,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -7605,7 +8290,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run63",
+    "last_seen_run": "repo-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_body_h1",
@@ -8093,14 +8778,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -8111,7 +8796,7 @@
     "superseded_by": null,
     "detected_at": "2026-11-19",
     "first_seen_run": "repo-audit-run26",
-    "last_seen_run": "repo-audit-run63",
+    "last_seen_run": "repo-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_front_matter_markup",
@@ -9433,14 +10118,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -9451,7 +10136,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "repo-audit-run32",
-    "last_seen_run": "repo-audit-run63",
+    "last_seen_run": "repo-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "code_fence_misplaced",
@@ -9578,22 +10263,22 @@
     "affected_pages": 10,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 37,
+      "impressions_28d": 47,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 59,
+      "past_impressions": 44,
       "lost_clicks": 0,
-      "lost_impressions": 22,
+      "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 2,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -9604,7 +10289,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-01",
     "first_seen_run": "repo-audit-run32",
-    "last_seen_run": "repo-audit-run63",
+    "last_seen_run": "repo-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_seo_title_copied",
@@ -10133,22 +10818,22 @@
     "affected_pages": 2,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 21,
+      "impressions_28d": 26,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
-      "past_impressions": 12,
+      "past_impressions": 13,
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -10159,7 +10844,7 @@
     "superseded_by": null,
     "detected_at": "2026-12-16",
     "first_seen_run": "repo-audit-run63",
-    "last_seen_run": "repo-audit-run63",
+    "last_seen_run": "repo-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_front_matter_key_twice",
@@ -10394,7 +11079,7 @@
     "affected_pages": 22,
     "impact": {
       "clicks_28d": 0,
-      "impressions_28d": 1,
+      "impressions_28d": 0,
       "source": "gsc-pages",
       "share": null,
       "past_clicks": 0,
@@ -10402,14 +11087,14 @@
       "lost_clicks": 0,
       "lost_impressions": 0,
       "past_window": [
-        "2026-05-18",
-        "2026-06-14"
+        "2026-05-24",
+        "2026-06-20"
       ],
       "scored_on": "at stake",
       "score": 0,
       "window": [
-        "2026-11-16",
-        "2026-12-13"
+        "2026-11-22",
+        "2026-12-19"
       ]
     },
     "effort": "S",
@@ -10420,10 +11105,298 @@
     "superseded_by": null,
     "detected_at": "2026-12-16",
     "first_seen_run": "repo-audit-run63",
-    "last_seen_run": "repo-audit-run63",
+    "last_seen_run": "repo-audit-run69",
     "resolved_run": null,
     "resolved_at": null,
     "check": "post_cover_file_missing",
+    "notes": []
+  },
+  {
+    "id": "onpage-261222-1",
+    "key": "onpage/post_faq_damaged/blog.aspose.cloud/post",
+    "source": "repo-audit",
+    "tenant": "aspose.cloud",
+    "subdomain": "blog.aspose.cloud",
+    "template": "post",
+    "dimension": "onpage",
+    "type": "incorrect",
+    "title": "Posts with damaged FAQ or steps data",
+    "evidence": {
+      "urls": [
+        "https://blog.aspose.cloud/th/cells/add-watermark-in-excel-csharp/"
+      ],
+      "observed": "1 entries or files; 7 faqs, the English post has 4: 1",
+      "expected": "faqs is a list of question and answer pairs and steps a list of texts, as many as in the English post, without \\\"",
+      "locations": [
+        {
+          "role": "file",
+          "url": "https://blog.aspose.cloud/th/cells/add-watermark-in-excel-csharp/",
+          "file": "content/Aspose.Cloud/cells/2025-10-31-set-excel-watermark-in-csharp/index.th.md",
+          "line": 1,
+          "note": "7 faqs, the English post has 4",
+          "fix": "write faqs and steps in the structure of the English post",
+          "commit": "d0f4ba1676 2026-12-16 Optimized: https://blog.aspose.cloud/th/cells/add-watermark-in-excel-csharp/"
+        }
+      ]
+    },
+    "affected_pages": 1,
+    "impact": {
+      "clicks_28d": 9,
+      "impressions_28d": 2412,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 0,
+      "lost_clicks": 0,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "at stake",
+      "score": 21,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": null,
+    "superseded_by": null,
+    "detected_at": "2026-12-22",
+    "first_seen_run": "repo-audit-run69",
+    "last_seen_run": "repo-audit-run69",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": "post_faq_damaged",
+    "notes": []
+  },
+  {
+    "id": "seed-ai-01",
+    "key": "seed/seed-ai-01",
+    "source": "seed",
+    "tenant": "aspose.cloud",
+    "subdomain": "blog.aspose.cloud",
+    "template": "llms",
+    "dimension": "ai",
+    "type": "improvable",
+    "title": "llms.txt most-read list still names the Merge JPEG post at its old /imaging/ address",
+    "evidence": {
+      "urls": [
+        "https://blog.aspose.cloud/llms.txt"
+      ],
+      "observed": "9 entries \"/<lang>/imaging/merge-jpeg-images-online-free-api-to-merge-images-in-csharp\" in data/llms_popular.json of the blog repo; the post moved to /pdf/ on 16 Dec (0b129e7bf9), the old address answers 301",
+      "expected": "the /pdf/ address, so llms.txt links answer 200 without a redirect"
+    },
+    "affected_pages": 1,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 0,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 0,
+      "past_impressions": 0,
+      "lost_clicks": 0,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "at stake",
+      "score": 0,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": {
+      "verified": true,
+      "how": "repo file (22 Dec)",
+      "recheck": "AI audit: llms.txt links that redirect (llms_txt_invalid checks only 4xx/5xx today)"
+    },
+    "superseded_by": null,
+    "detected_at": "2026-12-17",
+    "first_seen_run": "seed-2026-12-22",
+    "last_seen_run": "seed-2026-12-22",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": null,
+    "notes": []
+  },
+  {
+    "id": "seed-content-01",
+    "key": "seed/seed-content-01",
+    "source": "seed",
+    "tenant": "aspose.cloud",
+    "subdomain": "blog.aspose.cloud",
+    "template": "post",
+    "dimension": "content",
+    "type": "incorrect",
+    "title": "Persian PDF annotation post shows the model's English reply line in the body",
+    "evidence": {
+      "urls": [
+        "https://blog.aspose.cloud/fa/pdf/annotate-pdf-documents-in-csharp/"
+      ],
+      "observed": "Line 120 of content/Aspose.Cloud/pdf/2023-04-29-pdf-documents-annotation-in-csharp/index.fa.md, live since the 15 Dec retranslation: \"Here are the steps in Persian, to match the code comments:\"",
+      "expected": "no English line from the model in a Persian post"
+    },
+    "affected_pages": 1,
+    "impact": {
+      "clicks_28d": 1,
+      "impressions_28d": 32,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 11,
+      "past_impressions": 153,
+      "lost_clicks": 10,
+      "lost_impressions": 121,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "lost",
+      "score": 11,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": {
+      "verified": true,
+      "how": "repo file (22 Dec) + live page (17 Dec)",
+      "recheck": "translation_commit_check.py / repo check: model reply line left in a translation body (not built)"
+    },
+    "superseded_by": null,
+    "detected_at": "2026-12-17",
+    "first_seen_run": "seed-2026-12-22",
+    "last_seen_run": "seed-2026-12-22",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": null,
+    "notes": []
+  },
+  {
+    "id": "seed-content-02",
+    "key": "seed/seed-content-02",
+    "source": "seed",
+    "tenant": "aspose.cloud",
+    "subdomain": "blog.aspose.cloud",
+    "template": "post",
+    "dimension": "content",
+    "type": "improvable",
+    "title": "Compress Excel post has new C# code and v4.0 cURL only in Turkish; English and 20 languages keep the old code",
+    "evidence": {
+      "urls": [
+        "https://blog.aspose.cloud/tr/cells/compress-excel-using-csharp/",
+        "https://blog.aspose.cloud/cells/compress-excel-using-csharp/"
+      ],
+      "observed": "Optimizer commit 6edd331f96 (17 Dec) rewrote code, steps and result image in index.tr.md only (content/Aspose.Cloud/cells/2025-08-29-compress-excel-using-csharp)",
+      "expected": "the same code in English and every translation; new code goes into the English post first (ask the optimizer)"
+    },
+    "affected_pages": 22,
+    "impact": {
+      "clicks_28d": 3,
+      "impressions_28d": 66,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 6,
+      "past_impressions": 46,
+      "lost_clicks": 3,
+      "lost_impressions": 0,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "at stake",
+      "score": 2,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "M",
+    "fix_tier": 2,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": {
+      "verified": true,
+      "how": "repo files (22 Dec)",
+      "recheck": "repo check: code blocks of a translation differ from its English post (translation_code_differs, not built)"
+    },
+    "superseded_by": null,
+    "detected_at": "2026-12-17",
+    "first_seen_run": "seed-2026-12-22",
+    "last_seen_run": "seed-2026-12-22",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": null,
+    "notes": []
+  },
+  {
+    "id": "seed-onpage-01",
+    "key": "seed/seed-onpage-01",
+    "source": "seed",
+    "tenant": "aspose.cloud",
+    "subdomain": "blog.aspose.cloud",
+    "template": "post",
+    "dimension": "onpage",
+    "type": "improvable",
+    "title": "Russian watermark post has a grammar error in two code comments",
+    "evidence": {
+      "urls": [
+        "https://blog.aspose.cloud/ru/cells/set-excel-watermark-csharp/"
+      ],
+      "observed": "Lines 59 and 108 of content/Aspose.Cloud/cells/2023-03-24-set-excel-watermark-using-csharp/index.ru.md: \"каждой листа\" (commit 75cab69267, 17 Dec)",
+      "expected": "\"каждого листа\""
+    },
+    "affected_pages": 1,
+    "impact": {
+      "clicks_28d": 0,
+      "impressions_28d": 22,
+      "source": "gsc-pages",
+      "share": null,
+      "past_clicks": 1,
+      "past_impressions": 92,
+      "lost_clicks": 1,
+      "lost_impressions": 70,
+      "past_window": [
+        "2026-05-24",
+        "2026-06-20"
+      ],
+      "scored_on": "lost",
+      "score": 1,
+      "window": [
+        "2026-11-22",
+        "2026-12-19"
+      ]
+    },
+    "effort": "S",
+    "fix_tier": 1,
+    "fix_channel": "git-pr",
+    "status": "open",
+    "verification": {
+      "verified": true,
+      "how": "repo file (22 Dec)",
+      "recheck": "text check on code comments of translated posts (not built)"
+    },
+    "superseded_by": null,
+    "detected_at": "2026-12-17",
+    "first_seen_run": "seed-2026-12-22",
+    "last_seen_run": "seed-2026-12-22",
+    "resolved_run": null,
+    "resolved_at": null,
+    "check": null,
     "notes": []
   },
   {

@@ -1,0 +1,581 @@
+{
+  "tenant": "groupdocs.com",
+  "auditor": "perf-audit",
+  "run_id": 24,
+  "params": {
+    "hosts": [
+      "blog.groupdocs.com"
+    ],
+    "sections": null,
+    "per_template": 2,
+    "strategy": "mobile",
+    "max_pages": null
+  },
+  "requests": 12,
+  "duration_s": 38.0,
+  "pages_planned": 12,
+  "stopped_early": false,
+  "incomplete": false,
+  "origins": {
+    "blog.groupdocs.com": {
+      "id": "https://blog.groupdocs.com",
+      "metrics": {
+        "lcp": 2276,
+        "inp": 126,
+        "cls": 0.08,
+        "fcp": 2240,
+        "ttfb": 1375
+      }
+    }
+  },
+  "summary": {
+    "blog.groupdocs.com": {
+      "pages": 12,
+      "errors": 0,
+      "not_loaded": 0,
+      "field": 1,
+      "issues": {},
+      "median_score": 76
+    }
+  },
+  "findings": [],
+  "pages": [
+    {
+      "url": "https://blog.groupdocs.com/ar/groupdocs.blog/",
+      "host": "blog.groupdocs.com",
+      "section": "",
+      "template": "category",
+      "group_urls": 22,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.com",
+        "metrics": {
+          "lcp": 2276,
+          "inp": 126,
+          "cls": 0.08,
+          "fcp": 2240,
+          "ttfb": 1375
+        }
+      },
+      "lab_score": 73,
+      "lab": {
+        "lcp": 4058.8555995419665,
+        "tbt": 174.5,
+        "cls": 0.20741110782563155,
+        "fcp": 1592.0970595419667,
+        "si": 3213.042336943019
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          850
+        ],
+        [
+          "Document request latency",
+          700
+        ],
+        [
+          "Reduce initial server response time",
+          690
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.com/ar/groupdocs.blog/",
+      "lab_error": null,
+      "lighthouse": "13.9.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.com/de/groupdocs.blog/",
+      "host": "blog.groupdocs.com",
+      "section": "",
+      "template": "category",
+      "group_urls": 22,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.com",
+        "metrics": {
+          "lcp": 2276,
+          "inp": 126,
+          "cls": 0.08,
+          "fcp": 2240,
+          "ttfb": 1375
+        }
+      },
+      "lab_score": 76,
+      "lab": {
+        "lcp": 4572.415044136515,
+        "tbt": 78.5,
+        "cls": 0.15929218447669813,
+        "fcp": 1712.2616991365148,
+        "si": 2379.3791456726276
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          900
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.com/de/groupdocs.blog/",
+      "lab_error": null,
+      "lighthouse": "13.9.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.com/ar/watermark/audit-automation/net/",
+      "host": "blog.groupdocs.com",
+      "section": "",
+      "template": "generic:/{section}/*/*",
+      "group_urls": 22,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.com",
+        "metrics": {
+          "lcp": 2276,
+          "inp": 126,
+          "cls": 0.08,
+          "fcp": 2240,
+          "ttfb": 1375
+        }
+      },
+      "lab_score": 92,
+      "lab": {
+        "lcp": 1709.0782526716348,
+        "tbt": 248.5,
+        "cls": 0.06918918722143132,
+        "fcp": 1709.0782526716348,
+        "si": 3478.002704322074
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          850
+        ],
+        [
+          "Reduce initial server response time",
+          617
+        ],
+        [
+          "Document request latency",
+          600
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.com/ar/watermark/audit-automation/net/",
+      "lab_error": null,
+      "lighthouse": "13.9.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.com/ja/watermark/audit-automation/net/",
+      "host": "blog.groupdocs.com",
+      "section": "",
+      "template": "generic:/{section}/*/*",
+      "group_urls": 22,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.com",
+        "metrics": {
+          "lcp": 2276,
+          "inp": 126,
+          "cls": 0.08,
+          "fcp": 2240,
+          "ttfb": 1375
+        }
+      },
+      "lab_score": 91,
+      "lab": {
+        "lcp": 1765.7458020913045,
+        "tbt": 192,
+        "cls": 0.12095960026065833,
+        "fcp": 1765.7458020913045,
+        "si": 2792.442693864422
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          850
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.com/ja/watermark/audit-automation/net/",
+      "lab_error": null,
+      "lighthouse": "13.9.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.com/",
+      "host": "blog.groupdocs.com",
+      "section": "",
+      "template": "home",
+      "group_urls": 22,
+      "clicks": 1.0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.com",
+        "metrics": {
+          "lcp": 2276,
+          "inp": 126,
+          "cls": 0.08,
+          "fcp": 2240,
+          "ttfb": 1375
+        }
+      },
+      "lab_score": 55,
+      "lab": {
+        "lcp": 6365.8226760163425,
+        "tbt": 267,
+        "cls": 0.3382076753023337,
+        "fcp": 1609.1609235460044,
+        "si": 1609.1609235460044
+      },
+      "savings": [
+        [
+          "Improve image delivery",
+          1700
+        ],
+        [
+          "Use efficient cache lifetimes",
+          1650
+        ],
+        [
+          "Render-blocking requests",
+          850
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.com/",
+      "lab_error": null,
+      "lighthouse": "13.9.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.com/cs/",
+      "host": "blog.groupdocs.com",
+      "section": "",
+      "template": "home",
+      "group_urls": 22,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.com",
+        "metrics": {
+          "lcp": 2276,
+          "inp": 126,
+          "cls": 0.08,
+          "fcp": 2240,
+          "ttfb": 1375
+        }
+      },
+      "lab_score": 59,
+      "lab": {
+        "lcp": 5360.698919898991,
+        "tbt": 102,
+        "cls": 0.43514056720252414,
+        "fcp": 1532.8838829191927,
+        "si": 1532.8838829191927
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          850
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.com/cs/",
+      "lab_error": null,
+      "lighthouse": "13.9.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.com/archives/",
+      "host": "blog.groupdocs.com",
+      "section": "",
+      "template": "listing",
+      "group_urls": 44,
+      "clicks": 0.0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.com",
+        "metrics": {
+          "lcp": 2276,
+          "inp": 126,
+          "cls": 0.08,
+          "fcp": 2240,
+          "ttfb": 1375
+        }
+      },
+      "lab_score": 88,
+      "lab": {
+        "lcp": 1974.878318693111,
+        "tbt": 249,
+        "cls": 0.07290400972053462,
+        "fcp": 1974.878318693111,
+        "si": 5235.8252074749735
+      },
+      "savings": [
+        [
+          "Document request latency",
+          2700
+        ],
+        [
+          "Reduce initial server response time",
+          2693
+        ],
+        [
+          "Render-blocking requests",
+          850
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.com/archives/",
+      "lab_error": null,
+      "lighthouse": "13.9.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.com/de/archives/",
+      "host": "blog.groupdocs.com",
+      "section": "",
+      "template": "listing",
+      "group_urls": 44,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.com",
+        "metrics": {
+          "lcp": 2276,
+          "inp": 126,
+          "cls": 0.08,
+          "fcp": 2240,
+          "ttfb": 1375
+        }
+      },
+      "lab_score": 93,
+      "lab": {
+        "lcp": 1799.0637069165741,
+        "tbt": 245,
+        "cls": 0.07290400972053462,
+        "fcp": 1799.0637069165741,
+        "si": 2259.077036846029
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          850
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.com/de/archives/",
+      "lab_error": null,
+      "lighthouse": "13.9.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.com/uk/tag/groupdocs.metadata/page/3/",
+      "host": "blog.groupdocs.com",
+      "section": "",
+      "template": "paginated",
+      "group_urls": 1,
+      "clicks": 1.0,
+      "source": "search",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.com",
+        "metrics": {
+          "lcp": 2276,
+          "inp": 126,
+          "cls": 0.08,
+          "fcp": 2240,
+          "ttfb": 1375
+        }
+      },
+      "lab_score": 68,
+      "lab": {
+        "lcp": 5101.232872615337,
+        "tbt": 207.5,
+        "cls": 0.20384963678074902,
+        "fcp": 1594.0945326153374,
+        "si": 1889.985521943981
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          850
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.com/uk/tag/groupdocs.metadata/page/3/",
+      "lab_error": null,
+      "lighthouse": "13.9.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.com/fr/page/2/",
+      "host": "blog.groupdocs.com",
+      "section": "",
+      "template": "paginated",
+      "group_urls": 1,
+      "clicks": 0,
+      "source": "crawl",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.com",
+        "metrics": {
+          "lcp": 2276,
+          "inp": 126,
+          "cls": 0.08,
+          "fcp": 2240,
+          "ttfb": 1375
+        }
+      },
+      "lab_score": 56,
+      "lab": {
+        "lcp": 6534.824756830758,
+        "tbt": 182,
+        "cls": 0.3906912477332616,
+        "fcp": 1554.3471000757347,
+        "si": 1887.8666362470904
+      },
+      "savings": [
+        [
+          "Improve image delivery",
+          1700
+        ],
+        [
+          "Use efficient cache lifetimes",
+          1650
+        ],
+        [
+          "Render-blocking requests",
+          850
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.com/fr/page/2/",
+      "lab_error": null,
+      "lighthouse": "13.9.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.com/id/merger/merge-word-files-online/",
+      "host": "blog.groupdocs.com",
+      "section": "",
+      "template": "post",
+      "group_urls": 14468,
+      "clicks": 2257.0,
+      "source": "search",
+      "strategy": "mobile",
+      "field": {
+        "id": "https://blog.groupdocs.com/id/merger/merge-word-files-online/",
+        "metrics": {
+          "lcp": 1546,
+          "inp": 111,
+          "cls": 0.05,
+          "fcp": 1554,
+          "ttfb": 750
+        }
+      },
+      "origin": {
+        "id": "https://blog.groupdocs.com",
+        "metrics": {
+          "lcp": 2276,
+          "inp": 126,
+          "cls": 0.08,
+          "fcp": 2240,
+          "ttfb": 1375
+        }
+      },
+      "lab_score": 83,
+      "lab": {
+        "lcp": 1584.691133598979,
+        "tbt": 470.5,
+        "cls": 0.13157879837173675,
+        "fcp": 1584.691133598979,
+        "si": 2128.617910576584
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          850
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.com/id/merger/merge-word-files-online/",
+      "lab_error": null,
+      "lighthouse": "13.9.0",
+      "error": null,
+      "issues": []
+    },
+    {
+      "url": "https://blog.groupdocs.com/ko/viewer/json-viewer-online/",
+      "host": "blog.groupdocs.com",
+      "section": "",
+      "template": "post",
+      "group_urls": 14468,
+      "clicks": 233.0,
+      "source": "search",
+      "strategy": "mobile",
+      "field": null,
+      "origin": {
+        "id": "https://blog.groupdocs.com",
+        "metrics": {
+          "lcp": 2276,
+          "inp": 126,
+          "cls": 0.08,
+          "fcp": 2240,
+          "ttfb": 1375
+        }
+      },
+      "lab_score": 71,
+      "lab": {
+        "lcp": 4541.414915593416,
+        "tbt": 244.5,
+        "cls": 0.17231393207875473,
+        "fcp": 1630.6557454747324,
+        "si": 2079.248683465775
+      },
+      "savings": [
+        [
+          "Render-blocking requests",
+          850
+        ],
+        [
+          "Improve image delivery",
+          200
+        ],
+        [
+          "Use efficient cache lifetimes",
+          200
+        ]
+      ],
+      "final_url": "https://blog.groupdocs.com/ko/viewer/json-viewer-online/",
+      "lab_error": null,
+      "lighthouse": "13.9.0",
+      "error": null,
+      "issues": []
+    }
+  ]
+}

@@ -1,16 +1,16 @@
 {
  "windows": {
   "current": [
-   "2026-11-16",
-   "2026-12-13"
+   "2026-11-22",
+   "2026-12-19"
   ],
   "previous": [
-   "2026-10-19",
-   "2026-11-15"
+   "2026-10-25",
+   "2026-11-21"
   ],
   "six_months_ago": [
-   "2026-05-18",
-   "2026-06-14"
+   "2026-05-24",
+   "2026-06-20"
   ]
  },
  "hosts": {},
@@ -18,19 +18,19 @@
   "blog.aspose.cloud": {
    "source": "gsc",
    "current": {
-    "clicks": 658,
-    "impressions": 67344,
-    "pages": 3700
+    "clicks": 602,
+    "impressions": 62515,
+    "pages": 3701
    },
    "previous": {
-    "clicks": 631,
-    "impressions": 58667,
-    "pages": 3851
+    "clicks": 646,
+    "impressions": 61763,
+    "pages": 3770
    },
    "six_months_ago": {
-    "clicks": 925,
-    "impressions": 67746,
-    "pages": 4147
+    "clicks": 816,
+    "impressions": 61562,
+    "pages": 3883
    }
   }
  }

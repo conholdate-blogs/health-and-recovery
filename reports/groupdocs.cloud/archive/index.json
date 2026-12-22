@@ -268,5 +268,18 @@
     "date": "2026-12-14 (2)",
     "label": "Full scan 14 Dec, first after the Ceph move",
     "runs": "discovery run 19, crawl audit run 75, speed audit run 77, AI audit run 76, text check run 78, link check run 79, repo file check run 81"
+  },
+  {
+    "file": "2026-12-22.html",
+    "date": "2026-12-22",
+    "label": "Live version before the 22 Dec scan (downloaded)",
+    "runs": "discovery run 19, crawl audit run 75, speed audit run 77, AI audit run 76, text check run 78, link check run 79, repo file check run 81",
+    "downloaded": true
+  },
+  {
+    "file": "2026-12-22-2.html",
+    "date": "2026-12-22 (2)",
+    "label": "Full scan 22 Dec (five blogs in parallel)",
+    "runs": "discovery run 20, crawl audit run 82, speed audit run 88, AI audit run 83, text check run 89, link check run 90, repo file check run 91"
   }
 ]

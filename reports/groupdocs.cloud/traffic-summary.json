@@ -1,16 +1,16 @@
 {
  "windows": {
   "current": [
-   "2026-11-14",
-   "2026-12-11"
+   "2026-11-22",
+   "2026-12-19"
   ],
   "previous": [
-   "2026-10-17",
-   "2026-11-13"
+   "2026-10-25",
+   "2026-11-21"
   ],
   "six_months_ago": [
-   "2026-05-16",
-   "2026-06-12"
+   "2026-05-24",
+   "2026-06-20"
   ]
  },
  "hosts": {},
@@ -18,19 +18,19 @@
   "blog.groupdocs.cloud": {
    "source": "gsc",
    "current": {
-    "clicks": 833,
-    "impressions": 104055,
-    "pages": 3093
+    "clicks": 734,
+    "impressions": 95259,
+    "pages": 3022
    },
    "previous": {
-    "clicks": 720,
-    "impressions": 68517,
-    "pages": 3084
+    "clicks": 805,
+    "impressions": 80684,
+    "pages": 2993
    },
    "six_months_ago": {
-    "clicks": 1811,
-    "impressions": 103721,
-    "pages": 3856
+    "clicks": 1239,
+    "impressions": 95545,
+    "pages": 3684
    }
   }
  }
