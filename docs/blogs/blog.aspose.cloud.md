@@ -576,3 +576,22 @@ outdated (72 h wait restarts).
 questions in the text; 2,027 keep them in front matter only. Google allows FAQPage markup only for questions readers
 can see (else a manual action is possible). Options given to Shoaib Khan: (A) the theme shows an FAQ section from
 `faqs:` at the end of posts whose text has none, plus FAQPage data on all (recommended); (B) data only on the 745.
+- **Cover image asked from Roy Wang (Cells), 22 Dec:** Shoaib Khan commented on the alerts blog
+  (https://conholdatealerts.wordpress.com/2026/12/21/blog-aspose-cloud-broken-links-2026-12-21/comment-page-1/#comment-13456):
+  `images/turn-spreadsheets-into-smart-work-with-ai.jpg` missing (cover 404 in 22 languages; the folder holds
+  advanced-workbook-management-patterns.jpg instead).
+
+### Batch 8, 23 Dec: rebased and one more commit (still local, waits for the push go)
+
+- Branch `hr-fixes-2026-12-22` rebased onto master 1dfdadc611 (clean). New ids: 4a0e5604c0 (88 links), 7dc09f97c9
+  (llms most read), c26e5d885a (ru), b5b2146ecb (fa line), 0b637a7248 (fr url), d1a5b350e7 (7 hidden duplicates).
+- **c7626131e1 `code_fence_misplaced`:** 79 translations of 5 Barcode Cloud posts (May–June 2026) had extra bare ```
+  lines inside code samples (translation agent, before its 28 Nov fix): the rest of the code showed as text, `# ----`
+  comments as headings. Tool `scripts/ops/fence_fix.py` (drops extra bare fences so the fences equal the English post's;
+  never the fence next to a snippet marker; checks: fences pair up, code-fence check clean, markers have fences, same
+  headings outside code as English, no code lines outside a block). First try picked the wrong fence in some files
+  (`main()` left outside the block) and was thrown away before committing; the marker rule and the outside-code check
+  came from that. None of the posts queued (queue report 23 Dec). 147 lines removed.
+- **Left:** 10 translations (modify-pptx it/ru, csv-to-html Java ar/fa/ka/pt/vi, pptx-to-odp he/hu/ko: blocks differ
+  from English otherwise) and 37 English posts of 2014–2016 (by hand). After the fix: 214 → about 47 items expected.
+
