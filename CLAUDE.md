@@ -54,7 +54,7 @@ later; the post is live on the private blog.
 
 | # | What | Since | Where noted |
 |---|---|---|---|
-| 1 | ~~Push go for batch 8~~ pushed 23 Dec; **Deploy Production - Ceph** for it | 22 Dec | blog log "fix batch 8" |
+| 1 | ~~Push go for batch 8~~ pushed 23 Dec; deploy run 51297861438 **failed: Ceph 403 Forbidden** (also aspose.cloud QA, conholdate.com QA, aspose.com tags job since 22 Dec): ask infra, then deploy again | 22 Dec | blog log "fix batch 8" |
 | 2 | Duplicate-post alert: posted? (posts deleted locally anyway, his go 22 Dec) | 17 Dec | log "Duplicate URL pairs" |
 | 3 | FAQ data: option A (theme shows an FAQ section from `faqs:` where the text has none + FAQPage data on all; recommended) or B (data only on the 745 posts that show their FAQs). Google allows FAQ markup only for visible questions | 22 Dec | blog log, batch 8 |
 | 4 | th watermark post: keep the optimizer's 3 extra FAQs (translation then differs from English) or align with English | 22 Dec | blog log, scan 22 Dec |

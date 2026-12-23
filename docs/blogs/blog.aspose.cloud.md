@@ -597,4 +597,11 @@ can see (else a manual action is possible). Options given to Shoaib Khan: (A) th
 - **Pushed 23 Dec (Shoaib Khan's go):** master 1dfdadc611..c7626131e1 (7 commits). Full Hugo 0.101 build of the branch
   clean before the push (4 min 54 s); de speaker-notes page: one H1 (title), 8 code blocks as in English. **Waits for
   Deploy Production - Ceph**, then live check + agent-fixes rows.
+- **Deploy 23 Dec failed, site unchanged:** Deploy Production - Ceph run 51297861438 (started 09:27 UTC by the agent
+  on Shoaib Khan's go) built fine, then Ceph answered `403 Forbidden` on ListObjectsV2 (s3.dynabic.com,
+  bucket blog-aspose-cloud) before any upload; live checked: home 200, the French page still 404. Same 403 on: this
+  blog's staging (23 Dec 06:51), blog.conholdate.com staging (22 and 23 Dec), blog.aspose.com production job3 tags
+  (22 Dec 12:51; its jobs 1–2 had uploaded). Working: blog.groupdocs.cloud and blog.conholdate.cloud (23 Dec). Last
+  good blog.aspose.cloud production: 22 Dec 09:53 UTC. Cause on the Ceph side (keys or bucket permissions); infra to
+  check. Batch 8 stays pushed; deploy again once Ceph accepts the keys.
 
