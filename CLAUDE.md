@@ -25,8 +25,8 @@ State 11 Dec: five blogs on Ceph (groupdocs.cloud repointed 10–11 Dec), blog.g
 ## Pending and next (consolidated Tue 2026-12-22 from every session since 11 Dec; read this first)
 
 **State 22 Dec, evening:**
-- **blog.aspose.cloud batch 8 is LOCAL, waits for Shoaib Khan's push go:** 7 commits on branch `hr-fixes-2026-12-22`
-  (rebased 23 Dec onto 1dfdadc611; 7th = c7626131e1, 79 split code blocks)
+- **blog.aspose.cloud batch 8 PUSHED 23 Dec** (1dfdadc611..c7626131e1, 7 commits; 7th = 79 split code blocks):
+  waits for Deploy Production - Ceph, then live check + agent-fixes rows. Old note:
   (worktree `/private/tmp/claude-503/s/597993181233/scratchpad/acb`, scratch: may vanish on reboot; the commits live in
   the blog clone's .git). Merge with `git -C <blog clone> merge --ff-only hr-fixes-2026-12-22` (after `git pull`), push,
   then a production deploy; table in its log "Scan 22 Dec 2026 and fix batch 8". If the worktree is gone: `git worktree prune`.
@@ -54,7 +54,7 @@ later; the post is live on the private blog.
 
 | # | What | Since | Where noted |
 |---|---|---|---|
-| 1 | **Push go for blog.aspose.cloud batch 8** (7 commits), then Deploy Production - Ceph | 22 Dec | blog log "fix batch 8" |
+| 1 | ~~Push go for batch 8~~ pushed 23 Dec; **Deploy Production - Ceph** for it | 22 Dec | blog log "fix batch 8" |
 | 2 | Duplicate-post alert: posted? (posts deleted locally anyway, his go 22 Dec) | 17 Dec | log "Duplicate URL pairs" |
 | 3 | FAQ data: option A (theme shows an FAQ section from `faqs:` where the text has none + FAQPage data on all; recommended) or B (data only on the 745 posts that show their FAQs). Google allows FAQ markup only for visible questions | 22 Dec | blog log, batch 8 |
 | 4 | th watermark post: keep the optimizer's 3 extra FAQs (translation then differs from English) or align with English | 22 Dec | blog log, scan 22 Dec |

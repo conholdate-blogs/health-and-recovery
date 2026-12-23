@@ -594,4 +594,7 @@ can see (else a manual action is possible). Options given to Shoaib Khan: (A) th
   came from that. None of the posts queued (queue report 23 Dec). 147 lines removed.
 - **Left:** 10 translations (modify-pptx it/ru, csv-to-html Java ar/fa/ka/pt/vi, pptx-to-odp he/hu/ko: blocks differ
   from English otherwise) and 37 English posts of 2014–2016 (by hand). After the fix: 214 → about 47 items expected.
+- **Pushed 23 Dec (Shoaib Khan's go):** master 1dfdadc611..c7626131e1 (7 commits). Full Hugo 0.101 build of the branch
+  clean before the push (4 min 54 s); de speaker-notes page: one H1 (title), 8 code blocks as in English. **Waits for
+  Deploy Production - Ceph**, then live check + agent-fixes rows.
 
